@@ -33,6 +33,7 @@ func setup(layout: Array, world_color: Color, scene: String) -> void:
 		var node := PathNode.new()
 		node.mouse_filter = Control.MOUSE_FILTER_PASS
 		add_child(node)
+		node.picture = str(n.get("picture", ""))
 		node.setup(n.kind, n.state, world_color)
 		node.pressed.connect(func(): node_pressed.emit(n, node))
 		nodes.append(node)

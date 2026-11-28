@@ -10,6 +10,7 @@ const SIZE := Vector2(220, 210)
 
 var kind := "lesson"        # lesson | chest | trophy
 var state := "locked"
+var picture := ""           # a lesson's game style picture, shown on the stop to play
 var world_color := Palette.TEAL
 var bob := 0.0:
 	set(v):
@@ -153,7 +154,12 @@ func _draw_art() -> void:
 	_art.draw_set_transform(c + Vector2(0, sink))
 	_art.draw_multiline(_stitch_ring(r - 11), stitch, 3.0, true)
 	_art.draw_set_transform_matrix(Transform2D.IDENTITY)
-	Icons.draw(_art, _icon(), c + Vector2(0, sink), r * 0.95, _icon_color())
+	var full := Icons.picture_tex(picture) if state in ["current", "practice", "bonus", "bonus_done"] else null
+	if full:   # the game style's own picture, in its colours
+		var px := r * 1.15
+		_art.draw_texture_rect(full, Rect2(c + Vector2(0, sink) - Vector2(px, px) / 2, Vector2(px, px)), false)
+	else:
+		Icons.draw(_art, _icon(), c + Vector2(0, sink), r * 0.95, _icon_color())
 	if kind == "trophy" and state == "won":
 		Icons.draw(_art, "crown", c + Vector2(0, sink - r - 6), 44, Palette.MANGO_DEEP)
 	if state == "current":

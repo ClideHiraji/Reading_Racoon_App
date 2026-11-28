@@ -170,14 +170,14 @@ static func words_from_item(item: Dictionary) -> Array:
 		"tap_choice":
 			for c in item.get("choices", []):
 				if str(c.id) == str(item.get("answer", "")) and c.has("picture"):
-					out.append({"word": str(c.get("label", c.id)), "picture": str(c.picture), "lang": lang})
+					out.append({"word": str(c.get("label", c.get("say", c.id))), "picture": str(c.picture), "lang": lang})
 			if item.has("word") and picture != "":
 				out.append({"word": str(item.word), "picture": picture, "lang": lang})
 		"drag_letter":
 			if picture != "":
-				var pattern: Array = item.get("pattern", [])
-				var word := "".join(PackedStringArray(pattern.map(
-						func(p): return str(item.answer) if p == "_" else str(p))))
+				var word := ""
+				for p in item.get("pattern", []):   # a String, or an Array of letters in older items
+					word += str(item.answer) if str(p) == "_" else str(p)
 				out.append({"word": word, "picture": picture, "lang": lang})
 		"spin_words":
 			if picture != "":

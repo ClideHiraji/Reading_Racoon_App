@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="21.5 28 85 85" width="128" height="128">
+<g opacity="0.22" transform="translate(0 2.4)">
+<path d="M 30 50 L 64 32 L 98 50 L 98 90 L 64 108 L 30 90 Z" fill="#3b2d3a"/>
+</g>
+<g opacity="0.18">
+<path d="M 30 50 L 64 32 L 98 50 L 98 90 L 64 108 L 30 90 Z" fill="#3b2d3a" stroke="#3b2d3a" stroke-width="3" stroke-linejoin="round"/>
+</g>
+<path d="M 30 50 L 64 32 L 98 50 L 98 90 L 64 108 L 30 90 Z" fill="#d4eef7"/>
+<g opacity="0.22" transform="translate(0 2.4)">
+<path d="M 30 50 L 64 68 L 98 50 L 64 32 Z" fill="#3b2d3a"/>
+</g>
+<g opacity="0.18">
+<path d="M 30 50 L 64 68 L 98 50 L 64 32 Z" fill="#3b2d3a" stroke="#3b2d3a" stroke-width="3" stroke-linejoin="round"/>
+</g>
+<path d="M 30 50 L 64 68 L 98 50 L 64 32 Z" fill="#f0fafc"/>
+<g opacity="0.22" transform="translate(0 2.4)">
+<path d="M 64 68 L 98 50 L 98 90 L 64 108 Z" fill="#3b2d3a"/>
+</g>
+<g opacity="0.18">
+<path d="M 64 68 L 98 50 L 98 90 L 64 108 Z" fill="#3b2d3a" stroke="#3b2d3a" stroke-width="3" stroke-linejoin="round"/>
+</g>
+<path d="M 64 68 L 98 50 L 98 90 L 64 108 Z" fill="#b2dceb"/>
+</svg>

@@ -1,0 +1,363 @@
+{
+ "version": 1,
+ "track": "bridge",
+ "note": "The way-home story (D-049). Draft lines for teacher review.",
+ "opening": [
+  {
+   "scene": "home",
+   "weather": "",
+   "pictures": [
+    "hut",
+    "boat"
+   ],
+   "who": "buddy",
+   "text": "Ako si {buddy}! Ganahan kaayo ko sa among balay.",
+   "lang": "bis"
+  },
+  {
+   "scene": "home",
+   "weather": "clouds",
+   "pictures": [
+    "nanay",
+    "hut"
+   ],
+   "who": "nanay",
+   "text": "{buddy}, sulod na! Moabot ang ulan!",
+   "lang": "bis"
+  },
+  {
+   "scene": "river",
+   "weather": "storm",
+   "pictures": [
+    "boat"
+   ],
+   "who": "buddy",
+   "text": "Waaah! Nanay!",
+   "lang": "bis"
+  },
+  {
+   "scene": "river",
+   "weather": "morning",
+   "pictures": [
+    "boat"
+   ],
+   "who": "buddy",
+   "text": "Asa man ko? Layo na kaayo ang among balay...",
+   "lang": "bis"
+  },
+  {
+   "scene": "river",
+   "weather": "",
+   "pictures": [
+    "firefly"
+   ],
+   "who": "guardian",
+   "text": "Kidlap-kidlap! Ayaw kabalaka. Tabangan ta ka makapauli!",
+   "lang": "bis"
+  },
+  {
+   "scene": "mountain",
+   "weather": "",
+   "pictures": [
+    "hut"
+   ],
+   "who": "buddy",
+   "text": "Tabangi ko, ha? Pauli na ta!",
+   "lang": "bis"
+  }
+ ],
+ "guardians": [
+  {
+   "world": 1,
+   "name": "Kidlap",
+   "picture": "firefly",
+   "charm": "firefly",
+   "color": "6aab4c",
+   "finish": [
+    {
+     "scene": "river",
+     "weather": "",
+     "pictures": [
+      "firefly"
+     ],
+     "who": "guardian",
+     "text": "Kidlap-kidlap! Nadungog nimo ang tanang tingog sa suba! Ania ang akong suga para nimo!",
+     "lang": "bis"
+    },
+    {
+     "scene": "river",
+     "weather": "",
+     "pictures": [
+      "firefly"
+     ],
+     "who": "buddy",
+     "text": "Nakuha nimo ang suga ni Kidlap!",
+     "lang": "bis"
+    }
+   ],
+   "skip": [
+    {
+     "scene": "river",
+     "weather": "",
+     "pictures": [
+      "firefly"
+     ],
+     "who": "guardian",
+     "text": "Kidlap-kidlap! Kabalo na ka sa mga tingog! Kupot sa akong suga, dad-on tika sa sunod nga dapit!",
+     "lang": "bis"
+    },
+    {
+     "scene": "river",
+     "weather": "",
+     "pictures": [
+      "firefly"
+     ],
+     "who": "buddy",
+     "text": "Nakuha nimo ang suga ni Kidlap!",
+     "lang": "bis"
+    }
+   ]
+  },
+  {
+   "world": 2,
+   "name": "Silip",
+   "picture": "tarsier",
+   "charm": "star_purple",
+   "color": "8e6aa0",
+   "finish": [
+    {
+     "scene": "grove",
+     "weather": "",
+     "pictures": [
+      "tarsier"
+     ],
+     "who": "guardian",
+     "text": "Silip-silip! Nabasa nimo ang mga letra sa kamanggahan! Ania ang akong bitoon para nimo.",
+     "lang": "bis"
+    },
+    {
+     "scene": "grove",
+     "weather": "",
+     "pictures": [
+      "star_purple"
+     ],
+     "who": "buddy",
+     "text": "Nakuha nimo ang bitoon ni Silip!",
+     "lang": "bis"
+    }
+   ],
+   "skip": [
+    {
+     "scene": "grove",
+     "weather": "",
+     "pictures": [
+      "tarsier"
+     ],
+     "who": "guardian",
+     "text": "Silip-silip! Kabalo na ka sa mga letra! Kupot sa ako, molukso ta!",
+     "lang": "bis"
+    },
+    {
+     "scene": "grove",
+     "weather": "",
+     "pictures": [
+      "star_purple"
+     ],
+     "who": "buddy",
+     "text": "Nakuha nimo ang bitoon ni Silip!",
+     "lang": "bis"
+    }
+   ]
+  },
+  {
+   "world": 3,
+   "name": "Baw",
+   "picture": "carabao",
+   "charm": "parol",
+   "color": "e9801f",
+   "finish": [
+    {
+     "scene": "village",
+     "weather": "",
+     "pictures": [
+      "carabao"
+     ],
+     "who": "guardian",
+     "text": "Mooo-ha! Nabuo mo ang lahat ng pantig sa aming baryo! Dalhin mo ang aking parol.",
+     "lang": "fil"
+    },
+    {
+     "scene": "village",
+     "weather": "",
+     "pictures": [
+      "parol"
+     ],
+     "who": "buddy",
+     "text": "Nakuha mo ang parol ni Baw!",
+     "lang": "fil"
+    }
+   ],
+   "skip": [
+    {
+     "scene": "village",
+     "weather": "",
+     "pictures": [
+      "carabao"
+     ],
+     "who": "guardian",
+     "text": "Mooo-ha! Alam mo na ang mga pantig! Sakay ka sa likod ko!",
+     "lang": "fil"
+    },
+    {
+     "scene": "village",
+     "weather": "",
+     "pictures": [
+      "parol"
+     ],
+     "who": "buddy",
+     "text": "Nakuha mo ang parol ni Baw!",
+     "lang": "fil"
+    }
+   ]
+  },
+  {
+   "world": 4,
+   "name": "Pawi",
+   "picture": "turtle",
+   "charm": "shell",
+   "color": "4a7ea6",
+   "finish": [
+    {
+     "scene": "bay",
+     "weather": "",
+     "pictures": [
+      "turtle"
+     ],
+     "who": "guardian",
+     "text": "Plup-plup! Naintindihan mo ang mga kuwento ng look! Sakay ka sa aking likod.",
+     "lang": "fil"
+    },
+    {
+     "scene": "bay",
+     "weather": "",
+     "pictures": [
+      "shell"
+     ],
+     "who": "buddy",
+     "text": "Nakuha mo ang kuwintas na kabibe ni Pawi!",
+     "lang": "fil"
+    }
+   ],
+   "skip": [
+    {
+     "scene": "bay",
+     "weather": "",
+     "pictures": [
+      "turtle"
+     ],
+     "who": "guardian",
+     "text": "Plup-plup! Magaling kang umunawa! Lalangoy tayo papunta sa bundok!",
+     "lang": "fil"
+    },
+    {
+     "scene": "bay",
+     "weather": "",
+     "pictures": [
+      "shell"
+     ],
+     "who": "buddy",
+     "text": "Nakuha mo ang kuwintas na kabibe ni Pawi!",
+     "lang": "fil"
+    }
+   ]
+  },
+  {
+   "world": 5,
+   "name": "Haribon",
+   "picture": "eagle",
+   "charm": "feather",
+   "color": "cc8a00",
+   "finish": [
+    {
+     "scene": "mountain",
+     "weather": "",
+     "pictures": [
+      "eagle"
+     ],
+     "who": "guardian",
+     "text": "Whoosh! You read like the wind! Climb on, I'll fly you home!",
+     "lang": "en"
+    },
+    {
+     "scene": "mountain",
+     "weather": "",
+     "pictures": [
+      "feather"
+     ],
+     "who": "buddy",
+     "text": "You got Haribon's golden feather!",
+     "lang": "en"
+    }
+   ],
+   "skip": [
+    {
+     "scene": "mountain",
+     "weather": "",
+     "pictures": [
+      "eagle"
+     ],
+     "who": "guardian",
+     "text": "Whoosh! You already read so well! Let's fly home!",
+     "lang": "en"
+    },
+    {
+     "scene": "mountain",
+     "weather": "",
+     "pictures": [
+      "feather"
+     ],
+     "who": "buddy",
+     "text": "You got Haribon's golden feather!",
+     "lang": "en"
+    }
+   ]
+  }
+ ],
+ "homecoming": [
+  {
+   "scene": "home",
+   "weather": "",
+   "pictures": [
+    "eagle",
+    "hut"
+   ],
+   "who": "buddy",
+   "text": "Ania na ta! Si Nanay!",
+   "lang": "bis"
+  },
+  {
+   "scene": "home",
+   "weather": "",
+   "pictures": [
+    "nanay"
+   ],
+   "who": "nanay",
+   "text": "{buddy}! Nakauli na ka!",
+   "lang": "bis"
+  },
+  {
+   "scene": "home",
+   "weather": "",
+   "pictures": [
+    "firefly",
+    "star_purple",
+    "parol",
+    "shell",
+    "feather"
+   ],
+   "who": "buddy",
+   "text": "Salamat sa imong tabang! Nakauli na ko!",
+   "lang": "bis"
+  }
+ ]
+}

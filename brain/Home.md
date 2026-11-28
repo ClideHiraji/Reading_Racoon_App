@@ -64,7 +64,11 @@ Every decision, with status and whether it's saved to Graphify: ![[Decisions.bas
 - [[D-044 Animated opening and app icon]]
 - [[D-045 Lesson language follows MATATAG]]
 - [[D-046 Four team laptops and 30 learners]]
+- [[D-047 A game style for every lesson and 10 Practice levels]]
+- [[D-048 Two language tracks]]
+- [[D-049 The way-home story as storybook pages]]
 - [[D-050 Save file copy on the server]]
+- [[D-051 Hearts come back only through the rescue]]
 
 ## Still open (from [[10-open-issues]])
 - 🔴 **Before the final release: delete the developer menu** (issue 30). It's debug-build-only, but it must go: `reading-racoon/ui/dev_menu.gd` (and its `.uid`), its lines in `scripts/autoload/screen.gd`, and its check at the end of `tests/ui_smoke.gd`.

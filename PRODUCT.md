@@ -66,7 +66,7 @@ Assessment that a child experiences as a storybook adventure: every answer silen
 
 ## Product Principles
 
-1. **The child's confidence comes first.** When a child's feelings, assessment precision and teacher convenience pull apart, protect the child: no visible test grades during play, a hint and a second try after a mistake, a heart back with every right answer.
+1. **The child's confidence comes first.** When a child's feelings, assessment precision and teacher convenience pull apart, protect the child: no visible test grades during play, a hint and a second try after a mistake, and Racoon's Rescue to win hearts back.
 2. **Assessment hides inside play.** Measure through ordinary tasks; even the pre-test and post-test are framed as an adventure, never as a test.
 3. **It works for a child on their own.** Nothing may depend on reading ability, help at home, a particular device or a working internet connection; every instruction is spoken.
 4. **Progress is personal.** Children are only ever compared with their own earlier selves.

@@ -1,0 +1,2388 @@
+{
+ "version": 2,
+ "track": "english",
+ "level": 3,
+ "note": "Lesson items for level 3, english track (D-048). Draft for teacher review.",
+ "passages": {
+  "e3-dog": {
+   "level": 3,
+   "scene": "village",
+   "title": "Lito's Dog",
+   "text": "Lito has a dog. Its name is Bantay. Bantay is small and white. Every morning, they play in the yard of their bahay kubo. One day, Lito's ball is lost. Bantay looks for it. He finds the ball under a tree. Lito is happy!",
+   "language": "en-placeholder"
+  },
+  "e3-river": {
+   "level": 3,
+   "scene": "river",
+   "title": "At the River",
+   "text": "Mia and her father go to the Agusan River. They ride a small boat. Father throws his net. Mia sees birds flying over the water. After a while, they pull up the net. They catch three fish. Mia claps her hands.",
+   "language": "en-placeholder"
+  },
+  "e3-hen": {
+   "level": 3,
+   "scene": "village",
+   "title": "The Red Hen",
+   "text": "Lola has a red hen. The hen lives under the house. Every day, the hen lays one egg. Ben picks up the egg and gives it to Lola. Lola cooks the egg for breakfast. Ben says, \"Thank you, Lola!\"",
+   "language": "en-placeholder"
+  }
+ },
+ "items": [
+  {
+   "id": "e3-vo01",
+   "sub_skill": "vocabulary",
+   "level": 3,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read the word. Tap its picture.",
+   "tts_text": "Read the word. Tap its picture.",
+   "answer": "fish",
+   "recovery": false,
+   "tier": 1,
+   "word": "fish",
+   "choices": [
+    {
+     "id": "dog",
+     "picture": "dog",
+     "say": "dog"
+    },
+    {
+     "id": "fish",
+     "picture": "fish",
+     "say": "fish"
+    },
+    {
+     "id": "hen",
+     "picture": "hen",
+     "say": "hen"
+    }
+   ],
+   "hint": "Look closely at each picture.",
+   "explain": "This is fish."
+  },
+  {
+   "id": "e3-vo02",
+   "sub_skill": "vocabulary",
+   "level": 3,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read the word. Tap its picture.",
+   "tts_text": "Read the word. Tap its picture.",
+   "answer": "boat",
+   "recovery": false,
+   "tier": 1,
+   "word": "boat",
+   "choices": [
+    {
+     "id": "boat",
+     "picture": "boat",
+     "say": "boat"
+    },
+    {
+     "id": "bus",
+     "picture": "bus",
+     "say": "bus"
+    },
+    {
+     "id": "car",
+     "picture": "car",
+     "say": "car"
+    }
+   ],
+   "hint": "Look closely at each picture.",
+   "explain": "This is boat."
+  },
+  {
+   "id": "e3-vo03",
+   "sub_skill": "vocabulary",
+   "level": 3,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read the word. Tap its picture.",
+   "tts_text": "Read the word. Tap its picture.",
+   "answer": "apple",
+   "recovery": false,
+   "tier": 1,
+   "word": "apple",
+   "choices": [
+    {
+     "id": "apple",
+     "picture": "apple",
+     "say": "apple"
+    },
+    {
+     "id": "banana",
+     "picture": "banana",
+     "say": "banana"
+    },
+    {
+     "id": "grapes",
+     "picture": "grapes",
+     "say": "grapes"
+    }
+   ],
+   "hint": "Look closely at each picture.",
+   "explain": "This is apple."
+  },
+  {
+   "id": "e3-vo04",
+   "sub_skill": "vocabulary",
+   "level": 3,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read the word. Tap its picture.",
+   "tts_text": "Read the word. Tap its picture.",
+   "answer": "moon",
+   "recovery": false,
+   "tier": 1,
+   "word": "moon",
+   "choices": [
+    {
+     "id": "moon",
+     "picture": "moon",
+     "say": "moon"
+    },
+    {
+     "id": "star",
+     "picture": "star",
+     "say": "star"
+    },
+    {
+     "id": "sun",
+     "picture": "sun",
+     "say": "sun"
+    }
+   ],
+   "hint": "Look closely at each picture.",
+   "explain": "This is moon."
+  },
+  {
+   "id": "e3-vo05",
+   "sub_skill": "vocabulary",
+   "level": 3,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read the word. Tap its picture.",
+   "tts_text": "Read the word. Tap its picture.",
+   "answer": "frog",
+   "recovery": false,
+   "tier": 1,
+   "word": "frog",
+   "choices": [
+    {
+     "id": "frog",
+     "picture": "frog",
+     "say": "frog"
+    },
+    {
+     "id": "goat",
+     "picture": "goat",
+     "say": "goat"
+    },
+    {
+     "id": "snake",
+     "picture": "snake",
+     "say": "snake"
+    }
+   ],
+   "hint": "Look closely at each picture.",
+   "explain": "This is frog."
+  },
+  {
+   "id": "e3-vo06",
+   "sub_skill": "vocabulary",
+   "level": 3,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read the word. Tap its picture.",
+   "tts_text": "Read the word. Tap its picture.",
+   "answer": "book",
+   "recovery": false,
+   "tier": 1,
+   "word": "book",
+   "choices": [
+    {
+     "id": "bag",
+     "picture": "bag",
+     "say": "bag"
+    },
+    {
+     "id": "book",
+     "picture": "book",
+     "say": "book"
+    },
+    {
+     "id": "pencil",
+     "picture": "pencil",
+     "say": "pencil"
+    }
+   ],
+   "hint": "Look closely at each picture.",
+   "explain": "This is book."
+  },
+  {
+   "id": "e3-vo07",
+   "sub_skill": "vocabulary",
+   "level": 3,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read the word. Tap its picture.",
+   "tts_text": "Read the word. Tap its picture.",
+   "answer": "tree",
+   "recovery": false,
+   "tier": 1,
+   "word": "tree",
+   "choices": [
+    {
+     "id": "cloud",
+     "picture": "cloud",
+     "say": "cloud"
+    },
+    {
+     "id": "mountain",
+     "picture": "mountain",
+     "say": "mountain"
+    },
+    {
+     "id": "tree",
+     "picture": "tree",
+     "say": "tree"
+    }
+   ],
+   "hint": "Look closely at each picture.",
+   "explain": "This is tree."
+  },
+  {
+   "id": "e3-vo08",
+   "sub_skill": "vocabulary",
+   "level": 3,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read the word. Tap its picture.",
+   "tts_text": "Read the word. Tap its picture.",
+   "answer": "hat",
+   "recovery": false,
+   "tier": 1,
+   "word": "hat",
+   "choices": [
+    {
+     "id": "hat",
+     "picture": "hat",
+     "say": "hat"
+    },
+    {
+     "id": "shirt",
+     "picture": "shirt",
+     "say": "shirt"
+    },
+    {
+     "id": "shoes",
+     "picture": "shoes",
+     "say": "shoes"
+    }
+   ],
+   "hint": "Look closely at each picture.",
+   "explain": "This is hat."
+  },
+  {
+   "id": "e3-vo09",
+   "sub_skill": "vocabulary",
+   "level": 3,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read the word. Tap its picture.",
+   "tts_text": "Read the word. Tap its picture.",
+   "answer": "cake",
+   "recovery": false,
+   "tier": 1,
+   "word": "cake",
+   "choices": [
+    {
+     "id": "bread",
+     "picture": "bread",
+     "say": "bread"
+    },
+    {
+     "id": "cake",
+     "picture": "cake",
+     "say": "cake"
+    },
+    {
+     "id": "corn",
+     "picture": "corn",
+     "say": "corn"
+    }
+   ],
+   "hint": "Look closely at each picture.",
+   "explain": "This is cake."
+  },
+  {
+   "id": "e3-vo10",
+   "sub_skill": "vocabulary",
+   "level": 3,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read the word. Tap its picture.",
+   "tts_text": "Read the word. Tap its picture.",
+   "answer": "bird",
+   "recovery": false,
+   "tier": 1,
+   "word": "bird",
+   "choices": [
+    {
+     "id": "bee",
+     "picture": "bee",
+     "say": "bee"
+    },
+    {
+     "id": "bird",
+     "picture": "bird",
+     "say": "bird"
+    },
+    {
+     "id": "butterfly",
+     "picture": "butterfly",
+     "say": "butterfly"
+    }
+   ],
+   "hint": "Look closely at each picture.",
+   "explain": "This is bird."
+  },
+  {
+   "id": "e3-vd01",
+   "sub_skill": "vocabulary",
+   "level": 3,
+   "competency": "RL1VWK-I-2b",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Which one is big?",
+   "tts_text": "Which one is big?",
+   "answer": "elephant",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "elephant",
+     "picture": "elephant",
+     "say": "elephant"
+    },
+    {
+     "id": "ant",
+     "picture": "ant",
+     "say": "ant"
+    },
+    {
+     "id": "bee",
+     "picture": "bee",
+     "say": "bee"
+    }
+   ],
+   "hint": "Look closely at each picture.",
+   "explain": "This is elephant."
+  },
+  {
+   "id": "e3-vd02",
+   "sub_skill": "vocabulary",
+   "level": 3,
+   "competency": "RL1VWK-I-2b",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Which one is hot?",
+   "tts_text": "Which one is hot?",
+   "answer": "sun",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "sun",
+     "picture": "sun",
+     "say": "sun"
+    },
+    {
+     "id": "moon",
+     "picture": "moon",
+     "say": "moon"
+    },
+    {
+     "id": "star",
+     "picture": "star",
+     "say": "star"
+    }
+   ],
+   "hint": "Look closely at each picture.",
+   "explain": "This is sun."
+  },
+  {
+   "id": "e3-vd03",
+   "sub_skill": "vocabulary",
+   "level": 3,
+   "competency": "RL1VWK-I-2b",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Which one can fly?",
+   "tts_text": "Which one can fly?",
+   "answer": "bird",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "bird",
+     "picture": "bird",
+     "say": "bird"
+    },
+    {
+     "id": "fish",
+     "picture": "fish",
+     "say": "fish"
+    },
+    {
+     "id": "dog",
+     "picture": "dog",
+     "say": "dog"
+    }
+   ],
+   "hint": "Look closely at each picture.",
+   "explain": "This is bird."
+  },
+  {
+   "id": "e3-vd04",
+   "sub_skill": "vocabulary",
+   "level": 3,
+   "competency": "RL1VWK-I-2b",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Which one is sweet?",
+   "tts_text": "Which one is sweet?",
+   "answer": "cake",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "cake",
+     "picture": "cake",
+     "say": "cake"
+    },
+    {
+     "id": "shoes",
+     "picture": "shoes",
+     "say": "shoes"
+    },
+    {
+     "id": "box",
+     "picture": "box",
+     "say": "box"
+    }
+   ],
+   "hint": "Look closely at each picture.",
+   "explain": "This is cake."
+  },
+  {
+   "id": "e3-fl01",
+   "sub_skill": "fluency",
+   "level": 3,
+   "competency": "RL1BPK-I-3a",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the words in order.",
+   "tts_text": "I see a big dog. Put the words in order.",
+   "answer": "I|see|a|big|dog.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "sentence",
+   "tiles": [
+    "I",
+    "see",
+    "a",
+    "big",
+    "dog."
+   ],
+   "hint": "A sentence starts with a capital letter and ends with a period.",
+   "explain": "The sentence is: I see a big dog."
+  },
+  {
+   "id": "e3-fl02",
+   "sub_skill": "fluency",
+   "level": 3,
+   "competency": "RL1BPK-I-3a",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the words in order.",
+   "tts_text": "The cat is on the mat. Put the words in order.",
+   "answer": "The|cat|is|on|the|mat.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "sentence",
+   "tiles": [
+    "The",
+    "cat",
+    "is",
+    "on",
+    "the",
+    "mat."
+   ],
+   "hint": "A sentence starts with a capital letter and ends with a period.",
+   "explain": "The sentence is: The cat is on the mat."
+  },
+  {
+   "id": "e3-fl03",
+   "sub_skill": "fluency",
+   "level": 3,
+   "competency": "RL1BPK-I-3a",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the words in order.",
+   "tts_text": "We like to play. Put the words in order.",
+   "answer": "We|like|to|play.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "sentence",
+   "tiles": [
+    "We",
+    "like",
+    "to",
+    "play."
+   ],
+   "hint": "A sentence starts with a capital letter and ends with a period.",
+   "explain": "The sentence is: We like to play."
+  },
+  {
+   "id": "e3-fl04",
+   "sub_skill": "fluency",
+   "level": 3,
+   "competency": "RL1BPK-I-3a",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the words in order.",
+   "tts_text": "The sun is up. Put the words in order.",
+   "answer": "The|sun|is|up.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "sentence",
+   "tiles": [
+    "The",
+    "sun",
+    "is",
+    "up."
+   ],
+   "hint": "A sentence starts with a capital letter and ends with a period.",
+   "explain": "The sentence is: The sun is up."
+  },
+  {
+   "id": "e3-fl05",
+   "sub_skill": "fluency",
+   "level": 3,
+   "competency": "RL1BPK-I-3a",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the words in order.",
+   "tts_text": "Mom has a red bag. Put the words in order.",
+   "answer": "Mom|has|a|red|bag.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "sentence",
+   "tiles": [
+    "Mom",
+    "has",
+    "a",
+    "red",
+    "bag."
+   ],
+   "hint": "A sentence starts with a capital letter and ends with a period.",
+   "explain": "The sentence is: Mom has a red bag."
+  },
+  {
+   "id": "e3-fl06",
+   "sub_skill": "fluency",
+   "level": 3,
+   "competency": "RL1BPK-I-3a",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the words in order.",
+   "tts_text": "I can run fast. Put the words in order.",
+   "answer": "I|can|run|fast.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "sentence",
+   "tiles": [
+    "I",
+    "can",
+    "run",
+    "fast."
+   ],
+   "hint": "A sentence starts with a capital letter and ends with a period.",
+   "explain": "The sentence is: I can run fast."
+  },
+  {
+   "id": "e3-fl07",
+   "sub_skill": "fluency",
+   "level": 3,
+   "competency": "RL1BPK-I-3a",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the words in order.",
+   "tts_text": "The fish is in the water. Put the words in order.",
+   "answer": "The|fish|is|in|the|water.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "sentence",
+   "tiles": [
+    "The",
+    "fish",
+    "is",
+    "in",
+    "the",
+    "water."
+   ],
+   "hint": "A sentence starts with a capital letter and ends with a period.",
+   "explain": "The sentence is: The fish is in the water."
+  },
+  {
+   "id": "e3-fl08",
+   "sub_skill": "fluency",
+   "level": 3,
+   "competency": "RL1BPK-I-3a",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the words in order.",
+   "tts_text": "Ben eats an apple. Put the words in order.",
+   "answer": "Ben|eats|an|apple.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "sentence",
+   "tiles": [
+    "Ben",
+    "eats",
+    "an",
+    "apple."
+   ],
+   "hint": "A sentence starts with a capital letter and ends with a period.",
+   "explain": "The sentence is: Ben eats an apple."
+  },
+  {
+   "id": "e3-fr01",
+   "sub_skill": "fluency",
+   "level": 3,
+   "competency": "RL1BPK-I-3a",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the words in order.",
+   "tts_text": "I see Mom. Put the words in order.",
+   "answer": "I|see|Mom.",
+   "recovery": true,
+   "tier": 1,
+   "variant": "sentence",
+   "tiles": [
+    "I",
+    "see",
+    "Mom."
+   ],
+   "hint": "A sentence starts with a capital letter and ends with a period.",
+   "explain": "The sentence is: I see Mom."
+  },
+  {
+   "id": "e3-fr02",
+   "sub_skill": "fluency",
+   "level": 3,
+   "competency": "RL1BPK-I-3a",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the words in order.",
+   "tts_text": "We can play. Put the words in order.",
+   "answer": "We|can|play.",
+   "recovery": true,
+   "tier": 1,
+   "variant": "sentence",
+   "tiles": [
+    "We",
+    "can",
+    "play."
+   ],
+   "hint": "A sentence starts with a capital letter and ends with a period.",
+   "explain": "The sentence is: We can play."
+  },
+  {
+   "id": "e3-fr03",
+   "sub_skill": "fluency",
+   "level": 3,
+   "competency": "RL1BPK-I-3a",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the words in order.",
+   "tts_text": "I like cats. Put the words in order.",
+   "answer": "I|like|cats.",
+   "recovery": true,
+   "tier": 1,
+   "variant": "sentence",
+   "tiles": [
+    "I",
+    "like",
+    "cats."
+   ],
+   "hint": "A sentence starts with a capital letter and ends with a period.",
+   "explain": "The sentence is: I like cats."
+  },
+  {
+   "id": "e3-fc01",
+   "sub_skill": "fluency",
+   "level": 3,
+   "competency": "RL1PWS-I-5",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "What word is missing?",
+   "tts_text": "What word is missing?",
+   "answer": "fly",
+   "recovery": false,
+   "tier": 1,
+   "sentence": "The bird can ___.",
+   "choices": [
+    {
+     "id": "fly",
+     "label": "fly"
+    },
+    {
+     "id": "swim",
+     "label": "swim"
+    },
+    {
+     "id": "bark",
+     "label": "bark"
+    }
+   ],
+   "hint": "Read the sentence again. Which word makes sense?",
+   "explain": "The whole sentence: The bird can fly."
+  },
+  {
+   "id": "e3-fc02",
+   "sub_skill": "fluency",
+   "level": 3,
+   "competency": "RL1PWS-I-5",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "What word is missing?",
+   "tts_text": "What word is missing?",
+   "answer": "water",
+   "recovery": false,
+   "tier": 1,
+   "sentence": "I drink ___.",
+   "choices": [
+    {
+     "id": "water",
+     "label": "water"
+    },
+    {
+     "id": "rocks",
+     "label": "rocks"
+    },
+    {
+     "id": "paper",
+     "label": "paper"
+    }
+   ],
+   "hint": "Read the sentence again. Which word makes sense?",
+   "explain": "The whole sentence: I drink water."
+  },
+  {
+   "id": "e3-fc03",
+   "sub_skill": "fluency",
+   "level": 3,
+   "competency": "RL1PWS-I-5",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "What word is missing?",
+   "tts_text": "What word is missing?",
+   "answer": "swim",
+   "recovery": false,
+   "tier": 1,
+   "sentence": "The fish can ___.",
+   "choices": [
+    {
+     "id": "swim",
+     "label": "swim"
+    },
+    {
+     "id": "sing",
+     "label": "sing"
+    },
+    {
+     "id": "climb",
+     "label": "climb"
+    }
+   ],
+   "hint": "Read the sentence again. Which word makes sense?",
+   "explain": "The whole sentence: The fish can swim."
+  },
+  {
+   "id": "e3-fc04",
+   "sub_skill": "fluency",
+   "level": 3,
+   "competency": "RL1PWS-I-5",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "What word is missing?",
+   "tts_text": "What word is missing?",
+   "answer": "night",
+   "recovery": false,
+   "tier": 1,
+   "sentence": "We sleep at ___.",
+   "choices": [
+    {
+     "id": "night",
+     "label": "night"
+    },
+    {
+     "id": "lunch",
+     "label": "lunch"
+    },
+    {
+     "id": "school",
+     "label": "school"
+    }
+   ],
+   "hint": "Read the sentence again. Which word makes sense?",
+   "explain": "The whole sentence: We sleep at night."
+  },
+  {
+   "id": "e3-ph01",
+   "sub_skill": "phonics",
+   "level": 3,
+   "competency": "RL1PWS-I-5",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Build the word.",
+   "tts_text": "Build the word rabbit.",
+   "answer": "rab|bit",
+   "recovery": false,
+   "tier": 1,
+   "variant": "syllables",
+   "picture": "rabbit",
+   "tiles": [
+    "rab",
+    "bit"
+   ],
+   "hint": "Say rabbit slowly. What part comes first?",
+   "explain": "rabbit is rab-bit."
+  },
+  {
+   "id": "e3-ph02",
+   "sub_skill": "phonics",
+   "level": 3,
+   "competency": "RL1PWS-I-5",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Build the word.",
+   "tts_text": "Build the word pencil.",
+   "answer": "pen|cil",
+   "recovery": false,
+   "tier": 1,
+   "variant": "syllables",
+   "picture": "pencil",
+   "tiles": [
+    "pen",
+    "cil"
+   ],
+   "hint": "Say pencil slowly. What part comes first?",
+   "explain": "pencil is pen-cil."
+  },
+  {
+   "id": "e3-ph03",
+   "sub_skill": "phonics",
+   "level": 3,
+   "competency": "RL1PWS-I-5",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Build the word.",
+   "tts_text": "Build the word apple.",
+   "answer": "ap|ple",
+   "recovery": false,
+   "tier": 1,
+   "variant": "syllables",
+   "picture": "apple",
+   "tiles": [
+    "ap",
+    "ple"
+   ],
+   "hint": "Say apple slowly. What part comes first?",
+   "explain": "apple is ap-ple."
+  },
+  {
+   "id": "e3-ph04",
+   "sub_skill": "phonics",
+   "level": 3,
+   "competency": "RL1PWS-I-5",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Build the word.",
+   "tts_text": "Build the word monkey.",
+   "answer": "mon|key",
+   "recovery": false,
+   "tier": 1,
+   "variant": "syllables",
+   "picture": "monkey",
+   "tiles": [
+    "mon",
+    "key"
+   ],
+   "hint": "Say monkey slowly. What part comes first?",
+   "explain": "monkey is mon-key."
+  },
+  {
+   "id": "e3-ph06",
+   "sub_skill": "phonics",
+   "level": 3,
+   "competency": "RL1PWS-I-5",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Build the word.",
+   "tts_text": "Build the word table.",
+   "answer": "ta|ble",
+   "recovery": false,
+   "tier": 1,
+   "variant": "syllables",
+   "picture": "table",
+   "tiles": [
+    "ta",
+    "ble"
+   ],
+   "hint": "Say table slowly. What part comes first?",
+   "explain": "table is ta-ble."
+  },
+  {
+   "id": "e3-ph07",
+   "sub_skill": "phonics",
+   "level": 3,
+   "competency": "RL1PWS-I-5",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Build the word.",
+   "tts_text": "Build the word butterfly.",
+   "answer": "but|ter|fly",
+   "recovery": false,
+   "tier": 1,
+   "variant": "syllables",
+   "picture": "butterfly",
+   "tiles": [
+    "but",
+    "ter",
+    "fly"
+   ],
+   "hint": "Say butterfly slowly. What part comes first?",
+   "explain": "butterfly is but-ter-fly."
+  },
+  {
+   "id": "e3-sp01",
+   "sub_skill": "phonics",
+   "level": 3,
+   "competency": "RL1PWS-I-4",
+   "language": "en-placeholder",
+   "task_type": "spin_words",
+   "prompt": "Spin to make the word.",
+   "tts_text": "Spin to make the word.",
+   "answer": "c",
+   "recovery": false,
+   "tier": 1,
+   "picture": "cat",
+   "rime": "at",
+   "choices": [
+    {
+     "id": "c",
+     "label": "c"
+    },
+    {
+     "id": "b",
+     "label": "b"
+    },
+    {
+     "id": "h",
+     "label": "h"
+    },
+    {
+     "id": "m",
+     "label": "m"
+    }
+   ],
+   "hint": "Say cat slowly. What part comes first?",
+   "explain": "c and at make cat."
+  },
+  {
+   "id": "e3-sp02",
+   "sub_skill": "phonics",
+   "level": 3,
+   "competency": "RL1PWS-I-4",
+   "language": "en-placeholder",
+   "task_type": "spin_words",
+   "prompt": "Spin to make the word.",
+   "tts_text": "Spin to make the word.",
+   "answer": "d",
+   "recovery": false,
+   "tier": 1,
+   "picture": "dog",
+   "rime": "og",
+   "choices": [
+    {
+     "id": "d",
+     "label": "d"
+    },
+    {
+     "id": "l",
+     "label": "l"
+    },
+    {
+     "id": "f",
+     "label": "f"
+    },
+    {
+     "id": "h",
+     "label": "h"
+    }
+   ],
+   "hint": "Say dog slowly. What part comes first?",
+   "explain": "d and og make dog."
+  },
+  {
+   "id": "e3-sp03",
+   "sub_skill": "phonics",
+   "level": 3,
+   "competency": "RL1PWS-I-4",
+   "language": "en-placeholder",
+   "task_type": "spin_words",
+   "prompt": "Spin to make the word.",
+   "tts_text": "Spin to make the word.",
+   "answer": "h",
+   "recovery": false,
+   "tier": 1,
+   "picture": "hen",
+   "rime": "en",
+   "choices": [
+    {
+     "id": "h",
+     "label": "h"
+    },
+    {
+     "id": "p",
+     "label": "p"
+    },
+    {
+     "id": "m",
+     "label": "m"
+    },
+    {
+     "id": "t",
+     "label": "t"
+    }
+   ],
+   "hint": "Say hen slowly. What part comes first?",
+   "explain": "h and en make hen."
+  },
+  {
+   "id": "e3-sp04",
+   "sub_skill": "phonics",
+   "level": 3,
+   "competency": "RL1PWS-I-4",
+   "language": "en-placeholder",
+   "task_type": "spin_words",
+   "prompt": "Spin to make the word.",
+   "tts_text": "Spin to make the word.",
+   "answer": "b",
+   "recovery": false,
+   "tier": 1,
+   "picture": "box",
+   "rime": "ox",
+   "choices": [
+    {
+     "id": "b",
+     "label": "b"
+    },
+    {
+     "id": "f",
+     "label": "f"
+    },
+    {
+     "id": "s",
+     "label": "s"
+    },
+    {
+     "id": "l",
+     "label": "l"
+    }
+   ],
+   "hint": "Say box slowly. What part comes first?",
+   "explain": "b and ox make box."
+  },
+  {
+   "id": "e3-lc01",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "What is the dog's name?",
+   "tts_text": "What is the dog's name?",
+   "answer": "bantay",
+   "recovery": false,
+   "tier": 1,
+   "passage": "e3-dog",
+   "choices": [
+    {
+     "id": "bantay",
+     "label": "Bantay"
+    },
+    {
+     "id": "lito",
+     "label": "Lito"
+    },
+    {
+     "id": "bola",
+     "label": "Bola"
+    }
+   ],
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story tells us: Bantay."
+  },
+  {
+   "id": "e3-lc02",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "What did Lito lose?",
+   "tts_text": "What did Lito lose?",
+   "answer": "ball",
+   "recovery": false,
+   "tier": 1,
+   "passage": "e3-dog",
+   "choices": [
+    {
+     "id": "ball",
+     "picture": "ball",
+     "say": "ball"
+    },
+    {
+     "id": "hat",
+     "picture": "hat",
+     "say": "hat"
+    },
+    {
+     "id": "book",
+     "picture": "book",
+     "say": "book"
+    }
+   ],
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story tells us: ball."
+  },
+  {
+   "id": "e3-lc03",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Where did Bantay find the ball?",
+   "tts_text": "Where did Bantay find the ball?",
+   "answer": "tree",
+   "recovery": false,
+   "tier": 1,
+   "passage": "e3-dog",
+   "choices": [
+    {
+     "id": "tree",
+     "label": "under a tree",
+     "picture": "tree"
+    },
+    {
+     "id": "house",
+     "label": "in the house",
+     "picture": "house"
+    },
+    {
+     "id": "river",
+     "label": "in the river",
+     "picture": "waves"
+    }
+   ],
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story tells us: under a tree."
+  },
+  {
+   "id": "e3-lc04",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2c",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "How did Lito feel at the end?",
+   "tts_text": "How did Lito feel at the end?",
+   "answer": "happy",
+   "recovery": false,
+   "tier": 1,
+   "passage": "e3-dog",
+   "choices": [
+    {
+     "id": "happy",
+     "label": "happy"
+    },
+    {
+     "id": "sad",
+     "label": "sad"
+    },
+    {
+     "id": "angry",
+     "label": "angry"
+    }
+   ],
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story tells us: happy."
+  },
+  {
+   "id": "e3-lc05",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Where do Mia and her father go?",
+   "tts_text": "Where do Mia and her father go?",
+   "answer": "river",
+   "recovery": false,
+   "tier": 1,
+   "passage": "e3-river",
+   "choices": [
+    {
+     "id": "river",
+     "label": "to the river",
+     "picture": "waves"
+    },
+    {
+     "id": "mountain",
+     "label": "to the mountain",
+     "picture": "mountain"
+    },
+    {
+     "id": "school",
+     "label": "to school",
+     "picture": "book"
+    }
+   ],
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story tells us: to the river."
+  },
+  {
+   "id": "e3-lc06",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "How many fish do they catch?",
+   "tts_text": "How many fish do they catch?",
+   "answer": "3",
+   "recovery": false,
+   "tier": 1,
+   "passage": "e3-river",
+   "choices": [
+    {
+     "id": "1",
+     "picture": "fish",
+     "repeat": 1,
+     "say": "fish"
+    },
+    {
+     "id": "2",
+     "picture": "fish",
+     "repeat": 2,
+     "say": "fish"
+    },
+    {
+     "id": "3",
+     "picture": "fish",
+     "repeat": 3,
+     "say": "fish"
+    }
+   ],
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story tells us: fish."
+  },
+  {
+   "id": "e3-lc07",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "What does Mia see over the water?",
+   "tts_text": "What does Mia see over the water?",
+   "answer": "bird",
+   "recovery": false,
+   "tier": 1,
+   "passage": "e3-river",
+   "choices": [
+    {
+     "id": "bird",
+     "picture": "bird",
+     "say": "bird"
+    },
+    {
+     "id": "bee",
+     "picture": "bee",
+     "say": "bee"
+    },
+    {
+     "id": "butterfly",
+     "picture": "butterfly",
+     "say": "butterfly"
+    }
+   ],
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story tells us: bird."
+  },
+  {
+   "id": "e3-lc08",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2b",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the story in order.",
+   "tts_text": "Put the story in order.",
+   "answer": "a|b|c",
+   "recovery": false,
+   "tier": 1,
+   "passage": "e3-river",
+   "variant": "sequence",
+   "tiles": [
+    {
+     "id": "a",
+     "text": "They ride a small boat.",
+     "picture": "boat"
+    },
+    {
+     "id": "b",
+     "text": "Father throws his net.",
+     "picture": "waves"
+    },
+    {
+     "id": "c",
+     "text": "They catch three fish.",
+     "picture": "fish"
+    }
+   ],
+   "hint": "What happened first? Start there.",
+   "explain": "First: They ride a small boat."
+  },
+  {
+   "id": "e3-lc09",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Where does the hen live?",
+   "tts_text": "Where does the hen live?",
+   "answer": "house",
+   "recovery": false,
+   "tier": 1,
+   "passage": "e3-hen",
+   "choices": [
+    {
+     "id": "house",
+     "label": "under the house",
+     "picture": "house"
+    },
+    {
+     "id": "tree",
+     "label": "in a tree",
+     "picture": "tree"
+    },
+    {
+     "id": "boat",
+     "label": "in a boat",
+     "picture": "boat"
+    }
+   ],
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story tells us: under the house."
+  },
+  {
+   "id": "e3-lc10",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Who picks up the egg?",
+   "tts_text": "Who picks up the egg?",
+   "answer": "ben",
+   "recovery": false,
+   "tier": 1,
+   "passage": "e3-hen",
+   "choices": [
+    {
+     "id": "ben",
+     "label": "Ben"
+    },
+    {
+     "id": "lola",
+     "label": "Lola"
+    },
+    {
+     "id": "hen",
+     "label": "the hen"
+    }
+   ],
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story tells us: Ben."
+  },
+  {
+   "id": "e3-lc11",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2f",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Why does Ben say thank you?",
+   "tts_text": "Why does Ben say thank you?",
+   "answer": "cook",
+   "recovery": false,
+   "tier": 1,
+   "passage": "e3-hen",
+   "choices": [
+    {
+     "id": "cook",
+     "label": "Lola cooks the egg for him."
+    },
+    {
+     "id": "hen",
+     "label": "The hen is red."
+    },
+    {
+     "id": "play",
+     "label": "He wants to play."
+    }
+   ],
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story tells us: Lola cooks the egg for him.."
+  },
+  {
+   "id": "e3-lc12",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2d",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "What will the hen do tomorrow?",
+   "tts_text": "What will the hen do tomorrow?",
+   "answer": "egg",
+   "recovery": false,
+   "tier": 1,
+   "passage": "e3-hen",
+   "choices": [
+    {
+     "id": "egg",
+     "label": "lay another egg"
+    },
+    {
+     "id": "fly",
+     "label": "fly to the moon"
+    },
+    {
+     "id": "swim",
+     "label": "swim in the river"
+    }
+   ],
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story tells us: lay another egg."
+  },
+  {
+   "id": "e3-lr01",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "What did Bantay find?",
+   "tts_text": "What did Bantay find?",
+   "answer": "ball",
+   "recovery": true,
+   "tier": 1,
+   "passage": "e3-dog",
+   "choices": [
+    {
+     "id": "ball",
+     "picture": "ball",
+     "say": "ball"
+    },
+    {
+     "id": "hat",
+     "picture": "hat",
+     "say": "hat"
+    }
+   ],
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story tells us: ball."
+  },
+  {
+   "id": "e3-lr02",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Where do Mia and her father go?",
+   "tts_text": "Where do Mia and her father go?",
+   "answer": "waves",
+   "recovery": true,
+   "tier": 1,
+   "passage": "e3-river",
+   "choices": [
+    {
+     "id": "waves",
+     "picture": "waves",
+     "say": "waves"
+    },
+    {
+     "id": "mountain",
+     "picture": "mountain",
+     "say": "mountain"
+    }
+   ],
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story tells us: waves."
+  },
+  {
+   "id": "e3-lr03",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Who lives under the house?",
+   "tts_text": "Who lives under the house?",
+   "answer": "hen",
+   "recovery": true,
+   "tier": 1,
+   "passage": "e3-hen",
+   "choices": [
+    {
+     "id": "hen",
+     "picture": "hen",
+     "say": "hen"
+    },
+    {
+     "id": "dog",
+     "picture": "dog",
+     "say": "dog"
+    }
+   ],
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story tells us: hen."
+  },
+  {
+   "id": "xe-pk3-01",
+   "sub_skill": "phonics",
+   "level": 3,
+   "competency": "RL1PWS-I-2",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Hop on the sound you hear.",
+   "tts_text": "s. Hop on the sound you hear.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "s",
+     "label": "s"
+    },
+    {
+     "id": "j",
+     "label": "j"
+    },
+    {
+     "id": "t",
+     "label": "t"
+    }
+   ],
+   "answer": "s",
+   "audio": {
+    "kind": "syllable",
+    "value": "s"
+   },
+   "hint": "Listen again, then look at each one.",
+   "explain": "It is s."
+  },
+  {
+   "id": "xe-pk3-02",
+   "sub_skill": "phonics",
+   "level": 3,
+   "competency": "RL1PWS-I-2",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Hop on the sound you hear.",
+   "tts_text": "n. Hop on the sound you hear.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "j",
+     "label": "j"
+    },
+    {
+     "id": "c",
+     "label": "c"
+    },
+    {
+     "id": "p",
+     "label": "p"
+    },
+    {
+     "id": "n",
+     "label": "n"
+    }
+   ],
+   "answer": "n",
+   "audio": {
+    "kind": "syllable",
+    "value": "n"
+   },
+   "hint": "Listen again, then look at each one.",
+   "explain": "It is n."
+  },
+  {
+   "id": "xe-pk3-03",
+   "sub_skill": "phonics",
+   "level": 3,
+   "competency": "RL1PWS-I-2",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Hop on the sound you hear.",
+   "tts_text": "c. Hop on the sound you hear.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "d",
+     "label": "d"
+    },
+    {
+     "id": "ig",
+     "label": "ig"
+    },
+    {
+     "id": "k",
+     "label": "k"
+    },
+    {
+     "id": "m",
+     "label": "m"
+    },
+    {
+     "id": "c",
+     "label": "c"
+    }
+   ],
+   "answer": "c",
+   "audio": {
+    "kind": "syllable",
+    "value": "c"
+   },
+   "hint": "Listen again, then look at each one.",
+   "explain": "It is c."
+  },
+  {
+   "id": "xe-pk3-04",
+   "sub_skill": "phonics",
+   "level": 3,
+   "competency": "RL1PWS-I-2",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Hop on the sound you hear.",
+   "tts_text": "h. Hop on the sound you hear.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "h",
+     "label": "h"
+    },
+    {
+     "id": "m",
+     "label": "m"
+    },
+    {
+     "id": "it",
+     "label": "it"
+    }
+   ],
+   "answer": "h",
+   "audio": {
+    "kind": "syllable",
+    "value": "h"
+   },
+   "hint": "Listen again, then look at each one.",
+   "explain": "It is h."
+  },
+  {
+   "id": "xe-pk3-05",
+   "sub_skill": "phonics",
+   "level": 3,
+   "competency": "RL1PWS-I-2",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Hop on the sound you hear.",
+   "tts_text": "w. Hop on the sound you hear.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "w",
+     "label": "w"
+    },
+    {
+     "id": "ay",
+     "label": "ay"
+    },
+    {
+     "id": "e",
+     "label": "e"
+    },
+    {
+     "id": "g",
+     "label": "g"
+    }
+   ],
+   "answer": "w",
+   "audio": {
+    "kind": "syllable",
+    "value": "w"
+   },
+   "hint": "Listen again, then look at each one.",
+   "explain": "It is w."
+  },
+  {
+   "id": "xe-pk3-06",
+   "sub_skill": "phonics",
+   "level": 3,
+   "competency": "RL1PWS-I-2",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Hop on the sound you hear.",
+   "tts_text": "an. Hop on the sound you hear.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "s",
+     "label": "s"
+    },
+    {
+     "id": "t",
+     "label": "t"
+    },
+    {
+     "id": "an",
+     "label": "an"
+    },
+    {
+     "id": "oo",
+     "label": "oo"
+    },
+    {
+     "id": "r",
+     "label": "r"
+    }
+   ],
+   "answer": "an",
+   "audio": {
+    "kind": "syllable",
+    "value": "an"
+   },
+   "hint": "Listen again, then look at each one.",
+   "explain": "It is an."
+  },
+  {
+   "id": "xe-pk3-07",
+   "sub_skill": "phonics",
+   "level": 3,
+   "competency": "RL1PWS-I-2",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Hop on the sound you hear.",
+   "tts_text": "ug. Hop on the sound you hear.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "j",
+     "label": "j"
+    },
+    {
+     "id": "ed",
+     "label": "ed"
+    },
+    {
+     "id": "ug",
+     "label": "ug"
+    }
+   ],
+   "answer": "ug",
+   "audio": {
+    "kind": "syllable",
+    "value": "ug"
+   },
+   "hint": "Listen again, then look at each one.",
+   "explain": "It is ug."
+  },
+  {
+   "id": "xe-pk3-08",
+   "sub_skill": "phonics",
+   "level": 3,
+   "competency": "RL1PWS-I-2",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Hop on the sound you hear.",
+   "tts_text": "og. Hop on the sound you hear.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "ig",
+     "label": "ig"
+    },
+    {
+     "id": "og",
+     "label": "og"
+    },
+    {
+     "id": "op",
+     "label": "op"
+    },
+    {
+     "id": "th",
+     "label": "th"
+    }
+   ],
+   "answer": "og",
+   "audio": {
+    "kind": "syllable",
+    "value": "og"
+   },
+   "hint": "Listen again, then look at each one.",
+   "explain": "It is og."
+  },
+  {
+   "id": "xe-bg3-01",
+   "sub_skill": "vocabulary",
+   "level": 3,
+   "competency": "RL1VWK-I-3",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Find the word you hear and mark it.",
+   "tts_text": "the. Find the word you hear and mark it.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "this",
+     "label": "this"
+    },
+    {
+     "id": "was",
+     "label": "was"
+    },
+    {
+     "id": "the",
+     "label": "the"
+    },
+    {
+     "id": "I",
+     "label": "I"
+    }
+   ],
+   "answer": "the",
+   "audio": {
+    "kind": "word",
+    "value": "the"
+   },
+   "hint": "Listen again, then look at each one.",
+   "explain": "It is the."
+  },
+  {
+   "id": "xe-bg3-02",
+   "sub_skill": "vocabulary",
+   "level": 3,
+   "competency": "RL1VWK-I-3",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Find the word you hear and mark it.",
+   "tts_text": "is. Find the word you hear and mark it.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "this",
+     "label": "this"
+    },
+    {
+     "id": "are",
+     "label": "are"
+    },
+    {
+     "id": "at",
+     "label": "at"
+    },
+    {
+     "id": "is",
+     "label": "is"
+    }
+   ],
+   "answer": "is",
+   "audio": {
+    "kind": "word",
+    "value": "is"
+   },
+   "hint": "Listen again, then look at each one.",
+   "explain": "It is is."
+  },
+  {
+   "id": "xe-bg3-03",
+   "sub_skill": "vocabulary",
+   "level": 3,
+   "competency": "RL1VWK-I-3",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Find the word you hear and mark it.",
+   "tts_text": "to. Find the word you hear and mark it.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "that",
+     "label": "that"
+    },
+    {
+     "id": "to",
+     "label": "to"
+    },
+    {
+     "id": "one",
+     "label": "one"
+    },
+    {
+     "id": "the",
+     "label": "the"
+    }
+   ],
+   "answer": "to",
+   "audio": {
+    "kind": "word",
+    "value": "to"
+   },
+   "hint": "Listen again, then look at each one.",
+   "explain": "It is to."
+  },
+  {
+   "id": "xe-bg3-04",
+   "sub_skill": "vocabulary",
+   "level": 3,
+   "competency": "RL1VWK-I-3",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Find the word you hear and mark it.",
+   "tts_text": "he. Find the word you hear and mark it.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "he",
+     "label": "he"
+    },
+    {
+     "id": "and",
+     "label": "and"
+    },
+    {
+     "id": "up",
+     "label": "up"
+    },
+    {
+     "id": "we",
+     "label": "we"
+    }
+   ],
+   "answer": "he",
+   "audio": {
+    "kind": "word",
+    "value": "he"
+   },
+   "hint": "Listen again, then look at each one.",
+   "explain": "It is he."
+  },
+  {
+   "id": "xe-bg3-05",
+   "sub_skill": "vocabulary",
+   "level": 3,
+   "competency": "RL1VWK-I-3",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Find the word you hear and mark it.",
+   "tts_text": "my. Find the word you hear and mark it.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "have",
+     "label": "have"
+    },
+    {
+     "id": "one",
+     "label": "one"
+    },
+    {
+     "id": "my",
+     "label": "my"
+    },
+    {
+     "id": "look",
+     "label": "look"
+    }
+   ],
+   "answer": "my",
+   "audio": {
+    "kind": "word",
+    "value": "my"
+   },
+   "hint": "Listen again, then look at each one.",
+   "explain": "It is my."
+  },
+  {
+   "id": "xe-bg3-06",
+   "sub_skill": "vocabulary",
+   "level": 3,
+   "competency": "RL1VWK-I-3",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Find the word you hear and mark it.",
+   "tts_text": "can. Find the word you hear and mark it.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "is",
+     "label": "is"
+    },
+    {
+     "id": "to",
+     "label": "to"
+    },
+    {
+     "id": "can",
+     "label": "can"
+    },
+    {
+     "id": "said",
+     "label": "said"
+    }
+   ],
+   "answer": "can",
+   "audio": {
+    "kind": "word",
+    "value": "can"
+   },
+   "hint": "Listen again, then look at each one.",
+   "explain": "It is can."
+  },
+  {
+   "id": "xe-bg3-07",
+   "sub_skill": "vocabulary",
+   "level": 3,
+   "competency": "RL1VWK-I-3",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Find the word you hear and mark it.",
+   "tts_text": "up. Find the word you hear and mark it.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "like",
+     "label": "like"
+    },
+    {
+     "id": "all",
+     "label": "all"
+    },
+    {
+     "id": "up",
+     "label": "up"
+    },
+    {
+     "id": "this",
+     "label": "this"
+    }
+   ],
+   "answer": "up",
+   "audio": {
+    "kind": "word",
+    "value": "up"
+   },
+   "hint": "Listen again, then look at each one.",
+   "explain": "It is up."
+  },
+  {
+   "id": "xe-bg3-08",
+   "sub_skill": "vocabulary",
+   "level": 3,
+   "competency": "RL1VWK-I-3",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Find the word you hear and mark it.",
+   "tts_text": "yes. Find the word you hear and mark it.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "with",
+     "label": "with"
+    },
+    {
+     "id": "yes",
+     "label": "yes"
+    },
+    {
+     "id": "look",
+     "label": "look"
+    },
+    {
+     "id": "is",
+     "label": "is"
+    }
+   ],
+   "answer": "yes",
+   "audio": {
+    "kind": "word",
+    "value": "yes"
+   },
+   "hint": "Listen again, then look at each one.",
+   "explain": "It is yes."
+  },
+  {
+   "id": "xe-cl3-01",
+   "sub_skill": "phonics",
+   "level": 3,
+   "competency": "RL1PWS-I-4",
+   "language": "en-placeholder",
+   "task_type": "combo_lock",
+   "prompt": "Turn the rings to make the word, then open the lock.",
+   "tts_text": "Turn the rings to make the word, then open the lock.",
+   "recovery": false,
+   "tier": 1,
+   "picture": "apple",
+   "rings": [
+    [
+     "scis",
+     "man",
+     "flow",
+     "bal",
+     "pen",
+     "mon",
+     "pump",
+     "ap"
+    ],
+    [
+     "ter",
+     "plane",
+     "ble",
+     "ple",
+     "loon",
+     "kin",
+     "cil",
+     "go"
+    ]
+   ],
+   "answer": "ap|ple",
+   "audio": {
+    "kind": "word",
+    "value": "apple"
+   },
+   "hint": "Say it slowly and clap for each part.",
+   "explain": "Apple has 2 parts: ap-ple."
+  },
+  {
+   "id": "xe-cl3-02",
+   "sub_skill": "phonics",
+   "level": 3,
+   "competency": "RL1PWS-I-4",
+   "language": "en-placeholder",
+   "task_type": "combo_lock",
+   "prompt": "Turn the rings to make the word, then open the lock.",
+   "tts_text": "Turn the rings to make the word, then open the lock.",
+   "recovery": false,
+   "tier": 1,
+   "picture": "mango",
+   "rings": [
+    [
+     "wa",
+     "flow",
+     "man",
+     "pump",
+     "rab",
+     "ap",
+     "bal",
+     "mon"
+    ],
+    [
+     "er",
+     "plane",
+     "bit",
+     "tain",
+     "sors",
+     "ter",
+     "key",
+     "go"
+    ]
+   ],
+   "answer": "man|go",
+   "audio": {
+    "kind": "word",
+    "value": "mango"
+   },
+   "hint": "Say it slowly and clap for each part.",
+   "explain": "Mango has 2 parts: man-go."
+  },
+  {
+   "id": "xe-cl3-03",
+   "sub_skill": "phonics",
+   "level": 3,
+   "competency": "RL1PWS-I-4",
+   "language": "en-placeholder",
+   "task_type": "combo_lock",
+   "prompt": "Turn the rings to make the word, then open the lock.",
+   "tts_text": "Turn the rings to make the word, then open the lock.",
+   "recovery": false,
+   "tier": 1,
+   "picture": "table",
+   "rings": [
+    [
+     "flow",
+     "bal",
+     "air",
+     "moun",
+     "man",
+     "pump",
+     "ta",
+     "scis"
+    ],
+    [
+     "ter",
+     "plane",
+     "ble",
+     "er",
+     "ple",
+     "kin",
+     "tain",
+     "loon"
+    ]
+   ],
+   "answer": "ta|ble",
+   "audio": {
+    "kind": "word",
+    "value": "table"
+   },
+   "hint": "Say it slowly and clap for each part.",
+   "explain": "Table has 2 parts: ta-ble."
+  },
+  {
+   "id": "xe-cl3-04",
+   "sub_skill": "phonics",
+   "level": 3,
+   "competency": "RL1PWS-I-4",
+   "language": "en-placeholder",
+   "task_type": "combo_lock",
+   "prompt": "Turn the rings to make the word, then open the lock.",
+   "tts_text": "Turn the rings to make the word, then open the lock.",
+   "recovery": false,
+   "tier": 1,
+   "picture": "water",
+   "rings": [
+    [
+     "rab",
+     "moun",
+     "ta",
+     "air",
+     "ap",
+     "pump",
+     "wa",
+     "pen"
+    ],
+    [
+     "go",
+     "tain",
+     "ter",
+     "kin",
+     "key",
+     "ple",
+     "ble",
+     "plane"
+    ]
+   ],
+   "answer": "wa|ter",
+   "audio": {
+    "kind": "word",
+    "value": "water"
+   },
+   "hint": "Say it slowly and clap for each part.",
+   "explain": "Water has 2 parts: wa-ter."
+  },
+  {
+   "id": "xe-cl3-05",
+   "sub_skill": "phonics",
+   "level": 3,
+   "competency": "RL1PWS-I-4",
+   "language": "en-placeholder",
+   "task_type": "combo_lock",
+   "prompt": "Turn the rings to make the word, then open the lock.",
+   "tts_text": "Turn the rings to make the word, then open the lock.",
+   "recovery": false,
+   "tier": 1,
+   "picture": "flower",
+   "rings": [
+    [
+     "rab",
+     "wa",
+     "bal",
+     "mon",
+     "ta",
+     "pen",
+     "ap",
+     "flow"
+    ],
+    [
+     "tain",
+     "er",
+     "plane",
+     "ple",
+     "go",
+     "bit",
+     "loon",
+     "sors"
+    ]
+   ],
+   "answer": "flow|er",
+   "audio": {
+    "kind": "word",
+    "value": "flower"
+   },
+   "hint": "Say it slowly and clap for each part.",
+   "explain": "Flower has 2 parts: flow-er."
+  }
+ ]
+}

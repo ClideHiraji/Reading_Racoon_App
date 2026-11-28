@@ -60,15 +60,14 @@ func _run() -> void:
 	mm._tap(pair[1])
 	mm._tap(mm._cards.filter(func(c): return c.pair == 1)[0])
 	await _shot("p2_memory_match")
-	await _open("res://scenes/practice/rhyme_pop.tscn")
-	await _frames(90)
-	await _shot("p3_rhyme_pop")
-	await _open("res://scenes/practice/word_catch.tscn")
-	await _frames(80)
-	await _shot("p4_word_catch")
-	gs.practice_game = "syllable_train"
-	await _open("res://scenes/practice/practice_round.tscn")
-	await _shot("p5_syllable_train")
+	var k := 3
+	for g in PracticePool.games():
+		gs.practice_game = g.id
+		gs.practice_level = 1
+		await _open("res://scenes/practice/practice_round.tscn")
+		await _frames(60)
+		await _shot("p%02d_%s" % [k, g.id])
+		k += 1
 
 	await _open("res://scenes/library/library.tscn")
 	await _shot("l1_library")

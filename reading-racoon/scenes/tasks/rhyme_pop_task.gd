@@ -32,7 +32,7 @@ func setup(item: Dictionary) -> void:
 	for i in n:
 		var c: Dictionary = item.choices[i]
 		var b := Balloon.new()
-		b.word = str(c.get("label", c.id))
+		b.word = str(c.get("label", c.get("say", "")))   # never the picture id
 		b.picture = str(c.get("picture", "")) if Icons.exists(str(c.get("picture", ""))) else ""
 		b.color = COLORS[i % COLORS.size()]
 		b.tooltip_text = b.word

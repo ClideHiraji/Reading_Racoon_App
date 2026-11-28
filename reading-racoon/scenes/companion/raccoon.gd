@@ -305,6 +305,8 @@ func _apply_outfit() -> void:
 	if puppet == null:
 		return
 	puppet.outfit = outfit
+	var gs := get_node_or_null("/root/GameState") if is_inside_tree() else null
+	puppet.charms = gs.charm_pictures() if follow_saved_outfit and gs and not Engine.is_editor_hint() else []
 	_update_pet()
 	var neck: String = outfit.get("neck", "")
 	var want_scarf := Wardrobe.is_scarf(neck)

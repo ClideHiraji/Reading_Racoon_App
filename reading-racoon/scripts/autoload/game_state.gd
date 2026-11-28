@@ -53,8 +53,23 @@ var device := {}
 var collection := Collection.new()
 ## Library books and Watch & Listen items (built-in + from the teacher).
 var media := MediaLibrary.new()
+## This child's language track: "bridge" or "english", from the server. It stays the
+## same from the pre-test to the post-test.
+var track := "bridge"
+var _loaded_track := ""
+## Practice levels: {game id: [stars of level 1, level 2, ...]} (0 = not finished yet).
+var practice := {}
+## The Practice games' levels for this track (content/<track>/practice.json).
+var practice_data := {}
+## The way-home story for this track, and how far the child is in it:
+## {"seen": ["opening", "guardian_1_finish"...], "charms": [1, 2...]}.
+var story_data := {}
+var story := {"seen": [], "charms": []}
+var story_queue: Array = []   # stories the storybook is telling now
 ## Set before opening a screen inside a section: which game, book or song.
 var practice_game := ""
+var practice_level := 1
+var practice_return := false   # back from a level: Practice shows that game's levels
 ## Memory Match with the child's own words from My Word Book (empty = game words).
 var practice_words: Array = []
 var open_book := ""
@@ -62,8 +77,8 @@ var open_media := ""
 
 ## Screens whose time counts against Adventure's after-school cap and the
 ## free-play timer. Root node names.
-const ADVENTURE_SCENES := ["LearningPath", "Lesson", "LessonComplete"]
-const FREE_PLAY_SCENES := ["Practice", "MemoryMatch", "RhymePop", "WordCatch", "PracticeRound",
+const ADVENTURE_SCENES := ["LearningPath", "Lesson", "LessonComplete", "StoryBook"]
+const FREE_PLAY_SCENES := ["Practice", "MemoryMatch", "PracticeRound",
 		"Library", "Reader", "Watch", "Player"]
 const HUB_SCENE := "res://scenes/hub/hub.tscn"
 ## Choose your buddy and language: shown before Home until the student has picked.
@@ -109,7 +124,6 @@ func _ready() -> void:
 	_args = _parse_args()
 	device = SaveStore.read_json(_device_path())
 	store = SaveStore.new(_args.get("profile", _profile_name()))
-	bank.load_file()
 	media.load_all()
 	var data = JSON.parse_string(FileAccess.get_file_as_string(LINES_PATH))
 	lines = data if typeof(data) == TYPE_DICTIONARY else {}
@@ -153,6 +167,11 @@ func load_profile() -> void:
 	usage.merge(data.get("usage", {}), true)
 	if data.has("bkt_params"):
 		model.params = SyncProtocol.params_from_config({"bkt": {"skills": data.bkt_params}})
+	track = str(data.get("track", "bridge")) if str(data.get("track", "")) in QuestionBank.TRACKS else "bridge"
+	practice = data.get("practice", {})
+	story = {"seen": [], "charms": []}
+	story.merge(data.get("story", {}), true)
+	_load_content()
 	var b: Dictionary = data.get("buddy", {})
 	buddy = {"who": str(b.get("who", "")) if BUDDIES.has(str(b.get("who", ""))) else "",
 		"lang": str(b.get("lang", "en")) if TALK_LANGS.has(str(b.get("lang", "en"))) else "en"}
@@ -175,7 +194,37 @@ func save_profile() -> void:
 		"usage": usage,
 		"bkt_params": model.params,
 		"buddy": buddy,
+		"track": track,
+		"practice": practice,
+		"story": story,
 	})
+
+
+## The lessons, Practice levels and story of the child's track (only when the track changed).
+func _load_content() -> void:
+	if _loaded_track == track:
+		return
+	_loaded_track = track
+	bank.track = track
+	bank.load_file()
+	practice_data = PracticePool.load_data("res://content/%s/practice.json" % track)
+	for id in practice_data.get("passages", {}):   # Practice's story games read them like lessons do
+		bank.passages[id] = practice_data.passages[id]
+		bank.passages[id].id = id
+	var s = JSON.parse_string(FileAccess.get_file_as_string("res://content/%s/story.json" % track))
+	story_data = s if typeof(s) == TYPE_DICTIONARY else {}
+
+
+## The server's language track for this child. It's fixed while the study runs: once the
+## pre-test is done, a new track waits until the post-test is done too.
+func apply_track(new_track: String) -> void:
+	if new_track not in QuestionBank.TRACKS or new_track == track:
+		return
+	if assessments.has("pre") and not assessments.has("post"):
+		return
+	track = new_track
+	_load_content()
+	save_profile()
 
 
 # --- Sign-in --------------------------------------------------------------------------
@@ -205,7 +254,6 @@ func sign_in(token: String, child_name: String, student_id: int) -> void:
 ## the next laptop this child uses downloads that copy.
 func sign_out() -> bool:
 	if store.queue_size() > 0 or not profile_uploaded():
-
 		return false
 	device = {}
 	DirAccess.remove_absolute(_device_path())
@@ -256,6 +304,8 @@ func reset_progress() -> void:
 	wardrobe = Wardrobe.new()
 	collection = Collection.new()
 	buddy = {"who": "", "lang": "en"}
+	practice = {}
+	story = {"seen": [], "charms": []}
 	use_buddy_voice()
 	save_profile()
 	outfit_changed.emit()
@@ -308,8 +358,10 @@ func post_test_ready() -> bool:
 ## and they play it again from the start.
 func new_session() -> RefCounted:
 	if lesson_mode in ["pre", "post"]:
-		return AssessmentSession.new(model.copy(), lesson_mode)
-	return LessonSession.new(model.copy(), bank, lesson_world, lesson_seed)
+		return AssessmentSession.new(model.copy(), lesson_mode, null, track)
+	var s := LessonSession.new(model.copy(), bank, lesson_world, lesson_seed)
+	s.style = GameStyles.for_lesson(lesson_world, lesson_node)
+	return s
 
 
 ## A finished lesson or test: keep its BKT states and queue its events for sync.
@@ -376,7 +428,7 @@ func _finish_assessment(session: AssessmentSession) -> void:
 	last_summary = session.summary()
 	assessments[session.kind] = {"date": last_summary.date, "correct": last_summary.correct,
 			"total": last_summary.total, "scores": last_summary.scores,
-			"passed": last_summary.passed, "placed_level": last_summary.placed_level}
+			"passed": last_summary.passed, "placed_level": last_summary.placed_level, "track": track}
 	if session.kind == "pre":
 		path = PathProgress.new()
 	wallet.xp += last_summary.xp
@@ -392,16 +444,24 @@ func _finish_assessment(session: AssessmentSession) -> void:
 # Practice never changes BKT: its results are logged for the teacher only.
 
 ## A Practice game finished: coins for the right answers, a games sticker once a
-## day, and today's "play a game" goal.
-func finish_practice(game: String, correct: int, total: int, seconds: float) -> Dictionary:
+## day, and today's "play a game" goal. A Practice level (1-10) also keeps its best stars,
+## which opens the next level.
+func finish_practice(game: String, correct: int, total: int, seconds: float, level: int = 0) -> Dictionary:
 	var r := {"coins": PracticePool.coins_for(correct), "stickers": []}
+	if level > 0:
+		var stars: Array = practice.get(game, [])
+		while stars.size() < PracticePool.LEVELS:
+			stars.append(0)
+		r["stars"] = PracticePool.stars_for(correct, total)
+		stars[level - 1] = maxi(int(stars[level - 1]), r.stars)
+		practice[game] = stars
 	store.hold()
 	_add_sticker(r, "games", true)
 	_add_goal(r, "game")
 	collection.counts["games"] = int(collection.counts.get("games", 0)) + 1
 	grant_items(r)
 	store.queue_event("practice", {"game": game, "correct": correct, "total": total,
-			"seconds": roundi(seconds)})
+			"seconds": roundi(seconds), "level": level})
 	store.release()
 	return _pay(r)
 
@@ -708,6 +768,7 @@ func apply_server_config(cfg: Dictionary) -> void:
 func apply_access(body: Dictionary) -> void:
 	if typeof(body.get("schedule")) == TYPE_DICTIONARY:
 		access.schedule = body.schedule
+	apply_track(str(body.get("language_track", "")))
 	set_server_time(str(body.get("server_time", "")))
 	save_profile()
 
@@ -785,6 +846,77 @@ func talk(key: String, args: Array = []) -> String:
 
 func _named(text: String) -> String:
 	return text.replace("{buddy}", buddy_name())
+
+
+func named(text: String) -> String:
+	return _named(text)
+
+
+# --- The way-home story (storybook pages) ----------------------------------------------------
+
+## Stories waiting to be told, in order: the opening the first time Adventure opens (before
+## the pre-test), a guardian for each world cleared (its finish line if the child played there,
+## its skip line if the pre-test placed them past it), and the homecoming after Mount Mayapay.
+func pending_stories() -> Array:
+	var out := []
+	if story_data.is_empty():
+		return out
+	var seen: Array = story.seen
+	if not seen.has("opening"):
+		out.append("opening")
+	if needs_pretest():
+		return out
+	for g in story_data.get("guardians", []):
+		var w := int(g.world)
+		if world_cleared(w) and not seen.has("guardian_%d" % w):
+			out.append("guardian_%d_%s" % [w, "finish" if path.world(w).done > 0 else "skip"])
+	if world_cleared(SkillCatalog.MAX_LEVEL) and not seen.has("homecoming"):
+		out.append("homecoming")
+	return out
+
+
+## The pages of the stories in `ids` ("opening", "guardian_2_skip", "homecoming"...).
+func story_pages(ids: Array) -> Array:
+	var out := []
+	for id in ids:
+		var parts := str(id).split("_")
+		if parts[0] == "guardian" and parts.size() == 3:
+			for g in story_data.get("guardians", []):
+				if int(g.world) == int(parts[1]):
+					out.append_array(g.get(parts[2], []))
+		else:
+			out.append_array(story_data.get(str(id), []))
+	return out
+
+
+
+## Opens the storybook for `ids`; it comes back to the path when they're told (or skipped).
+func play_stories(ids: Array) -> void:
+	story_queue = ids
+	get_tree().change_scene_to_file("res://scenes/story/story_book.tscn")
+
+
+## The queued stories are told: mark them seen and give each guardian's charm.
+func stories_done() -> void:
+	for id in story_queue:
+		var parts := str(id).split("_")
+		var key := str(id) if parts[0] != "guardian" else "guardian_" + parts[1]
+		if not story.seen.has(key):
+			story.seen.append(key)
+		if parts[0] == "guardian" and not story.charms.has(int(parts[1])):
+			story.charms.append(int(parts[1]))
+	story_queue = []
+	save_profile()
+	outfit_changed.emit()   # the buddy puts on the new charm
+
+
+## The charms the buddy wears: the guardians' pictures for the worlds cleared, in order.
+func charm_pictures() -> Array:
+	var out := []
+	for g in story_data.get("guardians", []):
+		if story.charms.has(int(g.world)):
+			out.append(str(g.charm))
+	return out
 
 
 ## A menu line in a chosen language for a chosen buddy (the buddy chooser's previews).

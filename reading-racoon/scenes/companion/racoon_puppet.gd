@@ -292,6 +292,14 @@ var _scarf_band: Polygon2D
 var _scarf_knot: Polygon2D
 var _neck_items: Node2D
 var _neck_item: Polygon2D
+## The way-home story's charms: small pictures hung on his chest, shown everywhere
+## (assets/pictures names). Not Closet items: they can't be bought.
+var charms: Array = []:
+	set(v):
+		charms = v
+		if _charm_node:
+			_charm_node.queue_redraw()
+var _charm_node: Node2D
 var _head: Node2D
 var _ears: Array = []       # [{node, inner}] left, right
 var _muzzle_side: Node2D
@@ -420,6 +428,9 @@ func _ensure_nodes() -> void:
 	_scarf_knot = _child(_body, "ScarfKnot", Polygon2D)
 	_neck_items = _child(_body, "NeckItems", Node2D)
 	_neck_item = _child(_neck_items, "Item", Polygon2D)
+	_charm_node = _child(_neck_items, "Charms", Node2D)
+	if not _charm_node.draw.is_connected(_draw_charms):
+		_charm_node.draw.connect(_draw_charms)
 	_wind = _child(_body, "WindScarf", WindScarf)
 	_halo = _child(_body, "Halo", Halo)
 	_head = _child(_body, "Head", Node2D)
@@ -1878,3 +1889,15 @@ func _clothes_material(item_id: String) -> void:
 	mat.set_shader_parameter("tier", int(Wardrobe.tier_of(item_id).rank) - 1)
 	mat.set_shader_parameter("box", Vector4(b.position.x, b.position.y, b.size.x, b.size.y))
 	mat.set_shader_parameter("seed", float(absi(hash(item_id)) % 997) / 31.0)
+
+
+## The charms in a little arc under his neck (drawing units: the neck is at about 200, 263).
+func _draw_charms() -> void:
+	var n := charms.size()
+	for i in n:
+		var tex := Icons.picture_tex(str(charms[i]))
+		if tex == null:
+			continue
+		var off := i - (n - 1) / 2.0
+		var at := Vector2(200.0 + off * 24.0, 282.0 + absf(off) * 5.0)
+		_charm_node.draw_texture_rect(tex, Rect2(at - Vector2(13, 13), Vector2(26, 26)), false)

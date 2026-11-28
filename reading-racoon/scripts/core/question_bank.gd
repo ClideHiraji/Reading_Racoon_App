@@ -1,25 +1,29 @@
 class_name QuestionBank
 extends RefCounted
-## Task items and stories from content/levels*.json.
+## Task items and stories from content/<track>/levels_<n>.json, one file per map level.
 ## Each item has sub_skill, level, competency, language, task_type and answer.
 ## Story questions point to a passage by id.
+## Two language tracks: "bridge" (Bisaya, Filipino, then English) and "english".
 
-const FILES := [
-	"res://content/levels.json",      # levels 1-2 (English placeholders)
-	"res://content/levels_3.json",    # level 3, Filipino
-	"res://content/levels_4.json",    # level 4, Filipino
-	"res://content/levels_5.json",    # level 5, English
-]
+const TRACKS := ["bridge", "english"]
+const LEVEL_FILE := "res://content/%s/levels_%d.json"
 
 var items: Array = []
 var passages := {}
+var track := "bridge"
 
 
+## The lesson files of a track, levels 1-5.
+static func files(p_track: String) -> Array:
+	return range(1, SkillCatalog.MAX_LEVEL + 1).map(func(l): return LEVEL_FILE % [p_track, l])
+
+
+## Loads one file, or every lesson file of the bank's track.
 func load_file(path: String = "") -> bool:
 	items.clear()
 	passages.clear()
 	var ok := true
-	for p in ([path] if path != "" else FILES):
+	for p in ([path] if path != "" else files(track)):
 		ok = _load_one(p) and ok
 	return ok
 
@@ -76,8 +80,10 @@ func max_level() -> int:
 ## With `prefer_passage`, that story's questions come first, so the child
 ## answers them together instead of re-reading.
 ## Rescue picks use normal items when there are no rescue items.
+## `prefer` (a lesson's game style) picks among the items it likes when there are any.
 func pick(skill: String, level: int, recovery: bool, avoid: Array = [], last_id: String = "",
-		rng: RandomNumberGenerator = null, prefer_passage: String = "") -> Dictionary:
+		rng: RandomNumberGenerator = null, prefer_passage: String = "",
+		prefer: Callable = Callable()) -> Dictionary:
 	var pool := _matching(skill, level, recovery)
 	if pool.is_empty() and recovery:
 		pool = _matching(skill, level, false)
@@ -92,6 +98,10 @@ func pick(skill: String, level: int, recovery: bool, avoid: Array = [], last_id:
 		var same := fresh.filter(func(it): return it.get("passage", "") == prefer_passage)
 		if not same.is_empty():
 			fresh = same
+	if prefer.is_valid():
+		var liked := fresh.filter(prefer)
+		if not liked.is_empty():
+			fresh = liked
 	var i := rng.randi_range(0, fresh.size() - 1) if rng else randi_range(0, fresh.size() - 1)
 	return fresh[i]
 

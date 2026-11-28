@@ -11,6 +11,8 @@ const ANDIKA := preload("res://assets/fonts/Andika-Bold.ttf")
 
 var _item := {}
 var _variant := "sentence"         # syllables | sentence | sequence
+var look := ""                     # "train": Syllable Train's engine and rails (set before setup)
+var _slot_box: Container
 var _slots: Array[Control] = []
 var _placed: Array = []            # tile key per slot, "" when empty
 var _tiles := {}                   # key -> ChunkyButton
@@ -33,7 +35,12 @@ func setup(item: Dictionary) -> void:
 	_placed.resize(tiles.size())
 	_placed.fill("")
 	var slot_box := _box()
+	_slot_box = slot_box
+	if look == "train":
+		%SlotsHolder.add_child(_rails())
 	%SlotsHolder.add_child(slot_box)
+	if look == "train":
+		slot_box.add_child(_engine())
 	for i in tiles.size():
 		var slot := _slot(i)
 		slot_box.add_child(slot)
@@ -101,10 +108,9 @@ func _tile_button(t) -> ChunkyButton:
 			b.custom_minimum_size = Vector2(620, 96)
 			b.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 			if t is Dictionary and t.has("picture"):
-				var full := Icons.picture_tex(t.picture)   # in its own colours
-				b.icon = full if full else Icons.tex(t.picture)
+				b.full_color = true   # the picture in its own colours, drawn beside the words
+				b.icon_name = str(t.picture)
 				b.icon_px = 56
-				b.icon_tint = Color.WHITE if full else Icons.picture_color(t.picture)
 	return b
 
 
@@ -192,6 +198,44 @@ func show_result(chosen: String, answer: String) -> void:
 		_slots[i].set_color(Palette.RIGHT if i < mine.size() and mine[i] == right[i] else Palette.ALMOST)
 	for b in _tiles.values():
 		b.visible = false
+	if look == "train" and chosen == answer:
+		# Right: the train toots off down the rails.
+		var t := create_tween().set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_IN)
+		t.tween_interval(0.5)
+		t.tween_property(_slot_box, "position:x", _slot_box.position.x + 900.0, 0.9)
+
+
+## Syllable Train's engine, at the front of the cars.
+func _engine() -> Control:
+	var e := Control.new()
+	e.custom_minimum_size = Vector2(150, 120)
+	e.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	e.draw.connect(func():
+		var body := Rect2(Vector2(10, 40), Vector2(120, 60))
+		var cab := Rect2(Vector2(70, 8), Vector2(60, 50))
+		e.draw_rect(Rect2(body.position + Vector2(0, 6), body.size), Palette.SHADOW)
+		e.draw_rect(body, Palette.CORAL)
+		e.draw_rect(cab, Palette.CORAL_DEEP)
+		e.draw_rect(Rect2(Vector2(84, 18), Vector2(32, 24)), Palette.SKY)
+		e.draw_rect(Rect2(Vector2(22, 14), Vector2(20, 28)), Palette.INK_SOFT)
+		for x in [36.0, 100.0]:
+			Smooth.circle(e, Vector2(x, 104), 15, Palette.INK)
+			Smooth.circle(e, Vector2(x, 104), 6, Palette.MANGO))
+	return e
+
+
+## Rails under the cars.
+func _rails() -> Control:
+	var r := Control.new()
+	r.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	r.draw.connect(func():
+		var y := r.size.y - 6
+		r.draw_line(Vector2(0, y), Vector2(r.size.x, y), Palette.NIPA_DEEP, 6.0)
+		var x := 10.0
+		while x < r.size.x:
+			r.draw_line(Vector2(x, y - 8), Vector2(x, y + 6), Palette.NIPA, 8.0)
+			x += 40.0)
+	return r
 
 
 ## The answer in words, for the feedback sheet.

@@ -20,6 +20,10 @@ boot_splash/bg_color=Color(1, 0.964706, 0.878431, 1)
 boot_splash/show_image=false
 config/icon="res://assets/brand/app_icon.svg"
 
+[audio]
+
+driver/enable_input=true
+
 [autoload]
 
 GameState="*res://scripts/autoload/game_state.gd"

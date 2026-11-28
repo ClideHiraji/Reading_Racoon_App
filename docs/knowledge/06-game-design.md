@@ -45,7 +45,7 @@ Other literature ideas listed: Rhyming Match, Clap the Syllables, Sound Blending
 - Design intent: the error limit is a diagnostic pivot, not a punishment.
 
 **Decided rules (2026-10-17, open issue 5), matching the progression model in [05-bkt-engine.md](05-bkt-engine.md#level-progression-model-decided-2026-10-17-open-issue-4):**
-- **Streak:** hearts track *consecutive* wrong answers within the current sub-skill. A correct answer **resets the streak and refills hearts to 3**.
+- **Streak:** hearts track *consecutive* wrong answers within the current sub-skill. A correct answer **resets the streak and refills hearts to 3**. *(Now: every wrong try costs a heart and a right answer gives none back; only the rescue gives hearts back, [D-051](../../brain/decisions/D-051%20Hearts%20come%20back%20only%20through%20the%20rescue.md).)*
 - **Recovery content:** 3 items of the **same sub-skill** at level *n − 1*. If *n* is that sub-skill's lowest level, use **easier items at the same level** (tagged `recovery: true`, e.g., 2 choices instead of 4, picture support).
 - **Recovery answers are real BKT observations.** They update the (sub-skill, *n − 1*) state, or the same-level state when there's no lower level.
 - **Full recovery (3/3)** → back to level *n* with 3 hearts. Nothing else changes.
@@ -54,7 +54,7 @@ Other literature ideas listed: Rhyming Match, Clap the Syllables, Sound Blending
   - Map level *n* **stays unlocked** (no lockout). The map shows a "Review with Racoon" badge on level *n − 1* for that sub-skill, and the next questions for that sub-skill come from *n − 1* until it's mastered again.
   - If there's no lower level, nothing is demoted.
   - In both cases an **intervention flag** goes to the teacher dashboard (sub-skill, level, timestamp) and is written to the log.
-- After partial recovery, the session continues with 3 hearts. Recovery can't trigger more than **twice per session**. On a third trigger, the raccoon ends the session kindly ("Let's rest and try again tomorrow!") and flags the teacher.
+- After partial recovery, the session continues with **one heart per right recovery answer, at least 1** (changed 2026-11-28, D-004; it used to be 3). Recovery can't trigger more than **twice per session**. On a third trigger, the raccoon ends the session kindly ("Let's rest and try again tomorrow!") and flags the teacher.
 
 ## Time-restricted access (§3.4.2.3, server-enforced)
 | Window | When | Allowed | Restriction |

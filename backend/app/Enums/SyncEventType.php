@@ -59,7 +59,7 @@ enum SyncEventType: string
     case Book = 'book';
     // {id, first, check_right, seconds}: a Watch & Listen video or song finished
     case Media = 'media';
-    // {game, correct, total, seconds}: a Practice game finished
+    // {game, correct, total, seconds, level}: a Practice game (or one of its 10 levels) finished
     case Practice = 'practice';
     // {word, lang, from}: a word added to the child's word collection
     case Word = 'word';

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="14 29.25 104 104" width="128" height="128">
+<g opacity="0.22" transform="translate(0 2.4)">
+<path d="M 20 104 L 20 62 Q 20 52 30 52 L 42 52 Q 44 70 56 80 Q 64 86 64 104 Z" fill="#3b2d3a"/>
+</g>
+<path d="M 20 104 L 20 62 Q 20 52 30 52 L 42 52 Q 44 70 56 80 Q 64 86 64 104 Z" fill="#5a85a5"/>
+<g opacity="0.22" transform="translate(0 2.4)">
+<rect x="18" y="100" width="48" height="8" rx="4" fill="#3b2d3a"/>
+</g>
+<g opacity="0.18">
+<rect x="18" y="100" width="48" height="8" rx="4" fill="#3b2d3a" stroke="#3b2d3a" stroke-width="3" stroke-linejoin="round"/>
+</g>
+<rect x="18" y="100" width="48" height="8" rx="4" fill="#fffffd"/>
+<path d="M 32 64 L 42 70 M 34 72 L 46 78" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g opacity="0.22" transform="translate(0 2.4)">
+<path d="M 68 104 L 68 62 Q 68 52 78 52 L 90 52 Q 92 70 104 80 Q 112 86 112 104 Z" fill="#3b2d3a"/>
+</g>
+<path d="M 68 104 L 68 62 Q 68 52 78 52 L 90 52 Q 92 70 104 80 Q 112 86 112 104 Z" fill="#80aac8"/>
+<g opacity="0.22" transform="translate(0 2.4)">
+<rect x="66" y="100" width="48" height="8" rx="4" fill="#3b2d3a"/>
+</g>
+<g opacity="0.18">
+<rect x="66" y="100" width="48" height="8" rx="4" fill="#3b2d3a" stroke="#3b2d3a" stroke-width="3" stroke-linejoin="round"/>
+</g>
+<rect x="66" y="100" width="48" height="8" rx="4" fill="#fffffd"/>
+<path d="M 80 64 L 90 70 M 82 72 L 94 78" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

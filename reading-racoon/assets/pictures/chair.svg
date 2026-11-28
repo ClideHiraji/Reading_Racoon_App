@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="11.25 11.5 105.5 105.5" width="128" height="128">
+<g opacity="0.22" transform="translate(0 2.4)">
+<rect x="36" y="14" width="10" height="96" rx="3" fill="#3b2d3a"/>
+</g>
+<rect x="36" y="14" width="10" height="96" rx="3" fill="#b67d49"/>
+<g opacity="0.22" transform="translate(0 2.4)">
+<rect x="82" y="14" width="10" height="96" rx="3" fill="#3b2d3a"/>
+</g>
+<rect x="82" y="14" width="10" height="96" rx="3" fill="#b67d49"/>
+<g opacity="0.22" transform="translate(0 2.4)">
+<rect x="36" y="18" width="56" height="10" rx="3" fill="#3b2d3a"/>
+</g>
+<rect x="36" y="18" width="56" height="10" rx="3" fill="#c79160"/>
+<g opacity="0.22" transform="translate(0 2.4)">
+<rect x="36" y="36" width="56" height="8" rx="3" fill="#3b2d3a"/>
+</g>
+<rect x="36" y="36" width="56" height="8" rx="3" fill="#c79160"/>
+<g opacity="0.22" transform="translate(0 2.4)">
+<rect x="34" y="78" width="8" height="34" rx="2" fill="#3b2d3a"/>
+</g>
+<rect x="34" y="78" width="8" height="34" rx="2" fill="#ac7746"/>
+<g opacity="0.22" transform="translate(0 2.4)">
+<rect x="86" y="78" width="8" height="34" rx="2" fill="#3b2d3a"/>
+</g>
+<rect x="86" y="78" width="8" height="34" rx="2" fill="#ac7746"/>
+<g opacity="0.22" transform="translate(0 2.4)">
+<rect x="30" y="66" width="68" height="12" rx="3" fill="#3b2d3a"/>
+</g>
+<rect x="30" y="66" width="68" height="12" rx="3" fill="#c79160"/>
+</svg>

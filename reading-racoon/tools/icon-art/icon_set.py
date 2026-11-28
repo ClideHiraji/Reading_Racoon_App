@@ -1132,6 +1132,10 @@ ICONS = {
     "bird": (bird, "Animals", "Bird"),
 }
 
+# The game styles' words, the v2 words and the way-home story (icon_more.py).
+from icon_more import ICONS_MORE  # noqa: E402
+ICONS.update(ICONS_MORE)
+
 
 FIT = {}
 _fit_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fit.json")

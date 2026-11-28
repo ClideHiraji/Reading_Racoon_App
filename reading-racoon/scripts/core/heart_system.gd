@@ -1,9 +1,11 @@
 class_name HeartSystem
 extends RefCounted
 ## Hearts and "Racoon's Rescue".
-## A wrong try costs a heart, a right answer gives one back (max 3).
+## A wrong try costs a heart. A right answer keeps the hearts as they are;
+## only the rescue gives hearts back.
 ## At zero hearts the rescue starts. It can run twice per session;
 ## a third time ends the session kindly.
+## The rescue's 3 questions give back one heart per right answer, at least 1 to go on with.
 
 const MAX_HEARTS := 3
 const MAX_RECOVERIES := 2
@@ -17,7 +19,6 @@ var recoveries := 0
 
 func on_answer(correct: bool) -> Result:
 	if correct:
-		hearts = mini(hearts + 1, MAX_HEARTS)
 		return Result.OK
 	hearts -= 1
 	if hearts > 0:
@@ -29,7 +30,7 @@ func on_answer(correct: bool) -> Result:
 
 
 ## Called after the 3 rescue items. Returns true if all 3 were right.
-## Either way the session goes on with full hearts.
+## The lesson goes on with a heart per right answer (1 if none were right).
 func finish_recovery(correct_count: int) -> bool:
-	hearts = MAX_HEARTS
+	hearts = clampi(correct_count, 1, MAX_HEARTS)
 	return correct_count >= RECOVERY_ITEMS

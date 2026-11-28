@@ -21,8 +21,6 @@ const SCENES := [
 	"res://scenes/library/reader.tscn",
 	"res://scenes/watch/player.tscn",
 	"res://scenes/practice/memory_match.tscn",
-	"res://scenes/practice/rhyme_pop.tscn",
-	"res://scenes/practice/word_catch.tscn",
 	"res://scenes/practice/practice_round.tscn",
 	"res://scenes/lock/lock_screen.tscn",
 	"res://scenes/hub/coming_soon.tscn",

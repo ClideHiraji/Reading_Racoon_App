@@ -474,6 +474,15 @@ static func reward(root: Control, title: String, result: Dictionary, on_done: Ca
 	t.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	v.add_child(t)
 	var said := title
+	if result.has("stars"):   # a Practice level: 1-3 stars
+		var srow := HBoxContainer.new()
+		srow.alignment = BoxContainer.ALIGNMENT_CENTER
+		srow.add_theme_constant_override("separation", 8)
+		for k in 3:
+			var s := Icons.picture_rect("star", 84)
+			s.modulate.a = 1.0 if k < int(result.stars) else 0.22
+			srow.add_child(s)
+		v.add_child(srow)
 	var coins := int(result.get("coins", 0))
 	if coins > 0:
 		var row := HBoxContainer.new()

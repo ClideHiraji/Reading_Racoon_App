@@ -26,6 +26,19 @@ const PICTURE_COLORS := {
 	"lock": Palette.MANGO_DEEP, "night": Palette.PLUM, "waves": Palette.TEAL, "mountain": Palette.PLUM,
 	"stories": Palette.BAY, "cloud": Palette.BAY,
 	"raccoon": Palette.INK_SOFT, "hut": Palette.NIPA, "heart": Palette.CORAL,
+	"bird": Palette.BAY, "crown": Palette.MANGO, "gift": Palette.CORAL, "shirt": Palette.TEAL,
+	"sticker": Palette.MANGO, "ear": Palette.NIPA, "airplane": Palette.BAY, "balloon": Palette.CORAL,
+	"blackboard": Palette.LEAF_DEEP, "bread": Palette.MANGO_DEEP, "carabao": Palette.INK_SOFT,
+	"chair": Palette.NIPA, "coconut": Palette.NIPA_DEEP, "corn": Palette.MANGO, "cow": Palette.INK_SOFT,
+	"cup": Palette.BAY, "doctor": Palette.BAY, "duck": Palette.MANGO, "farmer": Palette.TEAL,
+	"fire": Palette.CORAL, "flower": Palette.PLUM, "glass": Palette.BAY, "grass": Palette.LEAF,
+	"ice": Palette.BAY, "leaf": Palette.LEAF, "mango": Palette.MANGO, "monkey": Palette.NIPA_DEEP,
+	"notebook": Palette.CORAL, "pig": Palette.CORAL, "pumpkin": Palette.CORAL, "shoes": Palette.BAY_DEEP,
+	"table": Palette.NIPA, "teacher": Palette.BAY, "tomato": Palette.CORAL_DEEP, "umbrella": Palette.CORAL,
+	"water": Palette.TEAL, "watermelon": Palette.LEAF, "nanay": Palette.CORAL, "firefly": Palette.LEAF,
+	"tarsier": Palette.NIPA, "turtle": Palette.TEAL, "eagle": Palette.NIPA_DEEP, "parol": Palette.ORANGE,
+	"shell": Palette.CORAL, "feather": Palette.MANGO, "star_purple": Palette.PLUM,
+	"magnifier": Palette.ORANGE, "basket": Palette.NIPA, "piko": Palette.SAND,
 }
 
 static var _cache := {}

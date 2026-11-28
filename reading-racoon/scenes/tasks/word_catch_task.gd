@@ -24,6 +24,13 @@ func setup(item: Dictionary) -> void:
 	_started = Time.get_ticks_msec()
 	vertical = true
 	alignment = BoxContainer.ALIGNMENT_CENTER
+	# What to catch: the picture to name, or the word on a speaker card.
+	if Icons.has_picture(str(item.get("picture", ""))):
+		var card := PictureCard.new()
+		card.setup(str(item.picture), "", 130.0)
+		add_child(card)
+	elif not item.get("audio", {}).is_empty():
+		add_child(ChoiceStyle.speaker_card(str(item.audio.get("value", "")), str(item.get("language", "en"))))
 	var field := Control.new()
 	field.custom_minimum_size = FIELD
 	field.size_flags_horizontal = Control.SIZE_SHRINK_CENTER

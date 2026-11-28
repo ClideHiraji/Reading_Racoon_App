@@ -58,6 +58,8 @@ func _ready() -> void:
 	AnimatedHeart.warm()
 	AnimatedStar.warm()
 	_fit_shape()
+	_add_sheet_gap()
+	raccoon.add_to_group(&"buddy")   # Feed the Buddy flies the food to him
 	var world := SkillCatalog.world(GameState.lesson_world)
 	%Scenery.scene = world.scene
 	%CloseButton.pressed.connect(_on_close)
@@ -121,6 +123,27 @@ func _fit_shape() -> void:
 	Kit.fit_safe(margin)
 
 
+## While the answer sheet is up, a gap under the task grows by as much as the sheet would cover,
+## so the task shrinks above it and the right answer stays in view (long answers make it taller).
+func _add_sheet_gap() -> void:
+	var gap := Control.new()
+	gap.name = "SheetGap"
+	gap.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	%TaskHolder.add_sibling(gap)
+	var below := [0.0]   # room under the task (Racoon's row on a phone), measured while the gap is 0
+	var fit := func():
+		if not sheet.visible:
+			gap.custom_minimum_size.y = 0.0
+			return
+		if gap.custom_minimum_size.y == 0.0:
+			below[0] = size.y - (gap.global_position.y + gap.size.y - global_position.y)
+		# A sheet still laying out its words is briefly very tall: never count more than half the screen.
+		var cover := minf(sheet.size.y, size.y * 0.5)
+		gap.custom_minimum_size.y = maxf(0.0, cover - below[0] + 8.0)
+	sheet.visibility_changed.connect(fit)
+	sheet.resized.connect(fit)
+
+
 func _next() -> void:
 	Speech.new_question()   # stop what he was saying about the last question
 	sheet.hide()
@@ -147,7 +170,12 @@ func _next() -> void:
 func _start_task() -> void:
 	if _task:
 		_task.queue_free()
-	_task = TASKS.get(str(_item.get("variant", "")), TASKS.get(_item.task_type, TASKS.tap_choice)).instantiate()
+	# The lesson's game style shows the question when it can; otherwise its own look.
+	var style: String = session.style
+	if style != "" and GameStyles.shows(style, _item):
+		_task = GameStyles.make(style, _item)
+	else:
+		_task = TASKS.get(str(_item.get("variant", "")), TASKS.get(_item.task_type, TASKS.tap_choice)).instantiate()
 	%TaskHolder.add_child(_task)
 	_task.setup(_item)
 	_task.answered.connect(_on_answered)
@@ -164,7 +192,7 @@ func _show_story(pid: String) -> void:
 	var p: Dictionary = session.bank.passage(pid)
 	_shown_passage = pid
 	var page := StoryPage.new()
-	page.setup(p)
+	page.setup(p, "I READ IT!", session.style == "echo_reading")
 	page.done.connect(_after_story)
 	_task = page
 	%TaskHolder.add_child(page)
@@ -361,11 +389,11 @@ func _show_answer(right: String) -> void:
 func _choice_label(id: String) -> String:
 	for c in _item.get("choices", []):
 		if str(c.id) == id:
-			return c.get("label", id)
+			return str(c.get("label", c.get("say", id)))   # a picture answer says its word, never its file name
 	return id
 
 
-## A heart that comes back (a right answer, or the end of the rescue) fills in with the
+## A heart that comes back (at the end of the rescue) fills in with the
 ## Regain Heart animation. A lost heart (a wrong try) cracks and falls with Broken Heart,
 ## rightmost first. The rest show those animations' still end frames, full or empty.
 func _update_hearts(count: int) -> void:

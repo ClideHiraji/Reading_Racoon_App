@@ -40,6 +40,21 @@
             </details>
         @endif
         <a class="btn btn-secondary" href="{{ route('teacher.schedule.edit', $section) }}">Play schedule</a>
+        <details class="menu">
+            <summary class="btn btn-secondary">Language: {{ $section->language_track === 'english' ? 'English' : 'Bridge' }}</summary>
+            <form class="menu-list" method="POST" action="{{ route('teacher.sections.track', $section) }}" style="padding: var(--s3);">
+                @csrf
+                @method('PUT')
+                <label for="section-track" class="small">The game's language for this section</label>
+                <select id="section-track" name="language_track">
+                    @foreach (\App\Models\Section::TRACKS as $key => $label)
+                        <option value="{{ $key }}" @selected($section->language_track === $key)>{{ $label }}</option>
+                    @endforeach
+                </select>
+                <p class="small muted">Learners who already took the pre-test keep their track until the post-test.</p>
+                <button class="btn btn-sm" type="submit">Save</button>
+            </form>
+        </details>
         <a class="btn" href="#add-learners" data-open="add-learners">Add learners</a>
     </div>
 </div>

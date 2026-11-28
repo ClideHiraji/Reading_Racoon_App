@@ -105,4 +105,19 @@ class Student extends Model
     {
         return $this->user?->name ?? $this->code;
     }
+
+    /** The language track the game uses: the learner's own, else the section's. */
+    public function languageTrack(): string
+    {
+        return $this->language_track ?? $this->section?->language_track ?? 'bridge';
+    }
+
+    /** True between the pre-test and the post-test: the game keeps the track it started with. */
+    public function trackFixed(): bool
+    {
+        $kinds = $this->syncEvents()->where('type', 'assessment')->pluck('payload')
+            ->map(fn ($p) => is_array($p) ? ($p['kind'] ?? null) : null);
+
+        return $kinds->contains('pre') && ! $kinds->contains('post');
+    }
 }

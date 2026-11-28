@@ -1,0 +1,363 @@
+{
+ "version": 1,
+ "track": "english",
+ "note": "The way-home story (D-049). Draft lines for teacher review.",
+ "opening": [
+  {
+   "scene": "home",
+   "weather": "",
+   "pictures": [
+    "hut",
+    "boat"
+   ],
+   "who": "buddy",
+   "text": "I'm {buddy}! I love our house.",
+   "lang": "en"
+  },
+  {
+   "scene": "home",
+   "weather": "clouds",
+   "pictures": [
+    "nanay",
+    "hut"
+   ],
+   "who": "nanay",
+   "text": "{buddy}, come inside! The rain is coming!",
+   "lang": "en"
+  },
+  {
+   "scene": "river",
+   "weather": "storm",
+   "pictures": [
+    "boat"
+   ],
+   "who": "buddy",
+   "text": "Waaah! Nanay!",
+   "lang": "en"
+  },
+  {
+   "scene": "river",
+   "weather": "morning",
+   "pictures": [
+    "boat"
+   ],
+   "who": "buddy",
+   "text": "Where am I? Home is so far away...",
+   "lang": "en"
+  },
+  {
+   "scene": "river",
+   "weather": "",
+   "pictures": [
+    "firefly"
+   ],
+   "who": "guardian",
+   "text": "Kidlap-kidlap! Don't worry. I'll help you get home!",
+   "lang": "en"
+  },
+  {
+   "scene": "mountain",
+   "weather": "",
+   "pictures": [
+    "hut"
+   ],
+   "who": "buddy",
+   "text": "Will you help me? Let's go home!",
+   "lang": "en"
+  }
+ ],
+ "guardians": [
+  {
+   "world": 1,
+   "name": "Kidlap",
+   "picture": "firefly",
+   "charm": "firefly",
+   "color": "6aab4c",
+   "finish": [
+    {
+     "scene": "river",
+     "weather": "",
+     "pictures": [
+      "firefly"
+     ],
+     "who": "guardian",
+     "text": "Kidlap-kidlap! You heard every sound of the river! Here's my light for you!",
+     "lang": "en"
+    },
+    {
+     "scene": "river",
+     "weather": "",
+     "pictures": [
+      "firefly"
+     ],
+     "who": "buddy",
+     "text": "You got Kidlap's firefly light!",
+     "lang": "en"
+    }
+   ],
+   "skip": [
+    {
+     "scene": "river",
+     "weather": "",
+     "pictures": [
+      "firefly"
+     ],
+     "who": "guardian",
+     "text": "Kidlap-kidlap! You already know the sounds! Hold my light, I'll take you to the next place!",
+     "lang": "en"
+    },
+    {
+     "scene": "river",
+     "weather": "",
+     "pictures": [
+      "firefly"
+     ],
+     "who": "buddy",
+     "text": "You got Kidlap's firefly light!",
+     "lang": "en"
+    }
+   ]
+  },
+  {
+   "world": 2,
+   "name": "Silip",
+   "picture": "tarsier",
+   "charm": "star_purple",
+   "color": "8e6aa0",
+   "finish": [
+    {
+     "scene": "grove",
+     "weather": "",
+     "pictures": [
+      "tarsier"
+     ],
+     "who": "guardian",
+     "text": "Silip-silip! You read the letters of the mango grove! Here's my star for you.",
+     "lang": "en"
+    },
+    {
+     "scene": "grove",
+     "weather": "",
+     "pictures": [
+      "star_purple"
+     ],
+     "who": "buddy",
+     "text": "You got Silip's purple star!",
+     "lang": "en"
+    }
+   ],
+   "skip": [
+    {
+     "scene": "grove",
+     "weather": "",
+     "pictures": [
+      "tarsier"
+     ],
+     "who": "guardian",
+     "text": "Silip-silip! You already know the letters! Hold on to me, we're jumping!",
+     "lang": "en"
+    },
+    {
+     "scene": "grove",
+     "weather": "",
+     "pictures": [
+      "star_purple"
+     ],
+     "who": "buddy",
+     "text": "You got Silip's purple star!",
+     "lang": "en"
+    }
+   ]
+  },
+  {
+   "world": 3,
+   "name": "Baw",
+   "picture": "carabao",
+   "charm": "parol",
+   "color": "e9801f",
+   "finish": [
+    {
+     "scene": "village",
+     "weather": "",
+     "pictures": [
+      "carabao"
+     ],
+     "who": "guardian",
+     "text": "Mooo-ha! You built every syllable in our village! Take my lantern.",
+     "lang": "en"
+    },
+    {
+     "scene": "village",
+     "weather": "",
+     "pictures": [
+      "parol"
+     ],
+     "who": "buddy",
+     "text": "You got Baw's lantern!",
+     "lang": "en"
+    }
+   ],
+   "skip": [
+    {
+     "scene": "village",
+     "weather": "",
+     "pictures": [
+      "carabao"
+     ],
+     "who": "guardian",
+     "text": "Mooo-ha! You already know syllables! Ride on my back!",
+     "lang": "en"
+    },
+    {
+     "scene": "village",
+     "weather": "",
+     "pictures": [
+      "parol"
+     ],
+     "who": "buddy",
+     "text": "You got Baw's lantern!",
+     "lang": "en"
+    }
+   ]
+  },
+  {
+   "world": 4,
+   "name": "Pawi",
+   "picture": "turtle",
+   "charm": "shell",
+   "color": "4a7ea6",
+   "finish": [
+    {
+     "scene": "bay",
+     "weather": "",
+     "pictures": [
+      "turtle"
+     ],
+     "who": "guardian",
+     "text": "Plup-plup! You understood the stories of the bay! Climb on my back.",
+     "lang": "en"
+    },
+    {
+     "scene": "bay",
+     "weather": "",
+     "pictures": [
+      "shell"
+     ],
+     "who": "buddy",
+     "text": "You got Pawi's shell necklace!",
+     "lang": "en"
+    }
+   ],
+   "skip": [
+    {
+     "scene": "bay",
+     "weather": "",
+     "pictures": [
+      "turtle"
+     ],
+     "who": "guardian",
+     "text": "Plup-plup! You understand so well! We'll swim to the mountain!",
+     "lang": "en"
+    },
+    {
+     "scene": "bay",
+     "weather": "",
+     "pictures": [
+      "shell"
+     ],
+     "who": "buddy",
+     "text": "You got Pawi's shell necklace!",
+     "lang": "en"
+    }
+   ]
+  },
+  {
+   "world": 5,
+   "name": "Haribon",
+   "picture": "eagle",
+   "charm": "feather",
+   "color": "cc8a00",
+   "finish": [
+    {
+     "scene": "mountain",
+     "weather": "",
+     "pictures": [
+      "eagle"
+     ],
+     "who": "guardian",
+     "text": "Whoosh! You read like the wind! Climb on, I'll fly you home!",
+     "lang": "en"
+    },
+    {
+     "scene": "mountain",
+     "weather": "",
+     "pictures": [
+      "feather"
+     ],
+     "who": "buddy",
+     "text": "You got Haribon's golden feather!",
+     "lang": "en"
+    }
+   ],
+   "skip": [
+    {
+     "scene": "mountain",
+     "weather": "",
+     "pictures": [
+      "eagle"
+     ],
+     "who": "guardian",
+     "text": "Whoosh! You already read so well! Let's fly home!",
+     "lang": "en"
+    },
+    {
+     "scene": "mountain",
+     "weather": "",
+     "pictures": [
+      "feather"
+     ],
+     "who": "buddy",
+     "text": "You got Haribon's golden feather!",
+     "lang": "en"
+    }
+   ]
+  }
+ ],
+ "homecoming": [
+  {
+   "scene": "home",
+   "weather": "",
+   "pictures": [
+    "eagle",
+    "hut"
+   ],
+   "who": "buddy",
+   "text": "We're here! There's Nanay!",
+   "lang": "en"
+  },
+  {
+   "scene": "home",
+   "weather": "",
+   "pictures": [
+    "nanay"
+   ],
+   "who": "nanay",
+   "text": "{buddy}! You're home!",
+   "lang": "en"
+  },
+  {
+   "scene": "home",
+   "weather": "",
+   "pictures": [
+    "firefly",
+    "star_purple",
+    "parol",
+    "shell",
+    "feather"
+   ],
+   "who": "buddy",
+   "text": "Thank you for your help! I'm home!",
+   "lang": "en"
+  }
+ ]
+}

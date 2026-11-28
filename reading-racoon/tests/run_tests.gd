@@ -52,10 +52,18 @@ func test_companion_lines_have_no_emoji() -> void:
 		check(Icons.has_glyph(SkillCatalog.ICONS[skill]), "skill icon for %s has a glyph" % skill)
 
 
-func bank() -> QuestionBank:
+func bank(track: String = "bridge") -> QuestionBank:
 	var b := QuestionBank.new()
+	b.track = track
 	b.load_file()
 	return b
+
+
+## The language a track uses at a map level (D-048).
+func track_lang(track: String, level: int) -> String:
+	if track == "english":
+		return "en"
+	return ["bis", "bis", "fil", "fil", "en"][clampi(level, 1, 5) - 1]
 
 
 func master(m: StudentModel, skill: String, level: int) -> Dictionary:
@@ -145,19 +153,20 @@ func test_hearts_lose_and_gain_one() -> void:
 	h.on_answer(false)
 	check(h.hearts == 1, "two wrong tries cost two hearts")
 	h.on_answer(true)
-	check(h.hearts == 2, "a right answer gives one heart back")
-	h.on_answer(true)
-	h.on_answer(true)
-	check(h.hearts == 3, "never more than three hearts")
+	check(h.hearts == 1, "a right answer gives no heart back")
+	h.finish_recovery(3)
 	for attempt in 2:
 		h.on_answer(false)
 		h.on_answer(false)
 		check(h.on_answer(false) == HeartSystem.Result.RECOVERY, "no hearts left starts recovery")
 		check(h.finish_recovery(3), "3/3 is a full recovery")
 		check(h.hearts == 3, "full hearts after recovery")
+	var p := HeartSystem.new()
+	check(not p.finish_recovery(2) and p.hearts == 2, "2 of 3 right: 2 hearts")
+	check(not p.finish_recovery(1) and p.hearts == 1, "1 of 3 right: 1 heart")
+	check(not p.finish_recovery(0) and p.hearts == 1, "0 of 3 right: still 1 heart to go on with")
 	h.on_answer(false)
 	h.on_answer(true)
-	h.on_answer(false)
 	h.on_answer(false)
 	check(h.on_answer(false) == HeartSystem.Result.END_SESSION, "3rd trigger ends the session")
 
@@ -188,6 +197,7 @@ func test_partial_rescue_demotes_lower_level() -> void:
 		check(item.sub_skill == PA and item.level == 1, "rescue items come from PA L1")
 		out = s.submit(WRONG)
 	check(out.next == "rescue_end" and not out.rescue_full, "partial rescue")
+	check(out.hearts == 1 and s.hearts.hearts == 1, "no right rescue answers: the lesson goes on with 1 heart")
 	var st := m.state(PA, 1)
 	check(not st.mastered and st.review and st.p <= 0.70, "PA L1 demoted")
 	check(s.flags.size() == 1 and s.flags[0].type == "rescue_partial", "teacher flag raised")
@@ -243,7 +253,7 @@ func test_second_try_and_hint() -> void:
 	var p_after_first: float = m.state(skill, 1).p
 	check(s.progress() == 0.0, "the item isn't over yet")
 	out = s.submit(item.answer, 700)
-	check(out.correct and out.next == "continue" and out.hearts == 3, "a right second try gives a heart back")
+	check(out.correct and out.next == "continue" and out.hearts == 2, "a right second try gives no heart back")
 	check(m.state(skill, 1).attempts == 1 and m.state(skill, 1).p == p_after_first,
 			"the second try leaves BKT alone")
 	var r: Dictionary = s.results[0]
@@ -282,10 +292,10 @@ func test_lesson_works_on_a_copy() -> void:
 ## D-021: every lesson question has its own hint and explanation, in its language.
 func test_hint_text() -> void:
 	var generic := ["Look again carefully. You can do it!", "Tingnan muli nang mabuti. Kaya mo 'yan!"]
-	var b := bank()
 	var fallback_hints := []
 	var fallback_explains := []
-	for it in b.items:
+	var both: Array = bank().items + bank("english").items
+	for it in both:
 		var h := HintText.hint(it)
 		var e := HintText.explain(it)
 		check(h != "" and e != "" and not _has_emoji(h + e), "%s has a hint and an explanation" % it.id)
@@ -297,7 +307,7 @@ func test_hint_text() -> void:
 	check(fallback_explains.is_empty(), "no question falls back to a bare answer %s" % str(fallback_explains))
 	check(HintText.rime("cat") == "at" and HintText.rime("cake") == "ake", "rhyme endings")
 	var by_id := {}
-	for it in b.items:
+	for it in both:
 		by_id[it.id] = it
 	check(HintText.hint(by_id["pa1-01"]).contains("at"), "a rhyme hint names the ending")
 	check(HintText.explain(by_id["pa1-01"]) == "Cat and hat rhyme. They both end with at.", "rhyme explained")
@@ -420,7 +430,8 @@ func test_event_queue_uuids() -> void:
 
 # --- Content (FR-09) ------------------------------------------------------------------------
 
-const TASK_TYPES := ["tap_choice", "drag_letter", "order_tiles", "spin_words"]
+const TASK_TYPES := ["tap_choice", "drag_letter", "order_tiles", "spin_words", "combo_lock", "word_search",
+		"crossword"]
 const WORD_CAPS := {3: 60, 4: 100, 5: 130}
 
 
@@ -867,13 +878,18 @@ func test_closet_tiers() -> void:
 # --- Pre/post-test (FR-02, FR-10) -------------------------------------------------------------
 
 func test_tests_follow_the_blueprint() -> void:
+	for track in QuestionBank.TRACKS:
+		_test_blueprint(track)
+
+
+func _test_blueprint(track: String) -> void:
 	var practice := {}
-	for it in bank().items:
+	for it in bank(track).items:
 		practice[it.id] = true
 	var seen := {}
 	for kind in ["pre", "post"]:
 		var b := QuestionBank.new()
-		check(b.load_file(AssessmentSession.FILES[kind]), "%s-test loads" % kind)
+		check(b.load_file(AssessmentSession.file(kind, track)), "%s %s-test loads" % [track, kind])
 		check(b.items.size() == 20, "%s-test has 20 items" % kind)
 		var counts := {}
 		for it in b.items:
@@ -881,8 +897,8 @@ func test_tests_follow_the_blueprint() -> void:
 			check(not practice.has(it.id) and not seen.has(it.id), "%s is not reused" % it.id)
 			seen[it.id] = true
 			check(SkillCatalog.is_active(it.sub_skill, it.level), "%s level in skill range" % it.id)
-			var want := "en" if it.level in [1, 2, 5] else "fil"
-			check(str(it.language).begins_with(want), "%s follows the language bridge" % it.id)
+			var want := "en" if track == "english" else "fil"   # one language per test (D-045, D-048)
+			check(str(it.language).begins_with(want), "%s %s-test item %s is in %s" % [track, kind, it.id, want])
 			if it.has("passage"):
 				var p := b.passage(it.passage)
 				check(not p.is_empty(), "%s story exists" % it.id)
@@ -958,7 +974,11 @@ func test_assessment_session() -> void:
 
 ## Stories follow the word caps in 07-curriculum-content.md and have questions.
 func test_passages_follow_word_caps() -> void:
-	var b := bank()
+	for track in QuestionBank.TRACKS:
+		_test_word_caps(bank(track))
+
+
+func _test_word_caps(b: QuestionBank) -> void:
 	check(b.passages.size() >= 8, "at least 8 stories")
 	for id in b.passages:
 		var p: Dictionary = b.passages[id]
@@ -988,15 +1008,21 @@ func test_story_questions_stay_together() -> void:
 
 
 func test_content_is_well_formed() -> void:
-	var b := bank()
+	for track in QuestionBank.TRACKS:
+		_test_content(track)
+
+
+func _test_content(track: String) -> void:
+	var b := bank(track)
 	var ids := {}
 	for it in b.items:
 		for field in ["id", "sub_skill", "level", "competency", "language", "task_type",
 				"prompt", "tts_text", "answer"]:
 			check(it.has(field), "%s has %s" % [it.get("id", "?"), field])
 		check(TASK_TYPES.has(it.task_type), "%s has a known task type" % it.id)
-		var want_lang := "en" if it.level in [1, 2, 5] else "fil"
-		check(str(it.language).begins_with(want_lang), "%s language follows the L3-4 Filipino / L5 English bridge" % it.id)
+		var want_lang := track_lang(track, it.level)
+		check(str(it.language).begins_with(want_lang), "%s %s is in %s (D-048)" % [track, it.id, want_lang])
+		check(it.task_type != "echo", "%s: Echo Reading is never scored in a lesson" % it.id)
 		if it.has("passage"):
 			check(not b.passage(it.passage).is_empty(), "%s story %s exists" % [it.id, it.passage])
 		if it.task_type == "order_tiles":
@@ -1005,11 +1031,17 @@ func test_content_is_well_formed() -> void:
 			sorted_answer.sort()
 			keys.sort()
 			check(keys == sorted_answer, "%s answer uses every tile once" % it.id)
-			check(keys.size() >= 2 and keys.size() <= 7, "%s has 2-7 tiles" % it.id)
+			check(keys.size() >= 2 and keys.size() <= (9 if it.get("variant", "") == "sentence" else 7),
+					"%s has 2-7 tiles (a sentence up to 9)" % it.id)
 			for t in it.tiles:
 				if t is Dictionary and t.has("picture"):
 					check(Icons.exists(t.picture), "%s tile picture %s exists" % [it.id, t.picture])
 			check(not _has_emoji(JSON.stringify(it)), "%s has no emoji (D-009)" % it.id)
+			continue
+		if it.task_type in ["combo_lock", "word_search", "crossword"]:
+			check(not ids.has(it.id), "unique id %s" % it.id)
+			ids[it.id] = true
+			_check_shape(it)
 			continue
 		check(it.has("choices"), "%s has choices" % it.id)
 		if it.task_type == "spin_words":
@@ -1019,7 +1051,8 @@ func test_content_is_well_formed() -> void:
 		check(SkillCatalog.is_active(it.sub_skill, it.level), "%s level in skill range" % it.id)
 		var choice_ids: Array = it.choices.map(func(c): return c.id)
 		check(choice_ids.has(it.answer), "%s answer is a choice" % it.id)
-		check(it.choices.size() >= 2 and it.choices.size() <= 4, "%s has 2-4 choices" % it.id)
+		check(it.choices.size() >= 2 and it.choices.size() <= (6 if GameStyles.accepts("piko", it) else 4),
+				"%s has 2-4 choices (Piko up to 6)" % it.id)
 		if it.task_type == "drag_letter":
 			check(it.pattern.count("_") == 1, "%s has one gap" % it.id)
 		var pictures: Array = it.choices.filter(func(c): return c.has("picture")) \
@@ -1086,11 +1119,13 @@ func test_collection_words() -> void:
 	check(not c.add_word("2", "hand", "en", "lesson", "2026-10-21"), "numbers are not words")
 	check(c.add_word("niño", "", "fil", "book", "2026-10-21"), "ñ is a letter")
 	check(c.word_list("fil") == ["isda", "niño"] and c.word_list("en").is_empty(), "words by language")
-	var b := bank()
+	var b := bank("english")
 	var got := {}
-	for id in ["pa1-01", "ph1-04", "ph2-09", "ph3-01", "vo2-01"]:
+	for id in ["pa1-01", "ph1-04", "ph2-09", "vo2-01"]:
 		for w in Collection.words_from_item(b.item(id)):
 			got[w.word] = w
+	for w in Collection.words_from_item(bank().item("ph3-01")):
+		got[w.word] = w
 	check(got.has("hat") and got.has("cat"), "rhyme item gives the answer and the word")
 	check(got.has("cat") and got.cat.picture == "cat", "drag-the-letter gives the built word")
 	check(got.has("hat"), "word wheel gives the spun word")
@@ -1111,7 +1146,7 @@ func test_full_colour_pictures() -> void:
 		check(Icons.has_picture(ui), "the UI picture %s is drawn (D-027)" % ui)
 	check(Icons.exists("cat") and not Icons.has_glyph("ant") and Icons.exists("ant"),
 			"a picture with no glyph can still be shown (D-027)")
-	for g2 in PracticePool.GAMES:
+	for g2 in PracticePool.games():
 		check(Icons.has_picture(g2.icon), "practice game %s has a full-colour picture" % g2.id)
 	for n in names:
 		var t := Icons.picture_tex(n)
@@ -1144,28 +1179,147 @@ func test_practice_pool() -> void:
 	check(words.size() >= 6, "level 1 has words with pictures for Memory Match (%d)" % words.size())
 	for w in words:
 		check(Icons.exists(w.picture), "practice word %s has a picture" % w.word)
-	check(PracticePool.rhymes(b, 1).size() >= 2, "level 1 has rhyme rounds")
-	check(PracticePool.unlocked("rhyme_pop", b, 1), "Rhyme Pop opens at level 1")
 	check(PracticePool.game("memory_match").is_empty(), "Memory Match isn't a Practice game (D-043)")
-	for g in PracticePool.GAMES:
-		var met := b.items.filter(func(it): return str(it.get("variant", "")) == g.id 				or (g.has("task") and it.task_type == g.task and str(it.get("variant", "")) == g.variant))
-		check(not met.is_empty(), "%s is in the adventure too (D-043)" % g.name)
-		var first: int = met.reduce(func(lo, it): return mini(lo, int(it.level)), 99)
-		check(PracticePool.unlocked(g.id, b, first), "%s opens in Practice by the world it's in (%d)" % [g.name, first])
-	check(not PracticePool.unlocked("word_catch", b, 1), "Word Catch waits for level 2")
-	check(PracticePool.lock_text("word_catch", b, 1) == "Finish Level 1", "Word Catch says what opens it")
-	check(PracticePool.unlocked("word_catch", b, 2), "Word Catch opens at level 2")
-	check(not PracticePool.unlocked("spin_words", b, 1) and PracticePool.unlocked("spin_words", b, 2),
-			"Spin the Words opens with its first items")
-	check(PracticePool.unlocked("syllable_train", b, 2), "Syllable Train opens at level 2")
-	check(not PracticePool.unlocked("story_shuffle", b, 2) and PracticePool.unlocked("story_shuffle", b, 3),
-			"Story Shuffle opens with the first stories")
-	check(PracticePool.lock_text("story_shuffle", b, 2) == "Reach Level 3", "Story Shuffle lock text")
+	var games := PracticePool.games()
+	var styles := {}
+	for w in GameStyles.WORLD_LESSONS:
+		for st in GameStyles.WORLD_LESSONS[w]:
+			styles[st] = true
+	check(games.size() == styles.size(), "a Practice game per lesson style (%d)" % games.size())
 	check(PracticePool.coins_for(0) == 2 and PracticePool.coins_for(9) == 5, "practice coins 2 to 5")
-	for g in PracticePool.GAMES:
-		check(ResourceLoader.exists(g.scene), "%s scene exists" % g.id)
-		check(Icons.exists(g.icon), "%s icon exists" % g.id)
-		check(g.skill in PracticePool.SKILLS, "%s has a skill" % g.id)
+	check(PracticePool.stars_for(5, 5) == 3 and PracticePool.stars_for(4, 5) == 2 and PracticePool.stars_for(1, 5) == 1,
+			"stars: all right 3, one wrong 2, else 1")
+	check(PracticePool.level_open([], 1) and not PracticePool.level_open([], 2) and PracticePool.level_open([1], 2)
+			and not PracticePool.level_open([1, 0], 3), "levels open one after another")
+	check(PracticePool.garden_stage(0) == 0 and PracticePool.garden_stage(5) == 2 and PracticePool.garden_stage(99) == 4,
+			"the garden grows with finished levels")
+	# A game opens once its first lesson is reached on the path.
+	var reached_w1 := func(w: int, n: int) -> bool: return w == 1 and n <= 1
+	for track in QuestionBank.TRACKS:
+		var data := PracticePool.load_data("res://content/%s/practice.json" % track)
+		check(PracticePool.unlocked("feed_buddy", data, reached_w1), "%s: Feed the Buddy opens at World 1 lesson 1" % track)
+		check(PracticePool.unlocked("sound_baskets", data, reached_w1), "%s: Sound Baskets opens at lesson 2" % track)
+		check(not PracticePool.unlocked("rhyme_pop", data, reached_w1), "%s: Rhyme Pop waits for lesson 3" % track)
+		check(not PracticePool.unlocked("echo_reading", data, reached_w1), "%s: Echo Reading waits for Mount Mayapay" % track)
+		for g in games:
+			check(Icons.has_picture(g.icon), "%s icon is drawn" % g.id)
+			check(g.skill in PracticePool.SKILLS, "%s has a skill" % g.id)
+			var seen := {}
+			for level in range(1, PracticePool.LEVELS + 1):
+				var items := PracticePool.level_items(data, g.id, level)
+				check(items.size() >= 1, "%s %s level %d has rounds" % [track, g.id, level])
+				var key := JSON.stringify(items.map(func(it):
+					var x: Dictionary = it.duplicate(true)
+					x.erase("id")
+					return x))
+				check(not seen.has(key), "%s %s level %d isn't a copy of another level" % [track, g.id, level])
+				seen[key] = true
+				for it in items:
+					check(GameStyles.shows(g.id, it), "%s %s level %d: %s shows as its game" % [track, g.id, level, it.id])
+					_check_shape(it)
+					var pics: Array = [it.get("picture", ""), it.get("mover", "")]
+					pics.append_array(it.get("choices", []).map(func(c): return c.get("picture", "")))
+					for p in pics:
+						if str(p) != "":
+							check(Icons.has_picture(str(p)), "%s picture %s is drawn" % [it.id, p])
+					if it.has("passage"):
+						check(data.passages.has(str(it.passage)), "%s story is in the Practice file" % it.id)
+
+
+## The answer fits the item's own shape (rings, hidden word, crossword, tiles, choices).
+func _check_shape(it: Dictionary) -> void:
+	match str(it.task_type):
+		"combo_lock":
+			var parts := str(it.answer).split("|")
+			check(it.rings.size() == 2 and (it.rings[0] as Array).has(parts[0])
+					and (it.rings[1] as Array).has(parts[1]), "%s rings hold the answer" % it.id)
+		"word_search":
+			var at: Array = it.at
+			var found := ""
+			for i in str(it.answer).length():
+				var r := int(at[0]) + (i if int(at[2]) == 1 else 0)
+				var c := int(at[1]) + (0 if int(at[2]) == 1 else i)
+				found += str(it.grid[r])[c]
+			check(found == str(it.answer), "%s hides its word where it says" % it.id)
+		"crossword":
+			var words: Array = it.words.map(func(w): return str(w.word))
+			check("|".join(words) == str(it.answer), "%s answer is its words" % it.id)
+			var letters := "".join(it.letters)
+			check(words.all(func(w): return Array(w.split("")).all(func(ch): return letters.contains(ch))),
+					"%s tray has every letter" % it.id)
+		"order_tiles":
+			var keys: Array = it.tiles.map(func(t): return QuestionBank.tile_key(t))
+			var ans := Array(str(it.answer).split("|"))
+			check(keys.size() == ans.size() and keys.all(func(k): return ans.has(k)), "%s answer uses every tile" % it.id)
+			var uniq := {}
+			for k in keys:
+				uniq[k] = true
+			check(uniq.size() == keys.size(), "%s has no two tiles alike" % it.id)
+		"echo":
+			check(str(it.answer) == "read" and str(it.get("sentence", "")) != "", "%s has a sentence to read" % it.id)
+		_:
+			check(it.get("choices", []).map(func(c): return str(c.id)).has(str(it.answer)), "%s answer is a choice" % it.id)
+
+
+## Each lesson has a featured game style, and its world's items can show it (D-047).
+func test_game_styles() -> void:
+	check(GameStyles.WORLD_LESSONS.size() == SkillCatalog.MAX_LEVEL, "a style list per world")
+	for w in GameStyles.WORLD_LESSONS:
+		var list: Array = GameStyles.WORLD_LESSONS[w]
+		check(list.size() == PathProgress.LESSONS_PER_WORLD, "world %d has a style per lesson" % w)
+		var uniq := {}
+		for st in list:
+			uniq[st] = true
+			check(not GameStyles.info(st).is_empty(), "style %s is described" % st)
+			check(GameStyles.SCENES.has(st) or ResourceLoader.exists(GameStyles.DIR % ("echo" if st == "echo_reading" else st)),
+					"style %s has a scene" % st)
+		check(uniq.size() == list.size(), "world %d's lessons each have their own style" % w)
+	for track in QuestionBank.TRACKS:
+		var b := bank(track)
+		for w in GameStyles.WORLD_LESSONS:
+			for st in GameStyles.WORLD_LESSONS[w]:
+				var liked := b.items.filter(func(it): return int(it.level) == w and not it.recovery and GameStyles.accepts(st, it))
+				check(liked.size() >= 3, "%s world %d has items for %s (%d)" % [track, w, st, liked.size()])
+	# A lesson picks the items its style can show when BKT's skill has some.
+	var s := LessonSession.new(StudentModel.new(), bank(), 1, 7)
+	s.style = "sound_boxes"
+	var shown := 0
+	for i in 8:
+		var it := s.next_item()
+		if GameStyles.accepts("sound_boxes", it):
+			shown += 1
+		s.submit(it.answer)
+	check(shown >= 2, "a Sound Boxes lesson shows Sound Boxes (%d of 8)" % shown)
+	# Every style builds its task from one of its items.
+	for track in QuestionBank.TRACKS:
+		var data := PracticePool.load_data("res://content/%s/practice.json" % track)
+		for g in PracticePool.games():
+			var it: Dictionary = PracticePool.level_items(data, g.id, 1)[0]
+			var task := GameStyles.make(g.id, it)
+			check(task != null and task.has_signal("answered") and task.has_method("show_result"),
+					"%s %s makes a task" % [track, g.id])
+			task.free()
+
+
+## The way-home story: an opening, a guardian per world with finish and skip pages, the homecoming.
+func test_story() -> void:
+	for track in QuestionBank.TRACKS:
+		var d = JSON.parse_string(FileAccess.get_file_as_string("res://content/%s/story.json" % track))
+		check(typeof(d) == TYPE_DICTIONARY, "%s story loads" % track)
+		if typeof(d) != TYPE_DICTIONARY:
+			continue
+		check(d.opening.size() == 6 and d.homecoming.size() >= 2, "%s story has its opening and homecoming" % track)
+		check(d.guardians.size() == SkillCatalog.MAX_LEVEL, "%s story has 5 guardians" % track)
+		var all: Array = d.opening + d.homecoming
+		for g in d.guardians:
+			check(Icons.has_picture(str(g.picture)) and Icons.has_picture(str(g.charm)), "%s is drawn, with its charm" % g.name)
+			check(g.finish.size() >= 1 and g.skip.size() >= 1, "%s has finish and skip pages" % g.name)
+			all += g.finish + g.skip
+		for p in all:
+			check(str(p.text) != "" and not _has_emoji(str(p.text)), "story page has words")
+			for pic in p.pictures:
+				check(Icons.has_picture(str(pic)), "story picture %s is drawn" % pic)
+			check(str(p.scene) in ["river", "grove", "village", "bay", "mountain", "home"], "story scene %s exists" % p.scene)
 
 
 func test_media_library_content() -> void:

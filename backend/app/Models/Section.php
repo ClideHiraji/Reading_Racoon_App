@@ -18,6 +18,12 @@ class Section extends Model
     /** @use HasFactory<SectionFactory> */
     use HasFactory;
 
+    /** The game's language tracks: key => what the teacher sees. */
+    public const TRACKS = [
+        'bridge' => 'Bridge: Bisaya, then Filipino, then English',
+        'english' => 'English',
+    ];
+
     protected $fillable = ['name'];
 
     /**

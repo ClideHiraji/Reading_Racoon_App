@@ -6,7 +6,7 @@ extends RefCounted
 ## The pre-test also places the child on the path (StudentModel.place).
 ## Same functions as LessonSession, so the lesson screen can run both.
 
-const FILES := {"pre": "res://content/pretest.json", "post": "res://content/posttest.json"}
+const FILE := "res://content/%s/%stest.json"   # track, "pre" | "post"
 const COMPLETE_COINS := 30
 const BLUEPRINT := {
 	SkillCatalog.PA: 3, SkillCatalog.PHONICS: 3, SkillCatalog.VOCAB: 3,
@@ -25,18 +25,25 @@ var current: Dictionary = {}
 var results: Array = []
 var events: Array = []
 var placed_level := 0
+var style := ""                   # tests keep plain cards, so the two tests stay alike
 
 var _index := -1
 
 
-func _init(p_model: StudentModel, p_kind: String, p_bank: QuestionBank = null) -> void:
+func _init(p_model: StudentModel, p_kind: String, p_bank: QuestionBank = null,
+		track: String = "bridge") -> void:
 	model = p_model
 	kind = p_kind
 	if p_bank:
 		bank = p_bank
 	else:
 		bank = QuestionBank.new()
-		bank.load_file(FILES[kind])
+		bank.load_file(file(p_kind, track))
+
+
+## The test file of a track: "pre" or "post".
+static func file(p_kind: String, track: String) -> String:
+	return FILE % [track, p_kind]
 
 
 func in_rescue() -> bool:

@@ -7,7 +7,7 @@ extends RefCounted
 ## Each question has two tries. Only the first try counts for BKT.
 ## A wrong first try: Racoon gives a hint and asks again.
 ## A wrong second try: show the answer and why.
-## Every wrong try costs a heart, every right answer gives one back.
+## Every wrong try costs a heart. Only the rescue gives hearts back.
 ## The lesson works on a copy of the model, so quitting halfway changes nothing.
 
 const LESSON_LENGTH := 8
@@ -25,6 +25,7 @@ var hearts := HeartSystem.new()
 var rng := RandomNumberGenerator.new()
 var level := 1
 var mode := Mode.NORMAL
+var style := ""                  # the lesson's featured game style (GameStyles); "" = none
 
 var current: Dictionary = {}
 var tries := 0                   # tries used on the current item
@@ -79,7 +80,8 @@ func next_item() -> Dictionary:
 	_response = {}
 	# Finish one story's questions before starting another, so the child
 	# reads each story once even when other skills come in between.
-	current = bank.pick(target.skill, target.level, recovery_items, used_ids, last_id, rng, story)
+	current = bank.pick(target.skill, target.level, recovery_items, used_ids, last_id, rng, story,
+			_likes if style != "" else Callable())
 	if current.is_empty():
 		# No content for that skill-level: fall back to any skill with items here.
 		for skill in SkillCatalog.active_skills(level):
@@ -92,6 +94,11 @@ func next_item() -> Dictionary:
 		if current.has("passage"):
 			story = current.passage
 	return current
+
+
+## True when the lesson's style can show `item`, so the lesson picks it first.
+func _likes(item: Dictionary) -> bool:
+	return GameStyles.accepts(style, item)
 
 
 ## Scores one try at the current item. Returns what the UI needs:

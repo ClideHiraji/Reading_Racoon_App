@@ -37,8 +37,32 @@ func _run() -> void:
 	gs.reset_progress()
 	gs.access.schedule = {}   # open at any hour: the default school day closes Adventure after 5 PM
 	change_scene_to_file("res://scenes/path/learning_path.tscn")
-	await _frames(5)
+	await _frames(8)
+	# The first visit tells the way-home story's opening first, then opens the map.
+	check(current_scene.name == "StoryBook", "the opening story comes first")
+	var book := current_scene
+	check(book._pages.size() == 6 and book._bubble != null, "the opening has its 6 pages")
+	for i in 6:
+		book._turn()
+		await _frames(2)
+	await _frames(6)
 	check(current_scene.name == "LearningPath", "path opens")
+	check(gs.story.seen.has("opening") and gs.pending_stories().is_empty(), "the opening is told once")
+	# A guardian's story gives its charm, and the buddy wears it.
+	gs.play_stories(["guardian_1_finish"])
+	await _frames(6)
+	check(current_scene.name == "StoryBook", "a guardian's story opens")
+	current_scene._finish()
+	await _frames(6)
+	check(gs.story.charms.has(1) and gs.charm_pictures() == ["firefly"], "Kidlap's charm is given")
+	var buddy: Raccoon = null
+	for n in current_scene.find_children("*", "", true, false):
+		if n is Raccoon:
+			buddy = n
+			break
+	check(buddy != null and buddy.puppet.charms == ["firefly"], "the buddy wears the charm")
+	# The rest of this test plays worlds by hand: no more stories in between.
+	gs.story.seen = ["opening", "guardian_1", "guardian_2", "guardian_3", "guardian_4", "guardian_5", "homecoming"]
 
 	gs.start_lesson(1, 0, false)
 	await _frames(5)
@@ -68,18 +92,14 @@ func _run() -> void:
 	check(lesson.session.hearts.hearts == 1, "a second heart goes")
 	await create_timer(6.5).timeout
 	check(not lesson.sheet.visible and lesson._item != first_item, "on to the next question by itself")
-	# A right answer: a short word from Racoon, a heart back, and on by itself.
+	# A right answer: a short word from Racoon, no heart back, and on by itself.
 	var second_item: Dictionary = lesson._item
 	if lesson._task is StoryPage:
 		lesson._task.done.emit()
 		await _frames(3)
 	lesson._task.answered.emit(str(second_item.answer), 800)
 	await _frames()
-	check(not lesson.sheet.visible and lesson.session.hearts.hearts == 2, "right: no sheet, one heart back")
-	var hearts_row: HBoxContainer = lesson.get_node("%Hearts")
-	var regained := hearts_row.get_children().filter(func(c): return c.name.begins_with("RegainedHeart"))
-	check(regained.size() == 1 and hearts_row.get_child(1) == regained[0]
-			and regained[0].get_child(0) is AnimatedHeart, "the heart that comes back fills in (Regain Heart)")
+	check(not lesson.sheet.visible and lesson.session.hearts.hearts == 1, "right: no sheet, no heart back")
 	await create_timer(1.6).timeout
 	check(lesson._item != second_item, "and the next question comes by itself")
 	check(gs.model.to_dict() == model_before and gs.store.read_queue().size() == queued_before,
@@ -101,6 +121,12 @@ func _run() -> void:
 	for i in 3:
 		lesson._task.answered.emit(str(lesson._item.answer), 700)
 		await _frames()
+		if i == 0:
+			# Each right rescue answer fills one heart back in.
+			var hearts_row: HBoxContainer = lesson.get_node("%Hearts")
+			var regained := hearts_row.get_children().filter(func(c): return c.name.begins_with("RegainedHeart"))
+			check(regained.size() == 1 and hearts_row.get_child(0) == regained[0]
+					and regained[0].get_child(0) is AnimatedHeart, "a rescue heart fills in (Regain Heart)")
 		lesson._on_continue()
 		await _frames()
 	check(not lesson.session.in_rescue(), "rescue finished")
@@ -179,6 +205,7 @@ func _run() -> void:
 
 	# D-021: Adventure opens the map; the pre-test waits there until the child taps START.
 	gs.reset_progress()
+	gs.story.seen = ["opening"]   # the opening story was checked at the start
 	queue_size = gs.store.read_queue().size()
 	gs.open_section("adventure")
 	await _frames(6)
@@ -209,6 +236,7 @@ func _run() -> void:
 
 	# Reading Adventure (pre-test): 20 items with no right/wrong, results by skill.
 	gs.reset_progress()
+	gs.story.seen = ["opening", "guardian_1", "guardian_2", "guardian_3", "guardian_4", "guardian_5", "homecoming"]
 	gs.start_assessment("pre")
 	await _frames(5)
 	lesson = current_scene
@@ -318,7 +346,7 @@ func _run() -> void:
 	gs.open_section("practice")
 	await _frames(5)
 	check(current_scene.name == "Practice", "Practice opens from the hub")
-	check(current_scene._list.get_child_count() == PracticePool.GAMES.size(), "a card per game")
+	check(current_scene._list.get_child_count() == PracticePool.games().size(), "a card per game")
 
 	gs.practice_game = "memory_match"
 	gs.practice_words = []
@@ -338,31 +366,25 @@ func _run() -> void:
 	check(gs.collection.words.size() >= mm._pairs, "matched words land in My Word Book")
 	await create_timer(1.0).timeout
 
-	gs.practice_game = "rhyme_pop"
-	change_scene_to_file("res://scenes/practice/rhyme_pop.tscn")
-	await _frames(8)
-	var rp := current_scene
-	check(rp._balloons.size() >= 2, "Rhyme Pop balloons float up")
-	var first: Dictionary = rp._rounds[rp._round]
-	var right_b: Balloon = rp._balloons.filter(func(b): return b.word == first.rhyme.word)[0]
-	var wrong_b: Balloon = rp._balloons.filter(func(b): return b.word != first.rhyme.word)[0]
-	rp._tap(wrong_b, {"word": wrong_b.word}, false)
-	check(rp._missed and rp._round == 0, "a wrong balloon only wobbles")
-	rp._tap(right_b, first.rhyme, true)
-	await create_timer(1.8).timeout
-	check(rp._round == 1, "the next round comes after a pop")
-
-	gs.practice_game = "word_catch"
-	change_scene_to_file("res://scenes/practice/word_catch.tscn")
-	await _frames(8)
-	var wc := current_scene
-	check(wc._leaves.size() == 4, "Word Catch drops four word leaves")
-	var target: Dictionary = wc._targets[0]
-	wc._catch(wc._leaves.filter(func(l): return l.text == target.word)[0], target, true)
-	await create_timer(1.2).timeout
-	check(wc._round == 1 and wc._first_try == 1, "a caught word moves on")
+	# Every Practice game: level 1 opens in its own style and its first round answers.
+	for g in PracticePool.games():
+		gs.practice_game = g.id
+		gs.practice_level = 1
+		change_scene_to_file("res://scenes/practice/practice_round.tscn")
+		await _frames(6)
+		var round := current_scene
+		check(round.name == "PracticeRound" and round._items.size() >= 1, "%s level 1 has rounds" % g.id)
+		if round._task is StoryPage:
+			round._task.done.emit()
+			await _frames(2)
+		check(round._task.has_signal("answered"), "%s shows a task" % g.id)
+		round._task.answered.emit(str(round._items[round._i].answer), 500)
+		await _frames(2)
+		check(round._right == 1, "%s takes a right answer" % g.id)
+		await create_timer(1.7).timeout
 
 	gs.practice_game = "syllable_train"
+	gs.practice_level = 1
 	change_scene_to_file("res://scenes/practice/practice_round.tscn")
 	await _frames(6)
 	var pr := current_scene
@@ -371,6 +393,8 @@ func _run() -> void:
 		pr._task.answered.emit(str(pr._items[pr._i].answer), 500)
 		await create_timer(1.7).timeout
 	check(pr._right == pr._items.size(), "lesson tasks work in practice")
+	check(int(gs.practice.get("syllable_train", [0])[0]) == 3, "a level all right keeps 3 stars")
+	check(PracticePool.level_open(gs.practice.syllable_train, 2), "finishing level 1 opens level 2")
 	check(gs.model.highest_unlocked == 3, "practice never changes the level (no BKT)")
 
 	gs.open_section("library")

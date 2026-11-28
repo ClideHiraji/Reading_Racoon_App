@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="5.5 11 108.5 108.5" width="128" height="128">
+<g opacity="0.22" transform="translate(0 2.4)">
+<path d="M 60 50 L 30 24 L 40 22 L 76 48 Z" fill="#3b2d3a"/>
+</g>
+<path d="M 60 50 L 30 24 L 40 22 L 76 48 Z" fill="#5a85a5"/>
+<g opacity="0.22" transform="translate(0 2.4)">
+<path d="M 60 76 L 30 104 L 40 106 L 76 80 Z" fill="#3b2d3a"/>
+</g>
+<path d="M 60 76 L 30 104 L 40 106 L 76 80 Z" fill="#5a85a5"/>
+<g opacity="0.22" transform="translate(0 2.4)">
+<path d="M 14 58 Q 10 64 14 70 L 100 70 Q 120 64 100 58 Z" fill="#3b2d3a"/>
+</g>
+<g opacity="0.18">
+<path d="M 14 58 Q 10 64 14 70 L 100 70 Q 120 64 100 58 Z" fill="#3b2d3a" stroke="#3b2d3a" stroke-width="3" stroke-linejoin="round"/>
+</g>
+<path d="M 14 58 Q 10 64 14 70 L 100 70 Q 120 64 100 58 Z" fill="#eaeff1"/>
+<g opacity="0.22" transform="translate(0 2.4)">
+<path d="M 16 60 L 8 44 L 18 44 L 30 60 Z" fill="#3b2d3a"/>
+</g>
+<path d="M 16 60 L 8 44 L 18 44 L 30 60 Z" fill="#dc675c"/>
+<g opacity="0.22" transform="translate(0 2.4)">
+<circle cx="44" cy="63" r="3.4" fill="#3b2d3a"/>
+</g>
+<g opacity="0.18">
+<circle cx="44" cy="63" r="3.4" fill="#3b2d3a" stroke="#3b2d3a" stroke-width="3" stroke-linejoin="round"/>
+</g>
+<circle cx="44" cy="63" r="3.4" fill="#cae8f4"/>
+<g opacity="0.22" transform="translate(0 2.4)">
+<circle cx="58" cy="63" r="3.4" fill="#3b2d3a"/>
+</g>
+<g opacity="0.18">
+<circle cx="58" cy="63" r="3.4" fill="#3b2d3a" stroke="#3b2d3a" stroke-width="3" stroke-linejoin="round"/>
+</g>
+<circle cx="58" cy="63" r="3.4" fill="#cae8f4"/>
+<g opacity="0.22" transform="translate(0 2.4)">
+<circle cx="72" cy="63" r="3.4" fill="#3b2d3a"/>
+</g>
+<g opacity="0.18">
+<circle cx="72" cy="63" r="3.4" fill="#3b2d3a" stroke="#3b2d3a" stroke-width="3" stroke-linejoin="round"/>
+</g>
+<circle cx="72" cy="63" r="3.4" fill="#cae8f4"/>
+<g opacity="0.22" transform="translate(0 2.4)">
+<circle cx="86" cy="63" r="3.4" fill="#3b2d3a"/>
+</g>
+<g opacity="0.18">
+<circle cx="86" cy="63" r="3.4" fill="#3b2d3a" stroke="#3b2d3a" stroke-width="3" stroke-linejoin="round"/>
+</g>
+<circle cx="86" cy="63" r="3.4" fill="#cae8f4"/>
+</svg>

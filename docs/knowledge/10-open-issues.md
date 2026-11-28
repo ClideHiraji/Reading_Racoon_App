@@ -56,6 +56,7 @@ Status key: 🔴 blocks coding · 🟡 decide during build · 📝 manuscript-on
 </details>
 
 ### 5. Heart recovery penalty ✅ RESOLVED (2026-10-17)
+- **Changed (2026-11-28):** right answers give no heart back; only the rescue does ([D-051](../../brain/decisions/D-051%20Hearts%20come%20back%20only%20through%20the%20rescue.md)).
 - **Decision:** a correct answer resets the streak and refills hearts. Recovery uses 3 items of the same sub-skill one level down (or easier same-level items when there's no lower level), and those answers update BKT. Partial recovery un-masters the lower skill-level (P(L) → min(current, 0.70), attempts reset), keeps the current map level unlocked, and flags the teacher. At most 2 recoveries per session.
 - Full rules: [06-game-design.md](06-game-design.md#heart-system-and-heart-recovery-mini-game-246).
 - **Manuscript:** rewrite the last paragraph of §2.4.6 to match ("P(Lt) decremented by one difficulty tier" → the rule above).
@@ -394,3 +395,18 @@ Status key: 🔴 blocks coding · 🟡 decide during build · 📝 manuscript-on
 - The user wanted every Practice game to be one the child has met in a level.
 - **Decision:** [D-043](../../brain/decisions/D-043%20Practice%20games%20come%20from%20the%20adventure.md). Rhyme Pop is a lesson task in World 1 and Word Catch in World 2 (a `variant` on tap-choice items, scored as before). Memory Match left Practice (it tests memory, not reading) and stays in My Word Book.
 - **Manuscript to update:** the Practice section's game list (five games) and the task types in Adventure.
+
+### 45. A game style for every lesson, 10 Practice levels each ✅ DECIDED (2026-11-28)
+- The user asked for game content and a game style for each lesson, the same styles in Practice with 10 levels of their own words, and all 15 styles from the story pack at once.
+- **Decision:** [D-047](../../brain/decisions/D-047%20A%20game%20style%20for%20every%20lesson%20and%2010%20Practice%20levels.md). Each world's 5 lessons feature one style each (21 styles); BKT still picks the skill, and a style only changes the look. Every style is a Practice game whose 10 levels open one after another, with 1-3 stars and a Reading Garden that grows.
+- **Open:** all generated words, sentences, stories and mysteries need the teachers' check; "hear the word" styles show the word until its clip is recorded (`docs/voice/needed-lines.json`); Echo Reading needs `audio/driver/enable_input` (on) and, on Android, the microphone permission (on in the local export preset, which isn't committed).
+- **Manuscript to update:** the game mechanics table (§3.4.2.2), the Practice section, and the limitation that Echo Reading is not scored.
+
+### 46. Two language tracks ✅ DECIDED (2026-11-28)
+- The teacher re-interview (2026-11-27): the Advanced section reads English, the Regular section needs the mother tongue first.
+- **Decision:** [D-048](../../brain/decisions/D-048%20Two%20language%20tracks.md). Bridge track (as D-045) and English track, set per section on the dashboard with a per-learner override, fixed from the pre-test to the post-test.
+- **Open:** CVI per track; Chapter 4 analyses each section on its own; the English track's Levels 3-4 and its tests were written new (`tools/content-gen/english.py`).
+
+### 47. The way-home story without videos ✅ DECIDED (2026-11-28)
+- **Decision:** [D-049](../../brain/decisions/D-049%20The%20way-home%20story%20as%20storybook%20pages.md). Storybook pages: the opening before the pre-test, a guardian at the end of each world (finish or skip line, then its charm on the buddy), the homecoming after Mount Mayapay.
+- **Open:** the "letter from home" that opens the post-test on Day 3, the videos, and the guardians' recorded voices.

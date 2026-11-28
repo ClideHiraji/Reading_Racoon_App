@@ -1,0 +1,1992 @@
+{
+ "version": 2,
+ "track": "english",
+ "level": 4,
+ "note": "Lesson items for level 4, english track (D-048). Draft for teacher review.",
+ "passages": {
+  "e4-boat": {
+   "level": 4,
+   "scene": "bay",
+   "title": "The Balangay",
+   "text": "Long ago, people in Butuan sailed in big wooden boats called balangay. A balangay was long and strong. Many people could ride in one boat. They used paddles and sails to cross the sea. They carried rice, fish and pots to trade with other islands. Today, Ana visits the museum with her class. She sees an old balangay. \"It is so big!\" she says. Her teacher smiles and says, \"Our town has a proud story.\"",
+   "language": "en-placeholder"
+  },
+  "e4-rain": {
+   "level": 4,
+   "scene": "village",
+   "title": "A Rainy Day",
+   "text": "One afternoon, dark clouds covered the sky. Soon, the rain began to fall. Paolo and his little sister were still playing outside. Paolo took his sister's hand, and they ran home. Mother gave them dry clothes and warm soup. They sat by the window and watched the rain. When the rain stopped, they saw a rainbow over the trees. Paolo's sister laughed and pointed at the colors.",
+   "language": "en-placeholder"
+  },
+  "e4-garden": {
+   "level": 4,
+   "scene": "grove",
+   "title": "The School Garden",
+   "text": "Our class has a garden behind the school. Each child plants one seed. I plant a pumpkin seed. Every morning, I water it. After one week, a small green leaf comes out. After two months, my plant has a big yellow flower. Then a little pumpkin grows. My teacher says, \"You took good care of your plant.\" I feel proud.",
+   "language": "en-placeholder"
+  }
+ },
+ "items": [
+  {
+   "id": "e4-vo01",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read the word. Tap its picture.",
+   "tts_text": "Read the word. Tap its picture.",
+   "answer": "elephant",
+   "recovery": false,
+   "tier": 1,
+   "word": "elephant",
+   "choices": [
+    {
+     "id": "elephant",
+     "picture": "elephant",
+     "say": "elephant"
+    },
+    {
+     "id": "monkey",
+     "picture": "monkey",
+     "say": "monkey"
+    },
+    {
+     "id": "rabbit",
+     "picture": "rabbit",
+     "say": "rabbit"
+    }
+   ],
+   "hint": "Look closely at each picture.",
+   "explain": "This is elephant."
+  },
+  {
+   "id": "e4-vo02",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read the word. Tap its picture.",
+   "tts_text": "Read the word. Tap its picture.",
+   "answer": "umbrella",
+   "recovery": false,
+   "tier": 1,
+   "word": "umbrella",
+   "choices": [
+    {
+     "id": "airplane",
+     "picture": "airplane",
+     "say": "airplane"
+    },
+    {
+     "id": "balloon",
+     "picture": "balloon",
+     "say": "balloon"
+    },
+    {
+     "id": "umbrella",
+     "picture": "umbrella",
+     "say": "umbrella"
+    }
+   ],
+   "hint": "Look closely at each picture.",
+   "explain": "This is umbrella."
+  },
+  {
+   "id": "e4-vo03",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read the word. Tap its picture.",
+   "tts_text": "Read the word. Tap its picture.",
+   "answer": "scissors",
+   "recovery": false,
+   "tier": 1,
+   "word": "scissors",
+   "choices": [
+    {
+     "id": "book",
+     "picture": "book",
+     "say": "book"
+    },
+    {
+     "id": "pencil",
+     "picture": "pencil",
+     "say": "pencil"
+    },
+    {
+     "id": "scissors",
+     "picture": "scissors",
+     "say": "scissors"
+    }
+   ],
+   "hint": "Look closely at each picture.",
+   "explain": "This is scissors."
+  },
+  {
+   "id": "e4-vo04",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read the word. Tap its picture.",
+   "tts_text": "Read the word. Tap its picture.",
+   "answer": "watermelon",
+   "recovery": false,
+   "tier": 1,
+   "word": "watermelon",
+   "choices": [
+    {
+     "id": "pumpkin",
+     "picture": "pumpkin",
+     "say": "pumpkin"
+    },
+    {
+     "id": "tomato",
+     "picture": "tomato",
+     "say": "tomato"
+    },
+    {
+     "id": "watermelon",
+     "picture": "watermelon",
+     "say": "watermelon"
+    }
+   ],
+   "hint": "Look closely at each picture.",
+   "explain": "This is watermelon."
+  },
+  {
+   "id": "e4-vo05",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read the word. Tap its picture.",
+   "tts_text": "Read the word. Tap its picture.",
+   "answer": "butterfly",
+   "recovery": false,
+   "tier": 1,
+   "word": "butterfly",
+   "choices": [
+    {
+     "id": "butterfly",
+     "picture": "butterfly",
+     "say": "butterfly"
+    },
+    {
+     "id": "carabao",
+     "picture": "carabao",
+     "say": "carabao"
+    },
+    {
+     "id": "duck",
+     "picture": "duck",
+     "say": "duck"
+    }
+   ],
+   "hint": "Look closely at each picture.",
+   "explain": "This is butterfly."
+  },
+  {
+   "id": "e4-vo06",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read the word. Tap its picture.",
+   "tts_text": "Read the word. Tap its picture.",
+   "answer": "mountain",
+   "recovery": false,
+   "tier": 1,
+   "word": "mountain",
+   "choices": [
+    {
+     "id": "cloud",
+     "picture": "cloud",
+     "say": "cloud"
+    },
+    {
+     "id": "mountain",
+     "picture": "mountain",
+     "say": "mountain"
+    },
+    {
+     "id": "waves",
+     "picture": "waves",
+     "say": "waves"
+    }
+   ],
+   "hint": "Look closely at each picture.",
+   "explain": "This is mountain."
+  },
+  {
+   "id": "e4-vc01",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-4",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Lola gives you a gift. What do you say?",
+   "tts_text": "Lola gives you a gift. What do you say?",
+   "answer": "thanks",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "thanks",
+     "label": "Thank you, Lola."
+    },
+    {
+     "id": "no",
+     "label": "I don't want that."
+    },
+    {
+     "id": "bye",
+     "label": "Goodbye."
+    }
+   ],
+   "hint": "Listen again, then read each word.",
+   "explain": "This is Thank you, Lola.."
+  },
+  {
+   "id": "e4-vc02",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-4",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Your classmate is crying. What will you do?",
+   "tts_text": "Your classmate is crying. What will you do?",
+   "answer": "ask",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "ask",
+     "label": "I will ask if they are okay."
+    },
+    {
+     "id": "laugh",
+     "label": "I will laugh."
+    },
+    {
+     "id": "leave",
+     "label": "I will walk away."
+    }
+   ],
+   "hint": "Listen again, then read each word.",
+   "explain": "This is I will ask if they are okay.."
+  },
+  {
+   "id": "e4-vc03",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-4",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "We use this to cut paper. What is it?",
+   "tts_text": "We use this to cut paper. What is it?",
+   "answer": "scissors",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "scissors",
+     "label": "scissors"
+    },
+    {
+     "id": "spoon",
+     "label": "a spoon"
+    },
+    {
+     "id": "pillow",
+     "label": "a pillow"
+    }
+   ],
+   "hint": "Listen again, then read each word.",
+   "explain": "This is scissors."
+  },
+  {
+   "id": "e4-vc04",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-4",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "A farmer works in the ___.",
+   "tts_text": "A farmer works in the ___.",
+   "answer": "field",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "field",
+     "label": "field"
+    },
+    {
+     "id": "sky",
+     "label": "sky"
+    },
+    {
+     "id": "sea",
+     "label": "sea"
+    }
+   ],
+   "hint": "Listen again, then read each word.",
+   "explain": "This is field."
+  },
+  {
+   "id": "e4-fl01",
+   "sub_skill": "fluency",
+   "level": 4,
+   "competency": "RL1BPK-I-3a",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the words in order.",
+   "tts_text": "The carabao pulls the cart. Put the words in order.",
+   "answer": "The|carabao|pulls|the|cart.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "sentence",
+   "tiles": [
+    "The",
+    "carabao",
+    "pulls",
+    "the",
+    "cart."
+   ],
+   "hint": "A sentence starts with a capital letter and ends with a period.",
+   "explain": "The sentence is: The carabao pulls the cart."
+  },
+  {
+   "id": "e4-fl02",
+   "sub_skill": "fluency",
+   "level": 4,
+   "competency": "RL1BPK-I-3a",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the words in order.",
+   "tts_text": "My sister reads a long story. Put the words in order.",
+   "answer": "My|sister|reads|a|long|story.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "sentence",
+   "tiles": [
+    "My",
+    "sister",
+    "reads",
+    "a",
+    "long",
+    "story."
+   ],
+   "hint": "A sentence starts with a capital letter and ends with a period.",
+   "explain": "The sentence is: My sister reads a long story."
+  },
+  {
+   "id": "e4-fl03",
+   "sub_skill": "fluency",
+   "level": 4,
+   "competency": "RL1BPK-I-3a",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the words in order.",
+   "tts_text": "We plant corn in the field. Put the words in order.",
+   "answer": "We|plant|corn|in|the|field.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "sentence",
+   "tiles": [
+    "We",
+    "plant",
+    "corn",
+    "in",
+    "the",
+    "field."
+   ],
+   "hint": "A sentence starts with a capital letter and ends with a period.",
+   "explain": "The sentence is: We plant corn in the field."
+  },
+  {
+   "id": "e4-fl04",
+   "sub_skill": "fluency",
+   "level": 4,
+   "competency": "RL1BPK-I-3a",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the words in order.",
+   "tts_text": "The children sing in class. Put the words in order.",
+   "answer": "The|children|sing|in|class.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "sentence",
+   "tiles": [
+    "The",
+    "children",
+    "sing",
+    "in",
+    "class."
+   ],
+   "hint": "A sentence starts with a capital letter and ends with a period.",
+   "explain": "The sentence is: The children sing in class."
+  },
+  {
+   "id": "e4-fl05",
+   "sub_skill": "fluency",
+   "level": 4,
+   "competency": "RL1BPK-I-3a",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the words in order.",
+   "tts_text": "Father fixes our roof. Put the words in order.",
+   "answer": "Father|fixes|our|roof.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "sentence",
+   "tiles": [
+    "Father",
+    "fixes",
+    "our",
+    "roof."
+   ],
+   "hint": "A sentence starts with a capital letter and ends with a period.",
+   "explain": "The sentence is: Father fixes our roof."
+  },
+  {
+   "id": "e4-fl06",
+   "sub_skill": "fluency",
+   "level": 4,
+   "competency": "RL1BPK-I-3a",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the words in order.",
+   "tts_text": "The boat sails on the bay. Put the words in order.",
+   "answer": "The|boat|sails|on|the|bay.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "sentence",
+   "tiles": [
+    "The",
+    "boat",
+    "sails",
+    "on",
+    "the",
+    "bay."
+   ],
+   "hint": "A sentence starts with a capital letter and ends with a period.",
+   "explain": "The sentence is: The boat sails on the bay."
+  },
+  {
+   "id": "e4-fc01",
+   "sub_skill": "fluency",
+   "level": 4,
+   "competency": "RL1PWS-I-5",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "What word is missing?",
+   "tts_text": "What word is missing?",
+   "answer": "field",
+   "recovery": false,
+   "tier": 1,
+   "sentence": "The farmer plants rice in the ___.",
+   "choices": [
+    {
+     "id": "field",
+     "label": "field"
+    },
+    {
+     "id": "cloud",
+     "label": "cloud"
+    },
+    {
+     "id": "cup",
+     "label": "cup"
+    }
+   ],
+   "hint": "Read the sentence again. Which word makes sense?",
+   "explain": "The whole sentence: The farmer plants rice in the field."
+  },
+  {
+   "id": "e4-fc02",
+   "sub_skill": "fluency",
+   "level": 4,
+   "competency": "RL1PWS-I-5",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "What word is missing?",
+   "tts_text": "What word is missing?",
+   "answer": "umbrella",
+   "recovery": false,
+   "tier": 1,
+   "sentence": "When it rains, I use my ___.",
+   "choices": [
+    {
+     "id": "umbrella",
+     "label": "umbrella"
+    },
+    {
+     "id": "pencil",
+     "label": "pencil"
+    },
+    {
+     "id": "ball",
+     "label": "ball"
+    }
+   ],
+   "hint": "Read the sentence again. Which word makes sense?",
+   "explain": "The whole sentence: When it rains, I use my umbrella."
+  },
+  {
+   "id": "e4-fc03",
+   "sub_skill": "fluency",
+   "level": 4,
+   "competency": "RL1PWS-I-5",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "What word is missing?",
+   "tts_text": "What word is missing?",
+   "answer": "mountain",
+   "recovery": false,
+   "tier": 1,
+   "sentence": "The eagle flies over the ___.",
+   "choices": [
+    {
+     "id": "mountain",
+     "label": "mountain"
+    },
+    {
+     "id": "table",
+     "label": "table"
+    },
+    {
+     "id": "bag",
+     "label": "bag"
+    }
+   ],
+   "hint": "Read the sentence again. Which word makes sense?",
+   "explain": "The whole sentence: The eagle flies over the mountain."
+  },
+  {
+   "id": "e4-fc04",
+   "sub_skill": "fluency",
+   "level": 4,
+   "competency": "RL1PWS-I-5",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "What word is missing?",
+   "tts_text": "What word is missing?",
+   "answer": "water",
+   "recovery": false,
+   "tier": 1,
+   "sentence": "We wash our hands with soap and ___.",
+   "choices": [
+    {
+     "id": "water",
+     "label": "water"
+    },
+    {
+     "id": "sand",
+     "label": "sand"
+    },
+    {
+     "id": "milk",
+     "label": "milk"
+    }
+   ],
+   "hint": "Read the sentence again. Which word makes sense?",
+   "explain": "The whole sentence: We wash our hands with soap and water."
+  },
+  {
+   "id": "e4-lc01",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-3a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "What is a balangay?",
+   "tts_text": "What is a balangay?",
+   "answer": "boat",
+   "recovery": false,
+   "tier": 1,
+   "passage": "e4-boat",
+   "choices": [
+    {
+     "id": "boat",
+     "label": "a big wooden boat",
+     "picture": "boat"
+    },
+    {
+     "id": "house",
+     "label": "a small house",
+     "picture": "house"
+    },
+    {
+     "id": "fish",
+     "label": "a kind of fish",
+     "picture": "fish"
+    }
+   ],
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story tells us: a big wooden boat."
+  },
+  {
+   "id": "e4-lc02",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-3a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "What did people carry to trade?",
+   "tts_text": "What did people carry to trade?",
+   "answer": "rice",
+   "recovery": false,
+   "tier": 1,
+   "passage": "e4-boat",
+   "choices": [
+    {
+     "id": "rice",
+     "label": "rice, fish and pots"
+    },
+    {
+     "id": "cars",
+     "label": "cars and buses"
+    },
+    {
+     "id": "books",
+     "label": "books and pencils"
+    }
+   ],
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story tells us: rice, fish and pots."
+  },
+  {
+   "id": "e4-lc03",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Where does Ana see the old balangay?",
+   "tts_text": "Where does Ana see the old balangay?",
+   "answer": "museum",
+   "recovery": false,
+   "tier": 1,
+   "passage": "e4-boat",
+   "choices": [
+    {
+     "id": "museum",
+     "label": "at the museum"
+    },
+    {
+     "id": "sea",
+     "label": "at the sea"
+    },
+    {
+     "id": "home",
+     "label": "at home"
+    }
+   ],
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story tells us: at the museum."
+  },
+  {
+   "id": "e4-lc04",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2c",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "How does the teacher feel about the town's story?",
+   "tts_text": "How does the teacher feel about the town's story?",
+   "answer": "proud",
+   "recovery": false,
+   "tier": 1,
+   "passage": "e4-boat",
+   "choices": [
+    {
+     "id": "proud",
+     "label": "proud"
+    },
+    {
+     "id": "scared",
+     "label": "scared"
+    },
+    {
+     "id": "bored",
+     "label": "bored"
+    }
+   ],
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story tells us: proud."
+  },
+  {
+   "id": "e4-lc05",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2f",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Why did Paolo and his sister run home?",
+   "tts_text": "Why did Paolo and his sister run home?",
+   "answer": "rain",
+   "recovery": false,
+   "tier": 1,
+   "passage": "e4-rain",
+   "choices": [
+    {
+     "id": "rain",
+     "label": "The rain began to fall."
+    },
+    {
+     "id": "dog",
+     "label": "A dog chased them."
+    },
+    {
+     "id": "food",
+     "label": "They were hungry."
+    }
+   ],
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story tells us: The rain began to fall.."
+  },
+  {
+   "id": "e4-lc06",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "What did Mother give them?",
+   "tts_text": "What did Mother give them?",
+   "answer": "soup",
+   "recovery": false,
+   "tier": 1,
+   "passage": "e4-rain",
+   "choices": [
+    {
+     "id": "soup",
+     "label": "dry clothes and warm soup"
+    },
+    {
+     "id": "cake",
+     "label": "a big cake"
+    },
+    {
+     "id": "ball",
+     "label": "a new ball"
+    }
+   ],
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story tells us: dry clothes and warm soup."
+  },
+  {
+   "id": "e4-lc07",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "What did they see after the rain?",
+   "tts_text": "What did they see after the rain?",
+   "answer": "rainbow",
+   "recovery": false,
+   "tier": 1,
+   "passage": "e4-rain",
+   "choices": [
+    {
+     "id": "rainbow",
+     "label": "a rainbow"
+    },
+    {
+     "id": "moon",
+     "label": "the moon"
+    },
+    {
+     "id": "snow",
+     "label": "snow"
+    }
+   ],
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story tells us: a rainbow."
+  },
+  {
+   "id": "e4-lc08",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2b",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the story in order.",
+   "tts_text": "Put the story in order.",
+   "answer": "a|b|c|d",
+   "recovery": false,
+   "tier": 1,
+   "passage": "e4-rain",
+   "variant": "sequence",
+   "tiles": [
+    {
+     "id": "a",
+     "text": "Dark clouds covered the sky.",
+     "picture": "cloud"
+    },
+    {
+     "id": "b",
+     "text": "They ran home.",
+     "picture": "house"
+    },
+    {
+     "id": "c",
+     "text": "They watched the rain by the window."
+    },
+    {
+     "id": "d",
+     "text": "They saw a rainbow."
+    }
+   ],
+   "hint": "What happened first? Start there.",
+   "explain": "First: Dark clouds covered the sky."
+  },
+  {
+   "id": "e4-lc09",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "What seed does the child plant?",
+   "tts_text": "What seed does the child plant?",
+   "answer": "pumpkin",
+   "recovery": false,
+   "tier": 1,
+   "passage": "e4-garden",
+   "choices": [
+    {
+     "id": "pumpkin",
+     "picture": "pumpkin",
+     "say": "pumpkin"
+    },
+    {
+     "id": "corn",
+     "picture": "corn",
+     "say": "corn"
+    },
+    {
+     "id": "mango",
+     "picture": "mango",
+     "say": "mango"
+    }
+   ],
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story tells us: pumpkin."
+  },
+  {
+   "id": "e4-lc10",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2b",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "What comes out first?",
+   "tts_text": "What comes out first?",
+   "answer": "leaf",
+   "recovery": false,
+   "tier": 1,
+   "passage": "e4-garden",
+   "choices": [
+    {
+     "id": "leaf",
+     "picture": "leaf",
+     "say": "leaf"
+    },
+    {
+     "id": "flower",
+     "picture": "flower",
+     "say": "flower"
+    },
+    {
+     "id": "pumpkin",
+     "picture": "pumpkin",
+     "say": "pumpkin"
+    }
+   ],
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story tells us: leaf."
+  },
+  {
+   "id": "e4-lc11",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2c",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "How does the child feel at the end?",
+   "tts_text": "How does the child feel at the end?",
+   "answer": "proud",
+   "recovery": false,
+   "tier": 1,
+   "passage": "e4-garden",
+   "choices": [
+    {
+     "id": "proud",
+     "label": "proud"
+    },
+    {
+     "id": "sleepy",
+     "label": "sleepy"
+    },
+    {
+     "id": "angry",
+     "label": "angry"
+    }
+   ],
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story tells us: proud."
+  },
+  {
+   "id": "e4-lc12",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-3b",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "What helps the plant grow?",
+   "tts_text": "What helps the plant grow?",
+   "answer": "water",
+   "recovery": false,
+   "tier": 1,
+   "passage": "e4-garden",
+   "choices": [
+    {
+     "id": "water",
+     "label": "water every morning"
+    },
+    {
+     "id": "toys",
+     "label": "toys and games"
+    },
+    {
+     "id": "dark",
+     "label": "a dark box"
+    }
+   ],
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story tells us: water every morning."
+  },
+  {
+   "id": "xe-rm4-01",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read it, then make it happen.",
+   "tts_text": "The cat is under the table. Read it, then make it happen.",
+   "recovery": false,
+   "tier": 1,
+   "sentence": "The cat is under the table.",
+   "picture": "table",
+   "mover": "cat",
+   "choices": [
+    {
+     "id": "beside",
+     "spot": "beside",
+     "label": "beside"
+    },
+    {
+     "id": "on",
+     "spot": "on",
+     "label": "on"
+    },
+    {
+     "id": "under",
+     "spot": "under",
+     "label": "under"
+    }
+   ],
+   "answer": "under",
+   "hint": "Read the sentence again. Where does it go?",
+   "explain": "The cat is under the table."
+  },
+  {
+   "id": "xe-rm4-02",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read it, then make it happen.",
+   "tts_text": "The dog is beside the chair. Read it, then make it happen.",
+   "recovery": false,
+   "tier": 1,
+   "sentence": "The dog is beside the chair.",
+   "picture": "chair",
+   "mover": "dog",
+   "choices": [
+    {
+     "id": "under",
+     "spot": "under",
+     "label": "under"
+    },
+    {
+     "id": "on",
+     "spot": "on",
+     "label": "on"
+    },
+    {
+     "id": "beside",
+     "spot": "beside",
+     "label": "beside"
+    }
+   ],
+   "answer": "beside",
+   "hint": "Read the sentence again. Where does it go?",
+   "explain": "The dog is beside the chair."
+  },
+  {
+   "id": "xe-rm4-03",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read it, then make it happen.",
+   "tts_text": "The ball is on the box. Read it, then make it happen.",
+   "recovery": false,
+   "tier": 1,
+   "sentence": "The ball is on the box.",
+   "picture": "box",
+   "mover": "ball",
+   "choices": [
+    {
+     "id": "beside",
+     "spot": "beside",
+     "label": "beside"
+    },
+    {
+     "id": "inside",
+     "spot": "inside",
+     "label": "inside"
+    },
+    {
+     "id": "on",
+     "spot": "on",
+     "label": "on"
+    }
+   ],
+   "answer": "on",
+   "hint": "Read the sentence again. Where does it go?",
+   "explain": "The ball is on the box."
+  },
+  {
+   "id": "xe-rm4-04",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read it, then make it happen.",
+   "tts_text": "The bird is on the house. Read it, then make it happen.",
+   "recovery": false,
+   "tier": 1,
+   "sentence": "The bird is on the house.",
+   "picture": "house",
+   "mover": "bird",
+   "choices": [
+    {
+     "id": "inside",
+     "spot": "inside",
+     "label": "inside"
+    },
+    {
+     "id": "on",
+     "spot": "on",
+     "label": "on"
+    },
+    {
+     "id": "beside",
+     "spot": "beside",
+     "label": "beside"
+    }
+   ],
+   "answer": "on",
+   "hint": "Read the sentence again. Where does it go?",
+   "explain": "The bird is on the house."
+  },
+  {
+   "id": "xe-rm4-05",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read it, then make it happen.",
+   "tts_text": "The frog is beside the tree. Read it, then make it happen.",
+   "recovery": false,
+   "tier": 1,
+   "sentence": "The frog is beside the tree.",
+   "picture": "tree",
+   "mover": "frog",
+   "choices": [
+    {
+     "id": "under",
+     "spot": "under",
+     "label": "under"
+    },
+    {
+     "id": "beside",
+     "spot": "beside",
+     "label": "beside"
+    }
+   ],
+   "answer": "beside",
+   "hint": "Read the sentence again. Where does it go?",
+   "explain": "The frog is beside the tree."
+  },
+  {
+   "id": "xe-rm4-06",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read it, then make it happen.",
+   "tts_text": "The hen is inside the boat. Read it, then make it happen.",
+   "recovery": false,
+   "tier": 1,
+   "sentence": "The hen is inside the boat.",
+   "picture": "boat",
+   "mover": "hen",
+   "choices": [
+    {
+     "id": "inside",
+     "spot": "inside",
+     "label": "inside"
+    },
+    {
+     "id": "beside",
+     "spot": "beside",
+     "label": "beside"
+    }
+   ],
+   "answer": "inside",
+   "hint": "Read the sentence again. Where does it go?",
+   "explain": "The hen is inside the boat."
+  },
+  {
+   "id": "xe-rm4-07",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read it, then make it happen.",
+   "tts_text": "The rabbit is beside the bag. Read it, then make it happen.",
+   "recovery": false,
+   "tier": 1,
+   "sentence": "The rabbit is beside the bag.",
+   "picture": "bag",
+   "mover": "rabbit",
+   "choices": [
+    {
+     "id": "inside",
+     "spot": "inside",
+     "label": "inside"
+    },
+    {
+     "id": "on",
+     "spot": "on",
+     "label": "on"
+    },
+    {
+     "id": "beside",
+     "spot": "beside",
+     "label": "beside"
+    }
+   ],
+   "answer": "beside",
+   "hint": "Read the sentence again. Where does it go?",
+   "explain": "The rabbit is beside the bag."
+  },
+  {
+   "id": "xe-rm4-08",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read it, then make it happen.",
+   "tts_text": "The mouse is beside the hut. Read it, then make it happen.",
+   "recovery": false,
+   "tier": 1,
+   "sentence": "The mouse is beside the hut.",
+   "picture": "hut",
+   "mover": "mouse",
+   "choices": [
+    {
+     "id": "inside",
+     "spot": "inside",
+     "label": "inside"
+    },
+    {
+     "id": "beside",
+     "spot": "beside",
+     "label": "beside"
+    }
+   ],
+   "answer": "beside",
+   "hint": "Read the sentence again. Where does it go?",
+   "explain": "The mouse is beside the hut."
+  },
+  {
+   "id": "xe-sd4-01",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-3a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read the clues. Who ate the cake?",
+   "tts_text": "Read the clues. Who ate the cake?",
+   "recovery": false,
+   "tier": 1,
+   "clues": [
+    "It has soft fur.",
+    "It can climb trees."
+   ],
+   "picture": "cake",
+   "choices": [
+    {
+     "id": "goat",
+     "picture": "goat",
+     "label": "goat"
+    },
+    {
+     "id": "bear",
+     "picture": "bear",
+     "label": "bear"
+    },
+    {
+     "id": "elephant",
+     "picture": "elephant",
+     "label": "elephant"
+    }
+   ],
+   "answer": "bear",
+   "hint": "Read each clue. Which one fits every clue?",
+   "explain": "It has soft fur. It can climb trees."
+  },
+  {
+   "id": "xe-sd4-02",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-3a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read the clues. Who took the hat?",
+   "tts_text": "Read the clues. Who took the hat?",
+   "recovery": false,
+   "tier": 1,
+   "clues": [
+    "It is very small.",
+    "It is green."
+   ],
+   "picture": "hat",
+   "choices": [
+    {
+     "id": "dog",
+     "picture": "dog",
+     "label": "dog"
+    },
+    {
+     "id": "frog",
+     "picture": "frog",
+     "label": "frog"
+    },
+    {
+     "id": "butterfly",
+     "picture": "butterfly",
+     "label": "butterfly"
+    }
+   ],
+   "answer": "frog",
+   "hint": "Read each clue. Which one fits every clue?",
+   "explain": "It is very small. It is green."
+  },
+  {
+   "id": "xe-sd4-03",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-3a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read the clues. Who hid the ball?",
+   "tts_text": "Read the clues. Who hid the ball?",
+   "recovery": false,
+   "tier": 1,
+   "clues": [
+    "It has a long tail.",
+    "It can climb trees."
+   ],
+   "picture": "ball",
+   "choices": [
+    {
+     "id": "bee",
+     "picture": "bee",
+     "label": "bee"
+    },
+    {
+     "id": "snake",
+     "picture": "snake",
+     "label": "snake"
+    },
+    {
+     "id": "cat",
+     "picture": "cat",
+     "label": "cat"
+    }
+   ],
+   "answer": "cat",
+   "hint": "Read each clue. Which one fits every clue?",
+   "explain": "It has a long tail. It can climb trees."
+  },
+  {
+   "id": "xe-sd4-04",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-3a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read the clues. Who ate the banana?",
+   "tts_text": "Read the clues. Who ate the banana?",
+   "recovery": false,
+   "tier": 1,
+   "clues": [
+    "It is very small.",
+    "It has a long tail."
+   ],
+   "picture": "banana",
+   "choices": [
+    {
+     "id": "bee",
+     "picture": "bee",
+     "label": "bee"
+    },
+    {
+     "id": "mouse",
+     "picture": "mouse",
+     "label": "mouse"
+    },
+    {
+     "id": "duck",
+     "picture": "duck",
+     "label": "duck"
+    }
+   ],
+   "answer": "mouse",
+   "hint": "Read each clue. Which one fits every clue?",
+   "explain": "It is very small. It has a long tail."
+  },
+  {
+   "id": "xe-ss4-01",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2b",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the story in order.",
+   "tts_text": "Put the story in order.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "sequence",
+   "tiles": [
+    {
+     "id": "e0",
+     "text": "Lito gets a pencil.",
+     "picture": "pencil"
+    },
+    {
+     "id": "e1",
+     "text": "He writes his name.",
+     "picture": "notebook"
+    },
+    {
+     "id": "e2",
+     "text": "He shows it to his teacher.",
+     "picture": "teacher"
+    },
+    {
+     "id": "e3",
+     "text": "The teacher smiles."
+    }
+   ],
+   "answer": "e0|e1|e2|e3",
+   "hint": "What happened first?",
+   "explain": "Lito gets a pencil. He writes his name. He shows it to his teacher. The teacher smiles."
+  },
+  {
+   "id": "xe-ss4-02",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2b",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the story in order.",
+   "tts_text": "Put the story in order.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "sequence",
+   "tiles": [
+    {
+     "id": "e0",
+     "text": "The farmer plants corn.",
+     "picture": "corn"
+    },
+    {
+     "id": "e1",
+     "text": "Rain waters the corn.",
+     "picture": "cloud"
+    },
+    {
+     "id": "e2",
+     "text": "The corn grows tall."
+    },
+    {
+     "id": "e3",
+     "text": "The farmer picks the corn.",
+     "picture": "farmer"
+    }
+   ],
+   "answer": "e0|e1|e2|e3",
+   "hint": "What happened first?",
+   "explain": "The farmer plants corn. Rain waters the corn. The corn grows tall. The farmer picks the corn."
+  },
+  {
+   "id": "xe-ss4-03",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2b",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the story in order.",
+   "tts_text": "Put the story in order.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "sequence",
+   "tiles": [
+    {
+     "id": "e0",
+     "text": "Mia puts on her shoes.",
+     "picture": "shoes"
+    },
+    {
+     "id": "e1",
+     "text": "She walks to the park.",
+     "picture": "tree"
+    },
+    {
+     "id": "e2",
+     "text": "She plays on the swing."
+    },
+    {
+     "id": "e3",
+     "text": "She walks home.",
+     "picture": "house"
+    }
+   ],
+   "answer": "e0|e1|e2|e3",
+   "hint": "What happened first?",
+   "explain": "Mia puts on her shoes. She walks to the park. She plays on the swing. She walks home."
+  },
+  {
+   "id": "xe-ss4-04",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2b",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the story in order.",
+   "tts_text": "Put the story in order.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "sequence",
+   "tiles": [
+    {
+     "id": "e0",
+     "text": "A bird finds a twig.",
+     "picture": "bird"
+    },
+    {
+     "id": "e1",
+     "text": "It builds a nest.",
+     "picture": "tree"
+    },
+    {
+     "id": "e2",
+     "text": "It lays three eggs."
+    },
+    {
+     "id": "e3",
+     "text": "Three chicks are born."
+    }
+   ],
+   "answer": "e0|e1|e2|e3",
+   "hint": "What happened first?",
+   "explain": "A bird finds a twig. It builds a nest. It lays three eggs. Three chicks are born."
+  },
+  {
+   "id": "xe-ws4-01",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "word_search",
+   "prompt": "Find the word in the letters.",
+   "tts_text": "Find the word in the letters. ant",
+   "recovery": false,
+   "tier": 1,
+   "grid": [
+    "WUPVPY",
+    "SKGPYY",
+    "CTIBAB",
+    "ANTIRN",
+    "LRAILH",
+    "HFWNAT"
+   ],
+   "answer": "ANT",
+   "at": [
+    3,
+    0,
+    0
+   ],
+   "hint": "Find its first letter, then look across and down.",
+   "explain": "It is ant.",
+   "picture": "ant"
+  },
+  {
+   "id": "xe-ws4-02",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "word_search",
+   "prompt": "Find the word in the letters.",
+   "tts_text": "Find the word in the letters. bag",
+   "recovery": false,
+   "tier": 1,
+   "grid": [
+    "CPBFSV",
+    "AEALWL",
+    "TIGFRP",
+    "LLBCIU",
+    "VBSYLR",
+    "LWPVNG"
+   ],
+   "answer": "BAG",
+   "at": [
+    0,
+    2,
+    1
+   ],
+   "hint": "Find its first letter, then look across and down.",
+   "explain": "It is bag.",
+   "picture": "bag"
+  },
+  {
+   "id": "xe-ws4-03",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "word_search",
+   "prompt": "Find the word in the letters.",
+   "tts_text": "Find the word in the letters. bee",
+   "recovery": false,
+   "tier": 1,
+   "grid": [
+    "FBYUPG",
+    "BEEESI",
+    "WSWBWO",
+    "HSVWEC",
+    "DKRGKW",
+    "VCNRNG"
+   ],
+   "answer": "BEE",
+   "at": [
+    1,
+    0,
+    0
+   ],
+   "hint": "Find its first letter, then look across and down.",
+   "explain": "It is bee.",
+   "picture": "bee"
+  },
+  {
+   "id": "xe-ws4-04",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "word_search",
+   "prompt": "Find the word in the letters.",
+   "tts_text": "Find the word in the letters. box",
+   "recovery": false,
+   "tier": 1,
+   "grid": [
+    "HOCWKH",
+    "YIFMWK",
+    "PUSRVH",
+    "VCBOXO",
+    "TRRWYM",
+    "HRYLES"
+   ],
+   "answer": "BOX",
+   "at": [
+    3,
+    2,
+    0
+   ],
+   "hint": "Find its first letter, then look across and down.",
+   "explain": "It is box.",
+   "picture": "box"
+  },
+  {
+   "id": "xe-ws4-05",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "word_search",
+   "prompt": "Find the word in the letters.",
+   "tts_text": "Find the word in the letters. bus",
+   "recovery": false,
+   "tier": 1,
+   "grid": [
+    "PGWHLI",
+    "BWLFCC",
+    "BUSKHG",
+    "WFIEPL",
+    "HNLOSW",
+    "VCMVME"
+   ],
+   "answer": "BUS",
+   "at": [
+    2,
+    0,
+    0
+   ],
+   "hint": "Find its first letter, then look across and down.",
+   "explain": "It is bus.",
+   "picture": "bus"
+  },
+  {
+   "id": "xe-ws4-06",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "word_search",
+   "prompt": "Find the word in the letters.",
+   "tts_text": "Find the word in the letters. car",
+   "recovery": false,
+   "tier": 1,
+   "grid": [
+    "BPTMYY",
+    "LWCARD",
+    "GANVHV",
+    "SCFVGB",
+    "GNRIWG",
+    "IONLEP"
+   ],
+   "answer": "CAR",
+   "at": [
+    1,
+    2,
+    0
+   ],
+   "hint": "Find its first letter, then look across and down.",
+   "explain": "It is car.",
+   "picture": "car"
+  },
+  {
+   "id": "xe-wc4-01",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "word_search",
+   "prompt": "Find the word in the letters.",
+   "tts_text": "Find the word in the letters. mouse",
+   "recovery": false,
+   "tier": 1,
+   "grid": [
+    "KMOUSE",
+    "IDBAOE",
+    "TUPELI",
+    "UOIBFG",
+    "BALIPH",
+    "CDLPIG"
+   ],
+   "answer": "MOUSE",
+   "at": [
+    0,
+    1,
+    0
+   ],
+   "hint": "Find its first letter, then look across and down.",
+   "explain": "It is mouse."
+  },
+  {
+   "id": "xe-wc4-02",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "word_search",
+   "prompt": "Find the word in the letters.",
+   "tts_text": "Find the word in the letters. monitor",
+   "recovery": false,
+   "tier": 1,
+   "grid": [
+    "GEEFWMGP",
+    "KVDFLOIY",
+    "WPIKMNPF",
+    "VEFYNICO",
+    "HAWYDTOT",
+    "UGSAPOPS",
+    "CKTSCRTW",
+    "BVEBKKGL"
+   ],
+   "answer": "MONITOR",
+   "at": [
+    0,
+    5,
+    1
+   ],
+   "hint": "Find its first letter, then look across and down.",
+   "explain": "It is monitor."
+  },
+  {
+   "id": "xe-wc4-03",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "word_search",
+   "prompt": "Find the word in the letters.",
+   "tts_text": "Find the word in the letters. keyboard",
+   "recovery": false,
+   "tier": 1,
+   "grid": [
+    "KMWYVCHO",
+    "EEKTCVYE",
+    "YIKCWYKK",
+    "BPDBNUTS",
+    "ONDDMKED",
+    "ALAPGICI",
+    "RPMTLEEU",
+    "DLUNFUKH"
+   ],
+   "answer": "KEYBOARD",
+   "at": [
+    0,
+    0,
+    1
+   ],
+   "hint": "Find its first letter, then look across and down.",
+   "explain": "It is keyboard."
+  },
+  {
+   "id": "xe-wc4-04",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "word_search",
+   "prompt": "Find the word in the letters.",
+   "tts_text": "Find the word in the letters. printer",
+   "recovery": false,
+   "tier": 1,
+   "grid": [
+    "WAUINSEL",
+    "SLTAMACC",
+    "NPRINTER",
+    "PWCOTUIR",
+    "BAHKMASN",
+    "HYRKSCLR",
+    "RKKCDBSB",
+    "IFHFRUKR"
+   ],
+   "answer": "PRINTER",
+   "at": [
+    2,
+    1,
+    0
+   ],
+   "hint": "Find its first letter, then look across and down.",
+   "explain": "It is printer."
+  },
+  {
+   "id": "xe-cw4-01",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "crossword",
+   "prompt": "Fill in the words for the pictures.",
+   "tts_text": "Fill in the words for the pictures.",
+   "recovery": false,
+   "tier": 1,
+   "words": [
+    {
+     "word": "ANT",
+     "picture": "ant",
+     "row": 1,
+     "col": 0,
+     "down": false
+    },
+    {
+     "word": "BAG",
+     "picture": "bag",
+     "row": 0,
+     "col": 0,
+     "down": true
+    }
+   ],
+   "letters": [
+    "O",
+    "N",
+    "T",
+    "B",
+    "A",
+    "G",
+    "U"
+   ],
+   "answer": "ANT|BAG",
+   "hint": "Say the picture's name slowly, one sound at a time.",
+   "explain": "ant, bag"
+  },
+  {
+   "id": "xe-cw4-02",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "crossword",
+   "prompt": "Fill in the words for the pictures.",
+   "tts_text": "Fill in the words for the pictures.",
+   "recovery": false,
+   "tier": 1,
+   "words": [
+    {
+     "word": "ANT",
+     "picture": "ant",
+     "row": 1,
+     "col": 0,
+     "down": false
+    },
+    {
+     "word": "CAR",
+     "picture": "car",
+     "row": 0,
+     "col": 0,
+     "down": true
+    }
+   ],
+   "letters": [
+    "R",
+    "A",
+    "I",
+    "K",
+    "T",
+    "N",
+    "C"
+   ],
+   "answer": "ANT|CAR",
+   "hint": "Say the picture's name slowly, one sound at a time.",
+   "explain": "ant, car"
+  },
+  {
+   "id": "xe-cw4-03",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "crossword",
+   "prompt": "Fill in the words for the pictures.",
+   "tts_text": "Fill in the words for the pictures.",
+   "recovery": false,
+   "tier": 1,
+   "words": [
+    {
+     "word": "ANT",
+     "picture": "ant",
+     "row": 1,
+     "col": 0,
+     "down": false
+    },
+    {
+     "word": "CAT",
+     "picture": "cat",
+     "row": 0,
+     "col": 0,
+     "down": true
+    }
+   ],
+   "letters": [
+    "A",
+    "I",
+    "C",
+    "N",
+    "T",
+    "K"
+   ],
+   "answer": "ANT|CAT",
+   "hint": "Say the picture's name slowly, one sound at a time.",
+   "explain": "ant, cat"
+  },
+  {
+   "id": "xe-cw4-04",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "crossword",
+   "prompt": "Fill in the words for the pictures.",
+   "tts_text": "Fill in the words for the pictures.",
+   "recovery": false,
+   "tier": 1,
+   "words": [
+    {
+     "word": "ANT",
+     "picture": "ant",
+     "row": 1,
+     "col": 0,
+     "down": false
+    },
+    {
+     "word": "EAR",
+     "picture": "ear",
+     "row": 0,
+     "col": 0,
+     "down": true
+    }
+   ],
+   "letters": [
+    "I",
+    "M",
+    "T",
+    "E",
+    "A",
+    "N",
+    "R"
+   ],
+   "answer": "ANT|EAR",
+   "hint": "Say the picture's name slowly, one sound at a time.",
+   "explain": "ant, ear"
+  }
+ ]
+}

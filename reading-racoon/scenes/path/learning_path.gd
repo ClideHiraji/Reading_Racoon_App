@@ -19,6 +19,11 @@ var _side_guide := false   # Racoon stands beside the map, not on the trail
 func _ready() -> void:
 	if not GameState.guard():   # Adventure's hours; otherwise back to the hub
 		return
+	# The way-home story first, when one is waiting (the opening, a guardian, the homecoming).
+	var stories := GameState.pending_stories()
+	if not stories.is_empty():
+		GameState.play_stories.call_deferred(stories)
+		return
 	# Only when run from the editor: a debug build on a class tablet must not let a child
 	# wipe their progress with one tap.
 	%Reset.visible = OS.has_feature("editor")
@@ -26,6 +31,7 @@ func _ready() -> void:
 	%HomeButton.pressed.connect(GameState.go_home)   # the hub holds the Closet
 	%HomeButton.add_to_group("back_button")   # Android Back and Escape
 	_fit_shape()
+	_add_story_button()
 	GameState.wallet_changed.connect(_update_top_bar)
 	_update_top_bar()
 	var timer := Timer.new()
@@ -114,7 +120,11 @@ func _add_world(level: int) -> void:
 	var trail := WorldTrail.new()
 	# Before the pre-test every lesson stays locked; the START is on the test card.
 	var nodes_open := unlocked and not GameState.needs_pretest()
-	trail.setup(GameState.path.layout(level, nodes_open, cleared), color, info.scene)
+	var layout := GameState.path.layout(level, nodes_open, cleared)
+	for n in layout:   # each lesson stop shows its game style's picture
+		if n.kind == "lesson":
+			n["picture"] = str(GameStyles.info(GameStyles.for_lesson(level, n.node)).get("icon", ""))
+	trail.setup(layout, color, info.scene)
 	trail.node_pressed.connect(_on_node_pressed.bind(level))
 	content.add_child(trail)
 	if _focus_trail == null and unlocked:
@@ -314,6 +324,24 @@ func _shake(node: Control) -> void:
 	var t := create_tween()
 	for d in [12.0, -12.0, 8.0, 0.0]:
 		t.tween_property(node, "position:x", x + d, 0.05)
+
+
+## A storybook button in the top bar: the opening story again.
+func _add_story_button() -> void:
+	if not GameState.story.seen.has("opening"):
+		return
+	var b := ChunkyButton.new()
+	b.icon_name = "stories"
+	b.icon_px = 44
+	b.expand_icon = true
+	b.icon_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	b.face_color = Palette.BLUE
+	b.radius = 26
+	b.custom_minimum_size = Vector2(88, 88)
+	b.tooltip_text = "Watch the story again"
+	b.pressed.connect(func(): GameState.play_stories(["opening"]))
+	%HomeButton.get_parent().add_child(b)
+	%HomeButton.get_parent().move_child(b, %HomeButton.get_index() + 1)
 
 
 func _update_top_bar() -> void:

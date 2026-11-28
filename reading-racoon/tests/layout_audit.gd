@@ -110,14 +110,14 @@ func _run() -> void:
 	_gs.practice_game = "memory_match"
 	await _open("res://scenes/practice/memory_match.tscn")
 	await _audit("memory_match")
-	await _open("res://scenes/practice/rhyme_pop.tscn", 90)
-	await _audit("rhyme_pop")
-	await _open("res://scenes/practice/word_catch.tscn", 80)
-	await _audit("word_catch")
-	for game in ["syllable_train", "spin_words", "story_shuffle"]:
-		_gs.practice_game = game
-		await _open("res://scenes/practice/practice_round.tscn")
-		await _audit(game)
+	for g in PracticePool.games():
+		_gs.practice_game = g.id
+		_gs.practice_level = 1
+		await _open("res://scenes/practice/practice_round.tscn", 60)
+		if current_scene._task is StoryPage:
+			current_scene._task.done.emit()
+			await _frames(20)
+		await _audit(g.id)
 
 	await _open("res://scenes/library/library.tscn")
 	await _audit("library")

@@ -189,11 +189,12 @@ static func _drag_word(item: Dictionary) -> String:
 
 
 static func _gap_place(item: Dictionary, fil: bool) -> String:
-	var pattern: Array = item.get("pattern", [])
-	var i := pattern.find("_")
+	var pattern = item.get("pattern", [])   # a String, or an Array of letters in older items
+	var i: int = pattern.find("_")
+	var n: int = pattern.length() if pattern is String else pattern.size()
 	if i == 0:
 		return "una" if fil else "first"
-	if i == pattern.size() - 1:
+	if i == n - 1:
 		return "huli" if fil else "last"
 	return "gitna" if fil else "middle"
 

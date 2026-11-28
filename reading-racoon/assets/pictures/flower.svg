@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="12.88 16.25 102.25 102.25" width="128" height="128">
+<path d="M 64 66 Q 60 92 64 114" fill="none" stroke="#487f33" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<g opacity="0.22" transform="translate(0 2.4)">
+<path d="M 64 98 Q 44 92 40 78 Q 56 80 64 98 Z" fill="#3b2d3a"/>
+</g>
+<path d="M 64 98 Q 44 92 40 78 Q 56 80 64 98 Z" fill="#75ab5a"/>
+<g opacity="0.22" transform="translate(0 2.4)">
+<circle cx="81" cy="48" r="13" fill="#3b2d3a"/>
+</g>
+<g opacity="0.18">
+<circle cx="81" cy="48" r="13" fill="#3b2d3a" stroke="#3b2d3a" stroke-width="3" stroke-linejoin="round"/>
+</g>
+<circle cx="81" cy="48" r="13" fill="#f1a6ba"/>
+<g opacity="0.22" transform="translate(0 2.4)">
+<circle cx="72.5" cy="62.72" r="13" fill="#3b2d3a"/>
+</g>
+<g opacity="0.18">
+<circle cx="72.5" cy="62.72" r="13" fill="#3b2d3a" stroke="#3b2d3a" stroke-width="3" stroke-linejoin="round"/>
+</g>
+<circle cx="72.5" cy="62.72" r="13" fill="#f1a6ba"/>
+<g opacity="0.22" transform="translate(0 2.4)">
+<circle cx="55.5" cy="62.72" r="13" fill="#3b2d3a"/>
+</g>
+<g opacity="0.18">
+<circle cx="55.5" cy="62.72" r="13" fill="#3b2d3a" stroke="#3b2d3a" stroke-width="3" stroke-linejoin="round"/>
+</g>
+<circle cx="55.5" cy="62.72" r="13" fill="#f1a6ba"/>
+<g opacity="0.22" transform="translate(0 2.4)">
+<circle cx="47" cy="48" r="13" fill="#3b2d3a"/>
+</g>
+<g opacity="0.18">
+<circle cx="47" cy="48" r="13" fill="#3b2d3a" stroke="#3b2d3a" stroke-width="3" stroke-linejoin="round"/>
+</g>
+<circle cx="47" cy="48" r="13" fill="#f1a6ba"/>
+<g opacity="0.22" transform="translate(0 2.4)">
+<circle cx="55.5" cy="33.28" r="13" fill="#3b2d3a"/>
+</g>
+<g opacity="0.18">
+<circle cx="55.5" cy="33.28" r="13" fill="#3b2d3a" stroke="#3b2d3a" stroke-width="3" stroke-linejoin="round"/>
+</g>
+<circle cx="55.5" cy="33.28" r="13" fill="#f1a6ba"/>
+<g opacity="0.22" transform="translate(0 2.4)">
+<circle cx="72.5" cy="33.28" r="13" fill="#3b2d3a"/>
+</g>
+<g opacity="0.18">
+<circle cx="72.5" cy="33.28" r="13" fill="#3b2d3a" stroke="#3b2d3a" stroke-width="3" stroke-linejoin="round"/>
+</g>
+<circle cx="72.5" cy="33.28" r="13" fill="#f1a6ba"/>
+<g opacity="0.22" transform="translate(0 2.4)">
+<circle cx="64" cy="48" r="11" fill="#3b2d3a"/>
+</g>
+<circle cx="64" cy="48" r="11" fill="#f4c62f"/>
+<ellipse cx="60" cy="47" rx="1.72" ry="2.2" fill="#3b2d3a"/>
+<circle cx="59.44" cy="46.1" r="0.72" fill="#ffffff"/>
+<ellipse cx="68" cy="47" rx="1.72" ry="2.2" fill="#3b2d3a"/>
+<circle cx="67.44" cy="46.1" r="0.72" fill="#ffffff"/>
+<path d="M 61.6 50.1 Q 64 52.26 66.4 50.1" fill="none" stroke="#3b2d3a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

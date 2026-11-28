@@ -1,9 +1,9 @@
 extends Control
-## Spin the Words, Syllable Train and Story Shuffle: five rounds with the lesson task
-## screens, just for fun. No hearts, no BKT. A right answer glows green, a wrong one
-## shows the answer, and the next round comes by itself. Round dots in the header.
+## One Practice level (1-10) of a game style: its rounds with the lesson's task screens,
+## just for fun. No hearts, no BKT. A right answer glows green, a wrong one shows the answer,
+## and the next round comes by itself. Round dots in the header; stars at the end.
+## The level's items come from content/<track>/practice.json (PracticePool.level_items).
 
-const ROUNDS := 5
 const TASKS := {
 	"tap_choice": preload("res://scenes/tasks/tap_choice_task.tscn"),
 	"drag_letter": preload("res://scenes/tasks/drag_letter_task.tscn"),
@@ -32,7 +32,8 @@ func _ready() -> void:
 	_started = Time.get_ticks_msec()
 	_game = PracticePool.game(GameState.practice_game)
 	var column := Kit.page(self)
-	_dots = Kit.game_header(column, str(_game.get("name", "Practice")), _back).dots
+	_dots = Kit.game_header(column, "%s %d" % [str(_game.get("name", "Practice")), GameState.practice_level],
+			_back).dots
 	# On a laptop Racoon stands in a column beside the prompt and the task, like in a lesson.
 	var wide := Kit.landscape()
 	var main: Control = column
@@ -75,6 +76,7 @@ func _ready() -> void:
 	_holder.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	main.add_child(_holder)
 	_raccoon = Raccoon.new()
+	_raccoon.add_to_group(&"buddy")   # Feed the Buddy flies the food to him
 	_bubble = SpeechBubble.new()
 	_bubble.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	if wide:
@@ -92,13 +94,8 @@ func _ready() -> void:
 		_bubble.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 		talk.add_child(_bubble)
 		column.add_child(talk)
-	var rng := RandomNumberGenerator.new()
-	rng.randomize()
-	var pool := PracticePool.task_items(GameState.bank, GameState.model.highest_unlocked,
-			str(_game.get("task", "")), str(_game.get("variant", "")))
-	_items = PracticePool.pick(pool, ROUNDS, rng)
-	# Story Shuffle keeps one story's questions together, like the lessons.
-	_items.sort_custom(func(a, b): return str(a.get("passage", "")) < str(b.get("passage", "")))
+	_items = PracticePool.level_items(GameState.practice_data, str(_game.get("id", "")),
+			GameState.practice_level).duplicate(true)
 	await get_tree().process_frame
 	_next()
 
@@ -131,7 +128,11 @@ func _start() -> void:
 	if _task:
 		_task.queue_free()
 	var item: Dictionary = _items[_i]
-	_task = TASKS.get(item.task_type, TASKS.tap_choice).instantiate()
+	var style := str(_game.get("id", ""))
+	if GameStyles.shows(style, item):
+		_task = GameStyles.make(style, item)
+	else:
+		_task = TASKS.get(item.task_type, TASKS.tap_choice).instantiate()
 	_holder.add_child(_task)
 	_task.setup(item)
 	_task.answered.connect(_on_answered)
@@ -174,10 +175,12 @@ func _say(text: String, mood: String) -> void:
 func _finish() -> void:
 	_prompt.text = "All done!"
 	var seconds := (Time.get_ticks_msec() - _started) / 1000.0
-	var result := GameState.finish_practice(str(_game.get("id", "")), _right, _items.size(), seconds)
+	var result := GameState.finish_practice(str(_game.get("id", "")), _right, _items.size(), seconds,
+			GameState.practice_level)
 	Kit.reward(self, GameState.talk("reward_round", [_right, _items.size()]), result, _back)
 
 
 func _back() -> void:
 	Speech.stop()
+	GameState.practice_return = true
 	get_tree().change_scene_to_file("res://scenes/practice/practice.tscn")

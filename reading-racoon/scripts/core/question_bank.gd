@@ -83,10 +83,12 @@ func max_level() -> int:
 ## `prefer` (a lesson's game style) picks among the items it likes when there are any.
 func pick(skill: String, level: int, recovery: bool, avoid: Array = [], last_id: String = "",
 		rng: RandomNumberGenerator = null, prefer_passage: String = "",
-		prefer: Callable = Callable()) -> Dictionary:
+		prefer: Callable = Callable(), only_preferred := false) -> Dictionary:
 	var pool := _matching(skill, level, recovery)
 	if pool.is_empty() and recovery:
 		pool = _matching(skill, level, false)
+	if only_preferred and prefer.is_valid():   # nothing else, even when it means repeating one
+		pool = pool.filter(prefer)
 	if pool.is_empty():
 		return {}
 	var fresh := pool.filter(func(it): return not avoid.has(it.id))

@@ -3343,6 +3343,602 @@
    },
    "hint": "Sabihin nang dahan-dahan at pumalakpak sa bawat pantig.",
    "explain": "Ang ibon ay may 2 pantig: i-bon."
+  },
+  {
+   "id": "xb-wm3-01",
+   "sub_skill": "vocabulary",
+   "level": 3,
+   "competency": "RL1VWK-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "word_match",
+   "prompt": "Gumuhit ng linya mula sa bawat salita papunta sa larawan nito.",
+   "tts_text": "Gumuhit ng linya mula sa bawat salita papunta sa larawan nito.",
+   "recovery": false,
+   "tier": 1,
+   "pairs": [
+    {
+     "id": "duck",
+     "picture": "duck",
+     "label": "pato"
+    },
+    {
+     "id": "fish",
+     "picture": "fish",
+     "label": "isda"
+    },
+    {
+     "id": "glass",
+     "picture": "glass",
+     "label": "baso"
+    }
+   ],
+   "answer": "duck|fish|glass",
+   "hint": "Basahin nang dahan-dahan ang bawat salita. Aling larawan ito?",
+   "explain": "pato, isda, baso"
+  },
+  {
+   "id": "xb-wm3-02",
+   "sub_skill": "vocabulary",
+   "level": 3,
+   "competency": "RL1VWK-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "word_match",
+   "prompt": "Gumuhit ng linya mula sa bawat salita papunta sa larawan nito.",
+   "tts_text": "Gumuhit ng linya mula sa bawat salita papunta sa larawan nito.",
+   "recovery": false,
+   "tier": 1,
+   "pairs": [
+    {
+     "id": "mouse",
+     "picture": "mouse",
+     "label": "daga"
+    },
+    {
+     "id": "snake",
+     "picture": "snake",
+     "label": "ahas"
+    },
+    {
+     "id": "table",
+     "picture": "table",
+     "label": "mesa"
+    }
+   ],
+   "answer": "mouse|snake|table",
+   "hint": "Basahin nang dahan-dahan ang bawat salita. Aling larawan ito?",
+   "explain": "daga, ahas, mesa"
+  },
+  {
+   "id": "xb-wm3-03",
+   "sub_skill": "vocabulary",
+   "level": 3,
+   "competency": "RL1VWK-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "word_match",
+   "prompt": "Gumuhit ng linya mula sa bawat salita papunta sa larawan nito.",
+   "tts_text": "Gumuhit ng linya mula sa bawat salita papunta sa larawan nito.",
+   "recovery": false,
+   "tier": 1,
+   "pairs": [
+    {
+     "id": "book",
+     "picture": "book",
+     "label": "libro"
+    },
+    {
+     "id": "box",
+     "picture": "box",
+     "label": "kahon"
+    },
+    {
+     "id": "chair",
+     "picture": "chair",
+     "label": "upuan"
+    }
+   ],
+   "answer": "book|box|chair",
+   "hint": "Basahin nang dahan-dahan ang bawat salita. Aling larawan ito?",
+   "explain": "libro, kahon, upuan"
+  },
+  {
+   "id": "xb-wm3-04",
+   "sub_skill": "vocabulary",
+   "level": 3,
+   "competency": "RL1VWK-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "word_match",
+   "prompt": "Gumuhit ng linya mula sa bawat salita papunta sa larawan nito.",
+   "tts_text": "Gumuhit ng linya mula sa bawat salita papunta sa larawan nito.",
+   "recovery": false,
+   "tier": 1,
+   "pairs": [
+    {
+     "id": "hen",
+     "picture": "hen",
+     "label": "manok"
+    },
+    {
+     "id": "house",
+     "picture": "house",
+     "label": "bahay"
+    },
+    {
+     "id": "leaf",
+     "picture": "leaf",
+     "label": "dahon"
+    }
+   ],
+   "answer": "hen|house|leaf",
+   "hint": "Basahin nang dahan-dahan ang bawat salita. Aling larawan ito?",
+   "explain": "manok, bahay, dahon"
+  },
+  {
+   "id": "xb-wm3-05",
+   "sub_skill": "vocabulary",
+   "level": 3,
+   "competency": "RL1VWK-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "word_match",
+   "prompt": "Gumuhit ng linya mula sa bawat salita papunta sa larawan nito.",
+   "tts_text": "Gumuhit ng linya mula sa bawat salita papunta sa larawan nito.",
+   "recovery": false,
+   "tier": 1,
+   "pairs": [
+    {
+     "id": "pear",
+     "picture": "pear",
+     "label": "peras"
+    },
+    {
+     "id": "pencil",
+     "picture": "pencil",
+     "label": "lapis"
+    },
+    {
+     "id": "pig",
+     "picture": "pig",
+     "label": "baboy"
+    },
+    {
+     "id": "shirt",
+     "picture": "shirt",
+     "label": "damit"
+    }
+   ],
+   "answer": "pear|pencil|pig|shirt",
+   "hint": "Basahin nang dahan-dahan ang bawat salita. Aling larawan ito?",
+   "explain": "peras, lapis, baboy, damit"
+  },
+  {
+   "id": "xb-wm3-06",
+   "sub_skill": "vocabulary",
+   "level": 3,
+   "competency": "RL1VWK-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "word_match",
+   "prompt": "Gumuhit ng linya mula sa bawat salita papunta sa larawan nito.",
+   "tts_text": "Gumuhit ng linya mula sa bawat salita papunta sa larawan nito.",
+   "recovery": false,
+   "tier": 1,
+   "pairs": [
+    {
+     "id": "cake",
+     "picture": "cake",
+     "label": "keyk"
+    },
+    {
+     "id": "cat",
+     "picture": "cat",
+     "label": "pusa"
+    },
+    {
+     "id": "cloud",
+     "picture": "cloud",
+     "label": "ulap"
+    },
+    {
+     "id": "corn",
+     "picture": "corn",
+     "label": "mais"
+    }
+   ],
+   "answer": "cake|cat|cloud|corn",
+   "hint": "Basahin nang dahan-dahan ang bawat salita. Aling larawan ito?",
+   "explain": "keyk, pusa, ulap, mais"
+  },
+  {
+   "id": "xb-wm3-07",
+   "sub_skill": "vocabulary",
+   "level": 3,
+   "competency": "RL1VWK-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "word_match",
+   "prompt": "Gumuhit ng linya mula sa bawat salita papunta sa larawan nito.",
+   "tts_text": "Gumuhit ng linya mula sa bawat salita papunta sa larawan nito.",
+   "recovery": false,
+   "tier": 1,
+   "pairs": [
+    {
+     "id": "glass",
+     "picture": "glass",
+     "label": "baso"
+    },
+    {
+     "id": "grapes",
+     "picture": "grapes",
+     "label": "ubas"
+    },
+    {
+     "id": "heart",
+     "picture": "heart",
+     "label": "puso"
+    },
+    {
+     "id": "hut",
+     "picture": "hut",
+     "label": "kubo"
+    }
+   ],
+   "answer": "glass|grapes|heart|hut",
+   "hint": "Basahin nang dahan-dahan ang bawat salita. Aling larawan ito?",
+   "explain": "baso, ubas, puso, kubo"
+  },
+  {
+   "id": "xb-wm3-08",
+   "sub_skill": "vocabulary",
+   "level": 3,
+   "competency": "RL1VWK-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "word_match",
+   "prompt": "Gumuhit ng linya mula sa bawat salita papunta sa larawan nito.",
+   "tts_text": "Gumuhit ng linya mula sa bawat salita papunta sa larawan nito.",
+   "recovery": false,
+   "tier": 1,
+   "pairs": [
+    {
+     "id": "tree",
+     "picture": "tree",
+     "label": "puno"
+    },
+    {
+     "id": "waves",
+     "picture": "waves",
+     "label": "alon"
+    },
+    {
+     "id": "book",
+     "picture": "book",
+     "label": "libro"
+    },
+    {
+     "id": "box",
+     "picture": "box",
+     "label": "kahon"
+    }
+   ],
+   "answer": "tree|waves|book|box",
+   "hint": "Basahin nang dahan-dahan ang bawat salita. Aling larawan ito?",
+   "explain": "puno, alon, libro, kahon"
+  },
+  {
+   "id": "xb-sb3-01",
+   "sub_skill": "phonics",
+   "level": 3,
+   "competency": "RL1PWS-II-5",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Basahin ang salita. Ilang pantig mayroon ang oso? Isang bato sa bawat pantig.",
+   "tts_text": "Basahin ang salita. Ilang pantig mayroon ang oso? Isang bato sa bawat pantig.",
+   "recovery": false,
+   "tier": 1,
+   "picture": "bear",
+   "word": "oso",
+   "count": "syllables",
+   "audio": {
+    "kind": "word",
+    "value": "oso"
+   },
+   "choices": [
+    {
+     "id": "1",
+     "label": "1"
+    },
+    {
+     "id": "2",
+     "label": "2"
+    },
+    {
+     "id": "3",
+     "label": "3"
+    },
+    {
+     "id": "4",
+     "label": "4"
+    }
+   ],
+   "answer": "2",
+   "hint": "Sabihin nang dahan-dahan at pumalakpak sa bawat pantig.",
+   "explain": "Ang oso ay may 2 pantig: o-so."
+  },
+  {
+   "id": "xb-sb3-02",
+   "sub_skill": "phonics",
+   "level": 3,
+   "competency": "RL1PWS-II-5",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Basahin ang salita. Ilang pantig mayroon ang upuan? Isang bato sa bawat pantig.",
+   "tts_text": "Basahin ang salita. Ilang pantig mayroon ang upuan? Isang bato sa bawat pantig.",
+   "recovery": false,
+   "tier": 1,
+   "picture": "chair",
+   "word": "upuan",
+   "count": "syllables",
+   "audio": {
+    "kind": "word",
+    "value": "upuan"
+   },
+   "choices": [
+    {
+     "id": "1",
+     "label": "1"
+    },
+    {
+     "id": "2",
+     "label": "2"
+    },
+    {
+     "id": "3",
+     "label": "3"
+    },
+    {
+     "id": "4",
+     "label": "4"
+    }
+   ],
+   "answer": "3",
+   "hint": "Sabihin nang dahan-dahan at pumalakpak sa bawat pantig.",
+   "explain": "Ang upuan ay may 3 pantig: u-pu-an."
+  },
+  {
+   "id": "xb-sb3-03",
+   "sub_skill": "phonics",
+   "level": 3,
+   "competency": "RL1PWS-II-5",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Basahin ang salita. Ilang pantig mayroon ang eroplano? Isang bato sa bawat pantig.",
+   "tts_text": "Basahin ang salita. Ilang pantig mayroon ang eroplano? Isang bato sa bawat pantig.",
+   "recovery": false,
+   "tier": 1,
+   "picture": "airplane",
+   "word": "eroplano",
+   "count": "syllables",
+   "audio": {
+    "kind": "word",
+    "value": "eroplano"
+   },
+   "choices": [
+    {
+     "id": "1",
+     "label": "1"
+    },
+    {
+     "id": "2",
+     "label": "2"
+    },
+    {
+     "id": "3",
+     "label": "3"
+    },
+    {
+     "id": "4",
+     "label": "4"
+    }
+   ],
+   "answer": "4",
+   "hint": "Sabihin nang dahan-dahan at pumalakpak sa bawat pantig.",
+   "explain": "Ang eroplano ay may 4 pantig: e-rop-la-no."
+  },
+  {
+   "id": "xb-sb3-04",
+   "sub_skill": "phonics",
+   "level": 3,
+   "competency": "RL1PWS-II-5",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Basahin ang salita. Ilang pantig mayroon ang aso? Isang bato sa bawat pantig.",
+   "tts_text": "Basahin ang salita. Ilang pantig mayroon ang aso? Isang bato sa bawat pantig.",
+   "recovery": false,
+   "tier": 1,
+   "picture": "dog",
+   "word": "aso",
+   "count": "syllables",
+   "audio": {
+    "kind": "word",
+    "value": "aso"
+   },
+   "choices": [
+    {
+     "id": "1",
+     "label": "1"
+    },
+    {
+     "id": "2",
+     "label": "2"
+    },
+    {
+     "id": "3",
+     "label": "3"
+    },
+    {
+     "id": "4",
+     "label": "4"
+    }
+   ],
+   "answer": "2",
+   "hint": "Sabihin nang dahan-dahan at pumalakpak sa bawat pantig.",
+   "explain": "Ang aso ay may 2 pantig: a-so."
+  },
+  {
+   "id": "xb-sb3-05",
+   "sub_skill": "phonics",
+   "level": 3,
+   "competency": "RL1PWS-II-5",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Basahin ang salita. Ilang pantig mayroon ang korona? Isang bato sa bawat pantig.",
+   "tts_text": "Basahin ang salita. Ilang pantig mayroon ang korona? Isang bato sa bawat pantig.",
+   "recovery": false,
+   "tier": 1,
+   "picture": "crown",
+   "word": "korona",
+   "count": "syllables",
+   "audio": {
+    "kind": "word",
+    "value": "korona"
+   },
+   "choices": [
+    {
+     "id": "1",
+     "label": "1"
+    },
+    {
+     "id": "2",
+     "label": "2"
+    },
+    {
+     "id": "3",
+     "label": "3"
+    },
+    {
+     "id": "4",
+     "label": "4"
+    }
+   ],
+   "answer": "3",
+   "hint": "Sabihin nang dahan-dahan at pumalakpak sa bawat pantig.",
+   "explain": "Ang korona ay may 3 pantig: ko-ro-na."
+  },
+  {
+   "id": "xb-sb3-06",
+   "sub_skill": "phonics",
+   "level": 3,
+   "competency": "RL1PWS-II-5",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Basahin ang salita. Ilang pantig mayroon ang paruparo? Isang bato sa bawat pantig.",
+   "tts_text": "Basahin ang salita. Ilang pantig mayroon ang paruparo? Isang bato sa bawat pantig.",
+   "recovery": false,
+   "tier": 1,
+   "picture": "butterfly",
+   "word": "paruparo",
+   "count": "syllables",
+   "audio": {
+    "kind": "word",
+    "value": "paruparo"
+   },
+   "choices": [
+    {
+     "id": "1",
+     "label": "1"
+    },
+    {
+     "id": "2",
+     "label": "2"
+    },
+    {
+     "id": "3",
+     "label": "3"
+    },
+    {
+     "id": "4",
+     "label": "4"
+    }
+   ],
+   "answer": "4",
+   "hint": "Sabihin nang dahan-dahan at pumalakpak sa bawat pantig.",
+   "explain": "Ang paruparo ay may 4 pantig: pa-ru-pa-ro."
+  },
+  {
+   "id": "xb-sb3-07",
+   "sub_skill": "phonics",
+   "level": 3,
+   "competency": "RL1PWS-II-5",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Basahin ang salita. Ilang pantig mayroon ang bola? Isang bato sa bawat pantig.",
+   "tts_text": "Basahin ang salita. Ilang pantig mayroon ang bola? Isang bato sa bawat pantig.",
+   "recovery": false,
+   "tier": 1,
+   "picture": "ball",
+   "word": "bola",
+   "count": "syllables",
+   "audio": {
+    "kind": "word",
+    "value": "bola"
+   },
+   "choices": [
+    {
+     "id": "1",
+     "label": "1"
+    },
+    {
+     "id": "2",
+     "label": "2"
+    },
+    {
+     "id": "3",
+     "label": "3"
+    },
+    {
+     "id": "4",
+     "label": "4"
+    }
+   ],
+   "answer": "2",
+   "hint": "Sabihin nang dahan-dahan at pumalakpak sa bawat pantig.",
+   "explain": "Ang bola ay may 2 pantig: bo-la."
+  },
+  {
+   "id": "xb-sb3-08",
+   "sub_skill": "phonics",
+   "level": 3,
+   "competency": "RL1PWS-II-5",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Basahin ang salita. Ilang pantig mayroon ang tainga? Isang bato sa bawat pantig.",
+   "tts_text": "Basahin ang salita. Ilang pantig mayroon ang tainga? Isang bato sa bawat pantig.",
+   "recovery": false,
+   "tier": 1,
+   "picture": "ear",
+   "word": "tainga",
+   "count": "syllables",
+   "audio": {
+    "kind": "word",
+    "value": "tainga"
+   },
+   "choices": [
+    {
+     "id": "1",
+     "label": "1"
+    },
+    {
+     "id": "2",
+     "label": "2"
+    },
+    {
+     "id": "3",
+     "label": "3"
+    },
+    {
+     "id": "4",
+     "label": "4"
+    }
+   ],
+   "answer": "3",
+   "hint": "Sabihin nang dahan-dahan at pumalakpak sa bawat pantig.",
+   "explain": "Ang tainga ay may 3 pantig: ta-i-nga."
   }
  ]
 }

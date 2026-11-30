@@ -5,7 +5,7 @@ extends RefCounted
 ## content/<track>/practice.json. A game opens once its first lesson is reached on the path,
 ## and its levels open one after another (finishing a level opens the next).
 ## The teacher sees them as "practice" events.
-## Debug by hand: PracticePool.level_items(GameState.practice_data, "bingo", 1) lists a level.
+## Debug by hand: PracticePool.level_items(GameState.practice_data, "river_hop", 1) lists a level.
 
 const LEVELS := 10
 const SKILLS := ["Sounds", "Letters", "Words", "Reading", "Stories"]

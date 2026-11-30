@@ -2623,6 +2623,273 @@
    "answer": "b",
    "hint": "Isulti hinay-hinay ug pakpak sa matag pantig.",
    "explain": "Kini ang lobo."
+  },
+  {
+   "id": "xb-lj2-01",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-I-2a",
+   "language": "bis-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Hanaya ang mga letra aron mabuo ang pulong nga imong nadungog.",
+   "tts_text": "bag. Hanaya ang mga letra aron mabuo ang pulong nga imong nadungog.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "letters",
+   "picture": "bag",
+   "tiles": [
+    "b",
+    "a",
+    "g"
+   ],
+   "answer": "b|a|g",
+   "audio": {
+    "kind": "word",
+    "value": "bag"
+   },
+   "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
+   "explain": "Kini ang bag."
+  },
+  {
+   "id": "xb-lj2-02",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-I-2a",
+   "language": "bis-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Hanaya ang mga letra aron mabuo ang pulong nga imong nadungog.",
+   "tts_text": "bus. Hanaya ang mga letra aron mabuo ang pulong nga imong nadungog.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "letters",
+   "picture": "bus",
+   "tiles": [
+    "b",
+    "u",
+    "s"
+   ],
+   "answer": "b|u|s",
+   "audio": {
+    "kind": "word",
+    "value": "bus"
+   },
+   "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
+   "explain": "Kini ang bus."
+  },
+  {
+   "id": "xb-lj2-03",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-I-2a",
+   "language": "bis-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Hanaya ang mga letra aron mabuo ang pulong nga imong nadungog.",
+   "tts_text": "iro. Hanaya ang mga letra aron mabuo ang pulong nga imong nadungog.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "letters",
+   "picture": "dog",
+   "tiles": [
+    "i",
+    "r",
+    "o"
+   ],
+   "answer": "i|r|o",
+   "audio": {
+    "kind": "word",
+    "value": "iro"
+   },
+   "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
+   "explain": "Kini ang iro."
+  },
+  {
+   "id": "xb-lj2-04",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-I-2a",
+   "language": "bis-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Hanaya ang mga letra aron mabuo ang pulong nga imong nadungog.",
+   "tts_text": "bola. Hanaya ang mga letra aron mabuo ang pulong nga imong nadungog.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "letters",
+   "picture": "ball",
+   "tiles": [
+    "b",
+    "o",
+    "l",
+    "a"
+   ],
+   "answer": "b|o|l|a",
+   "audio": {
+    "kind": "word",
+    "value": "bola"
+   },
+   "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
+   "explain": "Kini ang bola."
+  },
+  {
+   "id": "xb-lj2-05",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-I-2a",
+   "language": "bis-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Hanaya ang mga letra aron mabuo ang pulong nga imong nadungog.",
+   "tts_text": "awto. Hanaya ang mga letra aron mabuo ang pulong nga imong nadungog.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "letters",
+   "picture": "car",
+   "tiles": [
+    "a",
+    "w",
+    "t",
+    "o"
+   ],
+   "answer": "a|w|t|o",
+   "audio": {
+    "kind": "word",
+    "value": "awto"
+   },
+   "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
+   "explain": "Kini ang awto."
+  },
+  {
+   "id": "xb-lj2-06",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-I-2a",
+   "language": "bis-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Hanaya ang mga letra aron mabuo ang pulong nga imong nadungog.",
+   "tts_text": "lubi. Hanaya ang mga letra aron mabuo ang pulong nga imong nadungog.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "letters",
+   "picture": "coconut",
+   "tiles": [
+    "l",
+    "u",
+    "b",
+    "i"
+   ],
+   "answer": "l|u|b|i",
+   "audio": {
+    "kind": "word",
+    "value": "lubi"
+   },
+   "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
+   "explain": "Kini ang lubi."
+  },
+  {
+   "id": "xb-lj2-07",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-I-2a",
+   "language": "bis-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Hanaya ang mga letra aron mabuo ang pulong nga imong nadungog.",
+   "tts_text": "mais. Hanaya ang mga letra aron mabuo ang pulong nga imong nadungog.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "letters",
+   "picture": "corn",
+   "tiles": [
+    "m",
+    "a",
+    "i",
+    "s"
+   ],
+   "answer": "m|a|i|s",
+   "audio": {
+    "kind": "word",
+    "value": "mais"
+   },
+   "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
+   "explain": "Kini ang mais."
+  },
+  {
+   "id": "xb-lj2-08",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-I-2a",
+   "language": "bis-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Hanaya ang mga letra aron mabuo ang pulong nga imong nadungog.",
+   "tts_text": "isda. Hanaya ang mga letra aron mabuo ang pulong nga imong nadungog.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "letters",
+   "picture": "fish",
+   "tiles": [
+    "i",
+    "s",
+    "d",
+    "a"
+   ],
+   "answer": "i|s|d|a",
+   "audio": {
+    "kind": "word",
+    "value": "isda"
+   },
+   "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
+   "explain": "Kini ang isda."
+  },
+  {
+   "id": "xb-lj2-09",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-I-2a",
+   "language": "bis-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Hanaya ang mga letra aron mabuo ang pulong nga imong nadungog.",
+   "tts_text": "baki. Hanaya ang mga letra aron mabuo ang pulong nga imong nadungog.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "letters",
+   "picture": "frog",
+   "tiles": [
+    "b",
+    "a",
+    "k",
+    "i"
+   ],
+   "answer": "b|a|k|i",
+   "audio": {
+    "kind": "word",
+    "value": "baki"
+   },
+   "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
+   "explain": "Kini ang baki."
+  },
+  {
+   "id": "xb-lj2-10",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-I-2a",
+   "language": "bis-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Hanaya ang mga letra aron mabuo ang pulong nga imong nadungog.",
+   "tts_text": "baso. Hanaya ang mga letra aron mabuo ang pulong nga imong nadungog.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "letters",
+   "picture": "glass",
+   "tiles": [
+    "b",
+    "a",
+    "s",
+    "o"
+   ],
+   "answer": "b|a|s|o",
+   "audio": {
+    "kind": "word",
+    "value": "baso"
+   },
+   "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
+   "explain": "Kini ang baso."
   }
  ]
 }

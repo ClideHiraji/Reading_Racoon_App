@@ -30,11 +30,19 @@ TAG = {"en": "en-placeholder", "fil": "fil-placeholder", "bis": "bis-placeholder
 TRACK_LANG = {"bridge": {1: "bis", 2: "bis", 3: "fil", 4: "fil", 5: "en"},
               "english": {1: "en", 2: "en", 3: "en", 4: "en", 5: "en"}}
 # Practice games and the world they first show up in (GameStyles.WORLD_LESSONS).
-GAME_WORLD = {"feed_buddy": 1, "sound_baskets": 1, "rhyme_pop": 1, "sound_boxes": 1, "fishing": 1,
-              "hidden_hunt": 2, "magic_wand": 2, "spin_words": 2, "word_catch": 2, "syllable_train": 2,
-              "piko": 3, "combo_lock": 3, "bingo": 3, "sentence_builder": 3, "what_next": 3,
-              "read_make": 4, "story_detective": 4, "story_shuffle": 4, "word_search": 4, "crossword": 4,
-              "echo_reading": 5}
+GAME_WORLD = {"feed_buddy": 1, "rhyme_pop": 1, "sound_baskets": 1, "fishing": 1, "river_hop": 1,
+              "sound_boxes": 2, "magic_wand": 2, "spin_words": 2, "jumble": 2, "syllable_train": 2,
+              "combo_lock": 3, "word_match": 3, "word_catch": 3, "sentence_builder": 3, "what_next": 3,
+              "word_search": 4, "crossword": 4, "read_make": 4, "story_detective": 4, "story_shuffle": 4}
+# The order Practice is drawn in: the old game order, so the shared random stream (and every game's draft
+# questions) stays the same. Piko and Hidden Picture Hunt left the game; their rounds are drawn and dropped.
+PRACTICE_ORDER = ["feed_buddy", "sound_baskets", "rhyme_pop", "fishing", "river_hop", "hidden_hunt", "magic_wand",
+                  "spin_words", "word_catch", "syllable_train", "piko", "combo_lock", "sound_boxes", "sentence_builder",
+                  "what_next", "read_make", "story_detective", "story_shuffle", "word_search", "crossword", "word_match",
+                  "jumble"]
+GONE_WORLD = {"hidden_hunt": 2, "piko": 3}
+# Feed the Buddy feeds Racoon, so its choices are all food (GameStyles.FOOD in the game keeps the same list).
+FOOD = ["apple", "banana", "coconut", "corn", "grapes", "mango", "pear", "pumpkin", "tomato", "watermelon"]
 missing = {}
 
 
@@ -77,6 +85,7 @@ def item_pictures(it):
     out += [c.get("picture") for c in it.get("choices", [])]
     out += [t.get("picture") for t in it.get("tiles", []) if isinstance(t, dict)]
     out += [w.get("picture") for w in it.get("words", [])]
+    out += [c.get("picture") for c in it.get("pairs", [])]
     return [p for p in out if p]
 
 
@@ -107,9 +116,27 @@ def rhyme_word(pic, lang):
 L = {
     "feed": {"en": "Feed your buddy the one you hear.", "fil": "Ipakain sa kaibigan ang narinig mo.",
              "bis": "Ipakaon sa imong higala ang imong nadungog."},
+    "feed_sound": {"en": "Which food starts with this sound?",
+                   "fil": "Aling pagkain ang nagsisimula sa tunog na ito?",
+                   "bis": "Asa nga pagkaon ang nagsugod sa kini nga tingog?"},
+    "hop": {"en": "Help Racoon cross the river! Tap the rock with the word you hear.",
+            "fil": "Tulungan si Racoon na tumawid sa ilog! Pindutin ang batong may salitang narinig mo.",
+            "bis": "Tabangi si Racoon sa pagtabok sa suba! Pindota ang bato nga adunay pulong nga imong nadungog."},
+    "count_read": {"en": "Read the word. How many parts does %s have? One stone for each part.",
+                   "fil": "Basahin ang salita. Ilang pantig mayroon ang %s? Isang bato sa bawat pantig.",
+                   "bis": "Basaha ang pulong. Pila ka pantig ang %s? Usa ka bato sa matag pantig."},
     "basket": {"en": "Which one starts with this sound? Drop it in the basket.",
                "fil": "Alin ang nagsisimula sa tunog na ito? Ilagay sa basket.",
-               "bis": "Asa ang nagsugod sa kini nga tingog? Ibutang sa bukag."},
+               "bis": "Asa ang nagsugod sa kini nga tingog? Ibutang sa bukag o basket."},
+    "feed_letter": {"en": "Which letter does this food start with?",
+                    "fil": "Sa anong titik nagsisimula ang pagkaing ito?",
+                    "bis": "Sa unsang letra nagsugod kini nga pagkaon?"},
+    "fish_letter": {"en": "Catch the fish with the letter you hear.",
+                    "fil": "Hulihin ang isdang may titik na narinig mo.",
+                    "bis": "Dakpa ang isda nga adunay letra nga imong nadungog."},
+    "hop_sound": {"en": "Hop on the rock whose picture starts with this sound.",
+                  "fil": "Lumukso sa batong ang larawan ay nagsisimula sa tunog na ito.",
+                  "bis": "Lukso sa bato nga ang hulagway nagsugod sa kini nga tingog."},
     "rhyme": {"en": "Which one rhymes with %s?", "fil": "Alin ang katugma ng %s?",
               "bis": "Asa ang katugma sa %s?"},
     "count": {"en": "How many parts do you hear in %s? One stone for each part.",
@@ -136,6 +163,9 @@ L = {
              "bis": "Tuyoka ang mga ligid aron mabuo ang pulong, unya ablihi ang kandado."},
     "bingo": {"en": "Find the word you hear and mark it.", "fil": "Hanapin at markahan ang salitang narinig mo.",
               "bis": "Pangitaa ug markahi ang pulong nga imong nadungog."},
+    "jumble": {"en": "Put the letters in order to spell the word you hear.",
+               "fil": "Ayusin ang mga titik para mabuo ang salitang narinig mo.",
+               "bis": "Hanaya ang mga letra aron mabuo ang pulong nga imong nadungog."},
     "build": {"en": "Put the words in order.", "fil": "Ayusin ang mga salita.", "bis": "Hanaya ang mga pulong."},
     "make": {"en": "Read it, then make it happen.", "fil": "Basahin, saka gawin ito.",
              "bis": "Basaha, unya buhata kini."},
@@ -146,8 +176,12 @@ L = {
                "bis": "Pangitaa ang pulong sa mga letra."},
     "cross": {"en": "Fill in the words for the pictures.", "fil": "Punan ang mga salita ng mga larawan.",
               "bis": "Pun-a ang mga pulong sa mga hulagway."},
-    "echo": {"en": "Listen, then read it out loud.", "fil": "Makinig, saka basahin nang malakas.",
-             "bis": "Paminaw, unya basaha og kusog."},
+    "match": {"en": "Draw a line from each word to its picture.",
+              "fil": "Gumuhit ng linya mula sa bawat salita papunta sa larawan nito.",
+              "bis": "Pagdrowing og linya gikan sa matag pulong ngadto sa iyang hulagway."},
+    "match_h": {"en": "Read each word slowly. Which picture is it?",
+                "fil": "Basahin nang dahan-dahan ang bawat salita. Aling larawan ito?",
+                "bis": "Basaha og hinay ang matag pulong. Unsang hulagway kini?"},
     "hint_listen": {"en": "Listen again, then look at each one.", "fil": "Makinig muli, saka tingnan ang bawat isa.",
                     "bis": "Paminaw pag-usab, unya tan-awa ang matag usa."},
     "is": {"en": "It is %s.", "fil": "Ito ay %s.", "bis": "Kini ang %s."},
@@ -289,6 +323,22 @@ def i_train(iid, level, lang, pic):
                 hint=t("say_slow", lang), explain=t("parts", lang, cap(word(pic, lang), lang), len(parts), "-".join(parts)))
 
 
+def i_jumble(iid, level, lang, pic):
+    """Letter Jumble: the pictured word's letters, jumbled by the game; tap them in order. The word has no
+    letter twice, so each tile is one letter and the answer is the letters in order."""
+    w = word(pic, lang)
+    letters = list(w)
+    return base(iid, "vocabulary", level, "RL1VWK-I-2a", lang, "order_tiles", t("jumble", lang),
+                tts=w + ". " + t("jumble", lang), variant="letters", picture=pic, tiles=letters, answer="|".join(letters),
+                audio={"kind": "word", "value": w}, hint=t("first_h", lang), explain=t("is", lang, w))
+
+
+def jumble_words(lang, lo, hi):
+    """Pictured words of lo..hi letters with no letter twice (plain a-z), for Letter Jumble."""
+    return pics_of(lang, lambda p: lo <= len(word(p, lang)) <= hi and word(p, lang).isalpha()
+                   and word(p, lang).islower() and len(set(word(p, lang))) == len(word(p, lang)))
+
+
 def i_piko(iid, level, lang, right, others, rng):
     choices = [right] + others
     rng.shuffle(choices)
@@ -340,7 +390,8 @@ def i_make(iid, level, lang, mover, anchor, spots, rng):
     sw = SPOT_WORDS["en" if lang == "en" else "fil"]
     choices = [{"id": s, "spot": s, "label": sw[s]} for s in spots]
     rng.shuffle(choices)
-    return base(iid, "literal_comprehension", level, "RL1CAT-I-2a", lang, "tap_choice", t("make", lang),
+    # Read It, Make It Happen is the reading-fluency lesson: read the sentence well enough to act it out.
+    return base(iid, "fluency", level, "RL1CAT-I-1", lang, "tap_choice", t("make", lang),
                 tts=sentence + " " + t("make", lang), sentence=sentence, picture=anchor, mover=mover,
                 choices=choices, answer=right, hint={"en": "Read the sentence again. Where does it go?",
                 "fil": "Basahin muli ang pangungusap. Saan ito ilalagay?"}["en" if lang == "en" else "fil"],
@@ -453,10 +504,35 @@ def i_cross(iid, level, lang, pics, rng):
                 explain=", ".join(w.lower() for w in ws))
 
 
-def i_echo(iid, lang, text):
-    return {"id": iid, "sub_skill": "fluency", "level": 5, "competency": "RL1CAT-I-1", "language": TAG[lang],
-            "task_type": "echo", "prompt": t("echo", lang), "tts_text": text, "sentence": text, "answer": "read",
-            "recovery": False, "new": True}
+def i_match(iid, level, lang, pics):
+    """Word Match: each written word gets a line to its picture. The answer is the pair ids in order."""
+    pairs = [{"id": p, "picture": p, "label": word(p, lang)} for p in pics]
+    return base(iid, "vocabulary", level, "RL1VWK-I-2a", lang, "word_match", t("match", lang), pairs=pairs,
+                answer="|".join(pics), hint=t("match_h", lang), explain=", ".join(word(p, lang) for p in pics))
+
+
+def match_words(lang, n):
+    """Pictured words for Word Match level n: short words first, longer ones later."""
+    lo, hi = (3, 4) if n <= 3 else ((4, 5) if n <= 6 else (4, 8))
+    return pics_of(lang, lambda p: lo <= len(word(p, lang)) <= hi)
+
+
+def match_rounds(lang, n, rounds, pairs, rng):
+    """`rounds` sets of `pairs` words for one level, no word twice in a set, no two first letters alike."""
+    pool = spread(match_words(lang, n), n, rounds * pairs * 2 + 3)   # +3: no two levels start on the same word
+    out = []
+    used = set()
+    for r in range(rounds):
+        pick = []
+        fresh = [p for p in pool[r * pairs * 2:] + pool if p not in used]
+        for p in fresh + pool:
+            if p not in pick and word(p, lang)[0] not in [word(q, lang)[0] for q in pick]:
+                pick.append(p)
+            if len(pick) == pairs:
+                break
+        used.update(pick)
+        out.append(pick)
+    return out
 
 
 def i_next(pid, lang, story_row, level, rng):
@@ -551,9 +627,101 @@ def lesson_extras(track, rng):
                 if it:
                     out.append(it)
                     k += 1
-    # Level 5: a few more Story Shuffles in English.
+    # Level 5: a few more Story Shuffles in English. Word Match now lives in World 3 (vocabulary, below).
     for k in range(3):
         out.append(i_shuffle("%s-ss5-%02d" % (pre, k + 1), 5, "en", SEQUENCES["en"][14 + k]))
+    l5 = lang[5]
+    sets = match_rounds(l5, 7, 4, 3, rng) + match_rounds(l5, 9, 4, 4, rng)   # drawn only to keep the shared seed
+    l3m = lang[3]
+    mrng = random.Random("%s-match3" % track)
+    sets = match_rounds(l3m, 4, 4, 3, mrng) + match_rounds(l3m, 6, 4, 4, mrng)
+    for k, pics in enumerate(sets):
+        out.append(i_match("%s-wm3-%02d" % (pre, k + 1), 3, l3m, pics))
+    # Level 1: Feed the Buddy, the food that starts with a sound (all choices are food).
+    frng = random.Random("%s-feed1" % track)
+    food = [p for p in FOOD if p in PICS and p in WORDS]
+    made = 0
+    for p in food:
+        first = word(p, l1)[0]
+        others = [q for q in food if word(q, l1)[0] != first]
+        if len(others) >= 2 and made < 8:
+            it = i_first_sound("%s-fd1-%02d" % (pre, made + 1), 1, l1, p, choose_others(frng, others, 2, []), frng)
+            it.update(sub_skill="phonological_awareness", competency="RL1PA-I-5", prompt=t("feed_sound", l1),
+                      tts_text=first + ". " + t("feed_sound", l1))
+            out.append(it)
+            made += 1
+    # Level 1: every World 1 game asks only its own questions, worded for that game ("variant" = the game;
+    # GameStyles.OWN_QUESTIONS). Each block has its own random stream, so the other content stays the same.
+    for it in out:
+        if "-fd1-" in it["id"]:
+            it["variant"] = "feed_buddy"
+        elif "-fs1-" in it["id"]:
+            it["variant"] = "sound_baskets"
+    letters = sorted({word(p, l1)[0] for p in words1})
+    # Sound Baskets: two more first-sound questions, so a lesson has 8.
+    brng = random.Random("%s-basket1" % track)
+    have = {it["audio"]["value"] for it in out if "-fs1-" in it["id"]}
+    k = len(have)
+    for letter, ps in starts.items():
+        others = [p for p in words1 if word(p, l1)[0] != letter]
+        if letter not in have and k < 8 and len(others) >= 2:
+            it = i_first_sound("%s-fs1-%02d" % (pre, k + 1), 1, l1, ps[0], choose_others(brng, others, 2, ps), brng)
+            it["variant"] = "sound_baskets"
+            out.append(it)
+            k += 1
+    # Feed the Buddy: which letter a food starts with; he eats it when the right letter is picked.
+    lrng = random.Random("%s-feedletter1" % track)
+    for k, p in enumerate(food[:8]):
+        first = word(p, l1)[0]
+        choices = [{"id": x, "label": x} for x in [first] + choose_others(lrng, letters, 2, [first])]
+        lrng.shuffle(choices)
+        out.append(base("%s-fl1-%02d" % (pre, k + 1), "phonics", 1, "RL1PWS-II-3", l1, "tap_choice",
+                        t("feed_letter", l1), tts=word(p, l1) + ". " + t("feed_letter", l1), picture=p,
+                        picture_name=word(p, l1), choices=choices, answer=first, variant="feed_buddy",
+                        hint=t("first_h", l1), explain=t("starts", l1, cap(word(p, l1), l1), first)))
+    # Fishing: catch the fish with the letter you hear.
+    hrng = random.Random("%s-fish1" % track)
+    pick = letters[:]
+    hrng.shuffle(pick)
+    for k in range(8):
+        right = pick[k % len(pick)]
+        choices = [{"id": x, "label": x} for x in [right] + choose_others(hrng, letters, 2, [right])]
+        hrng.shuffle(choices)
+        out.append(base("%s-fh1-%02d" % (pre, k + 1), "phonics", 1, "RL1PWS-II-2", l1, "tap_choice",
+                        t("fish_letter", l1), tts=right + ". " + t("fish_letter", l1), choices=choices,
+                        answer=right, audio={"kind": "letter", "value": right}, variant="fishing",
+                        hint=t("hint_listen", l1), explain=t("is", l1, right)))
+    # River Hop: hop on the rock whose picture starts with the sound (other letters than the baskets first).
+    rrng = random.Random("%s-hop1" % track)
+    made = 0
+    for letter, ps in reversed(list(starts.items())):
+        others = [p for p in words1 if word(p, l1)[0] != letter]
+        if made < 8 and len(others) >= 2:
+            it = i_first_sound("%s-rh1-%02d" % (pre, made + 1), 1, l1, ps[-1], choose_others(rrng, others, 2, ps), rrng)
+            it.update(sub_skill="phonological_awareness", competency="RL1PA-I-5", prompt=t("hop_sound", l1),
+                      tts_text=letter + ". " + t("hop_sound", l1), variant="river_hop")
+            out.append(it)
+            made += 1
+    # Level 3: Sound Boxes in World 3 (read the word, one stone per syllable): phonics, syllables.
+    by_parts = [pics_of(l3, lambda p, n=n: len(syl(p, l3)) == n) for n in (2, 3, 4)]
+    mixed = [g[i] for i in range(8) for g in by_parts if i < len(g)][:8]   # 2, 3 and 4 parts taking turns
+    for k, p in enumerate(mixed):
+        it = i_count("%s-sb3-%02d" % (pre, k + 1), 3, l3, p)
+        w = word(p, l3)
+        it.update(sub_skill="phonics", competency="RL1PWS-II-5", prompt=t("count_read", l3, w), tts_text=t("count_read", l3, w))
+        out.append(it)
+    # Level 2: Letter Jumble, spell the pictured word (vocabulary): 3-letter words first, then 4 and 5.
+    jw = jumble_words(l2, 3, 3) + jumble_words(l2, 4, 4) + jumble_words(l2, 5, 5)
+    for k, p in enumerate(jw[:10]):
+        out.append(i_jumble("%s-lj2-%02d" % (pre, k + 1), 2, l2, p))
+    # Level 5: Read It, Make It Happen (reading fluency) with its own random stream.
+    mk = random.Random("%s-make5" % track)
+    l5m = lang[5]
+    for k in range(8):
+        a = anchors[(k + 3) % len(anchors)]
+        spots = ANCHORS[a][:]
+        mk.shuffle(spots)
+        out.append(i_make("%s-rm5-%02d" % (pre, k + 1), 5, l5m, movers[(k + 2) % len(movers)], a, spots[:3], mk))
     return out
 
 
@@ -574,8 +742,8 @@ def spread(lst, level, per):
 def practice(track, rng):
     games = {}
     passages = {}
-    lang_of = lambda g: "en" if track == "english" else TRACK_LANG["bridge"][GAME_WORLD[g]]
-    for g in GAME_WORLD:
+    lang_of = lambda g: "en" if track == "english" else TRACK_LANG["bridge"][GAME_WORLD.get(g, GONE_WORLD.get(g))]
+    for g in PRACTICE_ORDER:
         lang = lang_of(g)
         levels = []
         for n in range(1, 11):
@@ -583,10 +751,22 @@ def practice(track, rng):
             items = []
             nc = n_choices(n)
             ws = pics_of(lang)
-            if g in ("feed_buddy", "hidden_hunt"):
+            if g == "feed_buddy":
+                for k, p in enumerate(spread(ws, n, 5)):   # the old questions, only to keep the shared seed the same
+                    choose_others(rng, ws, nc - 1, [p]); rng.shuffle([0] * nc)
+                own = random.Random("%s-feed-%d" % (track, n))
+                food = [p for p in FOOD if p in ws]
+                for k, p in enumerate(spread(food, n, 5)):
+                    items.append(i_hear_picture("%s-%d" % (pre, k), "vocabulary", n, "RL1VWK-I-2a", lang, "feed", p,
+                                                choose_others(own, food, nc - 1, [p]), own))
+            elif g == "river_hop":
+                own = random.Random("%s-hop-%d" % (track, n))
+                for k, p in enumerate(spread(ws[::3], n, 5)):
+                    items.append(i_hear_picture("%s-%d" % (pre, k), "vocabulary", n, "RL1VWK-I-2a", lang, "hop", p,
+                                                choose_others(own, ws, nc - 1, [p]), own))
+            elif g == "hidden_hunt":
                 for k, p in enumerate(spread(ws, n, 5)):
-                    items.append(i_hear_picture("%s-%d" % (pre, k), "vocabulary", n, "RL1VWK-I-2a", lang,
-                                                "feed" if g == "feed_buddy" else "hunt", p,
+                    items.append(i_hear_picture("%s-%d" % (pre, k), "vocabulary", n, "RL1VWK-I-2a", lang, "hunt", p,
                                                 choose_others(rng, ws, nc - 1, [p]), rng))
             elif g == "sound_baskets":
                 for k, p in enumerate(spread(ws, n, 5)):
@@ -640,16 +820,17 @@ def practice(track, rng):
                 pool = [p for p in ws if len(syl(p, lang)) == 2 and unique_parts(p, lang)]
                 for k, p in enumerate(spread(pool, n, 4)):
                     items.append(i_lock("%s-%d" % (pre, k), 3, lang, p, rng))
-            elif g == "bingo":
-                for k, right in enumerate(spread(SIGHT[lang], n, 5)):
-                    items.append(i_bingo("%s-%d" % (pre, k), 3, lang, right, choose_others(rng, SIGHT[lang], nc - 1 if n > 1 else 1, [right]), rng))
             elif g == "sentence_builder":
                 for k, s in enumerate(SENTENCES[lang][(n - 1) * 5:(n - 1) * 5 + 5]):
                     items.append(i_sentence("%s-%d" % (pre, k), 3, lang, s))
-            elif g == "echo_reading":
-                src = SENTENCES[lang][::-1]
-                for k, s in enumerate(spread(src[::-1], n, 3)):
-                    items.append(i_echo("%s-%d" % (pre, k), lang, s))
+            elif g == "word_match":
+                for k, pics in enumerate(match_rounds(lang, n, 4, nc, rng)):
+                    items.append(i_match("%s-%d" % (pre, k), 3, lang, pics))
+            elif g == "jumble":   # 3 letters at levels 1-3, 4 at 4-7, 5 at 8-10; own random stream
+                size = 3 if n <= 3 else (4 if n <= 7 else 5)
+                pool = jumble_words(lang, size, size) or jumble_words(lang, 3, size)
+                for k, p in enumerate(spread(pool, n, 5)):
+                    items.append(i_jumble("%s-%d" % (pre, k), 2, lang, p))
             elif g == "what_next":
                 pid = "%s-story" % pre
                 p, qs = i_next(pid, lang, NEXT_STORIES[lang][n - 1], 3, rng)
@@ -697,7 +878,16 @@ def practice(track, rng):
             for it in items:
                 it.pop("new", None)
             levels.append(items)
-        games[g] = levels
+        if g in GAME_WORLD:   # a game that left the game is drawn (same random stream) but not written
+            games[g] = levels
+        if g == "combo_lock":
+            # shortcut: Bingo was removed, but its old questions (made and thrown away) still use the shared seed
+            # here, so the games after it keep the same draft questions. Drop it at the next full content review.
+            for n in range(1, 11):
+                nc = n_choices(n)
+                for right in spread(SIGHT[lang], n, 5):
+                    choose_others(rng, SIGHT[lang], nc - 1 if n > 1 else 1, [right])
+                    rng.shuffle([0] * (nc if n > 1 else 2))
     return {"version": 1, "note": "Practice levels (D-047), generated by tools/content-gen. Draft for teacher review.",
             "games": games, "passages": passages}
 
@@ -777,8 +967,6 @@ def voice_lines(track, levels, tests, prac):
                 add(c["say"], lang, where + " (answer)")
         for cl in it.get("clues", []):
             add(cl, lang, where + " (clue)")
-        if it.get("sentence") and it["task_type"] == "echo":
-            add(it["sentence"], lang, where)
 
     for lv, data in levels.items():
         for it in data["items"]:

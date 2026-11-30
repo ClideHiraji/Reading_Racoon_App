@@ -1400,6 +1400,266 @@
    "explain": "It is cat.",
    "from_word": "car",
    "word_after": "cat"
+  },
+  {
+   "id": "xe-lj2-01",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the letters in order to spell the word you hear.",
+   "tts_text": "ant. Put the letters in order to spell the word you hear.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "letters",
+   "picture": "ant",
+   "tiles": [
+    "a",
+    "n",
+    "t"
+   ],
+   "answer": "a|n|t",
+   "audio": {
+    "kind": "word",
+    "value": "ant"
+   },
+   "hint": "Say each word slowly. Listen to its first sound.",
+   "explain": "It is ant."
+  },
+  {
+   "id": "xe-lj2-02",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the letters in order to spell the word you hear.",
+   "tts_text": "bag. Put the letters in order to spell the word you hear.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "letters",
+   "picture": "bag",
+   "tiles": [
+    "b",
+    "a",
+    "g"
+   ],
+   "answer": "b|a|g",
+   "audio": {
+    "kind": "word",
+    "value": "bag"
+   },
+   "hint": "Say each word slowly. Listen to its first sound.",
+   "explain": "It is bag."
+  },
+  {
+   "id": "xe-lj2-03",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the letters in order to spell the word you hear.",
+   "tts_text": "box. Put the letters in order to spell the word you hear.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "letters",
+   "picture": "box",
+   "tiles": [
+    "b",
+    "o",
+    "x"
+   ],
+   "answer": "b|o|x",
+   "audio": {
+    "kind": "word",
+    "value": "box"
+   },
+   "hint": "Say each word slowly. Listen to its first sound.",
+   "explain": "It is box."
+  },
+  {
+   "id": "xe-lj2-04",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the letters in order to spell the word you hear.",
+   "tts_text": "bus. Put the letters in order to spell the word you hear.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "letters",
+   "picture": "bus",
+   "tiles": [
+    "b",
+    "u",
+    "s"
+   ],
+   "answer": "b|u|s",
+   "audio": {
+    "kind": "word",
+    "value": "bus"
+   },
+   "hint": "Say each word slowly. Listen to its first sound.",
+   "explain": "It is bus."
+  },
+  {
+   "id": "xe-lj2-05",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the letters in order to spell the word you hear.",
+   "tts_text": "car. Put the letters in order to spell the word you hear.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "letters",
+   "picture": "car",
+   "tiles": [
+    "c",
+    "a",
+    "r"
+   ],
+   "answer": "c|a|r",
+   "audio": {
+    "kind": "word",
+    "value": "car"
+   },
+   "hint": "Say each word slowly. Listen to its first sound.",
+   "explain": "It is car."
+  },
+  {
+   "id": "xe-lj2-06",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the letters in order to spell the word you hear.",
+   "tts_text": "cat. Put the letters in order to spell the word you hear.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "letters",
+   "picture": "cat",
+   "tiles": [
+    "c",
+    "a",
+    "t"
+   ],
+   "answer": "c|a|t",
+   "audio": {
+    "kind": "word",
+    "value": "cat"
+   },
+   "hint": "Say each word slowly. Listen to its first sound.",
+   "explain": "It is cat."
+  },
+  {
+   "id": "xe-lj2-07",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the letters in order to spell the word you hear.",
+   "tts_text": "cow. Put the letters in order to spell the word you hear.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "letters",
+   "picture": "cow",
+   "tiles": [
+    "c",
+    "o",
+    "w"
+   ],
+   "answer": "c|o|w",
+   "audio": {
+    "kind": "word",
+    "value": "cow"
+   },
+   "hint": "Say each word slowly. Listen to its first sound.",
+   "explain": "It is cow."
+  },
+  {
+   "id": "xe-lj2-08",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the letters in order to spell the word you hear.",
+   "tts_text": "cup. Put the letters in order to spell the word you hear.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "letters",
+   "picture": "cup",
+   "tiles": [
+    "c",
+    "u",
+    "p"
+   ],
+   "answer": "c|u|p",
+   "audio": {
+    "kind": "word",
+    "value": "cup"
+   },
+   "hint": "Say each word slowly. Listen to its first sound.",
+   "explain": "It is cup."
+  },
+  {
+   "id": "xe-lj2-09",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the letters in order to spell the word you hear.",
+   "tts_text": "dog. Put the letters in order to spell the word you hear.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "letters",
+   "picture": "dog",
+   "tiles": [
+    "d",
+    "o",
+    "g"
+   ],
+   "answer": "d|o|g",
+   "audio": {
+    "kind": "word",
+    "value": "dog"
+   },
+   "hint": "Say each word slowly. Listen to its first sound.",
+   "explain": "It is dog."
+  },
+  {
+   "id": "xe-lj2-10",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the letters in order to spell the word you hear.",
+   "tts_text": "ear. Put the letters in order to spell the word you hear.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "letters",
+   "picture": "ear",
+   "tiles": [
+    "e",
+    "a",
+    "r"
+   ],
+   "answer": "e|a|r",
+   "audio": {
+    "kind": "word",
+    "value": "ear"
+   },
+   "hint": "Say each word slowly. Listen to its first sound.",
+   "explain": "It is ear."
   }
  ]
 }

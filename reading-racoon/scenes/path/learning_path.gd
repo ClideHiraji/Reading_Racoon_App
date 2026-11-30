@@ -11,9 +11,9 @@ const SIDE_W := 300.0
 
 var _guide: Raccoon
 var _bubble: SpeechBubble
+static var _last_stone := {}   # world -> the stone Racoon stood on last time (he hops from it to the next)
 var _focus_trail: WorldTrail
 var _focus_idx := -1
-var _side_guide := false   # Racoon stands beside the map, not on the trail
 
 
 func _ready() -> void:
@@ -51,8 +51,7 @@ func _ready() -> void:
 	_say(GameState.line("chest" if chest_waiting else "path_hello"), "happy")
 
 
-## The top bar clears a notch. On a laptop the map moves right and Racoon stands on his mat
-## in the column on the left, talking from there.
+## The top bar clears a notch. On a laptop the map sits in the middle of the screen.
 func _fit_shape() -> void:
 	var safe := Kit.insets()
 	var bar: StyleBoxFlat = $TopBar.get_theme_stylebox("panel").duplicate()
@@ -62,39 +61,17 @@ func _fit_shape() -> void:
 	scroll.offset_top += safe.top
 	if not Kit.landscape():
 		return
-	scroll.offset_left = 40 + SIDE_W + 24
-	scroll.offset_right = -24
-	var cx := 40 + SIDE_W / 2
-	var mat := BanigMat.new()
-	mat.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	_pin(mat, cx - 140, cx + 140, -84, -28)
-	_guide = Raccoon.new()
-	_pin(_guide, cx - 120, cx + 120, -296, -56)
-	_bubble = SpeechBubble.new()
-	_bubble.tail = "down"
-	_bubble.tail_x = SIDE_W / 2 - 40
-	_pin(_bubble, 40, 40 + SIDE_W, -406, -316)
-	_bubble.grow_vertical = Control.GROW_DIRECTION_BEGIN
-	_side_guide = true
-
-
-## Adds `node` anchored to the bottom-left corner at these offsets.
-func _pin(node: Control, left: float, right: float, top: float, bottom: float) -> void:
-	node.anchor_top = 1.0
-	node.anchor_bottom = 1.0
-	node.offset_left = left
-	node.offset_right = right
-	node.offset_top = top
-	node.offset_bottom = bottom
-	add_child(node)
+	# A laptop: the map in the middle, as wide as before; Racoon stands on it beside his lesson, like on a phone.
+	var side := (40 + SIDE_W + 48) / 2.0
+	scroll.offset_left = side
+	scroll.offset_right = -side
 
 
 func _build() -> void:
 	for c in content.get_children():
 		c.queue_free()
-	if not _side_guide:
-		_guide = null
-		_bubble = null
+	_guide = null
+	_bubble = null
 	_focus_trail = null
 	content.add_child(_spacer(28))
 	if GameState.needs_pretest():
@@ -106,6 +83,11 @@ func _build() -> void:
 	for level in range(1, SkillCatalog.MAX_LEVEL + 1):
 		_add_world(level)
 	content.add_child(_spacer(140))
+	# A drag that starts on a card, a banner or Racoon must still scroll the map (like the Closet):
+	# nothing on the map keeps the touch to itself; buttons still get their taps.
+	for n in content.find_children("*", "Control", true, false):
+		if (n as Control).mouse_filter == Control.MOUSE_FILTER_STOP:
+			(n as Control).mouse_filter = Control.MOUSE_FILTER_PASS
 	await get_tree().process_frame
 	await get_tree().process_frame
 
@@ -127,21 +109,20 @@ func _add_world(level: int) -> void:
 	trail.setup(layout, color, info.scene)
 	trail.node_pressed.connect(_on_node_pressed.bind(level))
 	content.add_child(trail)
+	trail.dark = not unlocked   # locked: dark and untappable until the world before is finished
 	if _focus_trail == null and unlocked:
 		var idx := 0 if not nodes_open else trail.focus_index()
 		if idx < 0 and (level == GameState.model.highest_unlocked or level == GameState.content_max_level()):
 			idx = trail.nodes.size() - 1
 		if idx >= 0:
-			_place_guide(trail, idx)
+			_place_guide(trail, idx, level)
 
 
 ## The raccoon stands beside the node to play, on the side with more room,
 ## with its speech bubble underneath.
-func _place_guide(trail: WorldTrail, idx: int) -> void:
+func _place_guide(trail: WorldTrail, idx: int, level := 0) -> void:
 	_focus_trail = trail
 	_focus_idx = idx
-	if _side_guide:
-		return
 	_guide = Raccoon.new()
 	_guide.custom_minimum_size = Vector2(160, 160)
 	_guide.size = Vector2(160, 160)
@@ -149,12 +130,23 @@ func _place_guide(trail: WorldTrail, idx: int) -> void:
 	_bubble.tail = "up"
 	trail.add_child(_guide)
 	trail.add_child(_bubble)
-	var left := trail.row_offset(idx) >= 0.0
+	# Racoon stands on the stepping stone beside the lesson to play; after a lesson he hops from the last one.
+	var from: int = _last_stone.get(level, idx)
+	_last_stone[level] = idx
 	trail.resized.connect(func():
-		var c := trail.node_center(idx)
-		var x := 20.0 if left else trail.size.x - 180.0
-		_guide.position = Vector2(x, c.y - 96)
-		_bubble.position = Vector2(clampf(x - 4, 16, trail.size.x - 320), c.y + 76))
+		var feet := trail.rock_spot(idx)
+		_guide.position = feet - Vector2(80, 150)
+		_bubble.position = Vector2(clampf(feet.x - 84, 16, trail.size.x - 320), feet.y + 30)
+		if from != idx and not _guide.has_meta("hopped"):
+			_guide.set_meta("hopped", true)
+			var old := trail.rock_spot(from) - Vector2(80, 150)
+			var mid := (old + _guide.position) / 2.0 - Vector2(0, 90)
+			var to := _guide.position
+			_guide.position = old
+			var t := _guide.create_tween().set_trans(Tween.TRANS_QUAD)
+			t.tween_interval(0.5)
+			t.tween_property(_guide, "position", mid, 0.3).set_ease(Tween.EASE_OUT)
+			t.tween_property(_guide, "position", to, 0.3).set_ease(Tween.EASE_IN))
 
 
 ## Read positions now, after layout has settled (earlier values can be stale).
@@ -299,17 +291,49 @@ func _on_node_pressed(n: Dictionary, node: PathNode, level: int) -> void:
 					await _build()
 					scroll.scroll_vertical = at
 					_say(GameState.talk("path_treasure", [coins]), "celebrate")
+					_coins_popup(coins)   # only the first time: an open chest says nothing again
 				"open":
-					_say(GameState.talk("path_chest_opened"), "happy")
+					pass   # already opened: no message again
 				_:
 					_say(GameState.talk("path_chest_two"), "thinking")
 					_shake(node)
 		"trophy":
-			if n.state == "won":
+			if n.state == "won":   # a button that plays the world's guardian scene again (no new rewards)
 				Sfx.play("fanfare")
-				_say(GameState.talk("path_cleared", [world_name]), "celebrate")
+				var how := "finish" if GameState.path.world(level).done > 0 else "skip"
+				GameState.play_stories(["guardian_%d_%s" % [level, how]])
 			else:
 				_say(GameState.talk("path_trophy"), "encourage")
+
+
+## The chest's one pop-up: the coins it gave. Tapping anywhere on it closes it.
+func _coins_popup(coins: int) -> void:
+	var dim := ColorRect.new()
+	dim.color = Color(0.23, 0.16, 0.12, 0.45)
+	dim.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	add_child(dim)
+	var card := PanelContainer.new()
+	card.add_theme_stylebox_override("panel", _paper_box(Palette.CARD, 32, 8))
+	var col := VBoxContainer.new()
+	col.alignment = BoxContainer.ALIGNMENT_CENTER
+	col.add_theme_constant_override("separation", 14)
+	card.add_child(col)
+	col.add_child(Icons.picture_rect("coins", 120.0))
+	var l := _label(GameState.talk("path_treasure", [coins]), 40, Palette.INK, true)
+	l.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	col.add_child(l)
+	var ok := ChunkyButton.new()
+	ok.text = "OK"
+	ok.face_color = Palette.ORANGE
+	ok.custom_minimum_size = Vector2(220, 90)
+	ok.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
+	col.add_child(ok)
+	var center := CenterContainer.new()
+	center.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	center.add_child(card)
+	dim.add_child(center)
+	ok.pressed.connect(dim.queue_free)
+	Kit.pop(card, 1.08)
 
 
 func _say(text: String, mood: String) -> void:
@@ -326,11 +350,12 @@ func _shake(node: Control) -> void:
 		t.tween_property(node, "position:x", x + d, 0.05)
 
 
-## A storybook button in the top bar: the opening story again.
+## A storybook button in the top bar: the opening story again (only after the pre-test, once it was told).
 func _add_story_button() -> void:
-	if not GameState.story.seen.has("opening"):
+	if GameState.needs_pretest() or not GameState.story.seen.has("opening"):
 		return
 	var b := ChunkyButton.new()
+	b.name = "StoryButton"
 	b.icon_name = "stories"
 	b.icon_px = 44
 	b.expand_icon = true

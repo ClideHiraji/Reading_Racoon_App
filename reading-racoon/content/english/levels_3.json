@@ -2383,6 +2383,602 @@
    },
    "hint": "Say it slowly and clap for each part.",
    "explain": "Flower has 2 parts: flow-er."
+  },
+  {
+   "id": "xe-wm3-01",
+   "sub_skill": "vocabulary",
+   "level": 3,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "word_match",
+   "prompt": "Draw a line from each word to its picture.",
+   "tts_text": "Draw a line from each word to its picture.",
+   "recovery": false,
+   "tier": 1,
+   "pairs": [
+    {
+     "id": "leaf",
+     "picture": "leaf",
+     "label": "leaf"
+    },
+    {
+     "id": "moon",
+     "picture": "moon",
+     "label": "moon"
+    },
+    {
+     "id": "pear",
+     "picture": "pear",
+     "label": "pear"
+    }
+   ],
+   "answer": "leaf|moon|pear",
+   "hint": "Read each word slowly. Which picture is it?",
+   "explain": "leaf, moon, pear"
+  },
+  {
+   "id": "xe-wm3-02",
+   "sub_skill": "vocabulary",
+   "level": 3,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "word_match",
+   "prompt": "Draw a line from each word to its picture.",
+   "tts_text": "Draw a line from each word to its picture.",
+   "recovery": false,
+   "tier": 1,
+   "pairs": [
+    {
+     "id": "bread",
+     "picture": "bread",
+     "label": "bread"
+    },
+    {
+     "id": "chair",
+     "picture": "chair",
+     "label": "chair"
+    },
+    {
+     "id": "glass",
+     "picture": "glass",
+     "label": "glass"
+    }
+   ],
+   "answer": "bread|chair|glass",
+   "hint": "Read each word slowly. Which picture is it?",
+   "explain": "bread, chair, glass"
+  },
+  {
+   "id": "xe-wm3-03",
+   "sub_skill": "vocabulary",
+   "level": 3,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "word_match",
+   "prompt": "Draw a line from each word to its picture.",
+   "tts_text": "Draw a line from each word to its picture.",
+   "recovery": false,
+   "tier": 1,
+   "pairs": [
+    {
+     "id": "house",
+     "picture": "house",
+     "label": "house"
+    },
+    {
+     "id": "mango",
+     "picture": "mango",
+     "label": "mango"
+    },
+    {
+     "id": "shirt",
+     "picture": "shirt",
+     "label": "shirt"
+    }
+   ],
+   "answer": "house|mango|shirt",
+   "hint": "Read each word slowly. Which picture is it?",
+   "explain": "house, mango, shirt"
+  },
+  {
+   "id": "xe-wm3-04",
+   "sub_skill": "vocabulary",
+   "level": 3,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "word_match",
+   "prompt": "Draw a line from each word to its picture.",
+   "tts_text": "Draw a line from each word to its picture.",
+   "recovery": false,
+   "tier": 1,
+   "pairs": [
+    {
+     "id": "table",
+     "picture": "table",
+     "label": "table"
+    },
+    {
+     "id": "water",
+     "picture": "water",
+     "label": "water"
+    },
+    {
+     "id": "ball",
+     "picture": "ball",
+     "label": "ball"
+    }
+   ],
+   "answer": "table|water|ball",
+   "hint": "Read each word slowly. Which picture is it?",
+   "explain": "table, water, ball"
+  },
+  {
+   "id": "xe-wm3-05",
+   "sub_skill": "vocabulary",
+   "level": 3,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "word_match",
+   "prompt": "Draw a line from each word to its picture.",
+   "tts_text": "Draw a line from each word to its picture.",
+   "recovery": false,
+   "tier": 1,
+   "pairs": [
+    {
+     "id": "cake",
+     "picture": "cake",
+     "label": "cake"
+    },
+    {
+     "id": "duck",
+     "picture": "duck",
+     "label": "duck"
+    },
+    {
+     "id": "fish",
+     "picture": "fish",
+     "label": "fish"
+    },
+    {
+     "id": "gift",
+     "picture": "gift",
+     "label": "gift"
+    }
+   ],
+   "answer": "cake|duck|fish|gift",
+   "hint": "Read each word slowly. Which picture is it?",
+   "explain": "cake, duck, fish, gift"
+  },
+  {
+   "id": "xe-wm3-06",
+   "sub_skill": "vocabulary",
+   "level": 3,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "word_match",
+   "prompt": "Draw a line from each word to its picture.",
+   "tts_text": "Draw a line from each word to its picture.",
+   "recovery": false,
+   "tier": 1,
+   "pairs": [
+    {
+     "id": "leaf",
+     "picture": "leaf",
+     "label": "leaf"
+    },
+    {
+     "id": "moon",
+     "picture": "moon",
+     "label": "moon"
+    },
+    {
+     "id": "pear",
+     "picture": "pear",
+     "label": "pear"
+    },
+    {
+     "id": "star",
+     "picture": "star",
+     "label": "star"
+    }
+   ],
+   "answer": "leaf|moon|pear|star",
+   "hint": "Read each word slowly. Which picture is it?",
+   "explain": "leaf, moon, pear, star"
+  },
+  {
+   "id": "xe-wm3-07",
+   "sub_skill": "vocabulary",
+   "level": 3,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "word_match",
+   "prompt": "Draw a line from each word to its picture.",
+   "tts_text": "Draw a line from each word to its picture.",
+   "recovery": false,
+   "tier": 1,
+   "pairs": [
+    {
+     "id": "cloud",
+     "picture": "cloud",
+     "label": "cloud"
+    },
+    {
+     "id": "glass",
+     "picture": "glass",
+     "label": "glass"
+    },
+    {
+     "id": "heart",
+     "picture": "heart",
+     "label": "heart"
+    },
+    {
+     "id": "mango",
+     "picture": "mango",
+     "label": "mango"
+    }
+   ],
+   "answer": "cloud|glass|heart|mango",
+   "hint": "Read each word slowly. Which picture is it?",
+   "explain": "cloud, glass, heart, mango"
+  },
+  {
+   "id": "xe-wm3-08",
+   "sub_skill": "vocabulary",
+   "level": 3,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "word_match",
+   "prompt": "Draw a line from each word to its picture.",
+   "tts_text": "Draw a line from each word to its picture.",
+   "recovery": false,
+   "tier": 1,
+   "pairs": [
+    {
+     "id": "shoes",
+     "picture": "shoes",
+     "label": "shoes"
+    },
+    {
+     "id": "table",
+     "picture": "table",
+     "label": "table"
+    },
+    {
+     "id": "water",
+     "picture": "water",
+     "label": "water"
+    },
+    {
+     "id": "ball",
+     "picture": "ball",
+     "label": "ball"
+    }
+   ],
+   "answer": "shoes|table|water|ball",
+   "hint": "Read each word slowly. Which picture is it?",
+   "explain": "shoes, table, water, ball"
+  },
+  {
+   "id": "xe-sb3-01",
+   "sub_skill": "phonics",
+   "level": 3,
+   "competency": "RL1PWS-II-5",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read the word. How many parts does apple have? One stone for each part.",
+   "tts_text": "Read the word. How many parts does apple have? One stone for each part.",
+   "recovery": false,
+   "tier": 1,
+   "picture": "apple",
+   "word": "apple",
+   "count": "syllables",
+   "audio": {
+    "kind": "word",
+    "value": "apple"
+   },
+   "choices": [
+    {
+     "id": "1",
+     "label": "1"
+    },
+    {
+     "id": "2",
+     "label": "2"
+    },
+    {
+     "id": "3",
+     "label": "3"
+    },
+    {
+     "id": "4",
+     "label": "4"
+    }
+   ],
+   "answer": "2",
+   "hint": "Say it slowly and clap for each part.",
+   "explain": "Apple has 2 parts: ap-ple."
+  },
+  {
+   "id": "xe-sb3-02",
+   "sub_skill": "phonics",
+   "level": 3,
+   "competency": "RL1PWS-II-5",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read the word. How many parts does banana have? One stone for each part.",
+   "tts_text": "Read the word. How many parts does banana have? One stone for each part.",
+   "recovery": false,
+   "tier": 1,
+   "picture": "banana",
+   "word": "banana",
+   "count": "syllables",
+   "audio": {
+    "kind": "word",
+    "value": "banana"
+   },
+   "choices": [
+    {
+     "id": "1",
+     "label": "1"
+    },
+    {
+     "id": "2",
+     "label": "2"
+    },
+    {
+     "id": "3",
+     "label": "3"
+    },
+    {
+     "id": "4",
+     "label": "4"
+    }
+   ],
+   "answer": "3",
+   "hint": "Say it slowly and clap for each part.",
+   "explain": "Banana has 3 parts: ba-na-na."
+  },
+  {
+   "id": "xe-sb3-03",
+   "sub_skill": "phonics",
+   "level": 3,
+   "competency": "RL1PWS-II-5",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read the word. How many parts does watermelon have? One stone for each part.",
+   "tts_text": "Read the word. How many parts does watermelon have? One stone for each part.",
+   "recovery": false,
+   "tier": 1,
+   "picture": "watermelon",
+   "word": "watermelon",
+   "count": "syllables",
+   "audio": {
+    "kind": "word",
+    "value": "watermelon"
+   },
+   "choices": [
+    {
+     "id": "1",
+     "label": "1"
+    },
+    {
+     "id": "2",
+     "label": "2"
+    },
+    {
+     "id": "3",
+     "label": "3"
+    },
+    {
+     "id": "4",
+     "label": "4"
+    }
+   ],
+   "answer": "4",
+   "hint": "Say it slowly and clap for each part.",
+   "explain": "Watermelon has 4 parts: wa-ter-mel-on."
+  },
+  {
+   "id": "xe-sb3-04",
+   "sub_skill": "phonics",
+   "level": 3,
+   "competency": "RL1PWS-II-5",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read the word. How many parts does mango have? One stone for each part.",
+   "tts_text": "Read the word. How many parts does mango have? One stone for each part.",
+   "recovery": false,
+   "tier": 1,
+   "picture": "mango",
+   "word": "mango",
+   "count": "syllables",
+   "audio": {
+    "kind": "word",
+    "value": "mango"
+   },
+   "choices": [
+    {
+     "id": "1",
+     "label": "1"
+    },
+    {
+     "id": "2",
+     "label": "2"
+    },
+    {
+     "id": "3",
+     "label": "3"
+    },
+    {
+     "id": "4",
+     "label": "4"
+    }
+   ],
+   "answer": "2",
+   "hint": "Say it slowly and clap for each part.",
+   "explain": "Mango has 2 parts: man-go."
+  },
+  {
+   "id": "xe-sb3-05",
+   "sub_skill": "phonics",
+   "level": 3,
+   "competency": "RL1PWS-II-5",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read the word. How many parts does tomato have? One stone for each part.",
+   "tts_text": "Read the word. How many parts does tomato have? One stone for each part.",
+   "recovery": false,
+   "tier": 1,
+   "picture": "tomato",
+   "word": "tomato",
+   "count": "syllables",
+   "audio": {
+    "kind": "word",
+    "value": "tomato"
+   },
+   "choices": [
+    {
+     "id": "1",
+     "label": "1"
+    },
+    {
+     "id": "2",
+     "label": "2"
+    },
+    {
+     "id": "3",
+     "label": "3"
+    },
+    {
+     "id": "4",
+     "label": "4"
+    }
+   ],
+   "answer": "3",
+   "hint": "Say it slowly and clap for each part.",
+   "explain": "Tomato has 3 parts: to-ma-to."
+  },
+  {
+   "id": "xe-sb3-06",
+   "sub_skill": "phonics",
+   "level": 3,
+   "competency": "RL1PWS-II-5",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read the word. How many parts does table have? One stone for each part.",
+   "tts_text": "Read the word. How many parts does table have? One stone for each part.",
+   "recovery": false,
+   "tier": 1,
+   "picture": "table",
+   "word": "table",
+   "count": "syllables",
+   "audio": {
+    "kind": "word",
+    "value": "table"
+   },
+   "choices": [
+    {
+     "id": "1",
+     "label": "1"
+    },
+    {
+     "id": "2",
+     "label": "2"
+    },
+    {
+     "id": "3",
+     "label": "3"
+    },
+    {
+     "id": "4",
+     "label": "4"
+    }
+   ],
+   "answer": "2",
+   "hint": "Say it slowly and clap for each part.",
+   "explain": "Table has 2 parts: ta-ble."
+  },
+  {
+   "id": "xe-sb3-07",
+   "sub_skill": "phonics",
+   "level": 3,
+   "competency": "RL1PWS-II-5",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read the word. How many parts does carabao have? One stone for each part.",
+   "tts_text": "Read the word. How many parts does carabao have? One stone for each part.",
+   "recovery": false,
+   "tier": 1,
+   "picture": "carabao",
+   "word": "carabao",
+   "count": "syllables",
+   "audio": {
+    "kind": "word",
+    "value": "carabao"
+   },
+   "choices": [
+    {
+     "id": "1",
+     "label": "1"
+    },
+    {
+     "id": "2",
+     "label": "2"
+    },
+    {
+     "id": "3",
+     "label": "3"
+    },
+    {
+     "id": "4",
+     "label": "4"
+    }
+   ],
+   "answer": "3",
+   "hint": "Say it slowly and clap for each part.",
+   "explain": "Carabao has 3 parts: car-a-bao."
+  },
+  {
+   "id": "xe-sb3-08",
+   "sub_skill": "phonics",
+   "level": 3,
+   "competency": "RL1PWS-II-5",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read the word. How many parts does water have? One stone for each part.",
+   "tts_text": "Read the word. How many parts does water have? One stone for each part.",
+   "recovery": false,
+   "tier": 1,
+   "picture": "water",
+   "word": "water",
+   "count": "syllables",
+   "audio": {
+    "kind": "word",
+    "value": "water"
+   },
+   "choices": [
+    {
+     "id": "1",
+     "label": "1"
+    },
+    {
+     "id": "2",
+     "label": "2"
+    },
+    {
+     "id": "3",
+     "label": "3"
+    },
+    {
+     "id": "4",
+     "label": "4"
+    }
+   ],
+   "answer": "2",
+   "hint": "Say it slowly and clap for each part.",
+   "explain": "Water has 2 parts: wa-ter."
   }
  ]
 }

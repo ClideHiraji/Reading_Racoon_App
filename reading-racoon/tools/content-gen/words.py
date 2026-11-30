@@ -12,7 +12,7 @@ WORDS = {
     "ball": ("ball", "bo-la", "bo-la"),
     "banana": ("ba-na-na", "sa-ging", "sa-ging"),
     "bear": ("bear", "o-so", "o-so"),
-    "bee": ("bee", "bu-bu-yog", "put-yu-kan"),
+    "bee": ("bee", "bu-bu-yog", "bu-yog"),
     "bird": ("bird", "i-bon", "lang-gam"),
     "boat": ("boat", "bang-ka", "sa-ka-yan"),
     "book": ("book", "lib-ro", "lib-ro"),
@@ -118,7 +118,7 @@ LOOKALIKE = {"b": "d", "d": "b", "p": "q", "m": "n", "n": "m", "u": "n", "a": "o
 COMPUTER = ["MOUSE", "MONITOR", "KEYBOARD", "PRINTER", "SPEAKER", "LAPTOP", "SCREEN", "CABLE",
             "CLICK", "TYPE", "WIFI", "FILE", "SAVE", "PRINT", "KEYS"]
 
-# Sentences to build (Sentence Builder) and to read aloud (Echo Reading), easy to hard.
+# Sentences to build (Sentence Builder), easy to hard.
 # No word twice in one sentence (tiles are matched by their words).
 SENTENCES = {
     "en": [

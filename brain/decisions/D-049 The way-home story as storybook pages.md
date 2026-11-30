@@ -14,6 +14,8 @@ not videos, for now (the user's choice).
 
 - **Opening:** 6 pages the first time Adventure opens, before the pre-test (home, clouds, storm, waking up, Kidlap,
   the map). A Skip button; "Watch again" on the path afterwards.
+  **Changed 2026-11-29 ([[D-054 The story starts after the pre-test]]):** the opening plays the first time the map
+  opens after the pre-test is finished, and "Watch again" shows only after the pre-test.
 - **Guardians:** at the end of each world its guardian (Kidlap the firefly, Silip the tarsier, Baw the carabao,
   Pawi the sea turtle, Haribon the Philippine eagle) says the finish line, or the skip line when the pre-test
   placed the child past the world, and gives a charm.

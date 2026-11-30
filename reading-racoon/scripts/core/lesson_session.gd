@@ -80,8 +80,7 @@ func next_item() -> Dictionary:
 	_response = {}
 	# Finish one story's questions before starting another, so the child
 	# reads each story once even when other skills come in between.
-	current = bank.pick(target.skill, target.level, recovery_items, used_ids, last_id, rng, story,
-			_likes if style != "" else Callable())
+	current = _pick(target.skill, target.level, recovery_items)
 	if current.is_empty():
 		# No content for that skill-level: fall back to any skill with items here.
 		for skill in SkillCatalog.active_skills(level):
@@ -96,9 +95,27 @@ func next_item() -> Dictionary:
 	return current
 
 
-## True when the lesson's style can show `item`, so the lesson picks it first.
+## True when the lesson's game can show `item` (GameStyles.lesson_takes).
 func _likes(item: Dictionary) -> bool:
-	return GameStyles.accepts(style, item)
+	return GameStyles.lesson_takes(style, item)
+
+
+## Every question in a lesson (the rescue too) is one its game can show: from the skill BKT chose when the game
+## has some, else another skill at that level, else at the lesson's level. Only when the game has no question
+## at all does any question come (in its own look).
+## Debug by hand: print(GameStyles.lesson_takes(style, current)) after next_item().
+func _pick(skill: String, lvl: int, recovery: bool) -> Dictionary:
+	if style != "":
+		var ways := [[skill, lvl, recovery], [skill, lvl, false]]
+		for s in SkillCatalog.active_skills(lvl):
+			ways.append([s, lvl, false])
+		for s in SkillCatalog.active_skills(level):
+			ways.append([s, level, false])
+		for w in ways:
+			var it := bank.pick(w[0], w[1], w[2], used_ids, last_id, rng, story, _likes, true)
+			if not it.is_empty():
+				return it
+	return bank.pick(skill, lvl, recovery, used_ids, last_id, rng, story)
 
 
 ## Scores one try at the current item. Returns what the UI needs:

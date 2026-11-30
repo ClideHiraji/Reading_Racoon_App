@@ -1,6 +1,6 @@
 extends VBoxContainer
-## Put-it-in-order task: build a word from syllable tiles, a sentence from word tiles,
-## or put story events in order.
+## Put-it-in-order task: build a word from syllable tiles (or from letter tiles: Letter Jumble),
+## a sentence from word tiles, or put story events in order.
 ## Tap a tile to put it in the next empty slot, or drag it to any slot (a full slot
 ## gives its tile back). Tap a placed tile to take it back.
 ## The answer is the tile keys joined with "|", sent once every slot is full.
@@ -10,7 +10,7 @@ signal answered(answer: String, ms: int)
 const ANDIKA := preload("res://assets/fonts/Andika-Bold.ttf")
 
 var _item := {}
-var _variant := "sentence"         # syllables | sentence | sequence
+var _variant := "sentence"         # syllables | letters | sentence | sequence
 var look := ""                     # "train": Syllable Train's engine and rails (set before setup)
 var _slot_box: Container
 var _slots: Array[Control] = []
@@ -100,6 +100,9 @@ func _tile_button(t) -> ChunkyButton:
 		"syllables":
 			b.add_theme_font_size_override("font_size", 64)
 			b.custom_minimum_size = Vector2(150, 120)
+		"letters":
+			b.add_theme_font_size_override("font_size", 64)
+			b.custom_minimum_size = Vector2(110, 120)
 		"sentence":
 			b.add_theme_font_size_override("font_size", 44)
 			b.custom_minimum_size = Vector2(110, 96)
@@ -124,6 +127,8 @@ func _slot(i: int) -> Control:
 	match _variant:
 		"syllables":
 			s.custom_minimum_size = Vector2(150, 120)
+		"letters":
+			s.custom_minimum_size = Vector2(110, 120)
 		"sentence":
 			s.custom_minimum_size = Vector2(110, 96)
 		_:
@@ -247,6 +252,8 @@ func answer_text(answer: String) -> String:
 	match _variant:
 		"syllables":
 			return "-".join(parts)
+		"letters":
+			return "".join(parts)
 		"sequence":
 			return "  ".join(range(parts.size()).map(func(i): return "%d. %s" % [i + 1, parts[i]]))
 	return " ".join(parts)

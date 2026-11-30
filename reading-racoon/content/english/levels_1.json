@@ -983,7 +983,8 @@
     "value": "a"
    },
    "hint": "Say each word slowly. Listen to its first sound.",
-   "explain": "Ant starts with a."
+   "explain": "Ant starts with a.",
+   "variant": "sound_baskets"
   },
   {
    "id": "xe-fs1-02",
@@ -1022,7 +1023,8 @@
     "value": "b"
    },
    "hint": "Say each word slowly. Listen to its first sound.",
-   "explain": "Bag starts with b."
+   "explain": "Bag starts with b.",
+   "variant": "sound_baskets"
   },
   {
    "id": "xe-fs1-03",
@@ -1061,7 +1063,8 @@
     "value": "c"
    },
    "hint": "Say each word slowly. Listen to its first sound.",
-   "explain": "Car starts with c."
+   "explain": "Car starts with c.",
+   "variant": "sound_baskets"
   },
   {
    "id": "xe-fs1-04",
@@ -1100,7 +1103,8 @@
     "value": "d"
    },
    "hint": "Say each word slowly. Listen to its first sound.",
-   "explain": "Dog starts with d."
+   "explain": "Dog starts with d.",
+   "variant": "sound_baskets"
   },
   {
    "id": "xe-fs1-05",
@@ -1139,7 +1143,8 @@
     "value": "e"
    },
    "hint": "Say each word slowly. Listen to its first sound.",
-   "explain": "Ear starts with e."
+   "explain": "Ear starts with e.",
+   "variant": "sound_baskets"
   },
   {
    "id": "xe-fs1-06",
@@ -1178,7 +1183,1256 @@
     "value": "h"
    },
    "hint": "Say each word slowly. Listen to its first sound.",
-   "explain": "Hat starts with h."
+   "explain": "Hat starts with h.",
+   "variant": "sound_baskets"
+  },
+  {
+   "id": "xe-fd1-01",
+   "sub_skill": "phonological_awareness",
+   "level": 1,
+   "competency": "RL1PA-I-5",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Which food starts with this sound?",
+   "tts_text": "a. Which food starts with this sound?",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "mango",
+     "picture": "mango",
+     "say": "mango",
+     "label": "mango"
+    },
+    {
+     "id": "apple",
+     "picture": "apple",
+     "say": "apple",
+     "label": "apple"
+    },
+    {
+     "id": "coconut",
+     "picture": "coconut",
+     "say": "coconut",
+     "label": "coconut"
+    }
+   ],
+   "answer": "apple",
+   "audio": {
+    "kind": "sound",
+    "value": "a"
+   },
+   "hint": "Say each word slowly. Listen to its first sound.",
+   "explain": "Apple starts with a.",
+   "variant": "feed_buddy"
+  },
+  {
+   "id": "xe-fd1-02",
+   "sub_skill": "phonological_awareness",
+   "level": 1,
+   "competency": "RL1PA-I-5",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Which food starts with this sound?",
+   "tts_text": "b. Which food starts with this sound?",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "banana",
+     "picture": "banana",
+     "say": "banana",
+     "label": "banana"
+    },
+    {
+     "id": "coconut",
+     "picture": "coconut",
+     "say": "coconut",
+     "label": "coconut"
+    },
+    {
+     "id": "corn",
+     "picture": "corn",
+     "say": "corn",
+     "label": "corn"
+    }
+   ],
+   "answer": "banana",
+   "audio": {
+    "kind": "sound",
+    "value": "b"
+   },
+   "hint": "Say each word slowly. Listen to its first sound.",
+   "explain": "Banana starts with b.",
+   "variant": "feed_buddy"
+  },
+  {
+   "id": "xe-fd1-03",
+   "sub_skill": "phonological_awareness",
+   "level": 1,
+   "competency": "RL1PA-I-5",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Which food starts with this sound?",
+   "tts_text": "c. Which food starts with this sound?",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "watermelon",
+     "picture": "watermelon",
+     "say": "watermelon",
+     "label": "watermelon"
+    },
+    {
+     "id": "mango",
+     "picture": "mango",
+     "say": "mango",
+     "label": "mango"
+    },
+    {
+     "id": "coconut",
+     "picture": "coconut",
+     "say": "coconut",
+     "label": "coconut"
+    }
+   ],
+   "answer": "coconut",
+   "audio": {
+    "kind": "sound",
+    "value": "c"
+   },
+   "hint": "Say each word slowly. Listen to its first sound.",
+   "explain": "Coconut starts with c.",
+   "variant": "feed_buddy"
+  },
+  {
+   "id": "xe-fd1-04",
+   "sub_skill": "phonological_awareness",
+   "level": 1,
+   "competency": "RL1PA-I-5",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Which food starts with this sound?",
+   "tts_text": "c. Which food starts with this sound?",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "corn",
+     "picture": "corn",
+     "say": "corn",
+     "label": "corn"
+    },
+    {
+     "id": "pumpkin",
+     "picture": "pumpkin",
+     "say": "pumpkin",
+     "label": "pumpkin"
+    },
+    {
+     "id": "watermelon",
+     "picture": "watermelon",
+     "say": "watermelon",
+     "label": "watermelon"
+    }
+   ],
+   "answer": "corn",
+   "audio": {
+    "kind": "sound",
+    "value": "c"
+   },
+   "hint": "Say each word slowly. Listen to its first sound.",
+   "explain": "Corn starts with c.",
+   "variant": "feed_buddy"
+  },
+  {
+   "id": "xe-fd1-05",
+   "sub_skill": "phonological_awareness",
+   "level": 1,
+   "competency": "RL1PA-I-5",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Which food starts with this sound?",
+   "tts_text": "g. Which food starts with this sound?",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "tomato",
+     "picture": "tomato",
+     "say": "tomato",
+     "label": "tomato"
+    },
+    {
+     "id": "grapes",
+     "picture": "grapes",
+     "say": "grapes",
+     "label": "grapes"
+    },
+    {
+     "id": "apple",
+     "picture": "apple",
+     "say": "apple",
+     "label": "apple"
+    }
+   ],
+   "answer": "grapes",
+   "audio": {
+    "kind": "sound",
+    "value": "g"
+   },
+   "hint": "Say each word slowly. Listen to its first sound.",
+   "explain": "Grapes starts with g.",
+   "variant": "feed_buddy"
+  },
+  {
+   "id": "xe-fd1-06",
+   "sub_skill": "phonological_awareness",
+   "level": 1,
+   "competency": "RL1PA-I-5",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Which food starts with this sound?",
+   "tts_text": "m. Which food starts with this sound?",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "mango",
+     "picture": "mango",
+     "say": "mango",
+     "label": "mango"
+    },
+    {
+     "id": "tomato",
+     "picture": "tomato",
+     "say": "tomato",
+     "label": "tomato"
+    },
+    {
+     "id": "corn",
+     "picture": "corn",
+     "say": "corn",
+     "label": "corn"
+    }
+   ],
+   "answer": "mango",
+   "audio": {
+    "kind": "sound",
+    "value": "m"
+   },
+   "hint": "Say each word slowly. Listen to its first sound.",
+   "explain": "Mango starts with m.",
+   "variant": "feed_buddy"
+  },
+  {
+   "id": "xe-fd1-07",
+   "sub_skill": "phonological_awareness",
+   "level": 1,
+   "competency": "RL1PA-I-5",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Which food starts with this sound?",
+   "tts_text": "p. Which food starts with this sound?",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "pear",
+     "picture": "pear",
+     "say": "pear",
+     "label": "pear"
+    },
+    {
+     "id": "mango",
+     "picture": "mango",
+     "say": "mango",
+     "label": "mango"
+    },
+    {
+     "id": "grapes",
+     "picture": "grapes",
+     "say": "grapes",
+     "label": "grapes"
+    }
+   ],
+   "answer": "pear",
+   "audio": {
+    "kind": "sound",
+    "value": "p"
+   },
+   "hint": "Say each word slowly. Listen to its first sound.",
+   "explain": "Pear starts with p.",
+   "variant": "feed_buddy"
+  },
+  {
+   "id": "xe-fd1-08",
+   "sub_skill": "phonological_awareness",
+   "level": 1,
+   "competency": "RL1PA-I-5",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Which food starts with this sound?",
+   "tts_text": "p. Which food starts with this sound?",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "mango",
+     "picture": "mango",
+     "say": "mango",
+     "label": "mango"
+    },
+    {
+     "id": "pumpkin",
+     "picture": "pumpkin",
+     "say": "pumpkin",
+     "label": "pumpkin"
+    },
+    {
+     "id": "grapes",
+     "picture": "grapes",
+     "say": "grapes",
+     "label": "grapes"
+    }
+   ],
+   "answer": "pumpkin",
+   "audio": {
+    "kind": "sound",
+    "value": "p"
+   },
+   "hint": "Say each word slowly. Listen to its first sound.",
+   "explain": "Pumpkin starts with p.",
+   "variant": "feed_buddy"
+  },
+  {
+   "id": "xe-fs1-07",
+   "sub_skill": "phonics",
+   "level": 1,
+   "competency": "RL1PWS-I-3",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Which one starts with this sound? Drop it in the basket.",
+   "tts_text": "p. Which one starts with this sound? Drop it in the basket.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "mouse",
+     "picture": "mouse",
+     "say": "mouse",
+     "label": "mouse"
+    },
+    {
+     "id": "pig",
+     "picture": "pig",
+     "say": "pig",
+     "label": "pig"
+    },
+    {
+     "id": "heart",
+     "picture": "heart",
+     "say": "heart",
+     "label": "heart"
+    }
+   ],
+   "answer": "pig",
+   "audio": {
+    "kind": "sound",
+    "value": "p"
+   },
+   "hint": "Say each word slowly. Listen to its first sound.",
+   "explain": "Pig starts with p.",
+   "variant": "sound_baskets"
+  },
+  {
+   "id": "xe-fs1-08",
+   "sub_skill": "phonics",
+   "level": 1,
+   "competency": "RL1PWS-I-3",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Which one starts with this sound? Drop it in the basket.",
+   "tts_text": "s. Which one starts with this sound? Drop it in the basket.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "carabao",
+     "picture": "carabao",
+     "say": "carabao",
+     "label": "carabao"
+    },
+    {
+     "id": "pencil",
+     "picture": "pencil",
+     "say": "pencil",
+     "label": "pencil"
+    },
+    {
+     "id": "sun",
+     "picture": "sun",
+     "say": "sun",
+     "label": "sun"
+    }
+   ],
+   "answer": "sun",
+   "audio": {
+    "kind": "sound",
+    "value": "s"
+   },
+   "hint": "Say each word slowly. Listen to its first sound.",
+   "explain": "Sun starts with s.",
+   "variant": "sound_baskets"
+  },
+  {
+   "id": "xe-fl1-01",
+   "sub_skill": "phonics",
+   "level": 1,
+   "competency": "RL1PWS-II-3",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Which letter does this food start with?",
+   "tts_text": "apple. Which letter does this food start with?",
+   "recovery": false,
+   "tier": 1,
+   "picture": "apple",
+   "picture_name": "apple",
+   "choices": [
+    {
+     "id": "a",
+     "label": "a"
+    },
+    {
+     "id": "l",
+     "label": "l"
+    },
+    {
+     "id": "h",
+     "label": "h"
+    }
+   ],
+   "answer": "a",
+   "variant": "feed_buddy",
+   "hint": "Say each word slowly. Listen to its first sound.",
+   "explain": "Apple starts with a."
+  },
+  {
+   "id": "xe-fl1-02",
+   "sub_skill": "phonics",
+   "level": 1,
+   "competency": "RL1PWS-II-3",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Which letter does this food start with?",
+   "tts_text": "banana. Which letter does this food start with?",
+   "recovery": false,
+   "tier": 1,
+   "picture": "banana",
+   "picture_name": "banana",
+   "choices": [
+    {
+     "id": "b",
+     "label": "b"
+    },
+    {
+     "id": "u",
+     "label": "u"
+    },
+    {
+     "id": "a",
+     "label": "a"
+    }
+   ],
+   "answer": "b",
+   "variant": "feed_buddy",
+   "hint": "Say each word slowly. Listen to its first sound.",
+   "explain": "Banana starts with b."
+  },
+  {
+   "id": "xe-fl1-03",
+   "sub_skill": "phonics",
+   "level": 1,
+   "competency": "RL1PWS-II-3",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Which letter does this food start with?",
+   "tts_text": "coconut. Which letter does this food start with?",
+   "recovery": false,
+   "tier": 1,
+   "picture": "coconut",
+   "picture_name": "coconut",
+   "choices": [
+    {
+     "id": "e",
+     "label": "e"
+    },
+    {
+     "id": "c",
+     "label": "c"
+    },
+    {
+     "id": "f",
+     "label": "f"
+    }
+   ],
+   "answer": "c",
+   "variant": "feed_buddy",
+   "hint": "Say each word slowly. Listen to its first sound.",
+   "explain": "Coconut starts with c."
+  },
+  {
+   "id": "xe-fl1-04",
+   "sub_skill": "phonics",
+   "level": 1,
+   "competency": "RL1PWS-II-3",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Which letter does this food start with?",
+   "tts_text": "corn. Which letter does this food start with?",
+   "recovery": false,
+   "tier": 1,
+   "picture": "corn",
+   "picture_name": "corn",
+   "choices": [
+    {
+     "id": "r",
+     "label": "r"
+    },
+    {
+     "id": "p",
+     "label": "p"
+    },
+    {
+     "id": "c",
+     "label": "c"
+    }
+   ],
+   "answer": "c",
+   "variant": "feed_buddy",
+   "hint": "Say each word slowly. Listen to its first sound.",
+   "explain": "Corn starts with c."
+  },
+  {
+   "id": "xe-fl1-05",
+   "sub_skill": "phonics",
+   "level": 1,
+   "competency": "RL1PWS-II-3",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Which letter does this food start with?",
+   "tts_text": "grapes. Which letter does this food start with?",
+   "recovery": false,
+   "tier": 1,
+   "picture": "grapes",
+   "picture_name": "grapes",
+   "choices": [
+    {
+     "id": "g",
+     "label": "g"
+    },
+    {
+     "id": "s",
+     "label": "s"
+    },
+    {
+     "id": "b",
+     "label": "b"
+    }
+   ],
+   "answer": "g",
+   "variant": "feed_buddy",
+   "hint": "Say each word slowly. Listen to its first sound.",
+   "explain": "Grapes starts with g."
+  },
+  {
+   "id": "xe-fl1-06",
+   "sub_skill": "phonics",
+   "level": 1,
+   "competency": "RL1PWS-II-3",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Which letter does this food start with?",
+   "tts_text": "mango. Which letter does this food start with?",
+   "recovery": false,
+   "tier": 1,
+   "picture": "mango",
+   "picture_name": "mango",
+   "choices": [
+    {
+     "id": "m",
+     "label": "m"
+    },
+    {
+     "id": "w",
+     "label": "w"
+    },
+    {
+     "id": "p",
+     "label": "p"
+    }
+   ],
+   "answer": "m",
+   "variant": "feed_buddy",
+   "hint": "Say each word slowly. Listen to its first sound.",
+   "explain": "Mango starts with m."
+  },
+  {
+   "id": "xe-fl1-07",
+   "sub_skill": "phonics",
+   "level": 1,
+   "competency": "RL1PWS-II-3",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Which letter does this food start with?",
+   "tts_text": "pear. Which letter does this food start with?",
+   "recovery": false,
+   "tier": 1,
+   "picture": "pear",
+   "picture_name": "pear",
+   "choices": [
+    {
+     "id": "a",
+     "label": "a"
+    },
+    {
+     "id": "p",
+     "label": "p"
+    },
+    {
+     "id": "t",
+     "label": "t"
+    }
+   ],
+   "answer": "p",
+   "variant": "feed_buddy",
+   "hint": "Say each word slowly. Listen to its first sound.",
+   "explain": "Pear starts with p."
+  },
+  {
+   "id": "xe-fl1-08",
+   "sub_skill": "phonics",
+   "level": 1,
+   "competency": "RL1PWS-II-3",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Which letter does this food start with?",
+   "tts_text": "pumpkin. Which letter does this food start with?",
+   "recovery": false,
+   "tier": 1,
+   "picture": "pumpkin",
+   "picture_name": "pumpkin",
+   "choices": [
+    {
+     "id": "p",
+     "label": "p"
+    },
+    {
+     "id": "u",
+     "label": "u"
+    },
+    {
+     "id": "e",
+     "label": "e"
+    }
+   ],
+   "answer": "p",
+   "variant": "feed_buddy",
+   "hint": "Say each word slowly. Listen to its first sound.",
+   "explain": "Pumpkin starts with p."
+  },
+  {
+   "id": "xe-fh1-01",
+   "sub_skill": "phonics",
+   "level": 1,
+   "competency": "RL1PWS-II-2",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Catch the fish with the letter you hear.",
+   "tts_text": "p. Catch the fish with the letter you hear.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "g",
+     "label": "g"
+    },
+    {
+     "id": "p",
+     "label": "p"
+    },
+    {
+     "id": "a",
+     "label": "a"
+    }
+   ],
+   "answer": "p",
+   "audio": {
+    "kind": "letter",
+    "value": "p"
+   },
+   "variant": "fishing",
+   "hint": "Listen again, then look at each one.",
+   "explain": "It is p."
+  },
+  {
+   "id": "xe-fh1-02",
+   "sub_skill": "phonics",
+   "level": 1,
+   "competency": "RL1PWS-II-2",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Catch the fish with the letter you hear.",
+   "tts_text": "w. Catch the fish with the letter you hear.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "h",
+     "label": "h"
+    },
+    {
+     "id": "w",
+     "label": "w"
+    },
+    {
+     "id": "l",
+     "label": "l"
+    }
+   ],
+   "answer": "w",
+   "audio": {
+    "kind": "letter",
+    "value": "w"
+   },
+   "variant": "fishing",
+   "hint": "Listen again, then look at each one.",
+   "explain": "It is w."
+  },
+  {
+   "id": "xe-fh1-03",
+   "sub_skill": "phonics",
+   "level": 1,
+   "competency": "RL1PWS-II-2",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Catch the fish with the letter you hear.",
+   "tts_text": "f. Catch the fish with the letter you hear.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "g",
+     "label": "g"
+    },
+    {
+     "id": "d",
+     "label": "d"
+    },
+    {
+     "id": "f",
+     "label": "f"
+    }
+   ],
+   "answer": "f",
+   "audio": {
+    "kind": "letter",
+    "value": "f"
+   },
+   "variant": "fishing",
+   "hint": "Listen again, then look at each one.",
+   "explain": "It is f."
+  },
+  {
+   "id": "xe-fh1-04",
+   "sub_skill": "phonics",
+   "level": 1,
+   "competency": "RL1PWS-II-2",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Catch the fish with the letter you hear.",
+   "tts_text": "c. Catch the fish with the letter you hear.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "t",
+     "label": "t"
+    },
+    {
+     "id": "r",
+     "label": "r"
+    },
+    {
+     "id": "c",
+     "label": "c"
+    }
+   ],
+   "answer": "c",
+   "audio": {
+    "kind": "letter",
+    "value": "c"
+   },
+   "variant": "fishing",
+   "hint": "Listen again, then look at each one.",
+   "explain": "It is c."
+  },
+  {
+   "id": "xe-fh1-05",
+   "sub_skill": "phonics",
+   "level": 1,
+   "competency": "RL1PWS-II-2",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Catch the fish with the letter you hear.",
+   "tts_text": "a. Catch the fish with the letter you hear.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "t",
+     "label": "t"
+    },
+    {
+     "id": "e",
+     "label": "e"
+    },
+    {
+     "id": "a",
+     "label": "a"
+    }
+   ],
+   "answer": "a",
+   "audio": {
+    "kind": "letter",
+    "value": "a"
+   },
+   "variant": "fishing",
+   "hint": "Listen again, then look at each one.",
+   "explain": "It is a."
+  },
+  {
+   "id": "xe-fh1-06",
+   "sub_skill": "phonics",
+   "level": 1,
+   "competency": "RL1PWS-II-2",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Catch the fish with the letter you hear.",
+   "tts_text": "g. Catch the fish with the letter you hear.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "r",
+     "label": "r"
+    },
+    {
+     "id": "g",
+     "label": "g"
+    },
+    {
+     "id": "u",
+     "label": "u"
+    }
+   ],
+   "answer": "g",
+   "audio": {
+    "kind": "letter",
+    "value": "g"
+   },
+   "variant": "fishing",
+   "hint": "Listen again, then look at each one.",
+   "explain": "It is g."
+  },
+  {
+   "id": "xe-fh1-07",
+   "sub_skill": "phonics",
+   "level": 1,
+   "competency": "RL1PWS-II-2",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Catch the fish with the letter you hear.",
+   "tts_text": "e. Catch the fish with the letter you hear.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "e",
+     "label": "e"
+    },
+    {
+     "id": "m",
+     "label": "m"
+    },
+    {
+     "id": "c",
+     "label": "c"
+    }
+   ],
+   "answer": "e",
+   "audio": {
+    "kind": "letter",
+    "value": "e"
+   },
+   "variant": "fishing",
+   "hint": "Listen again, then look at each one.",
+   "explain": "It is e."
+  },
+  {
+   "id": "xe-fh1-08",
+   "sub_skill": "phonics",
+   "level": 1,
+   "competency": "RL1PWS-II-2",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Catch the fish with the letter you hear.",
+   "tts_text": "u. Catch the fish with the letter you hear.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "d",
+     "label": "d"
+    },
+    {
+     "id": "s",
+     "label": "s"
+    },
+    {
+     "id": "u",
+     "label": "u"
+    }
+   ],
+   "answer": "u",
+   "audio": {
+    "kind": "letter",
+    "value": "u"
+   },
+   "variant": "fishing",
+   "hint": "Listen again, then look at each one.",
+   "explain": "It is u."
+  },
+  {
+   "id": "xe-rh1-01",
+   "sub_skill": "phonological_awareness",
+   "level": 1,
+   "competency": "RL1PA-I-5",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Hop on the rock whose picture starts with this sound.",
+   "tts_text": "u. Hop on the rock whose picture starts with this sound.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "apple",
+     "picture": "apple",
+     "say": "apple",
+     "label": "apple"
+    },
+    {
+     "id": "glass",
+     "picture": "glass",
+     "say": "glass",
+     "label": "glass"
+    },
+    {
+     "id": "umbrella",
+     "picture": "umbrella",
+     "say": "umbrella",
+     "label": "umbrella"
+    }
+   ],
+   "answer": "umbrella",
+   "audio": {
+    "kind": "sound",
+    "value": "u"
+   },
+   "hint": "Say each word slowly. Listen to its first sound.",
+   "explain": "Umbrella starts with u.",
+   "variant": "river_hop"
+  },
+  {
+   "id": "xe-rh1-02",
+   "sub_skill": "phonological_awareness",
+   "level": 1,
+   "competency": "RL1PA-I-5",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Hop on the rock whose picture starts with this sound.",
+   "tts_text": "r. Hop on the rock whose picture starts with this sound.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "rabbit",
+     "picture": "rabbit",
+     "say": "rabbit",
+     "label": "rabbit"
+    },
+    {
+     "id": "book",
+     "picture": "book",
+     "say": "book",
+     "label": "book"
+    },
+    {
+     "id": "grapes",
+     "picture": "grapes",
+     "say": "grapes",
+     "label": "grapes"
+    }
+   ],
+   "answer": "rabbit",
+   "audio": {
+    "kind": "sound",
+    "value": "r"
+   },
+   "hint": "Say each word slowly. Listen to its first sound.",
+   "explain": "Rabbit starts with r.",
+   "variant": "river_hop"
+  },
+  {
+   "id": "xe-rh1-03",
+   "sub_skill": "phonological_awareness",
+   "level": 1,
+   "competency": "RL1PA-I-5",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Hop on the rock whose picture starts with this sound.",
+   "tts_text": "w. Hop on the rock whose picture starts with this sound.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "cloud",
+     "picture": "cloud",
+     "say": "cloud",
+     "label": "cloud"
+    },
+    {
+     "id": "watermelon",
+     "picture": "watermelon",
+     "say": "watermelon",
+     "label": "watermelon"
+    },
+    {
+     "id": "umbrella",
+     "picture": "umbrella",
+     "say": "umbrella",
+     "label": "umbrella"
+    }
+   ],
+   "answer": "watermelon",
+   "audio": {
+    "kind": "sound",
+    "value": "w"
+   },
+   "hint": "Say each word slowly. Listen to its first sound.",
+   "explain": "Watermelon starts with w.",
+   "variant": "river_hop"
+  },
+  {
+   "id": "xe-rh1-04",
+   "sub_skill": "phonological_awareness",
+   "level": 1,
+   "competency": "RL1PA-I-5",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Hop on the rock whose picture starts with this sound.",
+   "tts_text": "t. Hop on the rock whose picture starts with this sound.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "tomato",
+     "picture": "tomato",
+     "say": "tomato",
+     "label": "tomato"
+    },
+    {
+     "id": "leaf",
+     "picture": "leaf",
+     "say": "leaf",
+     "label": "leaf"
+    },
+    {
+     "id": "fish",
+     "picture": "fish",
+     "say": "fish",
+     "label": "fish"
+    }
+   ],
+   "answer": "tomato",
+   "audio": {
+    "kind": "sound",
+    "value": "t"
+   },
+   "hint": "Say each word slowly. Listen to its first sound.",
+   "explain": "Tomato starts with t.",
+   "variant": "river_hop"
+  },
+  {
+   "id": "xe-rh1-05",
+   "sub_skill": "phonological_awareness",
+   "level": 1,
+   "competency": "RL1PA-I-5",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Hop on the rock whose picture starts with this sound.",
+   "tts_text": "m. Hop on the rock whose picture starts with this sound.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "rabbit",
+     "picture": "rabbit",
+     "say": "rabbit",
+     "label": "rabbit"
+    },
+    {
+     "id": "duck",
+     "picture": "duck",
+     "say": "duck",
+     "label": "duck"
+    },
+    {
+     "id": "mountain",
+     "picture": "mountain",
+     "say": "mountain",
+     "label": "mountain"
+    }
+   ],
+   "answer": "mountain",
+   "audio": {
+    "kind": "sound",
+    "value": "m"
+   },
+   "hint": "Say each word slowly. Listen to its first sound.",
+   "explain": "Mountain starts with m.",
+   "variant": "river_hop"
+  },
+  {
+   "id": "xe-rh1-06",
+   "sub_skill": "phonological_awareness",
+   "level": 1,
+   "competency": "RL1PA-I-5",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Hop on the rock whose picture starts with this sound.",
+   "tts_text": "l. Hop on the rock whose picture starts with this sound.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "cup",
+     "picture": "cup",
+     "say": "cup",
+     "label": "cup"
+    },
+    {
+     "id": "balloon",
+     "picture": "balloon",
+     "say": "balloon",
+     "label": "balloon"
+    },
+    {
+     "id": "leaf",
+     "picture": "leaf",
+     "say": "leaf",
+     "label": "leaf"
+    }
+   ],
+   "answer": "leaf",
+   "audio": {
+    "kind": "sound",
+    "value": "l"
+   },
+   "hint": "Say each word slowly. Listen to its first sound.",
+   "explain": "Leaf starts with l.",
+   "variant": "river_hop"
+  },
+  {
+   "id": "xe-rh1-07",
+   "sub_skill": "phonological_awareness",
+   "level": 1,
+   "competency": "RL1PA-I-5",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Hop on the rock whose picture starts with this sound.",
+   "tts_text": "g. Hop on the rock whose picture starts with this sound.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "hat",
+     "picture": "hat",
+     "say": "hat",
+     "label": "hat"
+    },
+    {
+     "id": "grapes",
+     "picture": "grapes",
+     "say": "grapes",
+     "label": "grapes"
+    },
+    {
+     "id": "house",
+     "picture": "house",
+     "say": "house",
+     "label": "house"
+    }
+   ],
+   "answer": "grapes",
+   "audio": {
+    "kind": "sound",
+    "value": "g"
+   },
+   "hint": "Say each word slowly. Listen to its first sound.",
+   "explain": "Grapes starts with g.",
+   "variant": "river_hop"
+  },
+  {
+   "id": "xe-rh1-08",
+   "sub_skill": "phonological_awareness",
+   "level": 1,
+   "competency": "RL1PA-I-5",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Hop on the rock whose picture starts with this sound.",
+   "tts_text": "f. Hop on the rock whose picture starts with this sound.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "hand",
+     "picture": "hand",
+     "say": "hand",
+     "label": "hand"
+    },
+    {
+     "id": "bag",
+     "picture": "bag",
+     "say": "bag",
+     "label": "bag"
+    },
+    {
+     "id": "flower",
+     "picture": "flower",
+     "say": "flower",
+     "label": "flower"
+    }
+   ],
+   "answer": "flower",
+   "audio": {
+    "kind": "sound",
+    "value": "f"
+   },
+   "hint": "Say each word slowly. Listen to its first sound.",
+   "explain": "Flower starts with f.",
+   "variant": "river_hop"
   }
  ]
 }

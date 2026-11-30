@@ -1945,8 +1945,8 @@
    "competency": "RL1PWS-I-3",
    "language": "bis-placeholder",
    "task_type": "tap_choice",
-   "prompt": "Asa ang nagsugod sa kini nga tingog? Ibutang sa bukag.",
-   "tts_text": "b. Asa ang nagsugod sa kini nga tingog? Ibutang sa bukag.",
+   "prompt": "Asa ang nagsugod sa kini nga tingog? Ibutang sa bukag o basket.",
+   "tts_text": "b. Asa ang nagsugod sa kini nga tingog? Ibutang sa bukag o basket.",
    "recovery": false,
    "tier": 1,
    "choices": [
@@ -1975,7 +1975,8 @@
     "value": "b"
    },
    "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
-   "explain": "Nagsugod ang bag sa b."
+   "explain": "Nagsugod ang bag sa b.",
+   "variant": "sound_baskets"
   },
   {
    "id": "xb-fs1-02",
@@ -1984,8 +1985,8 @@
    "competency": "RL1PWS-I-3",
    "language": "bis-placeholder",
    "task_type": "tap_choice",
-   "prompt": "Asa ang nagsugod sa kini nga tingog? Ibutang sa bukag.",
-   "tts_text": "o. Asa ang nagsugod sa kini nga tingog? Ibutang sa bukag.",
+   "prompt": "Asa ang nagsugod sa kini nga tingog? Ibutang sa bukag o basket.",
+   "tts_text": "o. Asa ang nagsugod sa kini nga tingog? Ibutang sa bukag o basket.",
    "recovery": false,
    "tier": 1,
    "choices": [
@@ -2014,7 +2015,8 @@
     "value": "o"
    },
    "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
-   "explain": "Nagsugod ang oso sa o."
+   "explain": "Nagsugod ang oso sa o.",
+   "variant": "sound_baskets"
   },
   {
    "id": "xb-fs1-03",
@@ -2023,16 +2025,16 @@
    "competency": "RL1PWS-I-3",
    "language": "bis-placeholder",
    "task_type": "tap_choice",
-   "prompt": "Asa ang nagsugod sa kini nga tingog? Ibutang sa bukag.",
-   "tts_text": "i. Asa ang nagsugod sa kini nga tingog? Ibutang sa bukag.",
+   "prompt": "Asa ang nagsugod sa kini nga tingog? Ibutang sa bukag o basket.",
+   "tts_text": "i. Asa ang nagsugod sa kini nga tingog? Ibutang sa bukag o basket.",
    "recovery": false,
    "tier": 1,
    "choices": [
     {
-     "id": "house",
-     "picture": "house",
-     "say": "balay",
-     "label": "balay"
+     "id": "hen",
+     "picture": "hen",
+     "say": "manok",
+     "label": "manok"
     },
     {
      "id": "dog",
@@ -2041,10 +2043,10 @@
      "label": "iro"
     },
     {
-     "id": "moon",
-     "picture": "moon",
-     "say": "bulan",
-     "label": "bulan"
+     "id": "leaf",
+     "picture": "leaf",
+     "say": "dahon",
+     "label": "dahon"
     }
    ],
    "answer": "dog",
@@ -2053,7 +2055,8 @@
     "value": "i"
    },
    "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
-   "explain": "Nagsugod ang iro sa i."
+   "explain": "Nagsugod ang iro sa i.",
+   "variant": "sound_baskets"
   },
   {
    "id": "xb-fs1-04",
@@ -2062,16 +2065,16 @@
    "competency": "RL1PWS-I-3",
    "language": "bis-placeholder",
    "task_type": "tap_choice",
-   "prompt": "Asa ang nagsugod sa kini nga tingog? Ibutang sa bukag.",
-   "tts_text": "l. Asa ang nagsugod sa kini nga tingog? Ibutang sa bukag.",
+   "prompt": "Asa ang nagsugod sa kini nga tingog? Ibutang sa bukag o basket.",
+   "tts_text": "l. Asa ang nagsugod sa kini nga tingog? Ibutang sa bukag o basket.",
    "recovery": false,
    "tier": 1,
    "choices": [
     {
-     "id": "rabbit",
-     "picture": "rabbit",
-     "say": "koneho",
-     "label": "koneho"
+     "id": "monkey",
+     "picture": "monkey",
+     "say": "unggoy",
+     "label": "unggoy"
     },
     {
      "id": "frog",
@@ -2092,7 +2095,8 @@
     "value": "l"
    },
    "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
-   "explain": "Nagsugod ang lobo sa l."
+   "explain": "Nagsugod ang lobo sa l.",
+   "variant": "sound_baskets"
   },
   {
    "id": "xb-fs1-05",
@@ -2101,8 +2105,8 @@
    "competency": "RL1PWS-I-3",
    "language": "bis-placeholder",
    "task_type": "tap_choice",
-   "prompt": "Asa ang nagsugod sa kini nga tingog? Ibutang sa bukag.",
-   "tts_text": "k. Asa ang nagsugod sa kini nga tingog? Ibutang sa bukag.",
+   "prompt": "Asa ang nagsugod sa kini nga tingog? Ibutang sa bukag o basket.",
+   "tts_text": "k. Asa ang nagsugod sa kini nga tingog? Ibutang sa bukag o basket.",
    "recovery": false,
    "tier": 1,
    "choices": [
@@ -2113,16 +2117,16 @@
      "label": "keyk"
     },
     {
-     "id": "banana",
-     "picture": "banana",
-     "say": "saging",
-     "label": "saging"
+     "id": "waves",
+     "picture": "waves",
+     "say": "balud",
+     "label": "balud"
     },
     {
-     "id": "scissors",
-     "picture": "scissors",
-     "say": "gunting",
-     "label": "gunting"
+     "id": "bread",
+     "picture": "bread",
+     "say": "tinapay",
+     "label": "tinapay"
     }
    ],
    "answer": "cake",
@@ -2131,7 +2135,8 @@
     "value": "k"
    },
    "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
-   "explain": "Nagsugod ang keyk sa k."
+   "explain": "Nagsugod ang keyk sa k.",
+   "variant": "sound_baskets"
   },
   {
    "id": "xb-fs1-06",
@@ -2140,16 +2145,16 @@
    "competency": "RL1PWS-I-3",
    "language": "bis-placeholder",
    "task_type": "tap_choice",
-   "prompt": "Asa ang nagsugod sa kini nga tingog? Ibutang sa bukag.",
-   "tts_text": "a. Asa ang nagsugod sa kini nga tingog? Ibutang sa bukag.",
+   "prompt": "Asa ang nagsugod sa kini nga tingog? Ibutang sa bukag o basket.",
+   "tts_text": "a. Asa ang nagsugod sa kini nga tingog? Ibutang sa bukag o basket.",
    "recovery": false,
    "tier": 1,
    "choices": [
     {
-     "id": "monkey",
-     "picture": "monkey",
-     "say": "unggoy",
-     "label": "unggoy"
+     "id": "mango",
+     "picture": "mango",
+     "say": "mangga",
+     "label": "mangga"
     },
     {
      "id": "car",
@@ -2170,7 +2175,1256 @@
     "value": "a"
    },
    "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
-   "explain": "Nagsugod ang awto sa a."
+   "explain": "Nagsugod ang awto sa a.",
+   "variant": "sound_baskets"
+  },
+  {
+   "id": "xb-fd1-01",
+   "sub_skill": "phonological_awareness",
+   "level": 1,
+   "competency": "RL1PA-I-5",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Asa nga pagkaon ang nagsugod sa kini nga tingog?",
+   "tts_text": "m. Asa nga pagkaon ang nagsugod sa kini nga tingog?",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "watermelon",
+     "picture": "watermelon",
+     "say": "sandiya",
+     "label": "sandiya"
+    },
+    {
+     "id": "apple",
+     "picture": "apple",
+     "say": "mansanas",
+     "label": "mansanas"
+    },
+    {
+     "id": "pumpkin",
+     "picture": "pumpkin",
+     "say": "kalabasa",
+     "label": "kalabasa"
+    }
+   ],
+   "answer": "apple",
+   "audio": {
+    "kind": "sound",
+    "value": "m"
+   },
+   "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
+   "explain": "Nagsugod ang mansanas sa m.",
+   "variant": "feed_buddy"
+  },
+  {
+   "id": "xb-fd1-02",
+   "sub_skill": "phonological_awareness",
+   "level": 1,
+   "competency": "RL1PA-I-5",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Asa nga pagkaon ang nagsugod sa kini nga tingog?",
+   "tts_text": "s. Asa nga pagkaon ang nagsugod sa kini nga tingog?",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "banana",
+     "picture": "banana",
+     "say": "saging",
+     "label": "saging"
+    },
+    {
+     "id": "tomato",
+     "picture": "tomato",
+     "say": "kamatis",
+     "label": "kamatis"
+    },
+    {
+     "id": "apple",
+     "picture": "apple",
+     "say": "mansanas",
+     "label": "mansanas"
+    }
+   ],
+   "answer": "banana",
+   "audio": {
+    "kind": "sound",
+    "value": "s"
+   },
+   "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
+   "explain": "Nagsugod ang saging sa s.",
+   "variant": "feed_buddy"
+  },
+  {
+   "id": "xb-fd1-03",
+   "sub_skill": "phonological_awareness",
+   "level": 1,
+   "competency": "RL1PA-I-5",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Asa nga pagkaon ang nagsugod sa kini nga tingog?",
+   "tts_text": "l. Asa nga pagkaon ang nagsugod sa kini nga tingog?",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "watermelon",
+     "picture": "watermelon",
+     "say": "sandiya",
+     "label": "sandiya"
+    },
+    {
+     "id": "coconut",
+     "picture": "coconut",
+     "say": "lubi",
+     "label": "lubi"
+    },
+    {
+     "id": "pumpkin",
+     "picture": "pumpkin",
+     "say": "kalabasa",
+     "label": "kalabasa"
+    }
+   ],
+   "answer": "coconut",
+   "audio": {
+    "kind": "sound",
+    "value": "l"
+   },
+   "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
+   "explain": "Nagsugod ang lubi sa l.",
+   "variant": "feed_buddy"
+  },
+  {
+   "id": "xb-fd1-04",
+   "sub_skill": "phonological_awareness",
+   "level": 1,
+   "competency": "RL1PA-I-5",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Asa nga pagkaon ang nagsugod sa kini nga tingog?",
+   "tts_text": "m. Asa nga pagkaon ang nagsugod sa kini nga tingog?",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "corn",
+     "picture": "corn",
+     "say": "mais",
+     "label": "mais"
+    },
+    {
+     "id": "pumpkin",
+     "picture": "pumpkin",
+     "say": "kalabasa",
+     "label": "kalabasa"
+    },
+    {
+     "id": "tomato",
+     "picture": "tomato",
+     "say": "kamatis",
+     "label": "kamatis"
+    }
+   ],
+   "answer": "corn",
+   "audio": {
+    "kind": "sound",
+    "value": "m"
+   },
+   "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
+   "explain": "Nagsugod ang mais sa m.",
+   "variant": "feed_buddy"
+  },
+  {
+   "id": "xb-fd1-05",
+   "sub_skill": "phonological_awareness",
+   "level": 1,
+   "competency": "RL1PA-I-5",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Asa nga pagkaon ang nagsugod sa kini nga tingog?",
+   "tts_text": "u. Asa nga pagkaon ang nagsugod sa kini nga tingog?",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "mango",
+     "picture": "mango",
+     "say": "mangga",
+     "label": "mangga"
+    },
+    {
+     "id": "coconut",
+     "picture": "coconut",
+     "say": "lubi",
+     "label": "lubi"
+    },
+    {
+     "id": "grapes",
+     "picture": "grapes",
+     "say": "ubas",
+     "label": "ubas"
+    }
+   ],
+   "answer": "grapes",
+   "audio": {
+    "kind": "sound",
+    "value": "u"
+   },
+   "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
+   "explain": "Nagsugod ang ubas sa u.",
+   "variant": "feed_buddy"
+  },
+  {
+   "id": "xb-fd1-06",
+   "sub_skill": "phonological_awareness",
+   "level": 1,
+   "competency": "RL1PA-I-5",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Asa nga pagkaon ang nagsugod sa kini nga tingog?",
+   "tts_text": "m. Asa nga pagkaon ang nagsugod sa kini nga tingog?",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "tomato",
+     "picture": "tomato",
+     "say": "kamatis",
+     "label": "kamatis"
+    },
+    {
+     "id": "mango",
+     "picture": "mango",
+     "say": "mangga",
+     "label": "mangga"
+    },
+    {
+     "id": "grapes",
+     "picture": "grapes",
+     "say": "ubas",
+     "label": "ubas"
+    }
+   ],
+   "answer": "mango",
+   "audio": {
+    "kind": "sound",
+    "value": "m"
+   },
+   "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
+   "explain": "Nagsugod ang mangga sa m.",
+   "variant": "feed_buddy"
+  },
+  {
+   "id": "xb-fd1-07",
+   "sub_skill": "phonological_awareness",
+   "level": 1,
+   "competency": "RL1PA-I-5",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Asa nga pagkaon ang nagsugod sa kini nga tingog?",
+   "tts_text": "p. Asa nga pagkaon ang nagsugod sa kini nga tingog?",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "pumpkin",
+     "picture": "pumpkin",
+     "say": "kalabasa",
+     "label": "kalabasa"
+    },
+    {
+     "id": "grapes",
+     "picture": "grapes",
+     "say": "ubas",
+     "label": "ubas"
+    },
+    {
+     "id": "pear",
+     "picture": "pear",
+     "say": "peras",
+     "label": "peras"
+    }
+   ],
+   "answer": "pear",
+   "audio": {
+    "kind": "sound",
+    "value": "p"
+   },
+   "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
+   "explain": "Nagsugod ang peras sa p.",
+   "variant": "feed_buddy"
+  },
+  {
+   "id": "xb-fd1-08",
+   "sub_skill": "phonological_awareness",
+   "level": 1,
+   "competency": "RL1PA-I-5",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Asa nga pagkaon ang nagsugod sa kini nga tingog?",
+   "tts_text": "k. Asa nga pagkaon ang nagsugod sa kini nga tingog?",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "apple",
+     "picture": "apple",
+     "say": "mansanas",
+     "label": "mansanas"
+    },
+    {
+     "id": "pear",
+     "picture": "pear",
+     "say": "peras",
+     "label": "peras"
+    },
+    {
+     "id": "pumpkin",
+     "picture": "pumpkin",
+     "say": "kalabasa",
+     "label": "kalabasa"
+    }
+   ],
+   "answer": "pumpkin",
+   "audio": {
+    "kind": "sound",
+    "value": "k"
+   },
+   "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
+   "explain": "Nagsugod ang kalabasa sa k.",
+   "variant": "feed_buddy"
+  },
+  {
+   "id": "xb-fs1-07",
+   "sub_skill": "phonics",
+   "level": 1,
+   "competency": "RL1PWS-I-3",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Asa ang nagsugod sa kini nga tingog? Ibutang sa bukag o basket.",
+   "tts_text": "m. Asa ang nagsugod sa kini nga tingog? Ibutang sa bukag o basket.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "corn",
+     "picture": "corn",
+     "say": "mais",
+     "label": "mais"
+    },
+    {
+     "id": "mountain",
+     "picture": "mountain",
+     "say": "bukid",
+     "label": "bukid"
+    },
+    {
+     "id": "crown",
+     "picture": "crown",
+     "say": "korona",
+     "label": "korona"
+    }
+   ],
+   "answer": "corn",
+   "audio": {
+    "kind": "sound",
+    "value": "m"
+   },
+   "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
+   "explain": "Nagsugod ang mais sa m.",
+   "variant": "sound_baskets"
+  },
+  {
+   "id": "xb-fs1-08",
+   "sub_skill": "phonics",
+   "level": 1,
+   "competency": "RL1PWS-I-3",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Asa ang nagsugod sa kini nga tingog? Ibutang sa bukag o basket.",
+   "tts_text": "t. Asa ang nagsugod sa kini nga tingog? Ibutang sa bukag o basket.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "cup",
+     "picture": "cup",
+     "say": "tasa",
+     "label": "tasa"
+    },
+    {
+     "id": "ball",
+     "picture": "ball",
+     "say": "bola",
+     "label": "bola"
+    },
+    {
+     "id": "bear",
+     "picture": "bear",
+     "say": "oso",
+     "label": "oso"
+    }
+   ],
+   "answer": "cup",
+   "audio": {
+    "kind": "sound",
+    "value": "t"
+   },
+   "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
+   "explain": "Nagsugod ang tasa sa t.",
+   "variant": "sound_baskets"
+  },
+  {
+   "id": "xb-fl1-01",
+   "sub_skill": "phonics",
+   "level": 1,
+   "competency": "RL1PWS-II-3",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Sa unsang letra nagsugod kini nga pagkaon?",
+   "tts_text": "mansanas. Sa unsang letra nagsugod kini nga pagkaon?",
+   "recovery": false,
+   "tier": 1,
+   "picture": "apple",
+   "picture_name": "mansanas",
+   "choices": [
+    {
+     "id": "o",
+     "label": "o"
+    },
+    {
+     "id": "i",
+     "label": "i"
+    },
+    {
+     "id": "m",
+     "label": "m"
+    }
+   ],
+   "answer": "m",
+   "variant": "feed_buddy",
+   "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
+   "explain": "Nagsugod ang mansanas sa m."
+  },
+  {
+   "id": "xb-fl1-02",
+   "sub_skill": "phonics",
+   "level": 1,
+   "competency": "RL1PWS-II-3",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Sa unsang letra nagsugod kini nga pagkaon?",
+   "tts_text": "saging. Sa unsang letra nagsugod kini nga pagkaon?",
+   "recovery": false,
+   "tier": 1,
+   "picture": "banana",
+   "picture_name": "saging",
+   "choices": [
+    {
+     "id": "b",
+     "label": "b"
+    },
+    {
+     "id": "s",
+     "label": "s"
+    },
+    {
+     "id": "o",
+     "label": "o"
+    }
+   ],
+   "answer": "s",
+   "variant": "feed_buddy",
+   "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
+   "explain": "Nagsugod ang saging sa s."
+  },
+  {
+   "id": "xb-fl1-03",
+   "sub_skill": "phonics",
+   "level": 1,
+   "competency": "RL1PWS-II-3",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Sa unsang letra nagsugod kini nga pagkaon?",
+   "tts_text": "lubi. Sa unsang letra nagsugod kini nga pagkaon?",
+   "recovery": false,
+   "tier": 1,
+   "picture": "coconut",
+   "picture_name": "lubi",
+   "choices": [
+    {
+     "id": "i",
+     "label": "i"
+    },
+    {
+     "id": "b",
+     "label": "b"
+    },
+    {
+     "id": "l",
+     "label": "l"
+    }
+   ],
+   "answer": "l",
+   "variant": "feed_buddy",
+   "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
+   "explain": "Nagsugod ang lubi sa l."
+  },
+  {
+   "id": "xb-fl1-04",
+   "sub_skill": "phonics",
+   "level": 1,
+   "competency": "RL1PWS-II-3",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Sa unsang letra nagsugod kini nga pagkaon?",
+   "tts_text": "mais. Sa unsang letra nagsugod kini nga pagkaon?",
+   "recovery": false,
+   "tier": 1,
+   "picture": "corn",
+   "picture_name": "mais",
+   "choices": [
+    {
+     "id": "m",
+     "label": "m"
+    },
+    {
+     "id": "d",
+     "label": "d"
+    },
+    {
+     "id": "s",
+     "label": "s"
+    }
+   ],
+   "answer": "m",
+   "variant": "feed_buddy",
+   "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
+   "explain": "Nagsugod ang mais sa m."
+  },
+  {
+   "id": "xb-fl1-05",
+   "sub_skill": "phonics",
+   "level": 1,
+   "competency": "RL1PWS-II-3",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Sa unsang letra nagsugod kini nga pagkaon?",
+   "tts_text": "ubas. Sa unsang letra nagsugod kini nga pagkaon?",
+   "recovery": false,
+   "tier": 1,
+   "picture": "grapes",
+   "picture_name": "ubas",
+   "choices": [
+    {
+     "id": "u",
+     "label": "u"
+    },
+    {
+     "id": "d",
+     "label": "d"
+    },
+    {
+     "id": "r",
+     "label": "r"
+    }
+   ],
+   "answer": "u",
+   "variant": "feed_buddy",
+   "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
+   "explain": "Nagsugod ang ubas sa u."
+  },
+  {
+   "id": "xb-fl1-06",
+   "sub_skill": "phonics",
+   "level": 1,
+   "competency": "RL1PWS-II-3",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Sa unsang letra nagsugod kini nga pagkaon?",
+   "tts_text": "mangga. Sa unsang letra nagsugod kini nga pagkaon?",
+   "recovery": false,
+   "tier": 1,
+   "picture": "mango",
+   "picture_name": "mangga",
+   "choices": [
+    {
+     "id": "m",
+     "label": "m"
+    },
+    {
+     "id": "b",
+     "label": "b"
+    },
+    {
+     "id": "a",
+     "label": "a"
+    }
+   ],
+   "answer": "m",
+   "variant": "feed_buddy",
+   "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
+   "explain": "Nagsugod ang mangga sa m."
+  },
+  {
+   "id": "xb-fl1-07",
+   "sub_skill": "phonics",
+   "level": 1,
+   "competency": "RL1PWS-II-3",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Sa unsang letra nagsugod kini nga pagkaon?",
+   "tts_text": "peras. Sa unsang letra nagsugod kini nga pagkaon?",
+   "recovery": false,
+   "tier": 1,
+   "picture": "pear",
+   "picture_name": "peras",
+   "choices": [
+    {
+     "id": "h",
+     "label": "h"
+    },
+    {
+     "id": "p",
+     "label": "p"
+    },
+    {
+     "id": "d",
+     "label": "d"
+    }
+   ],
+   "answer": "p",
+   "variant": "feed_buddy",
+   "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
+   "explain": "Nagsugod ang peras sa p."
+  },
+  {
+   "id": "xb-fl1-08",
+   "sub_skill": "phonics",
+   "level": 1,
+   "competency": "RL1PWS-II-3",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Sa unsang letra nagsugod kini nga pagkaon?",
+   "tts_text": "kalabasa. Sa unsang letra nagsugod kini nga pagkaon?",
+   "recovery": false,
+   "tier": 1,
+   "picture": "pumpkin",
+   "picture_name": "kalabasa",
+   "choices": [
+    {
+     "id": "k",
+     "label": "k"
+    },
+    {
+     "id": "r",
+     "label": "r"
+    },
+    {
+     "id": "t",
+     "label": "t"
+    }
+   ],
+   "answer": "k",
+   "variant": "feed_buddy",
+   "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
+   "explain": "Nagsugod ang kalabasa sa k."
+  },
+  {
+   "id": "xb-fh1-01",
+   "sub_skill": "phonics",
+   "level": 1,
+   "competency": "RL1PWS-II-2",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Dakpa ang isda nga adunay letra nga imong nadungog.",
+   "tts_text": "h. Dakpa ang isda nga adunay letra nga imong nadungog.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "h",
+     "label": "h"
+    },
+    {
+     "id": "l",
+     "label": "l"
+    },
+    {
+     "id": "b",
+     "label": "b"
+    }
+   ],
+   "answer": "h",
+   "audio": {
+    "kind": "letter",
+    "value": "h"
+   },
+   "variant": "fishing",
+   "hint": "Paminaw pag-usab, unya tan-awa ang matag usa.",
+   "explain": "Kini ang h."
+  },
+  {
+   "id": "xb-fh1-02",
+   "sub_skill": "phonics",
+   "level": 1,
+   "competency": "RL1PWS-II-2",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Dakpa ang isda nga adunay letra nga imong nadungog.",
+   "tts_text": "p. Dakpa ang isda nga adunay letra nga imong nadungog.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "p",
+     "label": "p"
+    },
+    {
+     "id": "r",
+     "label": "r"
+    },
+    {
+     "id": "a",
+     "label": "a"
+    }
+   ],
+   "answer": "p",
+   "audio": {
+    "kind": "letter",
+    "value": "p"
+   },
+   "variant": "fishing",
+   "hint": "Paminaw pag-usab, unya tan-awa ang matag usa.",
+   "explain": "Kini ang p."
+  },
+  {
+   "id": "xb-fh1-03",
+   "sub_skill": "phonics",
+   "level": 1,
+   "competency": "RL1PWS-II-2",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Dakpa ang isda nga adunay letra nga imong nadungog.",
+   "tts_text": "r. Dakpa ang isda nga adunay letra nga imong nadungog.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "r",
+     "label": "r"
+    },
+    {
+     "id": "m",
+     "label": "m"
+    },
+    {
+     "id": "l",
+     "label": "l"
+    }
+   ],
+   "answer": "r",
+   "audio": {
+    "kind": "letter",
+    "value": "r"
+   },
+   "variant": "fishing",
+   "hint": "Paminaw pag-usab, unya tan-awa ang matag usa.",
+   "explain": "Kini ang r."
+  },
+  {
+   "id": "xb-fh1-04",
+   "sub_skill": "phonics",
+   "level": 1,
+   "competency": "RL1PWS-II-2",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Dakpa ang isda nga adunay letra nga imong nadungog.",
+   "tts_text": "i. Dakpa ang isda nga adunay letra nga imong nadungog.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "i",
+     "label": "i"
+    },
+    {
+     "id": "o",
+     "label": "o"
+    },
+    {
+     "id": "b",
+     "label": "b"
+    }
+   ],
+   "answer": "i",
+   "audio": {
+    "kind": "letter",
+    "value": "i"
+   },
+   "variant": "fishing",
+   "hint": "Paminaw pag-usab, unya tan-awa ang matag usa.",
+   "explain": "Kini ang i."
+  },
+  {
+   "id": "xb-fh1-05",
+   "sub_skill": "phonics",
+   "level": 1,
+   "competency": "RL1PWS-II-2",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Dakpa ang isda nga adunay letra nga imong nadungog.",
+   "tts_text": "k. Dakpa ang isda nga adunay letra nga imong nadungog.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "d",
+     "label": "d"
+    },
+    {
+     "id": "u",
+     "label": "u"
+    },
+    {
+     "id": "k",
+     "label": "k"
+    }
+   ],
+   "answer": "k",
+   "audio": {
+    "kind": "letter",
+    "value": "k"
+   },
+   "variant": "fishing",
+   "hint": "Paminaw pag-usab, unya tan-awa ang matag usa.",
+   "explain": "Kini ang k."
+  },
+  {
+   "id": "xb-fh1-06",
+   "sub_skill": "phonics",
+   "level": 1,
+   "competency": "RL1PWS-II-2",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Dakpa ang isda nga adunay letra nga imong nadungog.",
+   "tts_text": "g. Dakpa ang isda nga adunay letra nga imong nadungog.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "g",
+     "label": "g"
+    },
+    {
+     "id": "h",
+     "label": "h"
+    },
+    {
+     "id": "u",
+     "label": "u"
+    }
+   ],
+   "answer": "g",
+   "audio": {
+    "kind": "letter",
+    "value": "g"
+   },
+   "variant": "fishing",
+   "hint": "Paminaw pag-usab, unya tan-awa ang matag usa.",
+   "explain": "Kini ang g."
+  },
+  {
+   "id": "xb-fh1-07",
+   "sub_skill": "phonics",
+   "level": 1,
+   "competency": "RL1PWS-II-2",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Dakpa ang isda nga adunay letra nga imong nadungog.",
+   "tts_text": "s. Dakpa ang isda nga adunay letra nga imong nadungog.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "b",
+     "label": "b"
+    },
+    {
+     "id": "s",
+     "label": "s"
+    },
+    {
+     "id": "e",
+     "label": "e"
+    }
+   ],
+   "answer": "s",
+   "audio": {
+    "kind": "letter",
+    "value": "s"
+   },
+   "variant": "fishing",
+   "hint": "Paminaw pag-usab, unya tan-awa ang matag usa.",
+   "explain": "Kini ang s."
+  },
+  {
+   "id": "xb-fh1-08",
+   "sub_skill": "phonics",
+   "level": 1,
+   "competency": "RL1PWS-II-2",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Dakpa ang isda nga adunay letra nga imong nadungog.",
+   "tts_text": "e. Dakpa ang isda nga adunay letra nga imong nadungog.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "r",
+     "label": "r"
+    },
+    {
+     "id": "e",
+     "label": "e"
+    },
+    {
+     "id": "o",
+     "label": "o"
+    }
+   ],
+   "answer": "e",
+   "audio": {
+    "kind": "letter",
+    "value": "e"
+   },
+   "variant": "fishing",
+   "hint": "Paminaw pag-usab, unya tan-awa ang matag usa.",
+   "explain": "Kini ang e."
+  },
+  {
+   "id": "xb-rh1-01",
+   "sub_skill": "phonological_awareness",
+   "level": 1,
+   "competency": "RL1PA-I-5",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Lukso sa bato nga ang hulagway nagsugod sa kini nga tingog.",
+   "tts_text": "h. Lukso sa bato nga ang hulagway nagsugod sa kini nga tingog.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "bird",
+     "picture": "bird",
+     "say": "langgam",
+     "label": "langgam"
+    },
+    {
+     "id": "ant",
+     "picture": "ant",
+     "say": "hulmigas",
+     "label": "hulmigas"
+    },
+    {
+     "id": "sun",
+     "picture": "sun",
+     "say": "adlaw",
+     "label": "adlaw"
+    }
+   ],
+   "answer": "ant",
+   "audio": {
+    "kind": "sound",
+    "value": "h"
+   },
+   "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
+   "explain": "Nagsugod ang hulmigas sa h.",
+   "variant": "river_hop"
+  },
+  {
+   "id": "xb-rh1-02",
+   "sub_skill": "phonological_awareness",
+   "level": 1,
+   "competency": "RL1PA-I-5",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Lukso sa bato nga ang hulagway nagsugod sa kini nga tingog.",
+   "tts_text": "e. Lukso sa bato nga ang hulagway nagsugod sa kini nga tingog.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "elephant",
+     "picture": "elephant",
+     "say": "elepante",
+     "label": "elepante"
+    },
+    {
+     "id": "water",
+     "picture": "water",
+     "say": "tubig",
+     "label": "tubig"
+    },
+    {
+     "id": "balloon",
+     "picture": "balloon",
+     "say": "lobo",
+     "label": "lobo"
+    }
+   ],
+   "answer": "elephant",
+   "audio": {
+    "kind": "sound",
+    "value": "e"
+   },
+   "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
+   "explain": "Nagsugod ang elepante sa e.",
+   "variant": "river_hop"
+  },
+  {
+   "id": "xb-rh1-03",
+   "sub_skill": "phonological_awareness",
+   "level": 1,
+   "competency": "RL1PA-I-5",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Lukso sa bato nga ang hulagway nagsugod sa kini nga tingog.",
+   "tts_text": "g. Lukso sa bato nga ang hulagway nagsugod sa kini nga tingog.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "scissors",
+     "picture": "scissors",
+     "say": "gunting",
+     "label": "gunting"
+    },
+    {
+     "id": "apple",
+     "picture": "apple",
+     "say": "mansanas",
+     "label": "mansanas"
+    },
+    {
+     "id": "mountain",
+     "picture": "mountain",
+     "say": "bukid",
+     "label": "bukid"
+    }
+   ],
+   "answer": "scissors",
+   "audio": {
+    "kind": "sound",
+    "value": "g"
+   },
+   "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
+   "explain": "Nagsugod ang gunting sa g.",
+   "variant": "river_hop"
+  },
+  {
+   "id": "xb-rh1-04",
+   "sub_skill": "phonological_awareness",
+   "level": 1,
+   "competency": "RL1PA-I-5",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Lukso sa bato nga ang hulagway nagsugod sa kini nga tingog.",
+   "tts_text": "r. Lukso sa bato nga ang hulagway nagsugod sa kini nga tingog.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "hat",
+     "picture": "hat",
+     "say": "kalo",
+     "label": "kalo"
+    },
+    {
+     "id": "umbrella",
+     "picture": "umbrella",
+     "say": "payong",
+     "label": "payong"
+    },
+    {
+     "id": "gift",
+     "picture": "gift",
+     "say": "regalo",
+     "label": "regalo"
+    }
+   ],
+   "answer": "gift",
+   "audio": {
+    "kind": "sound",
+    "value": "r"
+   },
+   "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
+   "explain": "Nagsugod ang regalo sa r.",
+   "variant": "river_hop"
+  },
+  {
+   "id": "xb-rh1-05",
+   "sub_skill": "phonological_awareness",
+   "level": 1,
+   "competency": "RL1PA-I-5",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Lukso sa bato nga ang hulagway nagsugod sa kini nga tingog.",
+   "tts_text": "s. Lukso sa bato nga ang hulagway nagsugod sa kini nga tingog.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "ear",
+     "picture": "ear",
+     "say": "dalunggan",
+     "label": "dalunggan"
+    },
+    {
+     "id": "hat",
+     "picture": "hat",
+     "say": "kalo",
+     "label": "kalo"
+    },
+    {
+     "id": "watermelon",
+     "picture": "watermelon",
+     "say": "sandiya",
+     "label": "sandiya"
+    }
+   ],
+   "answer": "watermelon",
+   "audio": {
+    "kind": "sound",
+    "value": "s"
+   },
+   "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
+   "explain": "Nagsugod ang sandiya sa s.",
+   "variant": "river_hop"
+  },
+  {
+   "id": "xb-rh1-06",
+   "sub_skill": "phonological_awareness",
+   "level": 1,
+   "competency": "RL1PA-I-5",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Lukso sa bato nga ang hulagway nagsugod sa kini nga tingog.",
+   "tts_text": "d. Lukso sa bato nga ang hulagway nagsugod sa kini nga tingog.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "banana",
+     "picture": "banana",
+     "say": "saging",
+     "label": "saging"
+    },
+    {
+     "id": "ear",
+     "picture": "ear",
+     "say": "dalunggan",
+     "label": "dalunggan"
+    },
+    {
+     "id": "carabao",
+     "picture": "carabao",
+     "say": "kabaw",
+     "label": "kabaw"
+    }
+   ],
+   "answer": "ear",
+   "audio": {
+    "kind": "sound",
+    "value": "d"
+   },
+   "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
+   "explain": "Nagsugod ang dalunggan sa d.",
+   "variant": "river_hop"
+  },
+  {
+   "id": "xb-rh1-07",
+   "sub_skill": "phonological_awareness",
+   "level": 1,
+   "competency": "RL1PA-I-5",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Lukso sa bato nga ang hulagway nagsugod sa kini nga tingog.",
+   "tts_text": "p. Lukso sa bato nga ang hulagway nagsugod sa kini nga tingog.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "bus",
+     "picture": "bus",
+     "say": "bus",
+     "label": "bus"
+    },
+    {
+     "id": "shoes",
+     "picture": "shoes",
+     "say": "sapatos",
+     "label": "sapatos"
+    },
+    {
+     "id": "cloud",
+     "picture": "cloud",
+     "say": "panganod",
+     "label": "panganod"
+    }
+   ],
+   "answer": "cloud",
+   "audio": {
+    "kind": "sound",
+    "value": "p"
+   },
+   "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
+   "explain": "Nagsugod ang panganod sa p.",
+   "variant": "river_hop"
+  },
+  {
+   "id": "xb-rh1-08",
+   "sub_skill": "phonological_awareness",
+   "level": 1,
+   "competency": "RL1PA-I-5",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Lukso sa bato nga ang hulagway nagsugod sa kini nga tingog.",
+   "tts_text": "u. Lukso sa bato nga ang hulagway nagsugod sa kini nga tingog.",
+   "recovery": false,
+   "tier": 1,
+   "choices": [
+    {
+     "id": "pear",
+     "picture": "pear",
+     "say": "peras",
+     "label": "peras"
+    },
+    {
+     "id": "monkey",
+     "picture": "monkey",
+     "say": "unggoy",
+     "label": "unggoy"
+    },
+    {
+     "id": "book",
+     "picture": "book",
+     "say": "libro",
+     "label": "libro"
+    }
+   ],
+   "answer": "monkey",
+   "audio": {
+    "kind": "sound",
+    "value": "u"
+   },
+   "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
+   "explain": "Nagsugod ang unggoy sa u.",
+   "variant": "river_hop"
   }
  ]
 }

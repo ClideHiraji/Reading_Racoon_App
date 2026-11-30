@@ -38,8 +38,20 @@ func _run() -> void:
 	gs.access.schedule = {}   # open at any hour: the default school day closes Adventure after 5 PM
 	change_scene_to_file("res://scenes/path/learning_path.tscn")
 	await _frames(8)
-	# The first visit tells the way-home story's opening first, then opens the map.
-	check(current_scene.name == "StoryBook", "the opening story comes first")
+	# Before the pre-test is finished: no story and no button to watch it; the map waits with the test card.
+	check(current_scene.name == "LearningPath" and gs.pending_stories().is_empty(), "no story before the pre-test")
+	check(current_scene.find_child("PreTestCard", true, false) != null, "the pre-test card waits on the map")
+	check(current_scene.find_child("StoryButton", true, false) == null, "no story button before the pre-test")
+	gs.story.seen = ["opening"]   # even a child who saw it before can't replay it yet
+	change_scene_to_file("res://scenes/path/learning_path.tscn")
+	await _frames(8)
+	check(current_scene.find_child("StoryButton", true, false) == null, "still no story button before the pre-test")
+	# The first visit after the pre-test tells the way-home story's opening first, then opens the map.
+	gs.story.seen = []
+	gs.assessments = {"pre": {"total": 20}}
+	change_scene_to_file("res://scenes/path/learning_path.tscn")
+	await _frames(8)
+	check(current_scene.name == "StoryBook", "the opening story comes first after the pre-test")
 	var book := current_scene
 	check(book._pages.size() == 6 and book._bubble != null, "the opening has its 6 pages")
 	for i in 6:
@@ -48,6 +60,7 @@ func _run() -> void:
 	await _frames(6)
 	check(current_scene.name == "LearningPath", "path opens")
 	check(gs.story.seen.has("opening") and gs.pending_stories().is_empty(), "the opening is told once")
+	check(current_scene.find_child("StoryButton", true, false) != null, "the story button is there after the pre-test")
 	# A guardian's story gives its charm, and the buddy wears it.
 	gs.play_stories(["guardian_1_finish"])
 	await _frames(6)
@@ -141,7 +154,8 @@ func _run() -> void:
 		lesson._on_continue()
 		await _frames(4)
 	check(current_scene.name == "LessonComplete", "lesson-complete screen opens")
-	check(gs.last_summary.total == 8, "8 items scored (got %s)" % gs.last_summary.get("total"))
+	check(gs.last_summary.total == 8 or gs.last_summary.level_up,
+			"8 items scored, or fewer when a level-up ends it (got %s)" % str(gs.last_summary))
 	check(gs.wallet.xp > 0 and gs.wallet.coins > 0, "XP and coins credited")
 	check(gs.path.world(1).done == 1, "first path node done")
 	check(gs.store.read_queue().size() > 20, "events queued for sync")
@@ -157,25 +171,26 @@ func _run() -> void:
 	# Level 3: story pages and the new task types run through the real scenes.
 	gs.lesson_seed = 7   # repeatable picks
 	gs.model.highest_unlocked = 3
-	gs.start_lesson(3, 0, false)
-	await _frames(5)
-	lesson = current_scene
 	var seen := {}
-	for i in 40:
-		if current_scene != lesson:
-			break
-		var t = lesson._task
-		if t is StoryPage:
-			seen["story"] = true
-			t.done.emit()
-			await _frames(3)
-			continue
-		seen[lesson._item.task_type] = true
-		t.answered.emit(str(lesson._item.answer), 900)
-		await _frames(2)
-		lesson._on_continue()
-		await _frames(4)
-	check(current_scene.name == "LessonComplete", "level 3 lesson completes")
+	for node in [3, 4]:   # a lesson keeps to its game: Sentence Builder (word tiles), What Happens Next? (stories)
+		gs.start_lesson(3, node, false)
+		await _frames(5)
+		lesson = current_scene
+		for i in 40:
+			if current_scene != lesson:
+				break
+			var t = lesson._task
+			if t is StoryPage:
+				seen["story"] = true
+				t.done.emit()
+				await _frames(3)
+				continue
+			seen[lesson._item.task_type] = true
+			t.answered.emit(str(lesson._item.answer), 900)
+			await _frames(2)
+			lesson._on_continue()
+			await _frames(4)
+		check(current_scene.name == "LessonComplete", "level 3 lesson %d completes" % node)
 	check(seen.has("story"), "a story page was shown (%s)" % str(seen.keys()))
 	check(seen.has("order_tiles") or seen.has("spin_words"),
 			"a new task type was played (%s)" % str(seen.keys()))

@@ -1312,6 +1312,271 @@
    "answer": "e0|e1|e2|e3",
    "hint": "What happened first?",
    "explain": "We get our umbrella. We walk in the rain. We get home. We dry our feet."
+  },
+  {
+   "id": "xb-rm5-01",
+   "sub_skill": "fluency",
+   "level": 5,
+   "competency": "RL1CAT-I-1",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read it, then make it happen.",
+   "tts_text": "The ball is on the house. Read it, then make it happen.",
+   "recovery": false,
+   "tier": 1,
+   "sentence": "The ball is on the house.",
+   "picture": "house",
+   "mover": "ball",
+   "choices": [
+    {
+     "id": "on",
+     "spot": "on",
+     "label": "on"
+    },
+    {
+     "id": "beside",
+     "spot": "beside",
+     "label": "beside"
+    },
+    {
+     "id": "inside",
+     "spot": "inside",
+     "label": "inside"
+    }
+   ],
+   "answer": "on",
+   "hint": "Read the sentence again. Where does it go?",
+   "explain": "The ball is on the house."
+  },
+  {
+   "id": "xb-rm5-02",
+   "sub_skill": "fluency",
+   "level": 5,
+   "competency": "RL1CAT-I-1",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read it, then make it happen.",
+   "tts_text": "The bird is beside the tree. Read it, then make it happen.",
+   "recovery": false,
+   "tier": 1,
+   "sentence": "The bird is beside the tree.",
+   "picture": "tree",
+   "mover": "bird",
+   "choices": [
+    {
+     "id": "beside",
+     "spot": "beside",
+     "label": "beside"
+    },
+    {
+     "id": "under",
+     "spot": "under",
+     "label": "under"
+    }
+   ],
+   "answer": "beside",
+   "hint": "Read the sentence again. Where does it go?",
+   "explain": "The bird is beside the tree."
+  },
+  {
+   "id": "xb-rm5-03",
+   "sub_skill": "fluency",
+   "level": 5,
+   "competency": "RL1CAT-I-1",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read it, then make it happen.",
+   "tts_text": "The frog is inside the boat. Read it, then make it happen.",
+   "recovery": false,
+   "tier": 1,
+   "sentence": "The frog is inside the boat.",
+   "picture": "boat",
+   "mover": "frog",
+   "choices": [
+    {
+     "id": "beside",
+     "spot": "beside",
+     "label": "beside"
+    },
+    {
+     "id": "inside",
+     "spot": "inside",
+     "label": "inside"
+    }
+   ],
+   "answer": "inside",
+   "hint": "Read the sentence again. Where does it go?",
+   "explain": "The frog is inside the boat."
+  },
+  {
+   "id": "xb-rm5-04",
+   "sub_skill": "fluency",
+   "level": 5,
+   "competency": "RL1CAT-I-1",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read it, then make it happen.",
+   "tts_text": "The hen is beside the bag. Read it, then make it happen.",
+   "recovery": false,
+   "tier": 1,
+   "sentence": "The hen is beside the bag.",
+   "picture": "bag",
+   "mover": "hen",
+   "choices": [
+    {
+     "id": "inside",
+     "spot": "inside",
+     "label": "inside"
+    },
+    {
+     "id": "on",
+     "spot": "on",
+     "label": "on"
+    },
+    {
+     "id": "beside",
+     "spot": "beside",
+     "label": "beside"
+    }
+   ],
+   "answer": "beside",
+   "hint": "Read the sentence again. Where does it go?",
+   "explain": "The hen is beside the bag."
+  },
+  {
+   "id": "xb-rm5-05",
+   "sub_skill": "fluency",
+   "level": 5,
+   "competency": "RL1CAT-I-1",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read it, then make it happen.",
+   "tts_text": "The rabbit is beside the hut. Read it, then make it happen.",
+   "recovery": false,
+   "tier": 1,
+   "sentence": "The rabbit is beside the hut.",
+   "picture": "hut",
+   "mover": "rabbit",
+   "choices": [
+    {
+     "id": "inside",
+     "spot": "inside",
+     "label": "inside"
+    },
+    {
+     "id": "beside",
+     "spot": "beside",
+     "label": "beside"
+    }
+   ],
+   "answer": "beside",
+   "hint": "Read the sentence again. Where does it go?",
+   "explain": "The rabbit is beside the hut."
+  },
+  {
+   "id": "xb-rm5-06",
+   "sub_skill": "fluency",
+   "level": 5,
+   "competency": "RL1CAT-I-1",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read it, then make it happen.",
+   "tts_text": "The mouse is on the table. Read it, then make it happen.",
+   "recovery": false,
+   "tier": 1,
+   "sentence": "The mouse is on the table.",
+   "picture": "table",
+   "mover": "mouse",
+   "choices": [
+    {
+     "id": "under",
+     "spot": "under",
+     "label": "under"
+    },
+    {
+     "id": "on",
+     "spot": "on",
+     "label": "on"
+    },
+    {
+     "id": "beside",
+     "spot": "beside",
+     "label": "beside"
+    }
+   ],
+   "answer": "on",
+   "hint": "Read the sentence again. Where does it go?",
+   "explain": "The mouse is on the table."
+  },
+  {
+   "id": "xb-rm5-07",
+   "sub_skill": "fluency",
+   "level": 5,
+   "competency": "RL1CAT-I-1",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read it, then make it happen.",
+   "tts_text": "The duck is beside the chair. Read it, then make it happen.",
+   "recovery": false,
+   "tier": 1,
+   "sentence": "The duck is beside the chair.",
+   "picture": "chair",
+   "mover": "duck",
+   "choices": [
+    {
+     "id": "beside",
+     "spot": "beside",
+     "label": "beside"
+    },
+    {
+     "id": "under",
+     "spot": "under",
+     "label": "under"
+    },
+    {
+     "id": "on",
+     "spot": "on",
+     "label": "on"
+    }
+   ],
+   "answer": "beside",
+   "hint": "Read the sentence again. Where does it go?",
+   "explain": "The duck is beside the chair."
+  },
+  {
+   "id": "xb-rm5-08",
+   "sub_skill": "fluency",
+   "level": 5,
+   "competency": "RL1CAT-I-1",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read it, then make it happen.",
+   "tts_text": "The book is inside the box. Read it, then make it happen.",
+   "recovery": false,
+   "tier": 1,
+   "sentence": "The book is inside the box.",
+   "picture": "box",
+   "mover": "book",
+   "choices": [
+    {
+     "id": "inside",
+     "spot": "inside",
+     "label": "inside"
+    },
+    {
+     "id": "on",
+     "spot": "on",
+     "label": "on"
+    },
+    {
+     "id": "beside",
+     "spot": "beside",
+     "label": "beside"
+    }
+   ],
+   "answer": "inside",
+   "hint": "Read the sentence again. Where does it go?",
+   "explain": "The book is inside the box."
   }
  ]
 }

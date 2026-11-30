@@ -65,6 +65,11 @@ extends Button
 	set(v):
 		tilt = v
 		_turn()
+## No paper at all, only what's inside (a picture lying on the grass). Copies (a drag preview) keep it.
+@export var bare := false:
+	set(v):
+		bare = v
+		_restyle()
 ## Icon color; transparent = same as the text.
 @export var icon_tint := Color(0, 0, 0, 0):
 	set(v):
@@ -169,6 +174,9 @@ func _apply_style() -> void:
 	add_theme_stylebox_override("hover_pressed", _box(face.darkened(0.06), 2, lift - 2))
 	add_theme_stylebox_override("disabled", _box(face, lift, 0))
 	add_theme_stylebox_override("focus", StyleBoxEmpty.new())
+	if bare:
+		for st in ["normal", "hover", "pressed", "hover_pressed", "disabled"]:
+			add_theme_stylebox_override(st, StyleBoxEmpty.new())
 	for c in ["font_color", "font_hover_color", "font_pressed_color", "font_focus_color",
 			"font_hover_pressed_color", "font_disabled_color"]:
 		add_theme_color_override(c, ink)

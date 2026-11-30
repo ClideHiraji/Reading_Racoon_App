@@ -1,5 +1,5 @@
 class_name SettingsCard
-## Settings, from the gear on Home: voice and sound volume, graphics and frame rate,
+## Settings, from the gear on Home: voice, sound and music volume, graphics and frame rate,
 ## the buddy and language, full screen on a laptop, and signing out or closing the game.
 ## Sound and display settings belong to the device (user://settings.cfg);
 ## the buddy and language stay in the student's profile.
@@ -20,6 +20,7 @@ static func apply_saved(tree: SceneTree) -> void:
 	cfg.load(PATH)   # no file yet: the defaults below
 	tree.root.get_node("Speech").volume = int(cfg.get_value("sound", "voice", 80))
 	tree.root.get_node("Sfx").volume = int(cfg.get_value("sound", "effects", 80))
+	tree.root.get_node("Sfx").music_volume = int(cfg.get_value("sound", "music", 80))
 	graphics(tree, str(cfg.get_value("display", "quality", "high")))
 	Engine.max_fps = int(cfg.get_value("display", "fps", 0))   # never picked: the screen's own rate, as before
 	if OS.has_feature("pc") and not OS.has_feature("editor"):
@@ -67,11 +68,12 @@ static func open(root: Control) -> void:
 	var sfx: Node = root.get_node("/root/Sfx")
 	var cfg := ConfigFile.new()
 	cfg.load(PATH)
-	left.add_child(_volume(speech, "Voice", "voice", func(): speech.say(gs.talk("read_together"))))
-	left.add_child(_volume(sfx, "Sounds", "effects", func(): sfx.play("correct")))
+	left.add_child(_volume(speech, "volume", "Voice", "voice", func(): speech.say(gs.talk("read_together"))))
+	left.add_child(_volume(sfx, "volume", "Sounds", "effects", func(): sfx.play("correct")))
+	left.add_child(_volume(sfx, "music_volume", "Music", "music", func(): pass))   # Home's music is already playing
 	var display := HBoxContainer.new()
 	display.add_theme_constant_override("separation", 40)
-	left.add_child(display)
+	right.add_child(display)   # a laptop: on the right, above the buttons (three volumes fill the left)
 	display.add_child(_group("Graphics", QUALITY, str(cfg.get_value("display", "quality", "high")), func(v):
 		graphics(root.get_tree(), v)
 		_save("display", "quality", v)))
@@ -118,10 +120,10 @@ static func open(root: Control) -> void:
 		leave.add_child(done)
 
 
-## A volume's chips: a pick is saved and plays a sample at the new loudness.
-static func _volume(target: Node, title: String, key: String, sample: Callable) -> VBoxContainer:
-	return _group(title, LEVELS.map(func(l): return [str(l[0]), l[1]]), str(_nearest(target.volume)), func(v):
-		target.volume = int(v)
+## A volume's chips (`prop` on `target`): a pick is saved and plays a sample at the new loudness.
+static func _volume(target: Node, prop: String, title: String, key: String, sample: Callable) -> VBoxContainer:
+	return _group(title, LEVELS.map(func(l): return [str(l[0]), l[1]]), str(_nearest(target.get(prop))), func(v):
+		target.set(prop, int(v))
 		_save("sound", key, int(v))
 		if int(v) > 0:
 			sample.call())

@@ -40,6 +40,8 @@ func _run() -> void:
 	await _frames(8)
 	# Before the pre-test is finished: no story and no button to watch it; the map waits with the test card.
 	check(current_scene.name == "LearningPath" and gs.pending_stories().is_empty(), "no story before the pre-test")
+	var sfx := root.get_node("Sfx")
+	check(sfx.track == "map", "the map plays its music")
 	check(current_scene.find_child("PreTestCard", true, false) != null, "the pre-test card waits on the map")
 	check(current_scene.find_child("StoryButton", true, false) == null, "no story button before the pre-test")
 	gs.story.seen = ["opening"]   # even a child who saw it before can't replay it yet
@@ -54,6 +56,7 @@ func _run() -> void:
 	check(current_scene.name == "StoryBook", "the opening story comes first after the pre-test")
 	var book := current_scene
 	check(book._pages.size() == 6 and book._bubble != null, "the opening has its 6 pages")
+	check(sfx.track == "story", "a story plays the story music")
 	for i in 6:
 		book._turn()
 		await _frames(2)
@@ -81,6 +84,7 @@ func _run() -> void:
 	await _frames(5)
 	var lesson := current_scene
 	check(lesson.name == "Lesson", "lesson opens")
+	check(sfx.track == "river", "a World 1 lesson plays the river music")
 	var model_before: Dictionary = gs.model.to_dict()
 	var queued_before: int = gs.store.read_queue().size()
 
@@ -176,6 +180,7 @@ func _run() -> void:
 		gs.start_lesson(3, node, false)
 		await _frames(5)
 		lesson = current_scene
+		check(sfx.track == "village", "a World 3 lesson plays the village music")
 		for i in 40:
 			if current_scene != lesson:
 				break
@@ -280,6 +285,8 @@ func _run() -> void:
 	current_scene.get_node("%ContinueButton").pressed.emit()
 	await _frames(5)
 	check(current_scene.name == "Hub", "the home hub opens after the test (D-015)")
+	await _frames(2)
+	check(sfx.track == "home", "Home plays its music")
 
 	# Home, with the Play picker folded in (D-022).
 	var hub := current_scene
@@ -664,9 +671,20 @@ func _run() -> void:
 	voice.say("Zebras eat purple clouds.")
 	check(not voice.speaking(), "an unrecorded line is silent and stops the line before it")
 	check(not voice.say_tracked("Zebras eat purple clouds.", "en"), "an unrecorded read-along paces itself")
+	# Music and sounds sit under the voice: while a line plays, the Music bus drops, then comes back.
+	var music_bus := AudioServer.get_bus_index("Music")
+	var had_music: int = sfx.music_volume
+	sfx.music_volume = 80   # 0 dB when nothing is talking (the laptop's own Settings may differ)
+	check(music_bus > 0 and AudioServer.get_bus_index("SFX") > 0 and voice._player.bus == &"Voice",
+			"the voice, music and sounds have their own buses")
 	voice.say("Great job!")
+	await create_timer(0.4).timeout
+	check(AudioServer.get_bus_volume_db(music_bus) < -10.0, "music ducks while Racoon talks")
 	voice.cut()
 	check(not voice.speaking(), "cut stops a recorded line at once")
+	await create_timer(2.5).timeout
+	check(AudioServer.get_bus_volume_db(music_bus) > -1.0, "and comes back up after the line")
+	sfx.music_volume = had_music
 	check(not ProjectSettings.get_setting("audio/general/text_to_speech", false), "the device voice is off")
 	gs.set_buddy("rina", "en")
 	check(voice.buddy == "rina", "the recorded voice follows the buddy")
@@ -695,6 +713,8 @@ func _run() -> void:
 	check(texts.has("Loud") and texts.has("Off") and texts.has("Sign out") and texts.has("Close game")
 			and texts.has("Buddy and language"), "Settings has the volumes, buddy, sign out and close")
 	check(texts.has("High") and texts.has("Low") and texts.has("30") and texts.has("60"), "and graphics and frame rate")
+	check(current_scene.find_children("*", "Label", true, false).any(func(l): return l.text == "Music"),
+			"and a Music volume")
 	SettingsCard.graphics(self, "low")
 	check(root.content_scale_mode == Window.CONTENT_SCALE_MODE_VIEWPORT and not Smooth.enabled,
 			"Low graphics draws at the base size, without smoothed edges")

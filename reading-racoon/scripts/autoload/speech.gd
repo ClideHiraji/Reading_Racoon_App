@@ -41,6 +41,7 @@ func _ready() -> void:
 	_word.compile("\\w")
 	_player = AudioStreamPlayer.new()
 	_player.name = "RecordedVoice"
+	_player.bus = "Voice"   # Sfx turns music and sounds down while this bus is busy
 	add_child(_player)
 	_player.finished.connect(_clip_done)
 	# GameState loads first, so take its student's buddy voice now.

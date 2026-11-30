@@ -106,6 +106,7 @@ func _turn() -> void:
 		_finish()
 		return
 	var p: Dictionary = _pages[_i]
+	Sfx.play("page")
 	_scenery.scene = str(p.get("scene", "river"))
 	var weather := str(p.get("weather", ""))
 	_sky.color = WEATHER.get(weather, Color(0, 0, 0, 0))

@@ -167,7 +167,7 @@ func _turn(step: int) -> void:
 		_questions()
 		return
 	_page = clampi(_page + step, 0, pages.size() - 1)
-	Sfx.play("tap")
+	Sfx.play("page")
 	_show_page()
 
 

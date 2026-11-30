@@ -389,7 +389,7 @@ Status key: 🔴 blocks coding · 🟡 decide during build · 📝 manuscript-on
 ### 42. Settings ✅ DECIDED (2026-11-26)
 - The user asked for volume, resolution or graphics, and a quick sign-out or exit on a PC.
 - **Decision:** [D-042](../../brain/decisions/D-042%20Settings%20card.md). A gear on Home opens Settings: Voice and Sounds volume (four chips each), Graphics High/Low (Low draws at the base size and scales up), Frame rate 60/30, Buddy and language, Full screen (laptops), Sign out (two taps, never while answers wait to upload), Close game (two taps, laptops). Saved for the device in `user://settings.cfg`.
-- **Not built:** a music slider (no music yet; it comes with the later sound work).
+- **Not built:** a music slider (no music yet; it comes with the later sound work). **Built (2026-12-01):** a Music row with the same four chips, see issue 50.
 - **Manuscript to update:** the screen list and the use-case diagram (a settings screen; sign out from Home).
 
 ### 43. Practice games come from the adventure ✅ DECIDED (2026-11-26)
@@ -421,3 +421,9 @@ Status key: 🔴 blocks coding · 🟡 decide during build · 📝 manuscript-on
 - The user: BKT should also change how hard the questions are, from easy to hard, and the rules should come from research.
 - **Decision:** [D-056](../../brain/decisions/D-056%20Easy%20medium%20and%20hard%20questions%20picked%20from%20mastery.md). Every lesson question has a difficulty 1-3; the lesson asks the one that fits the child's P(L) (under 0.45 easy, under 0.75 medium, else hard). Rules and sources: [07-curriculum-content.md](07-curriculum-content.md) "Difficulty inside a level".
 - **Open:** teachers review the new draft questions and the cut-offs; XP by difficulty or mastery; the teacher's per-skill L1-L5 grid.
+
+### 50. Music and sound effects ✅ DECIDED (2026-12-01)
+- The user: add sound effects and background music to set the mood and make the game feel lively, from open-licence sources, credited; the recorded buddy voice must stay clear.
+- **Decision:** [D-059](../../brain/decisions/D-059%20Music%20and%20sound%20effects%20under%20the%20voice.md). CC0 music per screen and per world (Home, map, a loop for each of the 5 worlds, Practice, stories) and Kenney's CC0 sound effects; Voice, Music and SFX buses; music and sounds duck under the voice; a Music row in Settings. Credits in `reading-racoon/assets/audio/CREDITS.md`.
+- **Open:** the team listens on a phone and a laptop and swaps any track that feels wrong (picked from descriptions); whether Practice and lessons want music at all during phonics items; a Filipino-instrument track (rondalla, kulintang) if a CC0 one turns up.
+- **Manuscript to update:** FR-20 (BGM and SFX are in), the Settings screen description (three volumes), and the asset credits appendix.

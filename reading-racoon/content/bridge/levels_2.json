@@ -40,7 +40,8 @@
    "answer": "2",
    "recovery": false,
    "tier": 1,
-   "picture_name": "iro"
+   "picture_name": "iro",
+   "difficulty": 2
   },
   {
    "id": "pa2-b02",
@@ -77,7 +78,8 @@
    "answer": "2",
    "recovery": false,
    "tier": 1,
-   "picture_name": "isda"
+   "picture_name": "isda",
+   "difficulty": 2
   },
   {
    "id": "pa2-b03",
@@ -114,7 +116,8 @@
    "answer": "2",
    "recovery": false,
    "tier": 1,
-   "picture_name": "bola"
+   "picture_name": "bola",
+   "difficulty": 2
   },
   {
    "id": "pa2-b04",
@@ -151,7 +154,8 @@
    "answer": "3",
    "recovery": false,
    "tier": 2,
-   "picture_name": "mansanas"
+   "picture_name": "mansanas",
+   "difficulty": 2
   },
   {
    "id": "pa2-b05",
@@ -188,7 +192,8 @@
    "answer": "4",
    "recovery": false,
    "tier": 2,
-   "picture_name": "elepante"
+   "picture_name": "elepante",
+   "difficulty": 2
   },
   {
    "id": "pa2-b06",
@@ -225,7 +230,8 @@
    "answer": "4",
    "recovery": false,
    "tier": 2,
-   "picture_name": "alibangbang"
+   "picture_name": "alibangbang",
+   "difficulty": 2
   },
   {
    "id": "pa2-b07",
@@ -247,7 +253,8 @@
    "tier": 1,
    "hint": "Ang ngalan niini kay baki.",
    "explain": "Ang ngalan niini kay baki.",
-   "picture_name": "baki"
+   "picture_name": "baki",
+   "difficulty": 1
   },
   {
    "id": "pa2-b08",
@@ -269,7 +276,8 @@
    "tier": 2,
    "hint": "Ang ngalan niini kay kanding.",
    "explain": "Ang ngalan niini kay kanding.",
-   "picture_name": "kanding"
+   "picture_name": "kanding",
+   "difficulty": 1
   },
   {
    "id": "pa2-b09",
@@ -292,7 +300,8 @@
    "tier": 2,
    "hint": "Ang ngalan niini kay ilaga.",
    "explain": "Ang ngalan niini kay ilaga.",
-   "picture_name": "ilaga"
+   "picture_name": "ilaga",
+   "difficulty": 2
   },
   {
    "id": "pa2-b10",
@@ -335,7 +344,8 @@
    },
    "picture_name": "bituon",
    "hint": "Isulti hinay-hinay ang bituon. Paminawa ang katapusan.",
-   "explain": "Magkatugma ang bituon ug kahon."
+   "explain": "Magkatugma ang bituon ug kahon.",
+   "difficulty": 3
   },
   {
    "id": "pa2-b11",
@@ -378,7 +388,8 @@
    },
    "picture_name": "peras",
    "hint": "Isulti hinay-hinay ang peras. Paminawa ang katapusan.",
-   "explain": "Magkatugma ang peras ug ubas."
+   "explain": "Magkatugma ang peras ug ubas.",
+   "difficulty": 3
   },
   {
    "id": "pa2-b12",
@@ -421,7 +432,8 @@
    },
    "picture_name": "sakayan",
    "hint": "Isulti hinay-hinay ang sakayan. Paminawa ang katapusan.",
-   "explain": "Magkatugma ang sakayan ug bulan."
+   "explain": "Magkatugma ang sakayan ug bulan.",
+   "difficulty": 3
   },
   {
    "id": "ph2-b01",
@@ -461,7 +473,8 @@
    },
    "picture_name": "iro",
    "hint": "Isulti hinay-hinay ang iro. Unsang pantig ang una?",
-   "explain": "Ang i ug ro mahimong iro."
+   "explain": "Ang i ug ro mahimong iro.",
+   "difficulty": 3
   },
   {
    "id": "ph2-b02",
@@ -501,7 +514,8 @@
    },
    "picture_name": "bola",
    "hint": "Isulti hinay-hinay ang bola. Unsang pantig ang una?",
-   "explain": "Ang bo ug la mahimong bola."
+   "explain": "Ang bo ug la mahimong bola.",
+   "difficulty": 3
   },
   {
    "id": "ph2-b03",
@@ -545,7 +559,8 @@
    },
    "picture_name": "kalo",
    "hint": "Isulti hinay-hinay ang kalo. Unsang pantig ang una?",
-   "explain": "Ang kalo mao ang ka-lo."
+   "explain": "Ang kalo mao ang ka-lo.",
+   "difficulty": 1
   },
   {
    "id": "ph2-b04",
@@ -589,7 +604,8 @@
    },
    "picture_name": "baki",
    "hint": "Isulti hinay-hinay ang baki. Unsang pantig ang una?",
-   "explain": "Ang baki mao ang ba-ki."
+   "explain": "Ang baki mao ang ba-ki.",
+   "difficulty": 1
   },
   {
    "id": "ph2-b05",
@@ -627,7 +643,8 @@
    "tier": 1,
    "hint": "Ang ngalan niini kay manok.",
    "explain": "Ang ngalan niini kay manok.",
-   "picture_name": "manok"
+   "picture_name": "manok",
+   "difficulty": 1
   },
   {
    "id": "ph2-b06",
@@ -665,7 +682,8 @@
    "tier": 1,
    "hint": "Ang ngalan niini kay lapis.",
    "explain": "Ang ngalan niini kay lapis.",
-   "picture_name": "lapis"
+   "picture_name": "lapis",
+   "difficulty": 1
   },
   {
    "id": "ph2-b07",
@@ -703,7 +721,8 @@
    "tier": 2,
    "hint": "Ang ngalan niini kay kahon.",
    "explain": "Ang ngalan niini kay kahon.",
-   "picture_name": "kahon"
+   "picture_name": "kahon",
+   "difficulty": 3
   },
   {
    "id": "ph2-b08",
@@ -741,7 +760,8 @@
    "tier": 2,
    "hint": "Ang ngalan niini kay bitin.",
    "explain": "Ang ngalan niini kay bitin.",
-   "picture_name": "bitin"
+   "picture_name": "bitin",
+   "difficulty": 3
   },
   {
    "id": "ph2-b09",
@@ -775,7 +795,9 @@
     "value": "isda"
    },
    "hint": "Paminaw pag-usab, unya basaha ang matag pulong.",
-   "explain": "Ang pulong nga imong nadungog mao ang isda."
+   "explain": "Ang pulong nga imong nadungog mao ang isda.",
+   "base": "ph2-b09",
+   "difficulty": 2
   },
   {
    "id": "ph2-b10",
@@ -809,7 +831,9 @@
     "value": "baki"
    },
    "hint": "Paminaw pag-usab, unya basaha ang matag pulong.",
-   "explain": "Ang pulong nga imong nadungog mao ang baki."
+   "explain": "Ang pulong nga imong nadungog mao ang baki.",
+   "base": "ph2-b10",
+   "difficulty": 2
   },
   {
    "id": "ph2-b11",
@@ -842,7 +866,9 @@
     "value": "kalo"
    },
    "hint": "Paminaw pag-usab, unya basaha ang matag pulong.",
-   "explain": "Ang pulong nga imong nadungog mao ang kalo."
+   "explain": "Ang pulong nga imong nadungog mao ang kalo.",
+   "base": "ph2-b11",
+   "difficulty": 2
   },
   {
    "id": "ph2-b12",
@@ -882,7 +908,8 @@
    },
    "picture_name": "manok",
    "hint": "Isulti hinay-hinay ang manok. Unsang pantig ang una?",
-   "explain": "Ang ma ug nok mahimong manok."
+   "explain": "Ang ma ug nok mahimong manok.",
+   "difficulty": 3
   },
   {
    "id": "vo2-b01",
@@ -914,7 +941,9 @@
    "recovery": false,
    "tier": 1,
    "hint": "Tan-awa pag-ayo ang matag hulagway.",
-   "explain": "Kini ang libro."
+   "explain": "Kini ang libro.",
+   "base": "vo2-b01",
+   "difficulty": 2
   },
   {
    "id": "vo2-b02",
@@ -946,7 +975,9 @@
    "recovery": false,
    "tier": 1,
    "hint": "Tan-awa pag-ayo ang matag hulagway.",
-   "explain": "Kini ang lapis."
+   "explain": "Kini ang lapis.",
+   "base": "vo2-b02",
+   "difficulty": 2
   },
   {
    "id": "vo2-b03",
@@ -978,7 +1009,9 @@
    "recovery": false,
    "tier": 1,
    "hint": "Tan-awa pag-ayo ang matag hulagway.",
-   "explain": "Kini ang sticker."
+   "explain": "Kini ang sticker.",
+   "base": "vo2-b03",
+   "difficulty": 2
   },
   {
    "id": "vo2-b04",
@@ -1010,7 +1043,9 @@
    "recovery": false,
    "tier": 1,
    "hint": "Tan-awa pag-ayo ang matag hulagway.",
-   "explain": "Kini ang bus."
+   "explain": "Kini ang bus.",
+   "base": "vo2-b04",
+   "difficulty": 2
   },
   {
    "id": "vo2-b05",
@@ -1042,7 +1077,9 @@
    "recovery": false,
    "tier": 1,
    "hint": "Tan-awa pag-ayo ang matag hulagway.",
-   "explain": "Kini ang bituon."
+   "explain": "Kini ang bituon.",
+   "base": "vo2-b05",
+   "difficulty": 2
   },
   {
    "id": "vo2-b06",
@@ -1075,7 +1112,9 @@
    "recovery": false,
    "tier": 2,
    "hint": "Tan-awa pag-ayo ang matag hulagway.",
-   "explain": "Kini ang iring."
+   "explain": "Kini ang iring.",
+   "base": "vo2-b06",
+   "difficulty": 2
   },
   {
    "id": "vo2-b07",
@@ -1108,7 +1147,9 @@
    "recovery": false,
    "tier": 2,
    "hint": "Tan-awa pag-ayo ang matag hulagway.",
-   "explain": "Kini ang saging."
+   "explain": "Kini ang saging.",
+   "base": "vo2-b07",
+   "difficulty": 2
   },
   {
    "id": "vo2-b08",
@@ -1140,7 +1181,9 @@
    ],
    "answer": "elephant",
    "recovery": false,
-   "tier": 2
+   "tier": 2,
+   "base": "vo2-b08",
+   "difficulty": 2
   },
   {
    "id": "vo2-b09",
@@ -1172,7 +1215,9 @@
    ],
    "answer": "ant",
    "recovery": false,
-   "tier": 2
+   "tier": 2,
+   "base": "vo2-b09",
+   "difficulty": 2
   },
   {
    "id": "vo2-b10",
@@ -1210,7 +1255,8 @@
     "value": "ang"
    },
    "hint": "Paminaw pag-usab, unya basaha ang matag pulong.",
-   "explain": "Ang pulong nga imong nadungog mao ang ang."
+   "explain": "Ang pulong nga imong nadungog mao ang ang.",
+   "difficulty": 3
   },
   {
    "id": "vo2-b11",
@@ -1243,7 +1289,9 @@
     "value": "si"
    },
    "hint": "Paminaw pag-usab, unya basaha ang matag pulong.",
-   "explain": "Ang pulong nga imong nadungog mao ang si."
+   "explain": "Ang pulong nga imong nadungog mao ang si.",
+   "base": "vo2-b11",
+   "difficulty": 2
   },
   {
    "id": "vo2-b12",
@@ -1276,7 +1324,9 @@
     "value": "mga"
    },
    "hint": "Paminaw pag-usab, unya basaha ang matag pulong.",
-   "explain": "Ang pulong nga imong nadungog mao ang mga."
+   "explain": "Ang pulong nga imong nadungog mao ang mga.",
+   "base": "vo2-b12",
+   "difficulty": 2
   },
   {
    "id": "vo2-br1",
@@ -1303,7 +1353,8 @@
    "recovery": true,
    "tier": 0,
    "hint": "Tan-awa pag-ayo ang matag hulagway.",
-   "explain": "Kini ang libro."
+   "explain": "Kini ang libro.",
+   "difficulty": 1
   },
   {
    "id": "vo2-br2",
@@ -1332,7 +1383,8 @@
     "value": "ang"
    },
    "hint": "Paminaw pag-usab, unya basaha ang matag pulong.",
-   "explain": "Ang pulong nga imong nadungog mao ang ang."
+   "explain": "Ang pulong nga imong nadungog mao ang ang.",
+   "difficulty": 1
   },
   {
    "id": "vo2-br3",
@@ -1360,7 +1412,8 @@
    "recovery": true,
    "tier": 0,
    "hint": "Tan-awa pag-ayo ang matag hulagway.",
-   "explain": "Kini ang iring."
+   "explain": "Kini ang iring.",
+   "difficulty": 1
   },
   {
    "id": "pa2-b13",
@@ -1397,7 +1450,8 @@
    "answer": "2",
    "recovery": false,
    "tier": 1,
-   "picture_name": "lubi"
+   "picture_name": "lubi",
+   "difficulty": 2
   },
   {
    "id": "pa2-b14",
@@ -1434,7 +1488,8 @@
    "answer": "2",
    "recovery": false,
    "tier": 1,
-   "picture_name": "mais"
+   "picture_name": "mais",
+   "difficulty": 2
   },
   {
    "id": "pa2-b15",
@@ -1456,7 +1511,8 @@
    "tier": 1,
    "hint": "Ang ngalan niini kay baboy.",
    "explain": "Ang ngalan niini kay baboy.",
-   "picture_name": "baboy"
+   "picture_name": "baboy",
+   "difficulty": 1
   },
   {
    "id": "pa2-b16",
@@ -1499,7 +1555,8 @@
    },
    "picture_name": "dahon",
    "hint": "Isulti hinay-hinay ang dahon. Paminawa ang katapusan.",
-   "explain": "Magkatugma ang dahon ug kahon."
+   "explain": "Magkatugma ang dahon ug kahon.",
+   "difficulty": 3
   },
   {
    "id": "pa2-b17",
@@ -1536,7 +1593,8 @@
    "answer": "3",
    "recovery": false,
    "tier": 2,
-   "picture_name": "lamesa"
+   "picture_name": "lamesa",
+   "difficulty": 2
   },
   {
    "id": "pa2-b18",
@@ -1573,7 +1631,8 @@
    "answer": "3",
    "recovery": false,
    "tier": 2,
-   "picture_name": "tinapay"
+   "picture_name": "tinapay",
+   "difficulty": 2
   },
   {
    "id": "pa2-b19",
@@ -1596,7 +1655,8 @@
    "tier": 2,
    "hint": "Ang ngalan niini kay sapatos.",
    "explain": "Ang ngalan niini kay sapatos.",
-   "picture_name": "sapatos"
+   "picture_name": "sapatos",
+   "difficulty": 2
   },
   {
    "id": "pa2-b20",
@@ -1639,7 +1699,8 @@
    },
    "picture_name": "baso",
    "hint": "Isulti hinay-hinay ang baso. Paminawa ang katapusan.",
-   "explain": "Magkatugma ang baso ug oso."
+   "explain": "Magkatugma ang baso ug oso.",
+   "difficulty": 3
   },
   {
    "id": "ph2-b13",
@@ -1679,7 +1740,8 @@
    },
    "picture_name": "lubi",
    "hint": "Isulti hinay-hinay ang lubi. Unsang pantig ang una?",
-   "explain": "Ang lu ug bi mahimong lubi."
+   "explain": "Ang lu ug bi mahimong lubi.",
+   "difficulty": 3
   },
   {
    "id": "ph2-b14",
@@ -1716,7 +1778,8 @@
    "tier": 1,
    "hint": "Ang ngalan niini kay tasa.",
    "explain": "Ang ngalan niini kay tasa.",
-   "picture_name": "tasa"
+   "picture_name": "tasa",
+   "difficulty": 1
   },
   {
    "id": "ph2-b15",
@@ -1750,7 +1813,9 @@
     "value": "mais"
    },
    "hint": "Paminaw pag-usab, unya basaha ang matag pulong.",
-   "explain": "Ang pulong nga imong nadungog mao ang mais."
+   "explain": "Ang pulong nga imong nadungog mao ang mais.",
+   "base": "ph2-b15",
+   "difficulty": 2
   },
   {
    "id": "ph2-b16",
@@ -1790,7 +1855,8 @@
    },
    "picture_name": "kahoy",
    "hint": "Isulti hinay-hinay ang kahoy. Unsang pantig ang una?",
-   "explain": "Ang ka ug hoy mahimong kahoy."
+   "explain": "Ang ka ug hoy mahimong kahoy.",
+   "difficulty": 3
   },
   {
    "id": "ph2-b17",
@@ -1827,7 +1893,8 @@
    "tier": 2,
    "hint": "Ang ngalan niini kay lubi.",
    "explain": "Ang ngalan niini kay lubi.",
-   "picture_name": "lubi"
+   "picture_name": "lubi",
+   "difficulty": 3
   },
   {
    "id": "ph2-b18",
@@ -1865,7 +1932,8 @@
    "tier": 2,
    "hint": "Ang ngalan niini kay tubig.",
    "explain": "Ang ngalan niini kay tubig.",
-   "picture_name": "tubig"
+   "picture_name": "tubig",
+   "difficulty": 3
   },
   {
    "id": "ph2-b19",
@@ -1899,7 +1967,9 @@
     "value": "tasa"
    },
    "hint": "Paminaw pag-usab, unya basaha ang matag pulong.",
-   "explain": "Ang pulong nga imong nadungog mao ang tasa."
+   "explain": "Ang pulong nga imong nadungog mao ang tasa.",
+   "base": "ph2-b19",
+   "difficulty": 2
   },
   {
    "id": "ph2-b20",
@@ -1932,7 +2002,9 @@
     "value": "kabaw"
    },
    "hint": "Paminaw pag-usab, unya basaha ang matag pulong.",
-   "explain": "Ang pulong nga imong nadungog mao ang kabaw."
+   "explain": "Ang pulong nga imong nadungog mao ang kabaw.",
+   "base": "ph2-b20",
+   "difficulty": 2
   },
   {
    "id": "vo2-b13",
@@ -1964,7 +2036,9 @@
    "recovery": false,
    "tier": 1,
    "hint": "Tan-awa pag-ayo ang matag hulagway.",
-   "explain": "Kini ang lamesa."
+   "explain": "Kini ang lamesa.",
+   "base": "vo2-b13",
+   "difficulty": 2
   },
   {
    "id": "vo2-b14",
@@ -1996,7 +2070,9 @@
    "recovery": false,
    "tier": 1,
    "hint": "Tan-awa pag-ayo ang matag hulagway.",
-   "explain": "Kini ang lingkoranan."
+   "explain": "Kini ang lingkoranan.",
+   "base": "vo2-b14",
+   "difficulty": 2
   },
   {
    "id": "vo2-b15",
@@ -2028,7 +2104,9 @@
    "recovery": false,
    "tier": 1,
    "hint": "Tan-awa pag-ayo ang matag hulagway.",
-   "explain": "Kini ang blackboard."
+   "explain": "Kini ang blackboard.",
+   "base": "vo2-b15",
+   "difficulty": 2
   },
   {
    "id": "vo2-b16",
@@ -2060,7 +2138,9 @@
    "recovery": false,
    "tier": 1,
    "hint": "Tan-awa pag-ayo ang matag hulagway.",
-   "explain": "Kini ang teacher."
+   "explain": "Kini ang teacher.",
+   "base": "vo2-b16",
+   "difficulty": 2
   },
   {
    "id": "vo2-b17",
@@ -2093,7 +2173,9 @@
    "recovery": false,
    "tier": 2,
    "hint": "Tan-awa pag-ayo ang matag hulagway.",
-   "explain": "Kini ang lamesa."
+   "explain": "Kini ang lamesa.",
+   "base": "vo2-b17",
+   "difficulty": 2
   },
   {
    "id": "vo2-b18",
@@ -2125,7 +2207,9 @@
    ],
    "answer": "tree",
    "recovery": false,
-   "tier": 2
+   "tier": 2,
+   "base": "vo2-b18",
+   "difficulty": 2
   },
   {
    "id": "vo2-b19",
@@ -2163,7 +2247,8 @@
     "value": "ug"
    },
    "hint": "Paminaw pag-usab, unya basaha ang matag pulong.",
-   "explain": "Ang pulong nga imong nadungog mao ang ug."
+   "explain": "Ang pulong nga imong nadungog mao ang ug.",
+   "difficulty": 3
   },
   {
    "id": "vo2-b20",
@@ -2196,7 +2281,9 @@
     "value": "kini"
    },
    "hint": "Paminaw pag-usab, unya basaha ang matag pulong.",
-   "explain": "Ang pulong nga imong nadungog mao ang kini."
+   "explain": "Ang pulong nga imong nadungog mao ang kini.",
+   "base": "vo2-b20",
+   "difficulty": 2
   },
   {
    "id": "xb-sb2-01",
@@ -2236,7 +2323,8 @@
    ],
    "answer": "3",
    "hint": "Isulti hinay-hinay ug pakpak sa matag pantig.",
-   "explain": "Ang ilaga adunay 3 ka pantig: i-la-ga."
+   "explain": "Ang ilaga adunay 3 ka pantig: i-la-ga.",
+   "difficulty": 2
   },
   {
    "id": "xb-sb2-02",
@@ -2276,7 +2364,8 @@
    ],
    "answer": "3",
    "hint": "Isulti hinay-hinay ug pakpak sa matag pantig.",
-   "explain": "Ang korona adunay 3 ka pantig: ko-ro-na."
+   "explain": "Ang korona adunay 3 ka pantig: ko-ro-na.",
+   "difficulty": 2
   },
   {
    "id": "xb-sb2-03",
@@ -2316,7 +2405,8 @@
    ],
    "answer": "3",
    "hint": "Isulti hinay-hinay ug pakpak sa matag pantig.",
-   "explain": "Ang regalo adunay 3 ka pantig: re-ga-lo."
+   "explain": "Ang regalo adunay 3 ka pantig: re-ga-lo.",
+   "difficulty": 2
   },
   {
    "id": "xb-sb2-04",
@@ -2356,7 +2446,8 @@
    ],
    "answer": "3",
    "hint": "Isulti hinay-hinay ug pakpak sa matag pantig.",
-   "explain": "Ang koneho adunay 3 ka pantig: ko-ne-ho."
+   "explain": "Ang koneho adunay 3 ka pantig: ko-ne-ho.",
+   "difficulty": 2
   },
   {
    "id": "xb-sb2-05",
@@ -2396,7 +2487,8 @@
    ],
    "answer": "3",
    "hint": "Isulti hinay-hinay ug pakpak sa matag pantig.",
-   "explain": "Ang sinina adunay 3 ka pantig: si-ni-na."
+   "explain": "Ang sinina adunay 3 ka pantig: si-ni-na.",
+   "difficulty": 2
   },
   {
    "id": "xb-sb2-06",
@@ -2436,7 +2528,8 @@
    ],
    "answer": "3",
    "hint": "Isulti hinay-hinay ug pakpak sa matag pantig.",
-   "explain": "Ang bituon adunay 3 ka pantig: bi-tu-on."
+   "explain": "Ang bituon adunay 3 ka pantig: bi-tu-on.",
+   "difficulty": 2
   },
   {
    "id": "xb-mw2-01",
@@ -2467,7 +2560,8 @@
    ],
    "answer": "b",
    "hint": "Isulti hinay-hinay ug pakpak sa matag pantig.",
-   "explain": "Kini ang bag."
+   "explain": "Kini ang bag.",
+   "difficulty": 1
   },
   {
    "id": "xb-mw2-02",
@@ -2498,7 +2592,8 @@
    ],
    "answer": "o",
    "hint": "Isulti hinay-hinay ug pakpak sa matag pantig.",
-   "explain": "Kini ang oso."
+   "explain": "Kini ang oso.",
+   "difficulty": 2
   },
   {
    "id": "xb-mw2-03",
@@ -2529,7 +2624,8 @@
    ],
    "answer": "u",
    "hint": "Isulti hinay-hinay ug pakpak sa matag pantig.",
-   "explain": "Kini ang bus."
+   "explain": "Kini ang bus.",
+   "difficulty": 3
   },
   {
    "id": "xb-mw2-04",
@@ -2560,7 +2656,8 @@
    ],
    "answer": "i",
    "hint": "Isulti hinay-hinay ug pakpak sa matag pantig.",
-   "explain": "Kini ang iro."
+   "explain": "Kini ang iro.",
+   "difficulty": 1
   },
   {
    "id": "xb-mw2-05",
@@ -2591,7 +2688,8 @@
    ],
    "answer": "a",
    "hint": "Isulti hinay-hinay ug pakpak sa matag pantig.",
-   "explain": "Kini ang bola."
+   "explain": "Kini ang bola.",
+   "difficulty": 2
   },
   {
    "id": "xb-mw2-06",
@@ -2622,7 +2720,8 @@
    ],
    "answer": "b",
    "hint": "Isulti hinay-hinay ug pakpak sa matag pantig.",
-   "explain": "Kini ang lobo."
+   "explain": "Kini ang lobo.",
+   "difficulty": 3
   },
   {
    "id": "xb-lj2-01",
@@ -2648,7 +2747,8 @@
     "value": "bag"
    },
    "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
-   "explain": "Kini ang bag."
+   "explain": "Kini ang bag.",
+   "difficulty": 1
   },
   {
    "id": "xb-lj2-02",
@@ -2674,7 +2774,8 @@
     "value": "bus"
    },
    "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
-   "explain": "Kini ang bus."
+   "explain": "Kini ang bus.",
+   "difficulty": 1
   },
   {
    "id": "xb-lj2-03",
@@ -2700,7 +2801,8 @@
     "value": "iro"
    },
    "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
-   "explain": "Kini ang iro."
+   "explain": "Kini ang iro.",
+   "difficulty": 1
   },
   {
    "id": "xb-lj2-04",
@@ -2727,7 +2829,8 @@
     "value": "bola"
    },
    "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
-   "explain": "Kini ang bola."
+   "explain": "Kini ang bola.",
+   "difficulty": 2
   },
   {
    "id": "xb-lj2-05",
@@ -2754,7 +2857,8 @@
     "value": "awto"
    },
    "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
-   "explain": "Kini ang awto."
+   "explain": "Kini ang awto.",
+   "difficulty": 2
   },
   {
    "id": "xb-lj2-06",
@@ -2781,7 +2885,8 @@
     "value": "lubi"
    },
    "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
-   "explain": "Kini ang lubi."
+   "explain": "Kini ang lubi.",
+   "difficulty": 2
   },
   {
    "id": "xb-lj2-07",
@@ -2791,24 +2896,26 @@
    "language": "bis-placeholder",
    "task_type": "order_tiles",
    "prompt": "Hanaya ang mga letra aron mabuo ang pulong nga imong nadungog.",
-   "tts_text": "mais. Hanaya ang mga letra aron mabuo ang pulong nga imong nadungog.",
+   "tts_text": "buyog. Hanaya ang mga letra aron mabuo ang pulong nga imong nadungog.",
    "recovery": false,
    "tier": 1,
    "variant": "letters",
-   "picture": "corn",
+   "picture": "bee",
    "tiles": [
-    "m",
-    "a",
-    "i",
-    "s"
+    "b",
+    "u",
+    "y",
+    "o",
+    "g"
    ],
-   "answer": "m|a|i|s",
+   "answer": "b|u|y|o|g",
    "audio": {
     "kind": "word",
-    "value": "mais"
+    "value": "buyog"
    },
    "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
-   "explain": "Kini ang mais."
+   "explain": "Kini ang buyog.",
+   "difficulty": 3
   },
   {
    "id": "xb-lj2-08",
@@ -2818,24 +2925,26 @@
    "language": "bis-placeholder",
    "task_type": "order_tiles",
    "prompt": "Hanaya ang mga letra aron mabuo ang pulong nga imong nadungog.",
-   "tts_text": "isda. Hanaya ang mga letra aron mabuo ang pulong nga imong nadungog.",
+   "tts_text": "libro. Hanaya ang mga letra aron mabuo ang pulong nga imong nadungog.",
    "recovery": false,
    "tier": 1,
    "variant": "letters",
-   "picture": "fish",
+   "picture": "book",
    "tiles": [
+    "l",
     "i",
-    "s",
-    "d",
-    "a"
+    "b",
+    "r",
+    "o"
    ],
-   "answer": "i|s|d|a",
+   "answer": "l|i|b|r|o",
    "audio": {
     "kind": "word",
-    "value": "isda"
+    "value": "libro"
    },
    "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
-   "explain": "Kini ang isda."
+   "explain": "Kini ang libro.",
+   "difficulty": 3
   },
   {
    "id": "xb-lj2-09",
@@ -2845,51 +2954,2229 @@
    "language": "bis-placeholder",
    "task_type": "order_tiles",
    "prompt": "Hanaya ang mga letra aron mabuo ang pulong nga imong nadungog.",
-   "tts_text": "baki. Hanaya ang mga letra aron mabuo ang pulong nga imong nadungog.",
+   "tts_text": "kahon. Hanaya ang mga letra aron mabuo ang pulong nga imong nadungog.",
    "recovery": false,
    "tier": 1,
    "variant": "letters",
-   "picture": "frog",
+   "picture": "box",
    "tiles": [
-    "b",
-    "a",
     "k",
-    "i"
+    "a",
+    "h",
+    "o",
+    "n"
    ],
-   "answer": "b|a|k|i",
+   "answer": "k|a|h|o|n",
+   "audio": {
+    "kind": "word",
+    "value": "kahon"
+   },
+   "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
+   "explain": "Kini ang kahon.",
+   "difficulty": 3
+  },
+  {
+   "id": "xb-sx2-01",
+   "sub_skill": "phonological_awareness",
+   "level": 2,
+   "competency": "RL1PA-I-2",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Pila ka pantig ang imong madungog sa eroplano? Usa ka bato sa matag pantig.",
+   "tts_text": "Pila ka pantig ang imong madungog sa eroplano? Usa ka bato sa matag pantig.",
+   "recovery": false,
+   "tier": 1,
+   "picture": "airplane",
+   "word": "eroplano",
+   "count": "syllables",
+   "audio": {
+    "kind": "word",
+    "value": "eroplano"
+   },
+   "choices": [
+    {
+     "id": "1",
+     "label": "1"
+    },
+    {
+     "id": "2",
+     "label": "2"
+    },
+    {
+     "id": "3",
+     "label": "3"
+    },
+    {
+     "id": "4",
+     "label": "4"
+    }
+   ],
+   "answer": "4",
+   "hint": "Isulti hinay-hinay ug pakpak sa matag pantig.",
+   "explain": "Ang eroplano adunay 4 ka pantig: e-rop-la-no.",
+   "difficulty": 3
+  },
+  {
+   "id": "xb-sx2-02",
+   "sub_skill": "phonological_awareness",
+   "level": 2,
+   "competency": "RL1PA-I-2",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Pila ka pantig ang imong madungog sa elepante? Usa ka bato sa matag pantig.",
+   "tts_text": "Pila ka pantig ang imong madungog sa elepante? Usa ka bato sa matag pantig.",
+   "recovery": false,
+   "tier": 1,
+   "picture": "elephant",
+   "word": "elepante",
+   "count": "syllables",
+   "audio": {
+    "kind": "word",
+    "value": "elepante"
+   },
+   "choices": [
+    {
+     "id": "1",
+     "label": "1"
+    },
+    {
+     "id": "2",
+     "label": "2"
+    },
+    {
+     "id": "3",
+     "label": "3"
+    },
+    {
+     "id": "4",
+     "label": "4"
+    }
+   ],
+   "answer": "4",
+   "hint": "Isulti hinay-hinay ug pakpak sa matag pantig.",
+   "explain": "Ang elepante adunay 4 ka pantig: e-le-pan-te.",
+   "difficulty": 3
+  },
+  {
+   "id": "xb-sx2-03",
+   "sub_skill": "phonological_awareness",
+   "level": 2,
+   "competency": "RL1PA-I-2",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Pila ka pantig ang imong madungog sa oso? Usa ka bato sa matag pantig.",
+   "tts_text": "Pila ka pantig ang imong madungog sa oso? Usa ka bato sa matag pantig.",
+   "recovery": false,
+   "tier": 1,
+   "picture": "bear",
+   "word": "oso",
+   "count": "syllables",
+   "audio": {
+    "kind": "word",
+    "value": "oso"
+   },
+   "choices": [
+    {
+     "id": "1",
+     "label": "1"
+    },
+    {
+     "id": "2",
+     "label": "2"
+    },
+    {
+     "id": "3",
+     "label": "3"
+    },
+    {
+     "id": "4",
+     "label": "4"
+    }
+   ],
+   "answer": "2",
+   "hint": "Isulti hinay-hinay ug pakpak sa matag pantig.",
+   "explain": "Ang oso adunay 2 ka pantig: o-so.",
+   "difficulty": 1
+  },
+  {
+   "id": "xb-sx2-04",
+   "sub_skill": "phonological_awareness",
+   "level": 2,
+   "competency": "RL1PA-I-2",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Pila ka pantig ang imong madungog sa iro? Usa ka bato sa matag pantig.",
+   "tts_text": "Pila ka pantig ang imong madungog sa iro? Usa ka bato sa matag pantig.",
+   "recovery": false,
+   "tier": 1,
+   "picture": "dog",
+   "word": "iro",
+   "count": "syllables",
+   "audio": {
+    "kind": "word",
+    "value": "iro"
+   },
+   "choices": [
+    {
+     "id": "1",
+     "label": "1"
+    },
+    {
+     "id": "2",
+     "label": "2"
+    },
+    {
+     "id": "3",
+     "label": "3"
+    },
+    {
+     "id": "4",
+     "label": "4"
+    }
+   ],
+   "answer": "2",
+   "hint": "Isulti hinay-hinay ug pakpak sa matag pantig.",
+   "explain": "Ang iro adunay 2 ka pantig: i-ro.",
+   "difficulty": 1
+  },
+  {
+   "id": "xb-sx2-05",
+   "sub_skill": "phonological_awareness",
+   "level": 2,
+   "competency": "RL1PA-I-2",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Pila ka pantig ang imong madungog sa bola? Usa ka bato sa matag pantig.",
+   "tts_text": "Pila ka pantig ang imong madungog sa bola? Usa ka bato sa matag pantig.",
+   "recovery": false,
+   "tier": 1,
+   "picture": "ball",
+   "word": "bola",
+   "count": "syllables",
+   "audio": {
+    "kind": "word",
+    "value": "bola"
+   },
+   "choices": [
+    {
+     "id": "1",
+     "label": "1"
+    },
+    {
+     "id": "2",
+     "label": "2"
+    },
+    {
+     "id": "3",
+     "label": "3"
+    },
+    {
+     "id": "4",
+     "label": "4"
+    }
+   ],
+   "answer": "2",
+   "hint": "Isulti hinay-hinay ug pakpak sa matag pantig.",
+   "explain": "Ang bola adunay 2 ka pantig: bo-la.",
+   "difficulty": 1
+  },
+  {
+   "id": "xb-sw2-01",
+   "sub_skill": "phonics",
+   "level": 2,
+   "competency": "RL1PWS-I-4",
+   "language": "bis-placeholder",
+   "task_type": "spin_words",
+   "prompt": "Tuyoka aron mabuo ang pulong sa hulagway.",
+   "tts_text": "Tuyoka aron mabuo ang pulong sa hulagway.",
+   "recovery": false,
+   "tier": 1,
+   "picture": "coconut",
+   "rime": "bi",
+   "choices": [
+    {
+     "id": "pu",
+     "label": "pu"
+    },
+    {
+     "id": "lu",
+     "label": "lu"
+    }
+   ],
+   "answer": "lu",
+   "hint": "Isulti hinay-hinay ug pakpak sa matag pantig.",
+   "explain": "Kini ang lubi.",
+   "difficulty": 1
+  },
+  {
+   "id": "xb-sw2-02",
+   "sub_skill": "phonics",
+   "level": 2,
+   "competency": "RL1PWS-I-4",
+   "language": "bis-placeholder",
+   "task_type": "spin_words",
+   "prompt": "Tuyoka aron mabuo ang pulong sa hulagway.",
+   "tts_text": "Tuyoka aron mabuo ang pulong sa hulagway.",
+   "recovery": false,
+   "tier": 1,
+   "picture": "corn",
+   "rime": "is",
+   "choices": [
+    {
+     "id": "nga",
+     "label": "nga"
+    },
+    {
+     "id": "pu",
+     "label": "pu"
+    },
+    {
+     "id": "ma",
+     "label": "ma"
+    }
+   ],
+   "answer": "ma",
+   "hint": "Isulti hinay-hinay ug pakpak sa matag pantig.",
+   "explain": "Kini ang mais.",
+   "difficulty": 2
+  },
+  {
+   "id": "xb-sw2-03",
+   "sub_skill": "phonics",
+   "level": 2,
+   "competency": "RL1PWS-I-4",
+   "language": "bis-placeholder",
+   "task_type": "spin_words",
+   "prompt": "Tuyoka aron mabuo ang pulong sa hulagway.",
+   "tts_text": "Tuyoka aron mabuo ang pulong sa hulagway.",
+   "recovery": false,
+   "tier": 1,
+   "picture": "cow",
+   "rime": "ka",
+   "choices": [
+    {
+     "id": "ma",
+     "label": "ma"
+    },
+    {
+     "id": "gi",
+     "label": "gi"
+    },
+    {
+     "id": "ko",
+     "label": "ko"
+    },
+    {
+     "id": "ba",
+     "label": "ba"
+    }
+   ],
+   "answer": "ba",
+   "hint": "Isulti hinay-hinay ug pakpak sa matag pantig.",
+   "explain": "Kini ang baka.",
+   "difficulty": 3
+  },
+  {
+   "id": "xb-sw2-04",
+   "sub_skill": "phonics",
+   "level": 2,
+   "competency": "RL1PWS-I-4",
+   "language": "bis-placeholder",
+   "task_type": "spin_words",
+   "prompt": "Tuyoka aron mabuo ang pulong sa hulagway.",
+   "tts_text": "Tuyoka aron mabuo ang pulong sa hulagway.",
+   "recovery": false,
+   "tier": 1,
+   "picture": "cup",
+   "rime": "sa",
+   "choices": [
+    {
+     "id": "ta",
+     "label": "ta"
+    },
+    {
+     "id": "gi",
+     "label": "gi"
+    }
+   ],
+   "answer": "ta",
+   "hint": "Isulti hinay-hinay ug pakpak sa matag pantig.",
+   "explain": "Kini ang tasa.",
+   "difficulty": 1
+  },
+  {
+   "id": "xb-sw2-05",
+   "sub_skill": "phonics",
+   "level": 2,
+   "competency": "RL1PWS-I-4",
+   "language": "bis-placeholder",
+   "task_type": "spin_words",
+   "prompt": "Tuyoka aron mabuo ang pulong sa hulagway.",
+   "tts_text": "Tuyoka aron mabuo ang pulong sa hulagway.",
+   "recovery": false,
+   "tier": 1,
+   "picture": "duck",
+   "rime": "tik",
+   "choices": [
+    {
+     "id": "ga",
+     "label": "ga"
+    },
+    {
+     "id": "po",
+     "label": "po"
+    },
+    {
+     "id": "i",
+     "label": "i"
+    }
+   ],
+   "answer": "i",
+   "hint": "Isulti hinay-hinay ug pakpak sa matag pantig.",
+   "explain": "Kini ang itik.",
+   "difficulty": 2
+  },
+  {
+   "id": "xb-sw2-06",
+   "sub_skill": "phonics",
+   "level": 2,
+   "competency": "RL1PWS-I-4",
+   "language": "bis-placeholder",
+   "task_type": "spin_words",
+   "prompt": "Tuyoka aron mabuo ang pulong sa hulagway.",
+   "tts_text": "Tuyoka aron mabuo ang pulong sa hulagway.",
+   "recovery": false,
+   "tier": 1,
+   "picture": "fish",
+   "rime": "da",
+   "choices": [
+    {
+     "id": "is",
+     "label": "is"
+    },
+    {
+     "id": "so",
+     "label": "so"
+    },
+    {
+     "id": "lu",
+     "label": "lu"
+    },
+    {
+     "id": "bo",
+     "label": "bo"
+    }
+   ],
+   "answer": "is",
+   "hint": "Isulti hinay-hinay ug pakpak sa matag pantig.",
+   "explain": "Kini ang isda.",
+   "difficulty": 3
+  },
+  {
+   "id": "xb-st2-01",
+   "sub_skill": "phonological_awareness",
+   "level": 2,
+   "competency": "RL1PA-I-2",
+   "language": "bis-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Ikabit ang mga pantig aron mabuo ang pulong.",
+   "tts_text": "Ikabit ang mga pantig aron mabuo ang pulong.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "syllables",
+   "picture": "airplane",
+   "tiles": [
+    "e",
+    "rop",
+    "la",
+    "no"
+   ],
+   "answer": "e|rop|la|no",
+   "hint": "Isulti hinay-hinay ug pakpak sa matag pantig.",
+   "explain": "Ang eroplano adunay 4 ka pantig: e-rop-la-no.",
+   "difficulty": 3
+  },
+  {
+   "id": "xb-st2-02",
+   "sub_skill": "phonological_awareness",
+   "level": 2,
+   "competency": "RL1PA-I-2",
+   "language": "bis-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Ikabit ang mga pantig aron mabuo ang pulong.",
+   "tts_text": "Ikabit ang mga pantig aron mabuo ang pulong.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "syllables",
+   "picture": "elephant",
+   "tiles": [
+    "e",
+    "le",
+    "pan",
+    "te"
+   ],
+   "answer": "e|le|pan|te",
+   "hint": "Isulti hinay-hinay ug pakpak sa matag pantig.",
+   "explain": "Ang elepante adunay 4 ka pantig: e-le-pan-te.",
+   "difficulty": 3
+  },
+  {
+   "id": "xb-st2-03",
+   "sub_skill": "phonological_awareness",
+   "level": 2,
+   "competency": "RL1PA-I-2",
+   "language": "bis-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Ikabit ang mga pantig aron mabuo ang pulong.",
+   "tts_text": "Ikabit ang mga pantig aron mabuo ang pulong.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "syllables",
+   "picture": "pumpkin",
+   "tiles": [
+    "ka",
+    "la",
+    "ba",
+    "sa"
+   ],
+   "answer": "ka|la|ba|sa",
+   "hint": "Isulti hinay-hinay ug pakpak sa matag pantig.",
+   "explain": "Ang kalabasa adunay 4 ka pantig: ka-la-ba-sa.",
+   "difficulty": 3
+  },
+  {
+   "id": "xb-st2-04",
+   "sub_skill": "phonological_awareness",
+   "level": 2,
+   "competency": "RL1PA-I-2",
+   "language": "bis-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Ikabit ang mga pantig aron mabuo ang pulong.",
+   "tts_text": "Ikabit ang mga pantig aron mabuo ang pulong.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "syllables",
+   "picture": "chair",
+   "tiles": [
+    "ling",
+    "ko",
+    "ra",
+    "nan"
+   ],
+   "answer": "ling|ko|ra|nan",
+   "hint": "Isulti hinay-hinay ug pakpak sa matag pantig.",
+   "explain": "Ang lingkoranan adunay 4 ka pantig: ling-ko-ra-nan.",
+   "difficulty": 3
+  },
+  {
+   "id": "xb-st2-05",
+   "sub_skill": "phonological_awareness",
+   "level": 2,
+   "competency": "RL1PA-I-2",
+   "language": "bis-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Ikabit ang mga pantig aron mabuo ang pulong.",
+   "tts_text": "Ikabit ang mga pantig aron mabuo ang pulong.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "syllables",
+   "picture": "mouse",
+   "tiles": [
+    "i",
+    "la",
+    "ga"
+   ],
+   "answer": "i|la|ga",
+   "hint": "Isulti hinay-hinay ug pakpak sa matag pantig.",
+   "explain": "Ang ilaga adunay 3 ka pantig: i-la-ga.",
+   "difficulty": 2
+  },
+  {
+   "id": "xb-st2-06",
+   "sub_skill": "phonological_awareness",
+   "level": 2,
+   "competency": "RL1PA-I-2",
+   "language": "bis-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Ikabit ang mga pantig aron mabuo ang pulong.",
+   "tts_text": "Ikabit ang mga pantig aron mabuo ang pulong.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "syllables",
+   "picture": "crown",
+   "tiles": [
+    "ko",
+    "ro",
+    "na"
+   ],
+   "answer": "ko|ro|na",
+   "hint": "Isulti hinay-hinay ug pakpak sa matag pantig.",
+   "explain": "Ang korona adunay 3 ka pantig: ko-ro-na.",
+   "difficulty": 2
+  },
+  {
+   "id": "ph2-b09-e",
+   "sub_skill": "phonics",
+   "level": 2,
+   "competency": "RL1PWS-II-5",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Pindota ang pulong nga imong nadungog.",
+   "tts_text": "Pindota ang speaker aron maminaw. Pindota ang pulong nga imong nadungog.",
+   "variant": "word_catch",
+   "choices": [
+    {
+     "id": "isda",
+     "label": "isda"
+    },
+    {
+     "id": "ilaga",
+     "label": "ilaga"
+    }
+   ],
+   "answer": "isda",
+   "recovery": false,
+   "tier": 1,
+   "audio": {
+    "kind": "word",
+    "value": "isda"
+   },
+   "hint": "Paminaw pag-usab, unya basaha ang matag pulong.",
+   "explain": "Ang pulong nga imong nadungog mao ang isda.",
+   "base": "ph2-b09",
+   "difficulty": 1
+  },
+  {
+   "id": "ph2-b09-h",
+   "sub_skill": "phonics",
+   "level": 2,
+   "competency": "RL1PWS-II-5",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Pindota ang pulong nga imong nadungog.",
+   "tts_text": "Pindota ang speaker aron maminaw. Pindota ang pulong nga imong nadungog.",
+   "variant": "word_catch",
+   "choices": [
+    {
+     "id": "ilaga",
+     "label": "ilaga"
+    },
+    {
+     "id": "iro",
+     "label": "iro"
+    },
+    {
+     "id": "dog",
+     "label": "iro"
+    },
+    {
+     "id": "isda",
+     "label": "isda"
+    }
+   ],
+   "answer": "isda",
+   "recovery": false,
+   "tier": 1,
+   "audio": {
+    "kind": "word",
+    "value": "isda"
+   },
+   "hint": "Paminaw pag-usab, unya basaha ang matag pulong.",
+   "explain": "Ang pulong nga imong nadungog mao ang isda.",
+   "base": "ph2-b09",
+   "difficulty": 3
+  },
+  {
+   "id": "ph2-b10-e",
+   "sub_skill": "phonics",
+   "level": 2,
+   "competency": "RL1PWS-II-5",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Pindota ang pulong nga imong nadungog.",
+   "tts_text": "Pindota ang speaker aron maminaw. Pindota ang pulong nga imong nadungog.",
+   "variant": "word_catch",
+   "choices": [
+    {
+     "id": "bako",
+     "label": "bako"
+    },
+    {
+     "id": "baki",
+     "label": "baki"
+    }
+   ],
+   "answer": "baki",
+   "recovery": false,
+   "tier": 2,
    "audio": {
     "kind": "word",
     "value": "baki"
    },
-   "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
-   "explain": "Kini ang baki."
+   "hint": "Paminaw pag-usab, unya basaha ang matag pulong.",
+   "explain": "Ang pulong nga imong nadungog mao ang baki.",
+   "base": "ph2-b10",
+   "difficulty": 1
   },
   {
-   "id": "xb-lj2-10",
-   "sub_skill": "vocabulary",
+   "id": "ph2-b10-h",
+   "sub_skill": "phonics",
    "level": 2,
-   "competency": "RL1VWK-I-2a",
+   "competency": "RL1PWS-II-5",
    "language": "bis-placeholder",
-   "task_type": "order_tiles",
-   "prompt": "Hanaya ang mga letra aron mabuo ang pulong nga imong nadungog.",
-   "tts_text": "baso. Hanaya ang mga letra aron mabuo ang pulong nga imong nadungog.",
-   "recovery": false,
-   "tier": 1,
-   "variant": "letters",
-   "picture": "glass",
-   "tiles": [
-    "b",
-    "a",
-    "s",
-    "o"
+   "task_type": "tap_choice",
+   "prompt": "Pindota ang pulong nga imong nadungog.",
+   "tts_text": "Pindota ang speaker aron maminaw. Pindota ang pulong nga imong nadungog.",
+   "variant": "word_catch",
+   "choices": [
+    {
+     "id": "pig",
+     "label": "baboy"
+    },
+    {
+     "id": "bata",
+     "label": "bata"
+    },
+    {
+     "id": "bako",
+     "label": "bako"
+    },
+    {
+     "id": "baki",
+     "label": "baki"
+    }
    ],
-   "answer": "b|a|s|o",
+   "answer": "baki",
+   "recovery": false,
+   "tier": 2,
    "audio": {
     "kind": "word",
-    "value": "baso"
+    "value": "baki"
    },
-   "hint": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog.",
-   "explain": "Kini ang baso."
+   "hint": "Paminaw pag-usab, unya basaha ang matag pulong.",
+   "explain": "Ang pulong nga imong nadungog mao ang baki.",
+   "base": "ph2-b10",
+   "difficulty": 3
+  },
+  {
+   "id": "ph2-b11-e",
+   "sub_skill": "phonics",
+   "level": 2,
+   "competency": "RL1PWS-II-5",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Pindota ang pulong nga imong nadungog.",
+   "tts_text": "Pindota ang speaker aron maminaw. Pindota ang pulong nga imong nadungog.",
+   "choices": [
+    {
+     "id": "kalo",
+     "label": "kalo"
+    },
+    {
+     "id": "lako",
+     "label": "lako"
+    }
+   ],
+   "answer": "kalo",
+   "recovery": false,
+   "tier": 2,
+   "audio": {
+    "kind": "word",
+    "value": "kalo"
+   },
+   "hint": "Paminaw pag-usab, unya basaha ang matag pulong.",
+   "explain": "Ang pulong nga imong nadungog mao ang kalo.",
+   "base": "ph2-b11",
+   "difficulty": 1
+  },
+  {
+   "id": "ph2-b11-h",
+   "sub_skill": "phonics",
+   "level": 2,
+   "competency": "RL1PWS-II-5",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Pindota ang pulong nga imong nadungog.",
+   "tts_text": "Pindota ang speaker aron maminaw. Pindota ang pulong nga imong nadungog.",
+   "choices": [
+    {
+     "id": "kato",
+     "label": "kato"
+    },
+    {
+     "id": "box",
+     "label": "kahon"
+    },
+    {
+     "id": "lako",
+     "label": "lako"
+    },
+    {
+     "id": "kalo",
+     "label": "kalo"
+    }
+   ],
+   "answer": "kalo",
+   "recovery": false,
+   "tier": 2,
+   "audio": {
+    "kind": "word",
+    "value": "kalo"
+   },
+   "hint": "Paminaw pag-usab, unya basaha ang matag pulong.",
+   "explain": "Ang pulong nga imong nadungog mao ang kalo.",
+   "base": "ph2-b11",
+   "difficulty": 3
+  },
+  {
+   "id": "vo2-b01-e",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-II-1",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Pindota ang libro.",
+   "tts_text": "Pindota ang libro.",
+   "choices": [
+    {
+     "id": "book",
+     "picture": "book",
+     "say": "libro"
+    },
+    {
+     "id": "ball",
+     "picture": "ball",
+     "say": "bola"
+    }
+   ],
+   "answer": "book",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Tan-awa pag-ayo ang matag hulagway.",
+   "explain": "Kini ang libro.",
+   "base": "vo2-b01",
+   "difficulty": 1
+  },
+  {
+   "id": "vo2-b01-h",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-II-1",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Pindota ang libro.",
+   "tts_text": "Pindota ang libro.",
+   "choices": [
+    {
+     "id": "book",
+     "picture": "book",
+     "say": "libro"
+    },
+    {
+     "id": "bird",
+     "picture": "bird",
+     "say": "langgam"
+    },
+    {
+     "id": "ball",
+     "picture": "ball",
+     "say": "bola"
+    },
+    {
+     "id": "pencil",
+     "picture": "pencil",
+     "say": "lapis"
+    }
+   ],
+   "answer": "book",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Tan-awa pag-ayo ang matag hulagway.",
+   "explain": "Kini ang libro.",
+   "base": "vo2-b01",
+   "difficulty": 3
+  },
+  {
+   "id": "vo2-b02-e",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-II-1",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Pindota ang lapis.",
+   "tts_text": "Pindota ang lapis.",
+   "choices": [
+    {
+     "id": "scissors",
+     "picture": "scissors",
+     "say": "gunting"
+    },
+    {
+     "id": "pencil",
+     "picture": "pencil",
+     "say": "lapis"
+    }
+   ],
+   "answer": "pencil",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Tan-awa pag-ayo ang matag hulagway.",
+   "explain": "Kini ang lapis.",
+   "base": "vo2-b02",
+   "difficulty": 1
+  },
+  {
+   "id": "vo2-b02-h",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-II-1",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Pindota ang lapis.",
+   "tts_text": "Pindota ang lapis.",
+   "choices": [
+    {
+     "id": "bird",
+     "picture": "bird",
+     "say": "langgam"
+    },
+    {
+     "id": "scissors",
+     "picture": "scissors",
+     "say": "gunting"
+    },
+    {
+     "id": "pencil",
+     "picture": "pencil",
+     "say": "lapis"
+    },
+    {
+     "id": "book",
+     "picture": "book",
+     "say": "libro"
+    }
+   ],
+   "answer": "pencil",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Tan-awa pag-ayo ang matag hulagway.",
+   "explain": "Kini ang lapis.",
+   "base": "vo2-b02",
+   "difficulty": 3
+  },
+  {
+   "id": "vo2-b03-e",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-II-1",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Pindota ang sticker.",
+   "tts_text": "Pindota ang sticker.",
+   "choices": [
+    {
+     "id": "sticker",
+     "picture": "sticker",
+     "say": "sticker"
+    },
+    {
+     "id": "book",
+     "picture": "book",
+     "say": "libro"
+    }
+   ],
+   "answer": "sticker",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Tan-awa pag-ayo ang matag hulagway.",
+   "explain": "Kini ang sticker.",
+   "base": "vo2-b03",
+   "difficulty": 1
+  },
+  {
+   "id": "vo2-b03-h",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-II-1",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Pindota ang sticker.",
+   "tts_text": "Pindota ang sticker.",
+   "choices": [
+    {
+     "id": "boat",
+     "picture": "boat",
+     "say": "sakayan"
+    },
+    {
+     "id": "book",
+     "picture": "book",
+     "say": "libro"
+    },
+    {
+     "id": "sticker",
+     "picture": "sticker",
+     "say": "sticker"
+    },
+    {
+     "id": "pencil",
+     "picture": "pencil",
+     "say": "lapis"
+    }
+   ],
+   "answer": "sticker",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Tan-awa pag-ayo ang matag hulagway.",
+   "explain": "Kini ang sticker.",
+   "base": "vo2-b03",
+   "difficulty": 3
+  },
+  {
+   "id": "vo2-b04-e",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-II-1",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Pindota ang bus.",
+   "tts_text": "Pindota ang bus nga mosakay ta paingon sa eskwelahan.",
+   "choices": [
+    {
+     "id": "bus",
+     "picture": "bus",
+     "say": "bus"
+    },
+    {
+     "id": "boat",
+     "picture": "boat",
+     "say": "sakayan"
+    }
+   ],
+   "answer": "bus",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Tan-awa pag-ayo ang matag hulagway.",
+   "explain": "Kini ang bus.",
+   "base": "vo2-b04",
+   "difficulty": 1
+  },
+  {
+   "id": "vo2-b04-h",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-II-1",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Pindota ang bus.",
+   "tts_text": "Pindota ang bus nga mosakay ta paingon sa eskwelahan.",
+   "choices": [
+    {
+     "id": "bus",
+     "picture": "bus",
+     "say": "bus"
+    },
+    {
+     "id": "car",
+     "picture": "car",
+     "say": "awto"
+    },
+    {
+     "id": "boat",
+     "picture": "boat",
+     "say": "sakayan"
+    },
+    {
+     "id": "pig",
+     "picture": "pig",
+     "say": "baboy"
+    }
+   ],
+   "answer": "bus",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Tan-awa pag-ayo ang matag hulagway.",
+   "explain": "Kini ang bus.",
+   "base": "vo2-b04",
+   "difficulty": 3
+  },
+  {
+   "id": "vo2-b05-e",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-II-1",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Pindota ang bituon.",
+   "tts_text": "Gihatagan ka ni Titser og bituon. Pindota ang bituon.",
+   "choices": [
+    {
+     "id": "sun",
+     "picture": "sun",
+     "say": "adlaw"
+    },
+    {
+     "id": "star",
+     "picture": "star",
+     "say": "bituon"
+    }
+   ],
+   "answer": "star",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Tan-awa pag-ayo ang matag hulagway.",
+   "explain": "Kini ang bituon.",
+   "base": "vo2-b05",
+   "difficulty": 1
+  },
+  {
+   "id": "vo2-b05-h",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-II-1",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Pindota ang bituon.",
+   "tts_text": "Gihatagan ka ni Titser og bituon. Pindota ang bituon.",
+   "choices": [
+    {
+     "id": "pig",
+     "picture": "pig",
+     "say": "baboy"
+    },
+    {
+     "id": "sun",
+     "picture": "sun",
+     "say": "adlaw"
+    },
+    {
+     "id": "moon",
+     "picture": "moon",
+     "say": "bulan"
+    },
+    {
+     "id": "star",
+     "picture": "star",
+     "say": "bituon"
+    }
+   ],
+   "answer": "star",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Tan-awa pag-ayo ang matag hulagway.",
+   "explain": "Kini ang bituon.",
+   "base": "vo2-b05",
+   "difficulty": 3
+  },
+  {
+   "id": "vo2-b06-e",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-II-2a",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Basaha ang pulong. Pindota ang hulagway.",
+   "tts_text": "Basaha ang pulong. Pindota ang hulagway.",
+   "word": "iring",
+   "choices": [
+    {
+     "id": "cat",
+     "picture": "cat",
+     "say": "iring"
+    },
+    {
+     "id": "bear",
+     "picture": "bear",
+     "say": "oso"
+    }
+   ],
+   "answer": "cat",
+   "recovery": false,
+   "tier": 2,
+   "hint": "Tan-awa pag-ayo ang matag hulagway.",
+   "explain": "Kini ang iring.",
+   "base": "vo2-b06",
+   "difficulty": 1
+  },
+  {
+   "id": "vo2-b06-h",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-II-2a",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Basaha ang pulong. Pindota ang hulagway.",
+   "tts_text": "Basaha ang pulong. Pindota ang hulagway.",
+   "word": "iring",
+   "choices": [
+    {
+     "id": "bear",
+     "picture": "bear",
+     "say": "oso"
+    },
+    {
+     "id": "fish",
+     "picture": "fish",
+     "say": "isda"
+    },
+    {
+     "id": "dog",
+     "picture": "dog",
+     "say": "iro"
+    },
+    {
+     "id": "cat",
+     "picture": "cat",
+     "say": "iring"
+    }
+   ],
+   "answer": "cat",
+   "recovery": false,
+   "tier": 2,
+   "hint": "Tan-awa pag-ayo ang matag hulagway.",
+   "explain": "Kini ang iring.",
+   "base": "vo2-b06",
+   "difficulty": 3
+  },
+  {
+   "id": "vo2-b07-e",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-II-2a",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Basaha ang pulong. Pindota ang hulagway.",
+   "tts_text": "Basaha ang pulong. Pindota ang hulagway.",
+   "word": "saging",
+   "choices": [
+    {
+     "id": "apple",
+     "picture": "apple",
+     "say": "mansanas"
+    },
+    {
+     "id": "banana",
+     "picture": "banana",
+     "say": "saging"
+    }
+   ],
+   "answer": "banana",
+   "recovery": false,
+   "tier": 2,
+   "hint": "Tan-awa pag-ayo ang matag hulagway.",
+   "explain": "Kini ang saging.",
+   "base": "vo2-b07",
+   "difficulty": 1
+  },
+  {
+   "id": "vo2-b07-h",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-II-2a",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Basaha ang pulong. Pindota ang hulagway.",
+   "tts_text": "Basaha ang pulong. Pindota ang hulagway.",
+   "word": "saging",
+   "choices": [
+    {
+     "id": "apple",
+     "picture": "apple",
+     "say": "mansanas"
+    },
+    {
+     "id": "grapes",
+     "picture": "grapes",
+     "say": "ubas"
+    },
+    {
+     "id": "banana",
+     "picture": "banana",
+     "say": "saging"
+    },
+    {
+     "id": "boat",
+     "picture": "boat",
+     "say": "sakayan"
+    }
+   ],
+   "answer": "banana",
+   "recovery": false,
+   "tier": 2,
+   "hint": "Tan-awa pag-ayo ang matag hulagway.",
+   "explain": "Kini ang saging.",
+   "base": "vo2-b07",
+   "difficulty": 3
+  },
+  {
+   "id": "vo2-b08-e",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-II-2b",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Asa ang dako?",
+   "tts_text": "Asa ang dako?",
+   "hint": "Tan-awa pag-ayo. Asa ang labing dako?",
+   "explain": "Ang elepante ang dako.",
+   "choices": [
+    {
+     "id": "ant",
+     "picture": "ant",
+     "say": "hulmigas"
+    },
+    {
+     "id": "elephant",
+     "picture": "elephant",
+     "say": "elepante"
+    }
+   ],
+   "answer": "elephant",
+   "recovery": false,
+   "tier": 2,
+   "base": "vo2-b08",
+   "difficulty": 1
+  },
+  {
+   "id": "vo2-b08-h",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-II-2b",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Asa ang dako?",
+   "tts_text": "Asa ang dako?",
+   "hint": "Tan-awa pag-ayo. Asa ang labing dako?",
+   "explain": "Ang elepante ang dako.",
+   "choices": [
+    {
+     "id": "mouse",
+     "picture": "mouse",
+     "say": "ilaga"
+    },
+    {
+     "id": "elephant",
+     "picture": "elephant",
+     "say": "elepante"
+    },
+    {
+     "id": "airplane",
+     "picture": "airplane",
+     "say": "eroplano"
+    },
+    {
+     "id": "ant",
+     "picture": "ant",
+     "say": "hulmigas"
+    }
+   ],
+   "answer": "elephant",
+   "recovery": false,
+   "tier": 2,
+   "base": "vo2-b08",
+   "difficulty": 3
+  },
+  {
+   "id": "vo2-b09-e",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-II-2b",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Asa ang gamay?",
+   "tts_text": "Asa ang gamay?",
+   "hint": "Tan-awa pag-ayo. Asa ang labing gamay?",
+   "explain": "Ang hulmigas ang gamay.",
+   "choices": [
+    {
+     "id": "bear",
+     "picture": "bear",
+     "say": "oso"
+    },
+    {
+     "id": "ant",
+     "picture": "ant",
+     "say": "hulmigas"
+    }
+   ],
+   "answer": "ant",
+   "recovery": false,
+   "tier": 2,
+   "base": "vo2-b09",
+   "difficulty": 1
+  },
+  {
+   "id": "vo2-b09-h",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-II-2b",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Asa ang gamay?",
+   "tts_text": "Asa ang gamay?",
+   "hint": "Tan-awa pag-ayo. Asa ang labing gamay?",
+   "explain": "Ang hulmigas ang gamay.",
+   "choices": [
+    {
+     "id": "bear",
+     "picture": "bear",
+     "say": "oso"
+    },
+    {
+     "id": "ant",
+     "picture": "ant",
+     "say": "hulmigas"
+    },
+    {
+     "id": "elephant",
+     "picture": "elephant",
+     "say": "elepante"
+    },
+    {
+     "id": "hat",
+     "picture": "hat",
+     "say": "kalo"
+    }
+   ],
+   "answer": "ant",
+   "recovery": false,
+   "tier": 2,
+   "base": "vo2-b09",
+   "difficulty": 3
+  },
+  {
+   "id": "vo2-b11-e",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-II-3",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Pindota ang pulong nga imong nadungog.",
+   "tts_text": "Pindota ang speaker aron maminaw. Pindota ang pulong nga imong nadungog.",
+   "choices": [
+    {
+     "id": "si",
+     "label": "si"
+    },
+    {
+     "id": "mga",
+     "label": "mga"
+    }
+   ],
+   "answer": "si",
+   "recovery": false,
+   "tier": 1,
+   "audio": {
+    "kind": "word",
+    "value": "si"
+   },
+   "hint": "Paminaw pag-usab, unya basaha ang matag pulong.",
+   "explain": "Ang pulong nga imong nadungog mao ang si.",
+   "base": "vo2-b11",
+   "difficulty": 1
+  },
+  {
+   "id": "vo2-b11-h",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-II-3",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Pindota ang pulong nga imong nadungog.",
+   "tts_text": "Pindota ang speaker aron maminaw. Pindota ang pulong nga imong nadungog.",
+   "choices": [
+    {
+     "id": "si",
+     "label": "si"
+    },
+    {
+     "id": "mga",
+     "label": "mga"
+    },
+    {
+     "id": "boat",
+     "label": "sakayan"
+    },
+    {
+     "id": "sa",
+     "label": "sa"
+    }
+   ],
+   "answer": "si",
+   "recovery": false,
+   "tier": 1,
+   "audio": {
+    "kind": "word",
+    "value": "si"
+   },
+   "hint": "Paminaw pag-usab, unya basaha ang matag pulong.",
+   "explain": "Ang pulong nga imong nadungog mao ang si.",
+   "base": "vo2-b11",
+   "difficulty": 3
+  },
+  {
+   "id": "vo2-b12-e",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-II-3",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Pindota ang pulong nga imong nadungog.",
+   "tts_text": "Pindota ang speaker aron maminaw. Pindota ang pulong nga imong nadungog.",
+   "choices": [
+    {
+     "id": "ang",
+     "label": "ang"
+    },
+    {
+     "id": "mga",
+     "label": "mga"
+    }
+   ],
+   "answer": "mga",
+   "recovery": false,
+   "tier": 2,
+   "audio": {
+    "kind": "word",
+    "value": "mga"
+   },
+   "hint": "Paminaw pag-usab, unya basaha ang matag pulong.",
+   "explain": "Ang pulong nga imong nadungog mao ang mga.",
+   "base": "vo2-b12",
+   "difficulty": 1
+  },
+  {
+   "id": "vo2-b12-h",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-II-3",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Pindota ang pulong nga imong nadungog.",
+   "tts_text": "Pindota ang speaker aron maminaw. Pindota ang pulong nga imong nadungog.",
+   "choices": [
+    {
+     "id": "ug",
+     "label": "ug"
+    },
+    {
+     "id": "ang",
+     "label": "ang"
+    },
+    {
+     "id": "mga",
+     "label": "mga"
+    },
+    {
+     "id": "hen",
+     "label": "manok"
+    }
+   ],
+   "answer": "mga",
+   "recovery": false,
+   "tier": 2,
+   "audio": {
+    "kind": "word",
+    "value": "mga"
+   },
+   "hint": "Paminaw pag-usab, unya basaha ang matag pulong.",
+   "explain": "Ang pulong nga imong nadungog mao ang mga.",
+   "base": "vo2-b12",
+   "difficulty": 3
+  },
+  {
+   "id": "ph2-b15-e",
+   "sub_skill": "phonics",
+   "level": 2,
+   "competency": "RL1PWS-II-5",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Pindota ang pulong nga imong nadungog.",
+   "tts_text": "Pindota ang speaker aron maminaw. Pindota ang pulong nga imong nadungog.",
+   "variant": "word_catch",
+   "choices": [
+    {
+     "id": "mais",
+     "label": "mais"
+    },
+    {
+     "id": "lubi",
+     "label": "lubi"
+    }
+   ],
+   "answer": "mais",
+   "recovery": false,
+   "tier": 1,
+   "audio": {
+    "kind": "word",
+    "value": "mais"
+   },
+   "hint": "Paminaw pag-usab, unya basaha ang matag pulong.",
+   "explain": "Ang pulong nga imong nadungog mao ang mais.",
+   "base": "ph2-b15",
+   "difficulty": 1
+  },
+  {
+   "id": "ph2-b15-h",
+   "sub_skill": "phonics",
+   "level": 2,
+   "competency": "RL1PWS-II-5",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Pindota ang pulong nga imong nadungog.",
+   "tts_text": "Pindota ang speaker aron maminaw. Pindota ang pulong nga imong nadungog.",
+   "variant": "word_catch",
+   "choices": [
+    {
+     "id": "mais",
+     "label": "mais"
+    },
+    {
+     "id": "hen",
+     "label": "manok"
+    },
+    {
+     "id": "lubi",
+     "label": "lubi"
+    },
+    {
+     "id": "mata",
+     "label": "mata"
+    }
+   ],
+   "answer": "mais",
+   "recovery": false,
+   "tier": 1,
+   "audio": {
+    "kind": "word",
+    "value": "mais"
+   },
+   "hint": "Paminaw pag-usab, unya basaha ang matag pulong.",
+   "explain": "Ang pulong nga imong nadungog mao ang mais.",
+   "base": "ph2-b15",
+   "difficulty": 3
+  },
+  {
+   "id": "ph2-b19-e",
+   "sub_skill": "phonics",
+   "level": 2,
+   "competency": "RL1PWS-II-5",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Pindota ang pulong nga imong nadungog.",
+   "tts_text": "Pindota ang speaker aron maminaw. Pindota ang pulong nga imong nadungog.",
+   "variant": "word_catch",
+   "choices": [
+    {
+     "id": "sata",
+     "label": "sata"
+    },
+    {
+     "id": "tasa",
+     "label": "tasa"
+    }
+   ],
+   "answer": "tasa",
+   "recovery": false,
+   "tier": 2,
+   "audio": {
+    "kind": "word",
+    "value": "tasa"
+   },
+   "hint": "Paminaw pag-usab, unya basaha ang matag pulong.",
+   "explain": "Ang pulong nga imong nadungog mao ang tasa.",
+   "base": "ph2-b19",
+   "difficulty": 1
+  },
+  {
+   "id": "ph2-b19-h",
+   "sub_skill": "phonics",
+   "level": 2,
+   "competency": "RL1PWS-II-5",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Pindota ang pulong nga imong nadungog.",
+   "tts_text": "Pindota ang speaker aron maminaw. Pindota ang pulong nga imong nadungog.",
+   "variant": "word_catch",
+   "choices": [
+    {
+     "id": "sata",
+     "label": "sata"
+    },
+    {
+     "id": "water",
+     "label": "tubig"
+    },
+    {
+     "id": "taas",
+     "label": "taas"
+    },
+    {
+     "id": "tasa",
+     "label": "tasa"
+    }
+   ],
+   "answer": "tasa",
+   "recovery": false,
+   "tier": 2,
+   "audio": {
+    "kind": "word",
+    "value": "tasa"
+   },
+   "hint": "Paminaw pag-usab, unya basaha ang matag pulong.",
+   "explain": "Ang pulong nga imong nadungog mao ang tasa.",
+   "base": "ph2-b19",
+   "difficulty": 3
+  },
+  {
+   "id": "ph2-b20-e",
+   "sub_skill": "phonics",
+   "level": 2,
+   "competency": "RL1PWS-II-5",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Pindota ang pulong nga imong nadungog.",
+   "tts_text": "Pindota ang speaker aron maminaw. Pindota ang pulong nga imong nadungog.",
+   "choices": [
+    {
+     "id": "baka",
+     "label": "baka"
+    },
+    {
+     "id": "kabaw",
+     "label": "kabaw"
+    }
+   ],
+   "answer": "kabaw",
+   "recovery": false,
+   "tier": 2,
+   "audio": {
+    "kind": "word",
+    "value": "kabaw"
+   },
+   "hint": "Paminaw pag-usab, unya basaha ang matag pulong.",
+   "explain": "Ang pulong nga imong nadungog mao ang kabaw.",
+   "base": "ph2-b20",
+   "difficulty": 1
+  },
+  {
+   "id": "ph2-b20-h",
+   "sub_skill": "phonics",
+   "level": 2,
+   "competency": "RL1PWS-II-5",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Pindota ang pulong nga imong nadungog.",
+   "tts_text": "Pindota ang speaker aron maminaw. Pindota ang pulong nga imong nadungog.",
+   "choices": [
+    {
+     "id": "baka",
+     "label": "baka"
+    },
+    {
+     "id": "kawab",
+     "label": "kawab"
+    },
+    {
+     "id": "kabaw",
+     "label": "kabaw"
+    },
+    {
+     "id": "hat",
+     "label": "kalo"
+    }
+   ],
+   "answer": "kabaw",
+   "recovery": false,
+   "tier": 2,
+   "audio": {
+    "kind": "word",
+    "value": "kabaw"
+   },
+   "hint": "Paminaw pag-usab, unya basaha ang matag pulong.",
+   "explain": "Ang pulong nga imong nadungog mao ang kabaw.",
+   "base": "ph2-b20",
+   "difficulty": 3
+  },
+  {
+   "id": "vo2-b13-e",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-II-1",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Pindota ang lamesa.",
+   "tts_text": "Pindota ang lamesa.",
+   "choices": [
+    {
+     "id": "table",
+     "picture": "table",
+     "say": "lamesa"
+    },
+    {
+     "id": "blackboard",
+     "picture": "blackboard",
+     "say": "blackboard"
+    }
+   ],
+   "answer": "table",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Tan-awa pag-ayo ang matag hulagway.",
+   "explain": "Kini ang lamesa.",
+   "base": "vo2-b13",
+   "difficulty": 1
+  },
+  {
+   "id": "vo2-b13-h",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-II-1",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Pindota ang lamesa.",
+   "tts_text": "Pindota ang lamesa.",
+   "choices": [
+    {
+     "id": "chair",
+     "picture": "chair",
+     "say": "lingkoranan"
+    },
+    {
+     "id": "book",
+     "picture": "book",
+     "say": "libro"
+    },
+    {
+     "id": "blackboard",
+     "picture": "blackboard",
+     "say": "blackboard"
+    },
+    {
+     "id": "table",
+     "picture": "table",
+     "say": "lamesa"
+    }
+   ],
+   "answer": "table",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Tan-awa pag-ayo ang matag hulagway.",
+   "explain": "Kini ang lamesa.",
+   "base": "vo2-b13",
+   "difficulty": 3
+  },
+  {
+   "id": "vo2-b14-e",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-II-1",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Pindota ang lingkoranan.",
+   "tts_text": "Pindota ang lingkoranan.",
+   "choices": [
+    {
+     "id": "ball",
+     "picture": "ball",
+     "say": "bola"
+    },
+    {
+     "id": "chair",
+     "picture": "chair",
+     "say": "lingkoranan"
+    }
+   ],
+   "answer": "chair",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Tan-awa pag-ayo ang matag hulagway.",
+   "explain": "Kini ang lingkoranan.",
+   "base": "vo2-b14",
+   "difficulty": 1
+  },
+  {
+   "id": "vo2-b14-h",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-II-1",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Pindota ang lingkoranan.",
+   "tts_text": "Pindota ang lingkoranan.",
+   "choices": [
+    {
+     "id": "ball",
+     "picture": "ball",
+     "say": "bola"
+    },
+    {
+     "id": "book",
+     "picture": "book",
+     "say": "libro"
+    },
+    {
+     "id": "chair",
+     "picture": "chair",
+     "say": "lingkoranan"
+    },
+    {
+     "id": "bird",
+     "picture": "bird",
+     "say": "langgam"
+    }
+   ],
+   "answer": "chair",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Tan-awa pag-ayo ang matag hulagway.",
+   "explain": "Kini ang lingkoranan.",
+   "base": "vo2-b14",
+   "difficulty": 3
+  },
+  {
+   "id": "vo2-b15-e",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-II-1",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Pindota ang pisara.",
+   "tts_text": "Pindota ang pisara.",
+   "choices": [
+    {
+     "id": "blackboard",
+     "picture": "blackboard",
+     "say": "blackboard"
+    },
+    {
+     "id": "book",
+     "picture": "book",
+     "say": "libro"
+    }
+   ],
+   "answer": "blackboard",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Tan-awa pag-ayo ang matag hulagway.",
+   "explain": "Kini ang blackboard.",
+   "base": "vo2-b15",
+   "difficulty": 1
+  },
+  {
+   "id": "vo2-b15-h",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-II-1",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Pindota ang pisara.",
+   "tts_text": "Pindota ang pisara.",
+   "choices": [
+    {
+     "id": "blackboard",
+     "picture": "blackboard",
+     "say": "blackboard"
+    },
+    {
+     "id": "ball",
+     "picture": "ball",
+     "say": "bola"
+    },
+    {
+     "id": "book",
+     "picture": "book",
+     "say": "libro"
+    },
+    {
+     "id": "pig",
+     "picture": "pig",
+     "say": "baboy"
+    }
+   ],
+   "answer": "blackboard",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Tan-awa pag-ayo ang matag hulagway.",
+   "explain": "Kini ang blackboard.",
+   "base": "vo2-b15",
+   "difficulty": 3
+  },
+  {
+   "id": "vo2-b16-e",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-II-1",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Pindota ang titser.",
+   "tts_text": "Pindota ang titser.",
+   "choices": [
+    {
+     "id": "doctor",
+     "picture": "doctor",
+     "say": "doctor"
+    },
+    {
+     "id": "teacher",
+     "picture": "teacher",
+     "say": "teacher"
+    }
+   ],
+   "answer": "teacher",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Tan-awa pag-ayo ang matag hulagway.",
+   "explain": "Kini ang teacher.",
+   "base": "vo2-b16",
+   "difficulty": 1
+  },
+  {
+   "id": "vo2-b16-h",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-II-1",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Pindota ang titser.",
+   "tts_text": "Pindota ang titser.",
+   "choices": [
+    {
+     "id": "cup",
+     "picture": "cup",
+     "say": "tasa"
+    },
+    {
+     "id": "farmer",
+     "picture": "farmer",
+     "say": "farmer"
+    },
+    {
+     "id": "teacher",
+     "picture": "teacher",
+     "say": "teacher"
+    },
+    {
+     "id": "doctor",
+     "picture": "doctor",
+     "say": "doctor"
+    }
+   ],
+   "answer": "teacher",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Tan-awa pag-ayo ang matag hulagway.",
+   "explain": "Kini ang teacher.",
+   "base": "vo2-b16",
+   "difficulty": 3
+  },
+  {
+   "id": "vo2-b17-e",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-II-2a",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Basaha ang pulong. Pindota ang hulagway.",
+   "tts_text": "Basaha ang pulong. Pindota ang hulagway.",
+   "word": "lamesa",
+   "choices": [
+    {
+     "id": "table",
+     "picture": "table",
+     "say": "lamesa"
+    },
+    {
+     "id": "bag",
+     "picture": "bag",
+     "say": "bag"
+    }
+   ],
+   "answer": "table",
+   "recovery": false,
+   "tier": 2,
+   "hint": "Tan-awa pag-ayo ang matag hulagway.",
+   "explain": "Kini ang lamesa.",
+   "base": "vo2-b17",
+   "difficulty": 1
+  },
+  {
+   "id": "vo2-b17-h",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-II-2a",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Basaha ang pulong. Pindota ang hulagway.",
+   "tts_text": "Basaha ang pulong. Pindota ang hulagway.",
+   "word": "lamesa",
+   "choices": [
+    {
+     "id": "table",
+     "picture": "table",
+     "say": "lamesa"
+    },
+    {
+     "id": "bag",
+     "picture": "bag",
+     "say": "bag"
+    },
+    {
+     "id": "chair",
+     "picture": "chair",
+     "say": "lingkoranan"
+    },
+    {
+     "id": "book",
+     "picture": "book",
+     "say": "libro"
+    }
+   ],
+   "answer": "table",
+   "recovery": false,
+   "tier": 2,
+   "hint": "Tan-awa pag-ayo ang matag hulagway.",
+   "explain": "Kini ang lamesa.",
+   "base": "vo2-b17",
+   "difficulty": 3
+  },
+  {
+   "id": "vo2-b18-e",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-II-2b",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Asa ang taas?",
+   "tts_text": "Asa ang taas?",
+   "hint": "Tan-awa pag-ayo. Asa ang labing taas?",
+   "explain": "Ang kahoy ang taas.",
+   "choices": [
+    {
+     "id": "flower",
+     "picture": "flower",
+     "say": "bulak"
+    },
+    {
+     "id": "tree",
+     "picture": "tree",
+     "say": "kahoy"
+    }
+   ],
+   "answer": "tree",
+   "recovery": false,
+   "tier": 2,
+   "base": "vo2-b18",
+   "difficulty": 1
+  },
+  {
+   "id": "vo2-b18-h",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-II-2b",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Asa ang taas?",
+   "tts_text": "Asa ang taas?",
+   "hint": "Tan-awa pag-ayo. Asa ang labing taas?",
+   "explain": "Ang kahoy ang taas.",
+   "choices": [
+    {
+     "id": "tree",
+     "picture": "tree",
+     "say": "kahoy"
+    },
+    {
+     "id": "hat",
+     "picture": "hat",
+     "say": "kalo"
+    },
+    {
+     "id": "grass",
+     "picture": "grass",
+     "say": "grass"
+    },
+    {
+     "id": "flower",
+     "picture": "flower",
+     "say": "bulak"
+    }
+   ],
+   "answer": "tree",
+   "recovery": false,
+   "tier": 2,
+   "base": "vo2-b18",
+   "difficulty": 3
+  },
+  {
+   "id": "vo2-b20-e",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-II-3",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Pindota ang pulong nga imong nadungog.",
+   "tts_text": "Pindota ang speaker aron maminaw. Pindota ang pulong nga imong nadungog.",
+   "choices": [
+    {
+     "id": "ani",
+     "label": "ani"
+    },
+    {
+     "id": "kini",
+     "label": "kini"
+    }
+   ],
+   "answer": "kini",
+   "recovery": false,
+   "tier": 2,
+   "audio": {
+    "kind": "word",
+    "value": "kini"
+   },
+   "hint": "Paminaw pag-usab, unya basaha ang matag pulong.",
+   "explain": "Ang pulong nga imong nadungog mao ang kini.",
+   "base": "vo2-b20",
+   "difficulty": 1
+  },
+  {
+   "id": "vo2-b20-h",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-II-3",
+   "language": "bis-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Pindota ang pulong nga imong nadungog.",
+   "tts_text": "Pindota ang speaker aron maminaw. Pindota ang pulong nga imong nadungog.",
+   "choices": [
+    {
+     "id": "kana",
+     "label": "kana"
+    },
+    {
+     "id": "ani",
+     "label": "ani"
+    },
+    {
+     "id": "kini",
+     "label": "kini"
+    },
+    {
+     "id": "hat",
+     "label": "kalo"
+    }
+   ],
+   "answer": "kini",
+   "recovery": false,
+   "tier": 2,
+   "audio": {
+    "kind": "word",
+    "value": "kini"
+   },
+   "hint": "Paminaw pag-usab, unya basaha ang matag pulong.",
+   "explain": "Ang pulong nga imong nadungog mao ang kini.",
+   "base": "vo2-b20",
+   "difficulty": 3
   }
  ]
 }

@@ -301,14 +301,14 @@ def i_missing_letter(iid, level, lang, pic, where, rng, n, from_word=""):
     return it
 
 
-def i_spin(iid, level, lang, pic, rng):
+def i_spin(iid, level, lang, pic, rng, n=4):
     parts = syl(pic, lang)
     w = word(pic, lang)
     onset = parts[0] if lang != "en" else w[0]
     rime = w[len(onset):]
     pool = [s for s in (PIKO[lang] if lang != "en" else list("bcdfghlmnprst")) if s != onset]
     rng.shuffle(pool)
-    choices = [onset] + pool[:3]
+    choices = [onset] + pool[:n - 1]
     rng.shuffle(choices)
     return base(iid, "phonics", level, "RL1PWS-I-4", lang, "spin_words", t("spin", lang), picture=pic,
                 rime=rime, choices=[{"id": c, "label": c} for c in choices], answer=onset,
@@ -350,18 +350,25 @@ def i_piko(iid, level, lang, right, others, rng):
 
 def i_lock(iid, level, lang, pic, rng):
     parts = syl(pic, lang)
-    firsts = sorted({syl(p, lang)[0] for p in WORDS if len(syl(p, lang)) == 2} - {parts[0]})   # sorted: same output each run
-    seconds = sorted({syl(p, lang)[1] for p in WORDS if len(syl(p, lang)) == 2} - {parts[1]})
-    rng.shuffle(firsts)
-    rng.shuffle(seconds)
-    r1 = [parts[0]] + firsts[:7]
-    r2 = [parts[1]] + seconds[:7]
-    rng.shuffle(r1)
-    rng.shuffle(r2)
+    if len(parts) == 2:   # the two-ring lock, as before (same random draws)
+        firsts = sorted({syl(p, lang)[0] for p in WORDS if len(syl(p, lang)) == 2} - {parts[0]})   # sorted: same output each run
+        seconds = sorted({syl(p, lang)[1] for p in WORDS if len(syl(p, lang)) == 2} - {parts[1]})
+        rng.shuffle(firsts)
+        rng.shuffle(seconds)
+        rings = [[parts[0]] + firsts[:7], [parts[1]] + seconds[:7]]
+    else:   # one ring per part, each with 7 other syllables
+        every = sorted({s for p in WORDS for s in syl(p, lang)})
+        rings = []
+        for x in parts:
+            others = [s for s in every if s != x]
+            rng.shuffle(others)
+            rings.append([x] + others[:7])
+    for r in rings:
+        rng.shuffle(r)
     w = word(pic, lang)
     return base(iid, "phonics", level, "RL1PWS-I-4", lang, "combo_lock", t("lock", lang), picture=pic,
-                rings=[r1, r2], answer="|".join(parts), audio={"kind": "word", "value": w},
-                hint=t("say_slow", lang), explain=t("parts", lang, cap(w, lang), 2, "-".join(parts)))
+                rings=rings, answer="|".join(parts), audio={"kind": "word", "value": w},
+                hint=t("say_slow", lang), explain=t("parts", lang, cap(w, lang), len(parts), "-".join(parts)))
 
 
 def i_bingo(iid, level, lang, right, others, rng):
@@ -552,6 +559,103 @@ def i_next(pid, lang, story_row, level, rng):
 
 # --- Lesson items for the new styles -----------------------------------------------------
 
+# Five-event stories for the hard Story Shuffle questions (draft, for teacher review). (event, picture or None)
+LONG_STORIES = {
+    "en": [
+        [("Ben plants a seed.", "flower"), ("He waters it every day.", "water"), ("A small leaf comes out.", "leaf"),
+         ("The plant grows tall.", "tree"), ("A red flower opens.", "flower")],
+        [("Ana is hungry.", None), ("She takes a banana.", "banana"), ("She peels the banana.", "banana"),
+         ("She eats it all.", None), ("She throws the peel in the bin.", None)],
+        [("The hen lays an egg.", "hen"), ("The egg gets warm.", None), ("The egg cracks.", None),
+         ("A chick comes out.", "bird"), ("The chick walks with the hen.", "hen")],
+    ],
+    "fil": [
+        [("Nagtanim si Ben ng buto.", "flower"), ("Dinilig niya ito araw-araw.", "water"), ("May lumabas na maliit na dahon.", "leaf"),
+         ("Tumaas ang halaman.", "tree"), ("Namukadkad ang pulang bulaklak.", "flower")],
+        [("Gutom si Ana.", None), ("Kumuha siya ng saging.", "banana"), ("Binalatan niya ang saging.", "banana"),
+         ("Kinain niya ito lahat.", None), ("Itinapon niya ang balat sa basurahan.", None)],
+        [("Nangitlog ang inahin.", "hen"), ("Uminit ang itlog.", None), ("Nabasag ang itlog.", None),
+         ("Lumabas ang sisiw.", "bird"), ("Naglakad ang sisiw kasama ang inahin.", "hen")],
+    ],
+}
+
+
+def more_for_thin_lessons(track, lang, pre, anchors, movers):
+    """More questions for the lessons that had fewer than 8, made easy to hard (fewer or more choices, longer
+    words, more parts). Each block has its own random stream, so the other content stays the same."""
+    out = []
+    r = random.Random("%s-more" % track)
+    l1, l2, l3, l4, l5 = (lang[k] for k in range(1, 6))
+    # World 1, Rhyme Pop: 2, 3 or 4 choices
+    pairs = rhymes(l1)
+    ws1 = pics_of(l1)
+    for k, (a, b) in enumerate(pairs[:6]):
+        ends = lambda q: syl(q, l1)[-1] if q in WORDS and l1 != "en" else rhyme_word(q, l1)[-2:]
+        others = [q for q in ws1 if ends(q) != ends(b) and q not in (a, b)]
+        out.append(i_rhyme("%s-rp1-%02d" % (pre, k + 1), 1, l1, b, a, choose_others(r, others, 1 + k % 3, []), r))
+    ws2 = pics_of(l2)
+    # World 2, Sound Boxes: words of 2, 3 and 4 parts
+    by_syl = lambda n: [p for p in ws2 if len(syl(p, l2)) == n]
+    for k, p in enumerate(by_syl(4)[:2] + by_syl(2)[:3]):   # 4 parts hard, 2 parts easy
+        out.append(i_count("%s-sx2-%02d" % (pre, k + 1), 2, l2, p))
+    # World 2, Spin the Words: 2, 3 or 4 choices on the wheel
+    spin = [p for p in ws2 if (len(syl(p, l2)) >= 2 or l2 == "en") and 3 <= len(word(p, l2)) <= 7]
+    for k, p in enumerate(spin[5:11]):
+        out.append(i_spin("%s-sw2-%02d" % (pre, k + 1), 2, l2, p, r, 2 + k % 3))
+    # World 2, Syllable Train: words of 2, 3 and 4 parts, no part twice
+    train = [p for n in (4, 3, 2) for p in ws2 if len(syl(p, l2)) == n and unique_parts(p, l2)]
+    for k, p in enumerate([p for p in train if p not in ("banana", "rabbit", "butterfly")][:6]):
+        out.append(i_train("%s-st2-%02d" % (pre, k + 1), 2, l2, p))
+    # World 3, Combination Lock: more two-part words
+    lock = pics_of(l3, lambda p: len(syl(p, l3)) == 2 and unique_parts(p, l3))
+    for k, p in enumerate(lock[5:9]):
+        out.append(i_lock("%s-cx3-%02d" % (pre, k + 1), 3, l3, p, r))
+    # ... and three-part words, the hard locks
+    for k, p in enumerate(pics_of(l3, lambda p: len(syl(p, l3)) == 3 and unique_parts(p, l3))[:3]):
+        out.append(i_lock("%s-c3x3-%02d" % (pre, k + 1), 3, l3, p, r))
+    # World 3, Word Match: two-pair sets, the easy ones
+    for k, pics in enumerate(match_rounds(l3, 2, 3, 2, random.Random("%s-match3e" % track))):
+        out.append(i_match("%s-wme3-%02d" % (pre, k + 1), 3, l3, pics))
+    # World 3 and 5, Sentence Builder: long sentences (World 3, hard) and short ones (World 5, easy)
+    s3 = SENTENCES[l3 if l3 in SENTENCES else "en"]
+    for k, s in enumerate([s for s in s3 if len(s.split()) >= 7][:3] + [s for s in s3 if 5 <= len(s.split()) <= 6][:2]):
+        out.append(i_sentence("%s-sl3-%02d" % (pre, k + 1), 3, l3, s))
+    s5 = SENTENCES[l5 if l5 in SENTENCES else "en"]
+    for k, s in enumerate([s for s in s5 if len(s.split()) <= 4][:3]):
+        out.append(i_sentence("%s-ss5e-%02d" % (pre, k + 1), 5, l5, s))
+    # World 2, Letter Jumble: spread over 3, 4 and 5 letters is in lesson_extras
+    # World 4, Picture Crossword: more pairs and some threes
+    ps = pics_of(l4, lambda p: 3 <= len(word(p, l4)) <= 5)
+    made, tries = 0, 0
+    while made < 4 and tries < 600:
+        tries += 1
+        pick = r.sample(ps, 2 if made < 2 else 3)
+        it = i_cross("%s-cx4-%02d" % (pre, made + 1), 4, l4, pick, r)
+        if it:
+            out.append(it)
+            made += 1
+    # World 4, Word Search: small grids (easy)
+    for k, p in enumerate(pics_of(l4, lambda p: len(word(p, l4)) == 3)[:3]):
+        out.append(i_search("%s-wx4-%02d" % (pre, k + 1), 4, l4, word(p, l4), 4, r, picture=p))
+    for k, p in enumerate(pics_of(l4, lambda p: len(word(p, l4)) in (4, 5))[:3]):   # middle grids
+        out.append(i_search("%s-wm4-%02d" % (pre, k + 1), 4, l4, word(p, l4), 5, r, picture=p))
+    # World 4 and 5, Story Shuffle: stories the lessons didn't use yet (3, 4 and 5 events)
+    seq4 = SEQUENCES["en" if l4 == "en" else "fil"]
+    for k in range(4):
+        out.append(i_shuffle("%s-sx4-%02d" % (pre, k + 1), 4, l4, seq4[k]))
+    for k in range(4):
+        out.append(i_shuffle("%s-sx5-%02d" % (pre, k + 1), 5, "en", SEQUENCES["en"][4 + k]))
+    # World 4 and 5, Story Shuffle: five-event stories, the hard ones (draft, for teacher review)
+    for k, ev in enumerate(LONG_STORIES["en" if l4 == "en" else "fil"]):
+        out.append(i_shuffle("%s-sl4-%02d" % (pre, k + 1), 4, l4, ev))
+    for k, ev in enumerate(LONG_STORIES["en"]):
+        out.append(i_shuffle("%s-sl5-%02d" % (pre, k + 1), 5, "en", ev))
+    # World 5, Sentence Builder: short and long sentences
+    for k, s in enumerate(SENTENCES[l5 if l5 in SENTENCES else "en"][44:48]):
+        out.append(i_sentence("%s-sx5b-%02d" % (pre, k + 1), 5, l5, s))
+    return out
+
+
 def lesson_extras(track, rng):
     out = []
     lang = TRACK_LANG[track]
@@ -711,9 +815,10 @@ def lesson_extras(track, rng):
         it.update(sub_skill="phonics", competency="RL1PWS-II-5", prompt=t("count_read", l3, w), tts_text=t("count_read", l3, w))
         out.append(it)
     # Level 2: Letter Jumble, spell the pictured word (vocabulary): 3-letter words first, then 4 and 5.
-    jw = jumble_words(l2, 3, 3) + jumble_words(l2, 4, 4) + jumble_words(l2, 5, 5)
-    for k, p in enumerate(jw[:10]):
+    jw = jumble_words(l2, 3, 3)[:4] + jumble_words(l2, 4, 4)[:3] + jumble_words(l2, 5, 6)[:3]   # easy to hard
+    for k, p in enumerate(jw):
         out.append(i_jumble("%s-lj2-%02d" % (pre, k + 1), 2, l2, p))
+    out += more_for_thin_lessons(track, lang, pre, anchors, movers)
     # Level 5: Read It, Make It Happen (reading fluency) with its own random stream.
     mk = random.Random("%s-make5" % track)
     l5m = lang[5]
@@ -912,6 +1017,169 @@ def write(path, data):
         f.write("\n")
 
 
+def difficulty(it):
+    """1 easy, 2 medium, 3 hard, from what research on early reading says makes a task harder:
+    - choices: more choices, and a choice that sounds or looks like the answer (variants() makes the easy
+      2-choice and hard 4-choice versions of each choice question);
+    - sounds: more syllables to hear or put in order; a missing letter at the start is easiest, then the end,
+      then the middle;
+    - words: longer words to spell, more pairs to match, a bigger letter grid;
+    - reading: more words in a sentence, more places to choose from, more story events to put in order.
+    Sources and notes: docs/knowledge/07-curriculum-content.md. The lesson picks the difficulty from the
+    child's mastery (LessonSession)."""
+    t = it.get("task_type")
+    n = len(it.get("choices", []) or [])
+    by_n = {2: 1, 3: 2}.get(n, 3)
+    if "count" in it:   # Sound Boxes: 1-2 syllables easy, 3 medium, 4 hard
+        return min(3, max(1, int(it["answer"]) - 1))
+    if t == "drag_letter":
+        p = it.get("pattern", "")
+        p = "".join(p) if isinstance(p, list) else str(p)
+        return 1 if p.startswith("_") else (2 if p.endswith("_") else 3)
+    if t == "order_tiles":
+        k = len(it["tiles"])
+        v = it.get("variant")
+        if v == "sentence":
+            return 1 if k <= 4 else (2 if k <= 6 else 3)
+        if v == "sequence":   # 3 events easy, 4 medium, 4 with long sentences (over 6 words each) hard
+            words = sum(len(str(x.get("text", x) if isinstance(x, dict) else x).split()) for x in it["tiles"])
+            return 1 if k <= 3 else (3 if k >= 5 or words / k > 6 else 2)
+        if v == "letters":
+            return {3: 1, 4: 2}.get(k, 3)
+        return {2: 1, 3: 2}.get(k, 3)   # syllables
+    if t == "word_match":
+        return {2: 1, 3: 2}.get(len(it["pairs"]), 3)
+    if t == "word_search":
+        return 1 if len(it["grid"]) <= 4 else (2 if len(it["grid"]) == 5 else 3)
+    if t == "crossword":   # two short words easy, two longer medium, three hard
+        words = [str(w.get("word", "")) for w in it.get("words", [])]
+        return 3 if len(words) >= 3 else (1 if max(map(len, words or [""])) <= 4 else 2)
+    if t == "combo_lock":   # open syllables (ma, sa) easy, a closed one (pus, tur) medium, 3+ parts hard
+        parts = str(it["answer"]).split("|")
+        return 3 if len(parts) >= 3 else (1 if all(p[-1:] in "aeiou" for p in parts) else 2)
+    if t == "spin_words":   # more choices on the wheel, and a two-letter start (fr, sh), is harder
+        return min(3, by_n + (1 if len(str(it["answer"])) >= 2 and it.get("language", "").startswith("en") else 0))
+    if t == "tap_choice" and n and all("spot" in c for c in it["choices"]):
+        # Read It: 2 places easy; 3 places medium, hard when the answer is "beside" (children learn in, on and
+        # under before beside, behind and in front of)
+        return 1 if n <= 2 else (3 if str(it["answer"]) == "beside" else 2)
+    return by_n   # choice questions and story questions
+
+
+def _choice_word(c, lang):
+    """What a choice says: its word, its label, or the word for its picture."""
+    if c.get("say"):
+        return str(c["say"]).lower()
+    if c.get("label"):
+        return str(c["label"]).lower()
+    return word(str(c.get("id")), lang) if str(c.get("id")) in WORDS else str(c.get("id")).lower()
+
+
+def _alike(a, b):
+    """How much word b sounds or looks like word a: same first letter 3, a look-alike first letter (b/d,
+    m/n) 2, same ending 1, else 0. Children find sound-alike choices harder to turn down."""
+    if not a or not b:
+        return 0
+    if a[0] == b[0]:
+        return 3
+    if LOOKALIKE.get(a[0]) == b[0]:
+        return 2
+    return 1 if a[-2:] == b[-2:] else 0
+
+
+def variants(items, passages_by_id=None):
+    """Each choice question gets an easy and a hard version beside it (same question, "base" = its id):
+    easy keeps only the choice least like the answer (2 choices), hard adds one that sounds or looks like the
+    answer (4 choices). A lesson asks one version of a question (LessonSession), the one that fits the child.
+    A new choice is never also right: not the same first sound in a first-sound question, not a rhyme in a
+    rhyme question."""
+    out = []
+    by_passage = {}
+    for it in items:
+        if "passage" in it:
+            by_passage.setdefault(it["passage"], []).append(it)
+    for it in items:
+        ch = it.get("choices") or []
+        if it.get("recovery") or it.get("task_type") != "tap_choice" or len(ch) != 3 or "count" in it \
+                or any("spot" in c or "repeat" in c for c in ch):
+            continue
+        lang = fit_game.lang_of(it)
+        right = next((c for c in ch if str(c["id"]) == str(it["answer"])), None)
+        if right is None:
+            continue
+        ans = _choice_word(right, lang)
+        wrong = [c for c in ch if c is not right]
+        it["base"] = it["id"]
+        # easy: keep the wrong choice least like the answer
+        keep = min(wrong, key=lambda c: (_alike(ans, _choice_word(c, lang)), str(c["id"])))
+        easy = copy.deepcopy(it)
+        easy.update(id=it["id"] + "-e", choices=[c for c in ch if c is right or c is keep])
+        out.append(easy)
+        # hard: add a choice like the answer, from the same kind of choices
+        sound = (it.get("audio") or {}).get("kind") == "sound"
+        rhyme = it.get("competency") == "RL1PA-I-3"
+        letters = all(len(str(c.get("label", c["id"]))) == 1 for c in ch)
+        have = {str(c["id"]) for c in ch}
+        if "passage" in it:   # a choice from another question on the same story is the hardest lure
+            pool = [c for q in by_passage.get(it["passage"], []) if q is not it for c in q.get("choices", [])
+                    if str(c["id"]) not in have and _choice_word(c, lang) != ans]
+        elif letters:
+            pool = [{"id": x, "label": x} for x in "abcdefghiklmnopqrstuwyz" if x not in have]
+        elif all("picture" in c for c in ch):
+            food = it.get("variant") == "feed_buddy"
+            names = [p for p in (FOOD if food else pics_of(lang)) if p in PICS and p not in have]
+            pool = [dict({"id": p, "picture": p, "say": word(p, lang)}, **({"label": word(p, lang)} if "label" in wrong[0] else {}))
+                    for p in names]
+        else:
+            pool = [{"id": p, "label": word(p, lang)} for p in pics_of(lang) if p not in have]
+        ok = []
+        for c in pool:
+            w = _choice_word(c, lang)
+            if not w or w == ans:
+                continue
+            if sound and w[:1] == str(it["audio"]["value"])[:1]:
+                continue   # would also start with the sound
+            if rhyme and w[-2:] == ans[-2:]:
+                continue   # would also rhyme
+            ok.append(c)
+        if not ok:
+            continue
+        foil = max(ok, key=lambda c: (_alike(ans, _choice_word(c, lang)), -len(str(c["id"])), str(c["id"])))
+        hard = copy.deepcopy(it)
+        hard_ch = ch + [foil]
+        random.Random(it["id"]).shuffle(hard_ch)
+        hard.update(id=it["id"] + "-h", choices=hard_ch)
+        out.append(hard)
+    return items + out
+
+
+def unique_tiles(it):
+    """Tiles that repeat (ba-na-na, "the ... the") get their own ids ("na", "na#2") with the same text, so the
+    game keeps a button for each; the answer uses the ids in order. The game lets look-alike tiles swap."""
+    if it.get("task_type") != "order_tiles":
+        return
+    keys = [t["id"] if isinstance(t, dict) else str(t) for t in it["tiles"]]
+    if len(set(keys)) == len(keys):
+        return
+    seen = {}
+    tiles = []
+    for t in it["tiles"]:
+        tile = dict(t) if isinstance(t, dict) else {"id": str(t), "text": str(t)}
+        tile.setdefault("text", tile["id"])
+        k = tile["id"]
+        seen[k] = seen.get(k, 0) + 1
+        if seen[k] > 1:
+            tile["id"] = "%s#%d" % (k, seen[k])
+        tiles.append(tile)
+    used = {}
+    answer = []
+    for k in str(it["answer"]).split("|"):   # the n-th time a key comes in the answer is its n-th tile
+        used[k] = used.get(k, 0) + 1
+        answer.append(k if used[k] == 1 else "%s#%d" % (k, used[k]))
+    it["tiles"] = tiles
+    it["answer"] = "|".join(answer)
+
+
 def build_track(track, rng):
     if track == "bridge":
         v2 = json.load(open(os.path.join(REPO, "docs", "review", "content-draft-v2.json"), encoding="utf-8"))
@@ -926,11 +1194,16 @@ def build_track(track, rng):
         # Words, hints and explanations the game needs; the pilot's English items keep the game's own hints.
         if fit_game.lang_of(it) == "bis" or "tier" in it:
             fit_game.fit(it)
+        unique_tiles(it)
+    items = variants(items)
+    for it in items:
+        it["difficulty"] = 1 if it.get("recovery") else difficulty(it)   # the rescue keeps to easy ones
     for data in tests.values():
         for it in data["items"]:
             for tl in it.get("tiles", []):
                 if isinstance(tl, dict) and "text" not in tl:
                     tl["text"] = tl.get("say", tl["id"])
+            unique_tiles(it)
     levels = by_level(items, passages)
     root = os.path.join(GAME, "content", track)
     for lv, data in levels.items():

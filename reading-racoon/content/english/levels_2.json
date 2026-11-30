@@ -39,7 +39,8 @@
    "answer": "3",
    "recovery": false,
    "hint": "Clap it with me: ba, na, na. Count each clap.",
-   "explain": "Ba-na-na has 3 claps."
+   "explain": "Ba-na-na has 3 claps.",
+   "difficulty": 2
   },
   {
    "id": "pa2-02",
@@ -75,7 +76,8 @@
    "answer": "2",
    "recovery": false,
    "hint": "Clap it with me: rab, bit. Count each clap.",
-   "explain": "Rab-bit has 2 claps."
+   "explain": "Rab-bit has 2 claps.",
+   "difficulty": 2
   },
   {
    "id": "pa2-03",
@@ -111,7 +113,8 @@
    "answer": "1",
    "recovery": false,
    "hint": "Say cat and clap for each part. How many claps?",
-   "explain": "Cat has 1 clap."
+   "explain": "Cat has 1 clap.",
+   "difficulty": 2
   },
   {
    "id": "pa2-04",
@@ -147,7 +150,8 @@
    "answer": "3",
    "recovery": false,
    "hint": "Clap it with me: but, ter, fly. Count each clap.",
-   "explain": "But-ter-fly has 3 claps."
+   "explain": "But-ter-fly has 3 claps.",
+   "difficulty": 2
   },
   {
    "id": "pa2-05",
@@ -183,7 +187,8 @@
     }
    ],
    "answer": "snake",
-   "recovery": false
+   "recovery": false,
+   "difficulty": 3
   },
   {
    "id": "pa2-06",
@@ -219,7 +224,8 @@
     }
    ],
    "answer": "house",
-   "recovery": false
+   "recovery": false,
+   "difficulty": 3
   },
   {
    "id": "pa2-07",
@@ -255,7 +261,8 @@
     }
    ],
    "answer": "boat",
-   "recovery": false
+   "recovery": false,
+   "difficulty": 3
   },
   {
    "id": "pa2-08",
@@ -291,7 +298,8 @@
     }
    ],
    "answer": "pear",
-   "recovery": false
+   "recovery": false,
+   "difficulty": 3
   },
   {
    "id": "pa2-09",
@@ -305,12 +313,22 @@
    "tts_text": "Ba. Na. Na. Tap the parts to build banana.",
    "picture": "banana",
    "tiles": [
-    "ba",
-    "na",
-    "na"
+    {
+     "id": "ba",
+     "text": "ba"
+    },
+    {
+     "id": "na",
+     "text": "na"
+    },
+    {
+     "id": "na#2",
+     "text": "na"
+    }
    ],
-   "answer": "ba|na|na",
-   "recovery": false
+   "answer": "ba|na|na#2",
+   "recovery": false,
+   "difficulty": 2
   },
   {
    "id": "pa2-10",
@@ -328,7 +346,8 @@
     "bit"
    ],
    "answer": "rab|bit",
-   "recovery": false
+   "recovery": false,
+   "difficulty": 1
   },
   {
    "id": "pa2-11",
@@ -347,7 +366,8 @@
     "fly"
    ],
    "answer": "but|ter|fly",
-   "recovery": false
+   "recovery": false,
+   "difficulty": 2
   },
   {
    "id": "ph2-01",
@@ -379,7 +399,8 @@
     }
    ],
    "answer": "a",
-   "recovery": false
+   "recovery": false,
+   "difficulty": 3
   },
   {
    "id": "ph2-02",
@@ -411,7 +432,8 @@
     }
    ],
    "answer": "u",
-   "recovery": false
+   "recovery": false,
+   "difficulty": 3
   },
   {
    "id": "ph2-03",
@@ -443,7 +465,8 @@
     }
    ],
    "answer": "o",
-   "recovery": false
+   "recovery": false,
+   "difficulty": 3
   },
   {
    "id": "ph2-04",
@@ -470,7 +493,9 @@
     }
    ],
    "answer": "pig",
-   "recovery": false
+   "recovery": false,
+   "base": "ph2-04",
+   "difficulty": 2
   },
   {
    "id": "ph2-05",
@@ -496,7 +521,9 @@
     }
    ],
    "answer": "sun",
-   "recovery": false
+   "recovery": false,
+   "base": "ph2-05",
+   "difficulty": 2
   },
   {
    "id": "ph2-06",
@@ -523,7 +550,9 @@
     }
    ],
    "answer": "map",
-   "recovery": false
+   "recovery": false,
+   "base": "ph2-06",
+   "difficulty": 2
   },
   {
    "id": "ph2-07",
@@ -555,7 +584,8 @@
     }
    ],
    "answer": "h",
-   "recovery": false
+   "recovery": false,
+   "difficulty": 1
   },
   {
    "id": "ph2-08",
@@ -581,7 +611,9 @@
     }
    ],
    "answer": "bed",
-   "recovery": false
+   "recovery": false,
+   "base": "ph2-08",
+   "difficulty": 2
   },
   {
    "id": "ph2-09",
@@ -613,7 +645,8 @@
     }
    ],
    "answer": "h",
-   "recovery": false
+   "recovery": false,
+   "difficulty": 3
   },
   {
    "id": "ph2-10",
@@ -645,7 +678,8 @@
     }
    ],
    "answer": "l",
-   "recovery": false
+   "recovery": false,
+   "difficulty": 3
   },
   {
    "id": "ph2-11",
@@ -677,7 +711,8 @@
     }
    ],
    "answer": "s",
-   "recovery": false
+   "recovery": false,
+   "difficulty": 3
   },
   {
    "id": "vo2-01",
@@ -703,7 +738,9 @@
     }
    ],
    "answer": "book",
-   "recovery": false
+   "recovery": false,
+   "base": "vo2-01",
+   "difficulty": 2
   },
   {
    "id": "vo2-02",
@@ -729,7 +766,9 @@
     }
    ],
    "answer": "pencil",
-   "recovery": false
+   "recovery": false,
+   "base": "vo2-02",
+   "difficulty": 2
   },
   {
    "id": "vo2-03",
@@ -755,7 +794,9 @@
     }
    ],
    "answer": "house",
-   "recovery": false
+   "recovery": false,
+   "base": "vo2-03",
+   "difficulty": 2
   },
   {
    "id": "vo2-04",
@@ -782,7 +823,9 @@
     }
    ],
    "answer": "apple",
-   "recovery": false
+   "recovery": false,
+   "base": "vo2-04",
+   "difficulty": 2
   },
   {
    "id": "vo2-05",
@@ -809,7 +852,9 @@
     }
    ],
    "answer": "dog",
-   "recovery": false
+   "recovery": false,
+   "base": "vo2-05",
+   "difficulty": 2
   },
   {
    "id": "vo2-06",
@@ -837,7 +882,9 @@
    "answer": "elephant",
    "recovery": false,
    "hint": "Think of each animal standing next to you. Which one is the biggest?",
-   "explain": "The elephant is big. Ants and mice are small."
+   "explain": "The elephant is big. Ants and mice are small.",
+   "base": "vo2-06",
+   "difficulty": 2
   },
   {
    "id": "vo2-07",
@@ -868,7 +915,8 @@
     }
    ],
    "answer": "the",
-   "recovery": false
+   "recovery": false,
+   "difficulty": 3
   },
   {
    "id": "vo2-08",
@@ -894,7 +942,9 @@
     }
    ],
    "answer": "and",
-   "recovery": false
+   "recovery": false,
+   "base": "vo2-08",
+   "difficulty": 2
   },
   {
    "id": "vo2-r1",
@@ -916,7 +966,8 @@
     }
    ],
    "answer": "book",
-   "recovery": true
+   "recovery": true,
+   "difficulty": 1
   },
   {
    "id": "vo2-r2",
@@ -938,7 +989,8 @@
     }
    ],
    "answer": "the",
-   "recovery": true
+   "recovery": true,
+   "difficulty": 1
   },
   {
    "id": "vo2-r3",
@@ -961,7 +1013,8 @@
     }
    ],
    "answer": "cat",
-   "recovery": true
+   "recovery": true,
+   "difficulty": 1
   },
   {
    "id": "xe-sb2-01",
@@ -1001,7 +1054,8 @@
    ],
    "answer": "3",
    "hint": "Say it slowly and clap for each part.",
-   "explain": "Banana has 3 parts: ba-na-na."
+   "explain": "Banana has 3 parts: ba-na-na.",
+   "difficulty": 2
   },
   {
    "id": "xe-sb2-02",
@@ -1041,7 +1095,8 @@
    ],
    "answer": "3",
    "hint": "Say it slowly and clap for each part.",
-   "explain": "Tomato has 3 parts: to-ma-to."
+   "explain": "Tomato has 3 parts: to-ma-to.",
+   "difficulty": 2
   },
   {
    "id": "xe-sb2-03",
@@ -1081,7 +1136,8 @@
    ],
    "answer": "3",
    "hint": "Say it slowly and clap for each part.",
-   "explain": "Carabao has 3 parts: car-a-bao."
+   "explain": "Carabao has 3 parts: car-a-bao.",
+   "difficulty": 2
   },
   {
    "id": "xe-sb2-04",
@@ -1121,7 +1177,8 @@
    ],
    "answer": "3",
    "hint": "Say it slowly and clap for each part.",
-   "explain": "Coconut has 3 parts: co-co-nut."
+   "explain": "Coconut has 3 parts: co-co-nut.",
+   "difficulty": 2
   },
   {
    "id": "xe-sb2-05",
@@ -1161,7 +1218,8 @@
    ],
    "answer": "3",
    "hint": "Say it slowly and clap for each part.",
-   "explain": "Elephant has 3 parts: el-e-phant."
+   "explain": "Elephant has 3 parts: el-e-phant.",
+   "difficulty": 2
   },
   {
    "id": "xe-sb2-06",
@@ -1201,7 +1259,8 @@
    ],
    "answer": "3",
    "hint": "Say it slowly and clap for each part.",
-   "explain": "Umbrella has 3 parts: um-brel-la."
+   "explain": "Umbrella has 3 parts: um-brel-la.",
+   "difficulty": 2
   },
   {
    "id": "xe-mw2-01",
@@ -1234,7 +1293,8 @@
    "hint": "Say it slowly and clap for each part.",
    "explain": "It is hat.",
    "from_word": "cat",
-   "word_after": "hat"
+   "word_after": "hat",
+   "difficulty": 1
   },
   {
    "id": "xe-mw2-03",
@@ -1267,7 +1327,8 @@
    "hint": "Say it slowly and clap for each part.",
    "explain": "It is boat.",
    "from_word": "goat",
-   "word_after": "boat"
+   "word_after": "boat",
+   "difficulty": 1
   },
   {
    "id": "xe-mw2-04",
@@ -1300,7 +1361,8 @@
    "hint": "Say it slowly and clap for each part.",
    "explain": "It is pear.",
    "from_word": "bear",
-   "word_after": "pear"
+   "word_after": "pear",
+   "difficulty": 1
   },
   {
    "id": "xe-mw2-05",
@@ -1333,7 +1395,8 @@
    "hint": "Say it slowly and clap for each part.",
    "explain": "It is mouse.",
    "from_word": "house",
-   "word_after": "mouse"
+   "word_after": "mouse",
+   "difficulty": 1
   },
   {
    "id": "xe-mw2-06",
@@ -1366,7 +1429,8 @@
    "hint": "Say it slowly and clap for each part.",
    "explain": "It is cat.",
    "from_word": "hat",
-   "word_after": "cat"
+   "word_after": "cat",
+   "difficulty": 1
   },
   {
    "id": "xe-mw2-07",
@@ -1399,7 +1463,8 @@
    "hint": "Say it slowly and clap for each part.",
    "explain": "It is cat.",
    "from_word": "car",
-   "word_after": "cat"
+   "word_after": "cat",
+   "difficulty": 2
   },
   {
    "id": "xe-lj2-01",
@@ -1425,7 +1490,8 @@
     "value": "ant"
    },
    "hint": "Say each word slowly. Listen to its first sound.",
-   "explain": "It is ant."
+   "explain": "It is ant.",
+   "difficulty": 1
   },
   {
    "id": "xe-lj2-02",
@@ -1451,7 +1517,8 @@
     "value": "bag"
    },
    "hint": "Say each word slowly. Listen to its first sound.",
-   "explain": "It is bag."
+   "explain": "It is bag.",
+   "difficulty": 1
   },
   {
    "id": "xe-lj2-03",
@@ -1477,7 +1544,8 @@
     "value": "box"
    },
    "hint": "Say each word slowly. Listen to its first sound.",
-   "explain": "It is box."
+   "explain": "It is box.",
+   "difficulty": 1
   },
   {
    "id": "xe-lj2-04",
@@ -1503,7 +1571,8 @@
     "value": "bus"
    },
    "hint": "Say each word slowly. Listen to its first sound.",
-   "explain": "It is bus."
+   "explain": "It is bus.",
+   "difficulty": 1
   },
   {
    "id": "xe-lj2-05",
@@ -1513,23 +1582,25 @@
    "language": "en-placeholder",
    "task_type": "order_tiles",
    "prompt": "Put the letters in order to spell the word you hear.",
-   "tts_text": "car. Put the letters in order to spell the word you hear.",
+   "tts_text": "bear. Put the letters in order to spell the word you hear.",
    "recovery": false,
    "tier": 1,
    "variant": "letters",
-   "picture": "car",
+   "picture": "bear",
    "tiles": [
-    "c",
+    "b",
+    "e",
     "a",
     "r"
    ],
-   "answer": "c|a|r",
+   "answer": "b|e|a|r",
    "audio": {
     "kind": "word",
-    "value": "car"
+    "value": "bear"
    },
    "hint": "Say each word slowly. Listen to its first sound.",
-   "explain": "It is car."
+   "explain": "It is bear.",
+   "difficulty": 2
   },
   {
    "id": "xe-lj2-06",
@@ -1539,23 +1610,25 @@
    "language": "en-placeholder",
    "task_type": "order_tiles",
    "prompt": "Put the letters in order to spell the word you hear.",
-   "tts_text": "cat. Put the letters in order to spell the word you hear.",
+   "tts_text": "bird. Put the letters in order to spell the word you hear.",
    "recovery": false,
    "tier": 1,
    "variant": "letters",
-   "picture": "cat",
+   "picture": "bird",
    "tiles": [
-    "c",
-    "a",
-    "t"
+    "b",
+    "i",
+    "r",
+    "d"
    ],
-   "answer": "c|a|t",
+   "answer": "b|i|r|d",
    "audio": {
     "kind": "word",
-    "value": "cat"
+    "value": "bird"
    },
    "hint": "Say each word slowly. Listen to its first sound.",
-   "explain": "It is cat."
+   "explain": "It is bird.",
+   "difficulty": 2
   },
   {
    "id": "xe-lj2-07",
@@ -1565,23 +1638,25 @@
    "language": "en-placeholder",
    "task_type": "order_tiles",
    "prompt": "Put the letters in order to spell the word you hear.",
-   "tts_text": "cow. Put the letters in order to spell the word you hear.",
+   "tts_text": "boat. Put the letters in order to spell the word you hear.",
    "recovery": false,
    "tier": 1,
    "variant": "letters",
-   "picture": "cow",
+   "picture": "boat",
    "tiles": [
-    "c",
+    "b",
     "o",
-    "w"
+    "a",
+    "t"
    ],
-   "answer": "c|o|w",
+   "answer": "b|o|a|t",
    "audio": {
     "kind": "word",
-    "value": "cow"
+    "value": "boat"
    },
    "hint": "Say each word slowly. Listen to its first sound.",
-   "explain": "It is cow."
+   "explain": "It is boat.",
+   "difficulty": 2
   },
   {
    "id": "xe-lj2-08",
@@ -1591,23 +1666,26 @@
    "language": "en-placeholder",
    "task_type": "order_tiles",
    "prompt": "Put the letters in order to spell the word you hear.",
-   "tts_text": "cup. Put the letters in order to spell the word you hear.",
+   "tts_text": "bread. Put the letters in order to spell the word you hear.",
    "recovery": false,
    "tier": 1,
    "variant": "letters",
-   "picture": "cup",
+   "picture": "bread",
    "tiles": [
-    "c",
-    "u",
-    "p"
+    "b",
+    "r",
+    "e",
+    "a",
+    "d"
    ],
-   "answer": "c|u|p",
+   "answer": "b|r|e|a|d",
    "audio": {
     "kind": "word",
-    "value": "cup"
+    "value": "bread"
    },
    "hint": "Say each word slowly. Listen to its first sound.",
-   "explain": "It is cup."
+   "explain": "It is bread.",
+   "difficulty": 3
   },
   {
    "id": "xe-lj2-09",
@@ -1617,23 +1695,26 @@
    "language": "en-placeholder",
    "task_type": "order_tiles",
    "prompt": "Put the letters in order to spell the word you hear.",
-   "tts_text": "dog. Put the letters in order to spell the word you hear.",
+   "tts_text": "chair. Put the letters in order to spell the word you hear.",
    "recovery": false,
    "tier": 1,
    "variant": "letters",
-   "picture": "dog",
+   "picture": "chair",
    "tiles": [
-    "d",
-    "o",
-    "g"
+    "c",
+    "h",
+    "a",
+    "i",
+    "r"
    ],
-   "answer": "d|o|g",
+   "answer": "c|h|a|i|r",
    "audio": {
     "kind": "word",
-    "value": "dog"
+    "value": "chair"
    },
    "hint": "Say each word slowly. Listen to its first sound.",
-   "explain": "It is dog."
+   "explain": "It is chair.",
+   "difficulty": 3
   },
   {
    "id": "xe-lj2-10",
@@ -1643,23 +1724,1153 @@
    "language": "en-placeholder",
    "task_type": "order_tiles",
    "prompt": "Put the letters in order to spell the word you hear.",
-   "tts_text": "ear. Put the letters in order to spell the word you hear.",
+   "tts_text": "cloud. Put the letters in order to spell the word you hear.",
    "recovery": false,
    "tier": 1,
    "variant": "letters",
-   "picture": "ear",
+   "picture": "cloud",
    "tiles": [
-    "e",
-    "a",
-    "r"
+    "c",
+    "l",
+    "o",
+    "u",
+    "d"
    ],
-   "answer": "e|a|r",
+   "answer": "c|l|o|u|d",
    "audio": {
     "kind": "word",
-    "value": "ear"
+    "value": "cloud"
    },
    "hint": "Say each word slowly. Listen to its first sound.",
-   "explain": "It is ear."
+   "explain": "It is cloud.",
+   "difficulty": 3
+  },
+  {
+   "id": "xe-sx2-01",
+   "sub_skill": "phonological_awareness",
+   "level": 2,
+   "competency": "RL1PA-I-2",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "How many parts do you hear in watermelon? One stone for each part.",
+   "tts_text": "How many parts do you hear in watermelon? One stone for each part.",
+   "recovery": false,
+   "tier": 1,
+   "picture": "watermelon",
+   "word": "watermelon",
+   "count": "syllables",
+   "audio": {
+    "kind": "word",
+    "value": "watermelon"
+   },
+   "choices": [
+    {
+     "id": "1",
+     "label": "1"
+    },
+    {
+     "id": "2",
+     "label": "2"
+    },
+    {
+     "id": "3",
+     "label": "3"
+    },
+    {
+     "id": "4",
+     "label": "4"
+    }
+   ],
+   "answer": "4",
+   "hint": "Say it slowly and clap for each part.",
+   "explain": "Watermelon has 4 parts: wa-ter-mel-on.",
+   "difficulty": 3
+  },
+  {
+   "id": "xe-sx2-02",
+   "sub_skill": "phonological_awareness",
+   "level": 2,
+   "competency": "RL1PA-I-2",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "How many parts do you hear in apple? One stone for each part.",
+   "tts_text": "How many parts do you hear in apple? One stone for each part.",
+   "recovery": false,
+   "tier": 1,
+   "picture": "apple",
+   "word": "apple",
+   "count": "syllables",
+   "audio": {
+    "kind": "word",
+    "value": "apple"
+   },
+   "choices": [
+    {
+     "id": "1",
+     "label": "1"
+    },
+    {
+     "id": "2",
+     "label": "2"
+    },
+    {
+     "id": "3",
+     "label": "3"
+    },
+    {
+     "id": "4",
+     "label": "4"
+    }
+   ],
+   "answer": "2",
+   "hint": "Say it slowly and clap for each part.",
+   "explain": "Apple has 2 parts: ap-ple.",
+   "difficulty": 1
+  },
+  {
+   "id": "xe-sx2-03",
+   "sub_skill": "phonological_awareness",
+   "level": 2,
+   "competency": "RL1PA-I-2",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "How many parts do you hear in mango? One stone for each part.",
+   "tts_text": "How many parts do you hear in mango? One stone for each part.",
+   "recovery": false,
+   "tier": 1,
+   "picture": "mango",
+   "word": "mango",
+   "count": "syllables",
+   "audio": {
+    "kind": "word",
+    "value": "mango"
+   },
+   "choices": [
+    {
+     "id": "1",
+     "label": "1"
+    },
+    {
+     "id": "2",
+     "label": "2"
+    },
+    {
+     "id": "3",
+     "label": "3"
+    },
+    {
+     "id": "4",
+     "label": "4"
+    }
+   ],
+   "answer": "2",
+   "hint": "Say it slowly and clap for each part.",
+   "explain": "Mango has 2 parts: man-go.",
+   "difficulty": 1
+  },
+  {
+   "id": "xe-sx2-04",
+   "sub_skill": "phonological_awareness",
+   "level": 2,
+   "competency": "RL1PA-I-2",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "How many parts do you hear in table? One stone for each part.",
+   "tts_text": "How many parts do you hear in table? One stone for each part.",
+   "recovery": false,
+   "tier": 1,
+   "picture": "table",
+   "word": "table",
+   "count": "syllables",
+   "audio": {
+    "kind": "word",
+    "value": "table"
+   },
+   "choices": [
+    {
+     "id": "1",
+     "label": "1"
+    },
+    {
+     "id": "2",
+     "label": "2"
+    },
+    {
+     "id": "3",
+     "label": "3"
+    },
+    {
+     "id": "4",
+     "label": "4"
+    }
+   ],
+   "answer": "2",
+   "hint": "Say it slowly and clap for each part.",
+   "explain": "Table has 2 parts: ta-ble.",
+   "difficulty": 1
+  },
+  {
+   "id": "xe-sw2-01",
+   "sub_skill": "phonics",
+   "level": 2,
+   "competency": "RL1PWS-I-4",
+   "language": "en-placeholder",
+   "task_type": "spin_words",
+   "prompt": "Spin to make the word for the picture.",
+   "tts_text": "Spin to make the word for the picture.",
+   "recovery": false,
+   "tier": 1,
+   "picture": "car",
+   "rime": "ar",
+   "choices": [
+    {
+     "id": "m",
+     "label": "m"
+    },
+    {
+     "id": "c",
+     "label": "c"
+    }
+   ],
+   "answer": "c",
+   "hint": "Say it slowly and clap for each part.",
+   "explain": "It is car.",
+   "difficulty": 1
+  },
+  {
+   "id": "xe-sw2-02",
+   "sub_skill": "phonics",
+   "level": 2,
+   "competency": "RL1PWS-I-4",
+   "language": "en-placeholder",
+   "task_type": "spin_words",
+   "prompt": "Spin to make the word for the picture.",
+   "tts_text": "Spin to make the word for the picture.",
+   "recovery": false,
+   "tier": 1,
+   "picture": "cat",
+   "rime": "at",
+   "choices": [
+    {
+     "id": "g",
+     "label": "g"
+    },
+    {
+     "id": "p",
+     "label": "p"
+    },
+    {
+     "id": "c",
+     "label": "c"
+    }
+   ],
+   "answer": "c",
+   "hint": "Say it slowly and clap for each part.",
+   "explain": "It is cat.",
+   "difficulty": 2
+  },
+  {
+   "id": "xe-sw2-03",
+   "sub_skill": "phonics",
+   "level": 2,
+   "competency": "RL1PWS-I-4",
+   "language": "en-placeholder",
+   "task_type": "spin_words",
+   "prompt": "Spin to make the word for the picture.",
+   "tts_text": "Spin to make the word for the picture.",
+   "recovery": false,
+   "tier": 1,
+   "picture": "cow",
+   "rime": "ow",
+   "choices": [
+    {
+     "id": "s",
+     "label": "s"
+    },
+    {
+     "id": "c",
+     "label": "c"
+    },
+    {
+     "id": "t",
+     "label": "t"
+    },
+    {
+     "id": "l",
+     "label": "l"
+    }
+   ],
+   "answer": "c",
+   "hint": "Say it slowly and clap for each part.",
+   "explain": "It is cow.",
+   "difficulty": 3
+  },
+  {
+   "id": "xe-sw2-04",
+   "sub_skill": "phonics",
+   "level": 2,
+   "competency": "RL1PWS-I-4",
+   "language": "en-placeholder",
+   "task_type": "spin_words",
+   "prompt": "Spin to make the word for the picture.",
+   "tts_text": "Spin to make the word for the picture.",
+   "recovery": false,
+   "tier": 1,
+   "picture": "cup",
+   "rime": "up",
+   "choices": [
+    {
+     "id": "r",
+     "label": "r"
+    },
+    {
+     "id": "c",
+     "label": "c"
+    }
+   ],
+   "answer": "c",
+   "hint": "Say it slowly and clap for each part.",
+   "explain": "It is cup.",
+   "difficulty": 1
+  },
+  {
+   "id": "xe-sw2-05",
+   "sub_skill": "phonics",
+   "level": 2,
+   "competency": "RL1PWS-I-4",
+   "language": "en-placeholder",
+   "task_type": "spin_words",
+   "prompt": "Spin to make the word for the picture.",
+   "tts_text": "Spin to make the word for the picture.",
+   "recovery": false,
+   "tier": 1,
+   "picture": "dog",
+   "rime": "og",
+   "choices": [
+    {
+     "id": "m",
+     "label": "m"
+    },
+    {
+     "id": "d",
+     "label": "d"
+    },
+    {
+     "id": "s",
+     "label": "s"
+    }
+   ],
+   "answer": "d",
+   "hint": "Say it slowly and clap for each part.",
+   "explain": "It is dog.",
+   "difficulty": 2
+  },
+  {
+   "id": "xe-sw2-06",
+   "sub_skill": "phonics",
+   "level": 2,
+   "competency": "RL1PWS-I-4",
+   "language": "en-placeholder",
+   "task_type": "spin_words",
+   "prompt": "Spin to make the word for the picture.",
+   "tts_text": "Spin to make the word for the picture.",
+   "recovery": false,
+   "tier": 1,
+   "picture": "ear",
+   "rime": "ar",
+   "choices": [
+    {
+     "id": "c",
+     "label": "c"
+    },
+    {
+     "id": "n",
+     "label": "n"
+    },
+    {
+     "id": "l",
+     "label": "l"
+    },
+    {
+     "id": "e",
+     "label": "e"
+    }
+   ],
+   "answer": "e",
+   "hint": "Say it slowly and clap for each part.",
+   "explain": "It is ear.",
+   "difficulty": 3
+  },
+  {
+   "id": "xe-st2-01",
+   "sub_skill": "phonological_awareness",
+   "level": 2,
+   "competency": "RL1PA-I-2",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Hook the parts to make the word.",
+   "tts_text": "Hook the parts to make the word.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "syllables",
+   "picture": "watermelon",
+   "tiles": [
+    "wa",
+    "ter",
+    "mel",
+    "on"
+   ],
+   "answer": "wa|ter|mel|on",
+   "hint": "Say it slowly and clap for each part.",
+   "explain": "Watermelon has 4 parts: wa-ter-mel-on.",
+   "difficulty": 3
+  },
+  {
+   "id": "xe-st2-02",
+   "sub_skill": "phonological_awareness",
+   "level": 2,
+   "competency": "RL1PA-I-2",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Hook the parts to make the word.",
+   "tts_text": "Hook the parts to make the word.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "syllables",
+   "picture": "carabao",
+   "tiles": [
+    "car",
+    "a",
+    "bao"
+   ],
+   "answer": "car|a|bao",
+   "hint": "Say it slowly and clap for each part.",
+   "explain": "Carabao has 3 parts: car-a-bao.",
+   "difficulty": 2
+  },
+  {
+   "id": "xe-st2-03",
+   "sub_skill": "phonological_awareness",
+   "level": 2,
+   "competency": "RL1PA-I-2",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Hook the parts to make the word.",
+   "tts_text": "Hook the parts to make the word.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "syllables",
+   "picture": "elephant",
+   "tiles": [
+    "el",
+    "e",
+    "phant"
+   ],
+   "answer": "el|e|phant",
+   "hint": "Say it slowly and clap for each part.",
+   "explain": "Elephant has 3 parts: el-e-phant.",
+   "difficulty": 2
+  },
+  {
+   "id": "xe-st2-04",
+   "sub_skill": "phonological_awareness",
+   "level": 2,
+   "competency": "RL1PA-I-2",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Hook the parts to make the word.",
+   "tts_text": "Hook the parts to make the word.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "syllables",
+   "picture": "umbrella",
+   "tiles": [
+    "um",
+    "brel",
+    "la"
+   ],
+   "answer": "um|brel|la",
+   "hint": "Say it slowly and clap for each part.",
+   "explain": "Umbrella has 3 parts: um-brel-la.",
+   "difficulty": 2
+  },
+  {
+   "id": "xe-st2-05",
+   "sub_skill": "phonological_awareness",
+   "level": 2,
+   "competency": "RL1PA-I-2",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Hook the parts to make the word.",
+   "tts_text": "Hook the parts to make the word.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "syllables",
+   "picture": "apple",
+   "tiles": [
+    "ap",
+    "ple"
+   ],
+   "answer": "ap|ple",
+   "hint": "Say it slowly and clap for each part.",
+   "explain": "Apple has 2 parts: ap-ple.",
+   "difficulty": 1
+  },
+  {
+   "id": "xe-st2-06",
+   "sub_skill": "phonological_awareness",
+   "level": 2,
+   "competency": "RL1PA-I-2",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Hook the parts to make the word.",
+   "tts_text": "Hook the parts to make the word.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "syllables",
+   "picture": "mango",
+   "tiles": [
+    "man",
+    "go"
+   ],
+   "answer": "man|go",
+   "hint": "Say it slowly and clap for each part.",
+   "explain": "Mango has 2 parts: man-go.",
+   "difficulty": 1
+  },
+  {
+   "id": "ph2-04-e",
+   "sub_skill": "phonics",
+   "level": 2,
+   "competency": "RL1PWS-I-5",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "variant": "word_catch",
+   "prompt": "Which word says pig?",
+   "tts_text": "Which word says pig?",
+   "choices": [
+    {
+     "id": "pig",
+     "label": "pig"
+    },
+    {
+     "id": "big",
+     "label": "big"
+    }
+   ],
+   "answer": "pig",
+   "recovery": false,
+   "base": "ph2-04",
+   "difficulty": 1
+  },
+  {
+   "id": "ph2-04-h",
+   "sub_skill": "phonics",
+   "level": 2,
+   "competency": "RL1PWS-I-5",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "variant": "word_catch",
+   "prompt": "Which word says pig?",
+   "tts_text": "Which word says pig?",
+   "choices": [
+    {
+     "id": "pear",
+     "label": "pear"
+    },
+    {
+     "id": "big",
+     "label": "big"
+    },
+    {
+     "id": "pig",
+     "label": "pig"
+    },
+    {
+     "id": "pin",
+     "label": "pin"
+    }
+   ],
+   "answer": "pig",
+   "recovery": false,
+   "base": "ph2-04",
+   "difficulty": 3
+  },
+  {
+   "id": "ph2-05-e",
+   "sub_skill": "phonics",
+   "level": 2,
+   "competency": "RL1PWS-I-5",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Which word says sun?",
+   "tts_text": "Which word says sun?",
+   "choices": [
+    {
+     "id": "sun",
+     "label": "sun"
+    },
+    {
+     "id": "run",
+     "label": "run"
+    }
+   ],
+   "answer": "sun",
+   "recovery": false,
+   "base": "ph2-05",
+   "difficulty": 1
+  },
+  {
+   "id": "ph2-05-h",
+   "sub_skill": "phonics",
+   "level": 2,
+   "competency": "RL1PWS-I-5",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Which word says sun?",
+   "tts_text": "Which word says sun?",
+   "choices": [
+    {
+     "id": "sit",
+     "label": "sit"
+    },
+    {
+     "id": "star",
+     "label": "star"
+    },
+    {
+     "id": "run",
+     "label": "run"
+    },
+    {
+     "id": "sun",
+     "label": "sun"
+    }
+   ],
+   "answer": "sun",
+   "recovery": false,
+   "base": "ph2-05",
+   "difficulty": 3
+  },
+  {
+   "id": "ph2-06-e",
+   "sub_skill": "phonics",
+   "level": 2,
+   "competency": "RL1PWS-I-4",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "variant": "word_catch",
+   "prompt": "Which word says map?",
+   "tts_text": "Which word says map?",
+   "choices": [
+    {
+     "id": "cap",
+     "label": "cap"
+    },
+    {
+     "id": "map",
+     "label": "map"
+    }
+   ],
+   "answer": "map",
+   "recovery": false,
+   "base": "ph2-06",
+   "difficulty": 1
+  },
+  {
+   "id": "ph2-06-h",
+   "sub_skill": "phonics",
+   "level": 2,
+   "competency": "RL1PWS-I-4",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "variant": "word_catch",
+   "prompt": "Which word says map?",
+   "tts_text": "Which word says map?",
+   "choices": [
+    {
+     "id": "mop",
+     "label": "mop"
+    },
+    {
+     "id": "cap",
+     "label": "cap"
+    },
+    {
+     "id": "moon",
+     "label": "moon"
+    },
+    {
+     "id": "map",
+     "label": "map"
+    }
+   ],
+   "answer": "map",
+   "recovery": false,
+   "base": "ph2-06",
+   "difficulty": 3
+  },
+  {
+   "id": "ph2-08-e",
+   "sub_skill": "phonics",
+   "level": 2,
+   "competency": "RL1PWS-I-4",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Which word says bed?",
+   "tts_text": "Which word says bed?",
+   "choices": [
+    {
+     "id": "red",
+     "label": "red"
+    },
+    {
+     "id": "bed",
+     "label": "bed"
+    }
+   ],
+   "answer": "bed",
+   "recovery": false,
+   "base": "ph2-08",
+   "difficulty": 1
+  },
+  {
+   "id": "ph2-08-h",
+   "sub_skill": "phonics",
+   "level": 2,
+   "competency": "RL1PWS-I-4",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Which word says bed?",
+   "tts_text": "Which word says bed?",
+   "choices": [
+    {
+     "id": "bad",
+     "label": "bad"
+    },
+    {
+     "id": "bus",
+     "label": "bus"
+    },
+    {
+     "id": "red",
+     "label": "red"
+    },
+    {
+     "id": "bed",
+     "label": "bed"
+    }
+   ],
+   "answer": "bed",
+   "recovery": false,
+   "base": "ph2-08",
+   "difficulty": 3
+  },
+  {
+   "id": "vo2-01-e",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-I-1",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Tap the book.",
+   "tts_text": "Tap the book.",
+   "choices": [
+    {
+     "id": "book",
+     "picture": "book"
+    },
+    {
+     "id": "pencil",
+     "picture": "pencil"
+    }
+   ],
+   "answer": "book",
+   "recovery": false,
+   "base": "vo2-01",
+   "difficulty": 1
+  },
+  {
+   "id": "vo2-01-h",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-I-1",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Tap the book.",
+   "tts_text": "Tap the book.",
+   "choices": [
+    {
+     "id": "bag",
+     "picture": "bag"
+    },
+    {
+     "id": "bus",
+     "picture": "bus",
+     "say": "bus"
+    },
+    {
+     "id": "pencil",
+     "picture": "pencil"
+    },
+    {
+     "id": "book",
+     "picture": "book"
+    }
+   ],
+   "answer": "book",
+   "recovery": false,
+   "base": "vo2-01",
+   "difficulty": 3
+  },
+  {
+   "id": "vo2-02-e",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-I-1",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Tap the pencil.",
+   "tts_text": "Tap the pencil.",
+   "choices": [
+    {
+     "id": "book",
+     "picture": "book"
+    },
+    {
+     "id": "pencil",
+     "picture": "pencil"
+    }
+   ],
+   "answer": "pencil",
+   "recovery": false,
+   "base": "vo2-02",
+   "difficulty": 1
+  },
+  {
+   "id": "vo2-02-h",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-I-1",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Tap the pencil.",
+   "tts_text": "Tap the pencil.",
+   "choices": [
+    {
+     "id": "book",
+     "picture": "book"
+    },
+    {
+     "id": "pencil",
+     "picture": "pencil"
+    },
+    {
+     "id": "scissors",
+     "picture": "scissors"
+    },
+    {
+     "id": "pig",
+     "picture": "pig",
+     "say": "pig"
+    }
+   ],
+   "answer": "pencil",
+   "recovery": false,
+   "base": "vo2-02",
+   "difficulty": 3
+  },
+  {
+   "id": "vo2-03-e",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-I-1",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Tap the house.",
+   "tts_text": "Tap the house.",
+   "choices": [
+    {
+     "id": "car",
+     "picture": "car"
+    },
+    {
+     "id": "house",
+     "picture": "house"
+    }
+   ],
+   "answer": "house",
+   "recovery": false,
+   "base": "vo2-03",
+   "difficulty": 1
+  },
+  {
+   "id": "vo2-03-h",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-I-1",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Tap the house.",
+   "tts_text": "Tap the house.",
+   "choices": [
+    {
+     "id": "hut",
+     "picture": "hut",
+     "say": "hut"
+    },
+    {
+     "id": "tree",
+     "picture": "tree"
+    },
+    {
+     "id": "house",
+     "picture": "house"
+    },
+    {
+     "id": "car",
+     "picture": "car"
+    }
+   ],
+   "answer": "house",
+   "recovery": false,
+   "base": "vo2-03",
+   "difficulty": 3
+  },
+  {
+   "id": "vo2-04-e",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read the word. Tap its picture.",
+   "tts_text": "Read the word. Tap its picture.",
+   "word": "apple",
+   "choices": [
+    {
+     "id": "apple",
+     "picture": "apple"
+    },
+    {
+     "id": "banana",
+     "picture": "banana"
+    }
+   ],
+   "answer": "apple",
+   "recovery": false,
+   "base": "vo2-04",
+   "difficulty": 1
+  },
+  {
+   "id": "vo2-04-h",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read the word. Tap its picture.",
+   "tts_text": "Read the word. Tap its picture.",
+   "word": "apple",
+   "choices": [
+    {
+     "id": "banana",
+     "picture": "banana"
+    },
+    {
+     "id": "apple",
+     "picture": "apple"
+    },
+    {
+     "id": "grapes",
+     "picture": "grapes"
+    },
+    {
+     "id": "ant",
+     "picture": "ant",
+     "say": "ant"
+    }
+   ],
+   "answer": "apple",
+   "recovery": false,
+   "base": "vo2-04",
+   "difficulty": 3
+  },
+  {
+   "id": "vo2-05-e",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read the word. Tap its picture.",
+   "tts_text": "Read the word. Tap its picture.",
+   "word": "dog",
+   "choices": [
+    {
+     "id": "cat",
+     "picture": "cat"
+    },
+    {
+     "id": "dog",
+     "picture": "dog"
+    }
+   ],
+   "answer": "dog",
+   "recovery": false,
+   "base": "vo2-05",
+   "difficulty": 1
+  },
+  {
+   "id": "vo2-05-h",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read the word. Tap its picture.",
+   "tts_text": "Read the word. Tap its picture.",
+   "word": "dog",
+   "choices": [
+    {
+     "id": "cat",
+     "picture": "cat"
+    },
+    {
+     "id": "dog",
+     "picture": "dog"
+    },
+    {
+     "id": "duck",
+     "picture": "duck",
+     "say": "duck"
+    },
+    {
+     "id": "fish",
+     "picture": "fish"
+    }
+   ],
+   "answer": "dog",
+   "recovery": false,
+   "base": "vo2-05",
+   "difficulty": 3
+  },
+  {
+   "id": "vo2-06-e",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-I-2b",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Which one is big?",
+   "tts_text": "Which one is big?",
+   "choices": [
+    {
+     "id": "elephant",
+     "picture": "elephant"
+    },
+    {
+     "id": "mouse",
+     "picture": "mouse"
+    }
+   ],
+   "answer": "elephant",
+   "recovery": false,
+   "hint": "Think of each animal standing next to you. Which one is the biggest?",
+   "explain": "The elephant is big. Ants and mice are small.",
+   "base": "vo2-06",
+   "difficulty": 1
+  },
+  {
+   "id": "vo2-06-h",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-I-2b",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Which one is big?",
+   "tts_text": "Which one is big?",
+   "choices": [
+    {
+     "id": "ear",
+     "picture": "ear",
+     "say": "ear"
+    },
+    {
+     "id": "elephant",
+     "picture": "elephant"
+    },
+    {
+     "id": "mouse",
+     "picture": "mouse"
+    },
+    {
+     "id": "ant",
+     "picture": "ant"
+    }
+   ],
+   "answer": "elephant",
+   "recovery": false,
+   "hint": "Think of each animal standing next to you. Which one is the biggest?",
+   "explain": "The elephant is big. Ants and mice are small.",
+   "base": "vo2-06",
+   "difficulty": 3
+  },
+  {
+   "id": "vo2-08-e",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-I-3",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Tap the word and.",
+   "tts_text": "Tap the word, and.",
+   "choices": [
+    {
+     "id": "an",
+     "label": "an"
+    },
+    {
+     "id": "and",
+     "label": "and"
+    }
+   ],
+   "answer": "and",
+   "recovery": false,
+   "base": "vo2-08",
+   "difficulty": 1
+  },
+  {
+   "id": "vo2-08-h",
+   "sub_skill": "vocabulary",
+   "level": 2,
+   "competency": "RL1VWK-I-3",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Tap the word and.",
+   "tts_text": "Tap the word, and.",
+   "choices": [
+    {
+     "id": "an",
+     "label": "an"
+    },
+    {
+     "id": "any",
+     "label": "any"
+    },
+    {
+     "id": "and",
+     "label": "and"
+    },
+    {
+     "id": "ant",
+     "label": "ant"
+    }
+   ],
+   "answer": "and",
+   "recovery": false,
+   "base": "vo2-08",
+   "difficulty": 3
   }
  ]
 }

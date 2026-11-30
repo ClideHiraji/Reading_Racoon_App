@@ -54,6 +54,7 @@
    "lang": "bis",
    "text": "Asa ang katugma sa baso?",
    "where": [
+    "lesson level 1",
     "lesson level 2",
     "practice rhyme_pop 1",
     "practice rhyme_pop 4",
@@ -81,6 +82,7 @@
    "lang": "bis",
    "text": "Asa ang katugma sa dahon?",
    "where": [
+    "lesson level 1",
     "lesson level 2",
     "practice rhyme_pop 3",
     "practice rhyme_pop 7"
@@ -130,6 +132,7 @@
    "lang": "bis",
    "text": "Asa ang katugma sa kalabasa?",
    "where": [
+    "lesson level 1",
     "practice rhyme_pop 10",
     "practice rhyme_pop 2",
     "practice rhyme_pop 3",
@@ -171,6 +174,7 @@
    "lang": "bis",
    "text": "Asa ang katugma sa lamesa?",
    "where": [
+    "lesson level 1",
     "practice rhyme_pop 1",
     "practice rhyme_pop 4",
     "practice rhyme_pop 5",
@@ -182,6 +186,7 @@
    "lang": "bis",
    "text": "Asa ang katugma sa libro?",
    "where": [
+    "lesson level 1",
     "practice rhyme_pop 10",
     "practice rhyme_pop 3",
     "practice rhyme_pop 6"
@@ -220,6 +225,7 @@
    "lang": "bis",
    "text": "Asa ang katugma sa regalo?",
    "where": [
+    "lesson level 1",
     "practice rhyme_pop 1",
     "practice rhyme_pop 5",
     "practice rhyme_pop 9"
@@ -369,6 +375,7 @@
    "lang": "bis",
    "text": "Ikabit ang mga pantig aron mabuo ang pulong.",
    "where": [
+    "lesson level 2",
     "practice syllable_train 1",
     "practice syllable_train 10",
     "practice syllable_train 2",
@@ -558,6 +565,7 @@
    "text": "Pila ka pantig ang imong madungog sa bola? Usa ka bato sa matag pantig.",
    "where": [
     "lesson level 1",
+    "lesson level 2",
     "practice sound_boxes 1"
    ]
   },
@@ -613,6 +621,22 @@
   {
    "track": "bridge",
    "lang": "bis",
+   "text": "Pila ka pantig ang imong madungog sa elepante? Usa ka bato sa matag pantig.",
+   "where": [
+    "lesson level 2"
+   ]
+  },
+  {
+   "track": "bridge",
+   "lang": "bis",
+   "text": "Pila ka pantig ang imong madungog sa eroplano? Usa ka bato sa matag pantig.",
+   "where": [
+    "lesson level 2"
+   ]
+  },
+  {
+   "track": "bridge",
+   "lang": "bis",
    "text": "Pila ka pantig ang imong madungog sa ilaga? Usa ka bato sa matag pantig.",
    "where": [
     "lesson level 2",
@@ -633,6 +657,7 @@
    "text": "Pila ka pantig ang imong madungog sa iro? Usa ka bato sa matag pantig.",
    "where": [
     "lesson level 1",
+    "lesson level 2",
     "practice sound_boxes 1"
    ]
   },
@@ -790,6 +815,7 @@
    "text": "Pila ka pantig ang imong madungog sa oso? Usa ka bato sa matag pantig.",
    "where": [
     "lesson level 1",
+    "lesson level 2",
     "practice sound_boxes 1"
    ]
   },
@@ -1032,6 +1058,7 @@
    "lang": "bis",
    "text": "Tuyoka aron mabuo ang pulong sa hulagway.",
    "where": [
+    "lesson level 2",
     "practice spin_words 1",
     "practice spin_words 10",
     "practice spin_words 2",
@@ -1190,6 +1217,7 @@
    "where": [
     "lesson level 1 (answer)",
     "lesson level 1 (speaker card)",
+    "lesson level 2 (answer)",
     "practice fishing 7 (speaker card)",
     "practice river_hop 5 (answer)",
     "practice river_hop 7 (answer)",
@@ -1282,7 +1310,6 @@
    "lang": "bis",
    "text": "baki. Hanaya ang mga letra aron mabuo ang pulong nga imong nadungog.",
    "where": [
-    "lesson level 2",
     "practice jumble 5",
     "practice jumble 7"
    ]
@@ -1369,7 +1396,6 @@
    "lang": "bis",
    "text": "baso. Hanaya ang mga letra aron mabuo ang pulong nga imong nadungog.",
    "where": [
-    "lesson level 2",
     "practice jumble 4",
     "practice jumble 5",
     "practice jumble 7"
@@ -1389,6 +1415,7 @@
    "lang": "bis",
    "text": "bitin",
    "where": [
+    "lesson level 1 (answer)",
     "practice fishing 8 (speaker card)",
     "practice river_hop 9 (answer)",
     "practice sound_baskets 10 (answer)",
@@ -1578,6 +1605,7 @@
    "lang": "bis",
    "text": "buyog",
    "where": [
+    "lesson level 2 (speaker card)",
     "practice fishing 4 (speaker card)",
     "practice jumble 9 (speaker card)",
     "practice rhyme_pop 10 (answer)",
@@ -1597,6 +1625,7 @@
    "lang": "bis",
    "text": "buyog. Hanaya ang mga letra aron mabuo ang pulong nga imong nadungog.",
    "where": [
+    "lesson level 2",
     "practice jumble 9"
    ]
   },
@@ -1708,6 +1737,7 @@
    "where": [
     "lesson level 1 (answer)",
     "lesson level 2 (answer)",
+    "lesson level 2 (speaker card)",
     "practice river_hop 10 (answer)",
     "practice river_hop 4 (answer)",
     "practice sound_baskets 4 (answer)"
@@ -1718,6 +1748,8 @@
    "lang": "bis",
    "text": "eroplano",
    "where": [
+    "lesson level 2 (answer)",
+    "lesson level 2 (speaker card)",
     "practice rhyme_pop 1 (answer)",
     "practice rhyme_pop 6 (answer)",
     "practice rhyme_pop 8 (answer)",
@@ -1974,7 +2006,6 @@
    "lang": "bis",
    "text": "isda. Hanaya ang mga letra aron mabuo ang pulong nga imong nadungog.",
    "where": [
-    "lesson level 2",
     "practice jumble 5",
     "practice jumble 7"
    ]
@@ -2092,6 +2123,7 @@
     "lesson level 1 (answer)",
     "lesson level 1 (speaker card)",
     "lesson level 2 (answer)",
+    "lesson level 2 (speaker card)",
     "practice fishing 5 (speaker card)",
     "practice jumble 9 (speaker card)",
     "practice rhyme_pop 3 (answer)",
@@ -2108,6 +2140,7 @@
    "lang": "bis",
    "text": "kahon. Hanaya ang mga letra aron mabuo ang pulong nga imong nadungog.",
    "where": [
+    "lesson level 2",
     "practice jumble 9"
    ]
   },
@@ -2484,6 +2517,7 @@
    "text": "langgam",
    "where": [
     "lesson level 1 (answer)",
+    "lesson level 2 (answer)",
     "practice rhyme_pop 10 (answer)",
     "practice rhyme_pop 2 (answer)",
     "practice rhyme_pop 8 (answer)",
@@ -2534,6 +2568,7 @@
    "where": [
     "lesson level 1 (answer)",
     "lesson level 2 (answer)",
+    "lesson level 2 (speaker card)",
     "practice fishing 4 (speaker card)",
     "practice jumble 9 (speaker card)",
     "practice rhyme_pop 1 (answer)",
@@ -2552,6 +2587,7 @@
    "lang": "bis",
    "text": "libro. Hanaya ang mga letra aron mabuo ang pulong nga imong nadungog.",
    "where": [
+    "lesson level 2",
     "practice jumble 9"
    ]
   },
@@ -2560,6 +2596,7 @@
    "lang": "bis",
    "text": "lingkoranan",
    "where": [
+    "lesson level 1 (answer)",
     "lesson level 2 (answer)",
     "practice rhyme_pop 10 (answer)",
     "practice river_hop 10 (answer)",
@@ -2729,7 +2766,6 @@
    "lang": "bis",
    "text": "mais. Hanaya ang mga letra aron mabuo ang pulong nga imong nadungog.",
    "where": [
-    "lesson level 2",
     "practice jumble 5",
     "practice jumble 7"
    ]
@@ -2936,6 +2972,7 @@
     "lesson level 1 (answer)",
     "lesson level 1 (speaker card)",
     "lesson level 2 (answer)",
+    "lesson level 2 (speaker card)",
     "practice fishing 1 (speaker card)",
     "practice rhyme_pop 1 (answer)",
     "practice rhyme_pop 4 (answer)",
@@ -3011,6 +3048,7 @@
    "lang": "bis",
    "text": "payag",
    "where": [
+    "lesson level 1 (answer)",
     "practice fishing 6 (speaker card)",
     "practice rhyme_pop 9 (answer)",
     "practice river_hop 2 (answer)",
@@ -3372,6 +3410,7 @@
    "lang": "bis",
    "text": "sinina",
    "where": [
+    "lesson level 1 (answer)",
     "lesson level 2 (speaker card)",
     "practice fishing 10 (speaker card)",
     "practice rhyme_pop 2 (answer)",
@@ -3419,6 +3458,7 @@
    "where": [
     "lesson level 1 (answer)",
     "lesson level 1 (speaker card)",
+    "lesson level 2 (answer)",
     "lesson level 2 (speaker card)",
     "practice fishing 3 (speaker card)",
     "practice rhyme_pop 1 (answer)",
@@ -3622,6 +3662,14 @@
   {
    "track": "bridge",
    "lang": "en",
+   "text": "A bird can fly. Put the words in order.",
+   "where": [
+    "lesson level 5"
+   ]
+  },
+  {
+   "track": "bridge",
+   "lang": "en",
    "text": "After the rain, the sun came out. Put the words in order.",
    "where": [
     "lesson level 5"
@@ -3662,6 +3710,14 @@
   {
    "track": "bridge",
    "lang": "en",
+   "text": "I see a cat. Put the words in order.",
+   "where": [
+    "lesson level 5"
+   ]
+  },
+  {
+   "track": "bridge",
+   "lang": "en",
    "text": "I use an what when it rains? Pick the word that fits.",
    "where": [
     "lesson level 5"
@@ -3671,6 +3727,14 @@
    "track": "bridge",
    "lang": "en",
    "text": "Joy rested under a tall tree. Put the words in order.",
+   "where": [
+    "lesson level 5"
+   ]
+  },
+  {
+   "track": "bridge",
+   "lang": "en",
+   "text": "Lola tells us stories before we sleep. Put the words in order.",
    "where": [
     "lesson level 5"
    ]
@@ -3814,7 +3878,23 @@
   {
    "track": "bridge",
    "lang": "en",
+   "text": "The dog is big. Put the words in order.",
+   "where": [
+    "lesson level 5"
+   ]
+  },
+  {
+   "track": "bridge",
+   "lang": "en",
    "text": "The duck is beside the chair. Read it, then make it happen.",
+   "where": [
+    "lesson level 5"
+   ]
+  },
+  {
+   "track": "bridge",
+   "lang": "en",
+   "text": "The eagle flies high above Mount Mayapay. Put the words in order.",
    "where": [
     "lesson level 5"
    ]
@@ -3855,6 +3935,14 @@
    "track": "bridge",
    "lang": "en",
    "text": "The rabbit is beside the hut. Read it, then make it happen.",
+   "where": [
+    "lesson level 5"
+   ]
+  },
+  {
+   "track": "bridge",
+   "lang": "en",
+   "text": "The school bell rings at seven o'clock. Put the words in order.",
    "where": [
     "lesson level 5"
    ]
@@ -3903,6 +3991,14 @@
    "track": "bridge",
    "lang": "en",
    "text": "We wash our hands before lunch. Put the words in order.",
+   "where": [
+    "lesson level 5"
+   ]
+  },
+  {
+   "track": "bridge",
+   "lang": "en",
+   "text": "We wear our boots when it rains. Put the words in order.",
    "where": [
     "lesson level 5"
    ]
@@ -5325,6 +5421,7 @@
    "lang": "fil",
    "text": "Bumili si Nanay ng tinapay sa palengke. Ayusin ang mga salita.",
    "where": [
+    "lesson level 3",
     "practice sentence_builder 7"
    ]
   },
@@ -5483,6 +5580,7 @@
    "lang": "fil",
    "text": "Hanapin ang salita sa mga titik. ibon",
    "where": [
+    "lesson level 4",
     "practice word_search 3"
    ]
   },
@@ -5864,6 +5962,7 @@
    "lang": "fil",
    "text": "Kumakain ng saging ang unggoy. Ayusin ang mga salita.",
    "where": [
+    "lesson level 3",
     "practice sentence_builder 3"
    ]
   },
@@ -6260,6 +6359,7 @@
    "lang": "fil",
    "text": "Nagbigay si Ana ng regalo sa kaibigan. Ayusin ang mga salita.",
    "where": [
+    "lesson level 3",
     "practice sentence_builder 8"
    ]
   },
@@ -6308,6 +6408,7 @@
    "lang": "fil",
    "text": "Naglalaro ng bola si Ana. Ayusin ang mga salita.",
    "where": [
+    "lesson level 3",
     "practice sentence_builder 3"
    ]
   },
@@ -6396,6 +6497,7 @@
    "lang": "fil",
    "text": "Nagwawalis si Tatay sa harap ng bahay. Ayusin ang mga salita.",
    "where": [
+    "lesson level 3",
     "practice sentence_builder 7"
    ]
   },
@@ -7251,6 +7353,8 @@
    "lang": "fil",
    "text": "baboy",
    "where": [
+    "lesson level 3 (answer)",
+    "lesson level 4 (answer)",
     "practice combo_lock 9 (speaker card)"
    ]
   },
@@ -7386,6 +7490,7 @@
    "lang": "fil",
    "text": "dahon",
    "where": [
+    "lesson level 4 (answer)",
     "practice combo_lock 8 (speaker card)"
    ]
   },
@@ -7426,6 +7531,7 @@
    "lang": "fil",
    "text": "eroplano",
    "where": [
+    "lesson level 3 (answer)",
     "lesson level 3 (speaker card)"
    ]
   },
@@ -7474,7 +7580,9 @@
    "lang": "fil",
    "text": "ibon",
    "where": [
+    "lesson level 3 (answer)",
     "lesson level 3 (speaker card)",
+    "lesson level 4 (answer)",
     "post-test (speaker card)",
     "practice combo_lock 2 (speaker card)"
    ]
@@ -7581,6 +7689,14 @@
   {
    "track": "bridge",
    "lang": "fil",
+   "text": "kambing",
+   "where": [
+    "lesson level 3 (answer)"
+   ]
+  },
+  {
+   "track": "bridge",
+   "lang": "fil",
    "text": "keyk",
    "where": [
     "lesson level 4 (answer)"
@@ -7623,6 +7739,7 @@
    "lang": "fil",
    "text": "kubo",
    "where": [
+    "lesson level 4 (answer)",
     "practice combo_lock 4 (speaker card)"
    ]
   },
@@ -7691,6 +7808,7 @@
    "lang": "fil",
    "text": "mais",
    "where": [
+    "lesson level 3 (speaker card)",
     "practice combo_lock 2 (speaker card)"
    ]
   },
@@ -7791,6 +7909,7 @@
    "lang": "fil",
    "text": "niyog",
    "where": [
+    "lesson level 3 (answer)",
     "practice combo_lock 7 (speaker card)"
    ]
   },
@@ -7859,6 +7978,7 @@
    "text": "puno",
    "where": [
     "lesson level 3 (answer)",
+    "lesson level 4 (answer)",
     "practice combo_lock 6 (speaker card)"
    ]
   },
@@ -7868,6 +7988,7 @@
    "text": "pusa",
    "where": [
     "lesson level 3 (answer)",
+    "lesson level 3 (speaker card)",
     "lesson level 4 (answer)",
     "practice combo_lock 2 (speaker card)"
    ]
@@ -8032,6 +8153,7 @@
    "lang": "fil",
    "text": "tainga",
    "where": [
+    "lesson level 3 (answer)",
     "lesson level 3 (speaker card)"
    ]
   },
@@ -8082,6 +8204,8 @@
    "text": "ulap",
    "where": [
     "lesson level 3 (answer)",
+    "lesson level 3 (speaker card)",
+    "lesson level 4 (answer)",
     "practice combo_lock 2 (speaker card)"
    ]
   },
@@ -8124,6 +8248,7 @@
    "lang": "en",
    "text": "A bird can fly. Put the words in order.",
    "where": [
+    "lesson level 5",
     "practice sentence_builder 1"
    ]
   },
@@ -8180,6 +8305,7 @@
    "lang": "en",
    "text": "Ana and Ben play in the yard. Put the words in order.",
    "where": [
+    "lesson level 3",
     "practice sentence_builder 5"
    ]
   },
@@ -8588,6 +8714,7 @@
    "lang": "en",
    "text": "Find the word in the letters. ball",
    "where": [
+    "lesson level 4",
     "practice word_search 6"
    ]
   },
@@ -8596,6 +8723,7 @@
    "lang": "en",
    "text": "Find the word in the letters. bear",
    "where": [
+    "lesson level 4",
     "practice word_search 6"
    ]
   },
@@ -8613,6 +8741,7 @@
    "lang": "en",
    "text": "Find the word in the letters. bird",
    "where": [
+    "lesson level 4",
     "practice word_search 7"
    ]
   },
@@ -8916,6 +9045,7 @@
    "lang": "en",
    "text": "Hook the parts to make the word.",
    "where": [
+    "lesson level 2",
     "practice syllable_train 1",
     "practice syllable_train 10",
     "practice syllable_train 2",
@@ -9006,6 +9136,7 @@
    "lang": "en",
    "text": "How many parts do you hear in apple? One stone for each part.",
    "where": [
+    "lesson level 2",
     "practice sound_boxes 5",
     "practice sound_boxes 9"
    ]
@@ -9190,6 +9321,7 @@
    "lang": "en",
    "text": "How many parts do you hear in mango? One stone for each part.",
    "where": [
+    "lesson level 2",
     "practice sound_boxes 5",
     "practice sound_boxes 9"
    ]
@@ -9259,6 +9391,7 @@
    "lang": "en",
    "text": "How many parts do you hear in table? One stone for each part.",
    "where": [
+    "lesson level 2",
     "practice sound_boxes 5",
     "practice sound_boxes 9"
    ]
@@ -9297,6 +9430,7 @@
    "lang": "en",
    "text": "How many parts do you hear in watermelon? One stone for each part.",
    "where": [
+    "lesson level 2",
     "practice sound_boxes 9"
    ]
   },
@@ -9329,6 +9463,7 @@
    "lang": "en",
    "text": "I eat a big banana. Put the words in order.",
    "where": [
+    "lesson level 3",
     "practice sentence_builder 3"
    ]
   },
@@ -9353,6 +9488,7 @@
    "lang": "en",
    "text": "I put my pencil in the bag. Put the words in order.",
    "where": [
+    "lesson level 3",
     "practice sentence_builder 6"
    ]
   },
@@ -9377,6 +9513,7 @@
    "lang": "en",
    "text": "I see a cat. Put the words in order.",
    "where": [
+    "lesson level 5",
     "practice sentence_builder 1"
    ]
   },
@@ -9659,6 +9796,7 @@
    "lang": "en",
    "text": "Lola tells us stories before we sleep. Put the words in order.",
    "where": [
+    "lesson level 5",
     "practice sentence_builder 10"
    ]
   },
@@ -9779,6 +9917,7 @@
    "lang": "en",
    "text": "My little brother has a blue ball. Put the words in order.",
    "where": [
+    "lesson level 3",
     "practice sentence_builder 7"
    ]
   },
@@ -10106,6 +10245,7 @@
    "lang": "en",
    "text": "Spin to make the word for the picture.",
    "where": [
+    "lesson level 2",
     "practice spin_words 1",
     "practice spin_words 10",
     "practice spin_words 2",
@@ -10484,6 +10624,7 @@
    "lang": "en",
    "text": "The cat is on the bed. Put the words in order.",
    "where": [
+    "lesson level 3",
     "practice sentence_builder 3"
    ]
   },
@@ -10566,6 +10707,7 @@
    "lang": "en",
    "text": "The dog is big. Put the words in order.",
    "where": [
+    "lesson level 5",
     "practice sentence_builder 1"
    ]
   },
@@ -10630,6 +10772,7 @@
    "lang": "en",
    "text": "The eagle flies high above Mount Mayapay. Put the words in order.",
    "where": [
+    "lesson level 5",
     "practice sentence_builder 10"
    ]
   },
@@ -10970,6 +11113,7 @@
    "lang": "en",
    "text": "The school bell rings at seven o'clock. Put the words in order.",
    "where": [
+    "lesson level 5",
     "practice sentence_builder 10"
    ]
   },
@@ -11148,6 +11292,7 @@
    "lang": "en",
    "text": "We wear our boots when it rains. Put the words in order.",
    "where": [
+    "lesson level 5",
     "practice sentence_builder 9"
    ]
   },
@@ -11655,6 +11800,7 @@
    "lang": "en",
    "text": "Which one rhymes with boat?",
    "where": [
+    "lesson level 1",
     "practice rhyme_pop 10",
     "practice rhyme_pop 3",
     "practice rhyme_pop 7"
@@ -11686,6 +11832,7 @@
    "lang": "en",
    "text": "Which one rhymes with car?",
    "where": [
+    "lesson level 1",
     "practice rhyme_pop 10",
     "practice rhyme_pop 3",
     "practice rhyme_pop 6",
@@ -11737,6 +11884,7 @@
    "lang": "en",
    "text": "Which one rhymes with hat?",
    "where": [
+    "lesson level 1",
     "practice rhyme_pop 1",
     "practice rhyme_pop 4",
     "practice rhyme_pop 8"
@@ -11767,6 +11915,7 @@
    "lang": "en",
    "text": "Which one rhymes with mouse?",
    "where": [
+    "lesson level 1",
     "lesson level 2",
     "practice rhyme_pop 3",
     "practice rhyme_pop 7"
@@ -11777,6 +11926,7 @@
    "lang": "en",
    "text": "Which one rhymes with pear?",
    "where": [
+    "lesson level 1",
     "practice rhyme_pop 1",
     "practice rhyme_pop 5",
     "practice rhyme_pop 9"
@@ -11808,6 +11958,7 @@
    "lang": "en",
    "text": "Which one rhymes with tree?",
    "where": [
+    "lesson level 1",
     "practice rhyme_pop 1",
     "practice rhyme_pop 5",
     "practice rhyme_pop 8"
@@ -12129,6 +12280,7 @@
    "where": [
     "lesson level 1 (answer)",
     "lesson level 1 (speaker card)",
+    "lesson level 2 (answer)",
     "lesson level 2 (speaker card)",
     "lesson level 3 (answer)",
     "practice fishing 1 (speaker card)",
@@ -12172,6 +12324,7 @@
    "text": "apple",
    "where": [
     "lesson level 1 (answer)",
+    "lesson level 2 (speaker card)",
     "lesson level 3 (answer)",
     "lesson level 3 (speaker card)",
     "practice combo_lock 1 (speaker card)",
@@ -12304,6 +12457,7 @@
    "text": "balloon",
    "where": [
     "lesson level 1 (answer)",
+    "lesson level 3 (speaker card)",
     "lesson level 4 (answer)",
     "practice combo_lock 3 (speaker card)",
     "practice combo_lock 6 (speaker card)",
@@ -12381,6 +12535,8 @@
    "lang": "en",
    "text": "bear",
    "where": [
+    "lesson level 1 (answer)",
+    "lesson level 2 (speaker card)",
     "practice fishing 4 (speaker card)",
     "practice jumble 6 (speaker card)",
     "practice rhyme_pop 1 (answer)",
@@ -12396,6 +12552,7 @@
    "lang": "en",
    "text": "bear. Put the letters in order to spell the word you hear.",
    "where": [
+    "lesson level 2",
     "practice jumble 6"
    ]
   },
@@ -12404,6 +12561,7 @@
    "lang": "en",
    "text": "bee",
    "where": [
+    "lesson level 1 (answer)",
     "lesson level 1 (speaker card)",
     "lesson level 3 (answer)",
     "practice fishing 1 (speaker card)",
@@ -12422,6 +12580,7 @@
    "lang": "en",
    "text": "bird",
    "where": [
+    "lesson level 2 (speaker card)",
     "lesson level 3 (answer)",
     "practice fishing 4 (speaker card)",
     "practice jumble 4 (speaker card)",
@@ -12450,6 +12609,7 @@
    "lang": "en",
    "text": "bird. Put the letters in order to spell the word you hear.",
    "where": [
+    "lesson level 2",
     "practice jumble 4",
     "practice jumble 6"
    ]
@@ -12459,6 +12619,7 @@
    "lang": "en",
    "text": "boat",
    "where": [
+    "lesson level 2 (speaker card)",
     "lesson level 3 (answer)",
     "practice fishing 4 (speaker card)",
     "practice jumble 4 (speaker card)",
@@ -12477,6 +12638,7 @@
    "lang": "en",
    "text": "boat. Put the letters in order to spell the word you hear.",
    "where": [
+    "lesson level 2",
     "practice jumble 4",
     "practice jumble 7"
    ]
@@ -12501,6 +12663,7 @@
    "lang": "en",
    "text": "box",
    "where": [
+    "lesson level 1 (answer)",
     "lesson level 1 (speaker card)",
     "lesson level 2 (speaker card)",
     "lesson level 3 (answer)",
@@ -12548,6 +12711,7 @@
    "lang": "en",
    "text": "bread",
    "where": [
+    "lesson level 2 (speaker card)",
     "lesson level 3 (answer)",
     "practice fishing 8 (speaker card)",
     "practice jumble 8 (speaker card)",
@@ -12562,6 +12726,7 @@
    "lang": "en",
    "text": "bread. Put the letters in order to spell the word you hear.",
    "where": [
+    "lesson level 2",
     "practice jumble 8"
    ]
   },
@@ -12570,9 +12735,12 @@
    "lang": "en",
    "text": "bus",
    "where": [
+    "lesson level 1 (answer)",
     "lesson level 1 (speaker card)",
+    "lesson level 2 (answer)",
     "lesson level 2 (speaker card)",
     "lesson level 3 (answer)",
+    "lesson level 4 (answer)",
     "practice fishing 1 (speaker card)",
     "practice jumble 1 (speaker card)",
     "practice rhyme_pop 8 (answer)",
@@ -12731,7 +12899,6 @@
    "where": [
     "lesson level 1 (answer)",
     "lesson level 1 (speaker card)",
-    "lesson level 2 (speaker card)",
     "lesson level 3 (answer)",
     "practice fishing 2 (speaker card)",
     "practice jumble 1 (speaker card)",
@@ -12753,7 +12920,6 @@
    "lang": "en",
    "text": "car. Put the letters in order to spell the word you hear.",
    "where": [
-    "lesson level 2",
     "practice jumble 1"
    ]
   },
@@ -12776,8 +12942,8 @@
    "lang": "en",
    "text": "cat",
    "where": [
+    "lesson level 1 (answer)",
     "lesson level 1 (speaker card)",
-    "lesson level 2 (speaker card)",
     "practice fishing 2 (speaker card)",
     "practice jumble 2 (speaker card)",
     "practice rhyme_pop 1 (answer)",
@@ -12812,7 +12978,6 @@
    "lang": "en",
    "text": "cat. Put the letters in order to spell the word you hear.",
    "where": [
-    "lesson level 2",
     "practice jumble 2"
    ]
   },
@@ -12821,6 +12986,7 @@
    "lang": "en",
    "text": "chair",
    "where": [
+    "lesson level 2 (speaker card)",
     "practice fishing 8 (speaker card)",
     "practice jumble 9 (speaker card)",
     "practice river_hop 3 (answer)",
@@ -12846,6 +13012,7 @@
    "lang": "en",
    "text": "chair. Put the letters in order to spell the word you hear.",
    "where": [
+    "lesson level 2",
     "practice jumble 9"
    ]
   },
@@ -12855,6 +13022,7 @@
    "text": "cloud",
    "where": [
     "lesson level 1 (answer)",
+    "lesson level 2 (speaker card)",
     "lesson level 3 (answer)",
     "lesson level 4 (answer)",
     "practice fishing 8 (speaker card)",
@@ -12874,6 +13042,7 @@
    "lang": "en",
    "text": "cloud. Put the letters in order to spell the word you hear.",
    "where": [
+    "lesson level 2",
     "practice jumble 9"
    ]
   },
@@ -12991,8 +13160,8 @@
    "lang": "en",
    "text": "cow",
    "where": [
+    "lesson level 1 (answer)",
     "lesson level 1 (speaker card)",
-    "lesson level 2 (speaker card)",
     "practice fishing 2 (speaker card)",
     "practice jumble 2 (speaker card)",
     "practice rhyme_pop 5 (answer)",
@@ -13009,7 +13178,6 @@
    "lang": "en",
    "text": "cow. Put the letters in order to spell the word you hear.",
    "where": [
-    "lesson level 2",
     "practice jumble 2"
    ]
   },
@@ -13039,7 +13207,8 @@
    "text": "cup",
    "where": [
     "lesson level 1 (answer)",
-    "lesson level 2 (speaker card)",
+    "lesson level 3 (answer)",
+    "lesson level 4 (answer)",
     "practice fishing 2 (speaker card)",
     "practice jumble 2 (speaker card)",
     "practice river_hop 4 (answer)",
@@ -13055,7 +13224,6 @@
    "lang": "en",
    "text": "cup. Put the letters in order to spell the word you hear.",
    "where": [
-    "lesson level 2",
     "practice jumble 2"
    ]
   },
@@ -13085,7 +13253,6 @@
    "text": "dog",
    "where": [
     "lesson level 1 (answer)",
-    "lesson level 2 (speaker card)",
     "lesson level 3 (answer)",
     "practice fishing 2 (speaker card)",
     "practice jumble 2 (speaker card)",
@@ -13117,7 +13284,6 @@
    "lang": "en",
    "text": "dog. Put the letters in order to spell the word you hear.",
    "where": [
-    "lesson level 2",
     "practice jumble 2"
    ]
   },
@@ -13127,6 +13293,7 @@
    "text": "duck",
    "where": [
     "lesson level 1 (answer)",
+    "lesson level 2 (answer)",
     "lesson level 4 (answer)",
     "practice fishing 5 (speaker card)",
     "practice jumble 4 (speaker card)",
@@ -13181,7 +13348,9 @@
    "text": "ear",
    "where": [
     "lesson level 1 (answer)",
-    "lesson level 2 (speaker card)",
+    "lesson level 2 (answer)",
+    "lesson level 3 (answer)",
+    "lesson level 4 (answer)",
     "practice fishing 3 (speaker card)",
     "practice jumble 2 (speaker card)",
     "practice rhyme_pop 1 (answer)",
@@ -13200,7 +13369,6 @@
    "lang": "en",
    "text": "ear. Put the letters in order to spell the word you hear.",
    "where": [
-    "lesson level 2",
     "practice jumble 2"
    ]
   },
@@ -13209,8 +13377,10 @@
    "lang": "en",
    "text": "elephant",
    "where": [
+    "lesson level 1 (answer)",
     "lesson level 2 (speaker card)",
     "lesson level 3 (answer)",
+    "lesson level 3 (speaker card)",
     "lesson level 4 (answer)",
     "practice rhyme_pop 8 (answer)",
     "practice river_hop 4 (answer)",
@@ -13261,6 +13431,7 @@
    "where": [
     "lesson level 1 (answer)",
     "lesson level 3 (answer)",
+    "lesson level 4 (answer)",
     "practice fishing 5 (speaker card)",
     "practice jumble 5 (speaker card)",
     "practice jumble 7 (speaker card)",
@@ -13338,6 +13509,7 @@
    "lang": "en",
    "text": "frog",
    "where": [
+    "lesson level 1 (answer)",
     "lesson level 3 (answer)",
     "practice fishing 6 (speaker card)",
     "practice jumble 5 (speaker card)",
@@ -13459,6 +13631,7 @@
    "lang": "en",
    "text": "goat",
    "where": [
+    "lesson level 1 (answer)",
     "lesson level 3 (answer)",
     "practice fishing 6 (speaker card)",
     "practice jumble 5 (speaker card)",
@@ -13673,6 +13846,7 @@
    "lang": "en",
    "text": "hen",
    "where": [
+    "lesson level 1 (answer)",
     "lesson level 3 (answer)",
     "practice fishing 3 (speaker card)",
     "practice jumble 3 (speaker card)",
@@ -13737,6 +13911,9 @@
    "lang": "en",
    "text": "hut",
    "where": [
+    "lesson level 1 (answer)",
+    "lesson level 2 (answer)",
+    "lesson level 3 (answer)",
     "practice fishing 3 (speaker card)",
     "practice jumble 3 (speaker card)",
     "practice rhyme_pop 2 (answer)",
@@ -13863,6 +14040,7 @@
    "text": "mango",
    "where": [
     "lesson level 1 (answer)",
+    "lesson level 2 (speaker card)",
     "lesson level 3 (speaker card)",
     "lesson level 4 (answer)",
     "practice combo_lock 1 (speaker card)",
@@ -13939,6 +14117,7 @@
    "lang": "en",
    "text": "monkey",
    "where": [
+    "lesson level 3 (speaker card)",
     "lesson level 4 (answer)",
     "practice combo_lock 2 (speaker card)",
     "practice combo_lock 5 (speaker card)",
@@ -13956,7 +14135,9 @@
    "lang": "en",
    "text": "moon",
    "where": [
+    "lesson level 1 (answer)",
     "lesson level 3 (answer)",
+    "lesson level 4 (answer)",
     "practice fishing 7 (speaker card)",
     "practice rhyme_pop 4 (answer)",
     "practice rhyme_pop 7 (answer)",
@@ -14017,6 +14198,7 @@
    "text": "mouse",
    "where": [
     "lesson level 1 (answer)",
+    "lesson level 3 (answer)",
     "practice fishing 9 (speaker card)",
     "practice jumble 10 (speaker card)",
     "practice rhyme_pop 2 (answer)",
@@ -14189,6 +14371,7 @@
    "where": [
     "lesson level 1 (answer)",
     "lesson level 3 (answer)",
+    "lesson level 3 (speaker card)",
     "lesson level 4 (answer)",
     "practice combo_lock 2 (speaker card)",
     "practice combo_lock 5 (speaker card)",
@@ -14219,6 +14402,7 @@
    "text": "pig",
    "where": [
     "lesson level 1 (answer)",
+    "lesson level 2 (answer)",
     "practice fishing 3 (speaker card)",
     "practice jumble 3 (speaker card)",
     "practice rhyme_pop 6 (answer)",
@@ -14321,6 +14505,7 @@
    "text": "rabbit",
    "where": [
     "lesson level 1 (answer)",
+    "lesson level 3 (speaker card)",
     "lesson level 4 (answer)",
     "practice combo_lock 2 (speaker card)",
     "practice combo_lock 6 (speaker card)",
@@ -14441,6 +14626,7 @@
    "lang": "en",
    "text": "snake",
    "where": [
+    "lesson level 1 (answer)",
     "lesson level 3 (answer)",
     "practice fishing 10 (speaker card)",
     "practice jumble 10 (speaker card)",
@@ -14468,6 +14654,7 @@
    "lang": "en",
    "text": "star",
    "where": [
+    "lesson level 1 (answer)",
     "lesson level 3 (answer)",
     "practice fishing 7 (speaker card)",
     "practice jumble 6 (speaker card)",
@@ -14492,6 +14679,7 @@
    "where": [
     "lesson level 1 (answer)",
     "lesson level 3 (answer)",
+    "lesson level 4 (answer)",
     "practice fishing 4 (speaker card)",
     "practice jumble 3 (speaker card)",
     "practice rhyme_pop 3 (answer)",
@@ -14555,6 +14743,9 @@
    "lang": "en",
    "text": "table",
    "where": [
+    "lesson level 1 (answer)",
+    "lesson level 2 (speaker card)",
+    "lesson level 3 (answer)",
     "lesson level 3 (speaker card)",
     "practice combo_lock 1 (speaker card)",
     "practice combo_lock 4 (speaker card)",
@@ -14660,6 +14851,7 @@
    "lang": "en",
    "text": "tree",
    "where": [
+    "lesson level 1 (answer)",
     "lesson level 3 (answer)",
     "practice fishing 7 (speaker card)",
     "practice rhyme_pop 10 (answer)",
@@ -14730,6 +14922,7 @@
    "where": [
     "lesson level 1 (answer)",
     "lesson level 2 (speaker card)",
+    "lesson level 3 (speaker card)",
     "lesson level 4 (answer)",
     "practice rhyme_pop 10 (answer)",
     "practice rhyme_pop 7 (answer)",
@@ -14802,6 +14995,7 @@
    "lang": "en",
    "text": "water",
    "where": [
+    "lesson level 1 (answer)",
     "lesson level 3 (speaker card)",
     "practice combo_lock 1 (speaker card)",
     "practice combo_lock 5 (speaker card)",
@@ -14842,6 +15036,7 @@
    "text": "watermelon",
    "where": [
     "lesson level 1 (answer)",
+    "lesson level 2 (speaker card)",
     "lesson level 3 (speaker card)",
     "lesson level 4 (answer)",
     "practice feed_buddy 10 (answer)",
@@ -14880,6 +15075,7 @@
    "lang": "en",
    "text": "waves",
    "where": [
+    "lesson level 1 (answer)",
     "lesson level 3 (answer)",
     "lesson level 4 (answer)",
     "practice fishing 10 (speaker card)",

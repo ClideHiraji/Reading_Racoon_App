@@ -16,6 +16,10 @@ const XP_PER_CORRECT := 10
 const XP_SECOND_TRY := 5
 const COINS_PER_STAR := 5
 const LEVEL_UP_COINS := 20
+## The question's difficulty follows the child's P(L) for that skill: under EASY_P easy (1), under
+## MEDIUM_P medium (2), else hard (3). The rescue always asks easy ones.
+const EASY_P := 0.45
+const MEDIUM_P := 0.75
 
 enum Mode { NORMAL, RECOVERY }
 
@@ -89,6 +93,7 @@ func next_item() -> Dictionary:
 				break
 	if not current.is_empty():
 		used_ids.append(current.id)
+		used_ids.append(str(current.get("base", current.id)))   # its easy and hard versions too
 		last_id = current.id
 		if current.has("passage"):
 			story = current.passage
@@ -105,6 +110,7 @@ func _likes(item: Dictionary) -> bool:
 ## at all does any question come (in its own look).
 ## Debug by hand: print(GameStyles.lesson_takes(style, current)) after next_item().
 func _pick(skill: String, lvl: int, recovery: bool) -> Dictionary:
+	var want := difficulty_for(skill, lvl)
 	if style != "":
 		var ways := [[skill, lvl, recovery], [skill, lvl, false]]
 		for s in SkillCatalog.active_skills(lvl):
@@ -112,10 +118,19 @@ func _pick(skill: String, lvl: int, recovery: bool) -> Dictionary:
 		for s in SkillCatalog.active_skills(level):
 			ways.append([s, level, false])
 		for w in ways:
-			var it := bank.pick(w[0], w[1], w[2], used_ids, last_id, rng, story, _likes, true)
+			var it := bank.pick(w[0], w[1], w[2], used_ids, last_id, rng, story, _likes, true, want)
 			if not it.is_empty():
 				return it
-	return bank.pick(skill, lvl, recovery, used_ids, last_id, rng, story)
+	return bank.pick(skill, lvl, recovery, used_ids, last_id, rng, story, Callable(), false, want)
+
+
+## 1 easy, 2 medium, 3 hard for the next question of `skill` at `lvl`, from the child's P(L) there.
+## Debug by hand: print(session.difficulty_for("phonics", 2)).
+func difficulty_for(skill: String, lvl: int) -> int:
+	if mode == Mode.RECOVERY:
+		return 1
+	var p: float = model.state(skill, lvl).p
+	return 1 if p < EASY_P else (2 if p < MEDIUM_P else 3)
 
 
 ## Scores one try at the current item. Returns what the UI needs:

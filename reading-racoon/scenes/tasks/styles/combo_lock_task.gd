@@ -1,8 +1,8 @@
 extends ChoiceStyle
-## Combination Lock: a padlock with two rings of syllables. Turn each ring with its arrows
-## until the two parts make the word you heard, then tap the lock to open it.
-## The answer is the two syllables joined with "|" ("o|so").
-## Content: task_type "combo_lock" with "rings": [[8 syllables], [8 syllables]] and "picture".
+## Combination Lock: a padlock with one ring of syllables per part (2, or 3 for the hard words). Turn each
+## ring with its arrows until the parts make the word you heard, then tap the lock to open it.
+## The answer is the syllables joined with "|" ("o|so", "pa|ru|ro").
+## Content: task_type "combo_lock" with "rings": [[8 syllables], ...] and "picture".
 
 var _rings: Array = []          # each ring's syllables
 var _at: Array[int] = []        # which syllable each ring shows

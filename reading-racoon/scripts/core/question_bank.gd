@@ -83,7 +83,7 @@ func max_level() -> int:
 ## `prefer` (a lesson's game style) picks among the items it likes when there are any.
 func pick(skill: String, level: int, recovery: bool, avoid: Array = [], last_id: String = "",
 		rng: RandomNumberGenerator = null, prefer_passage: String = "",
-		prefer: Callable = Callable(), only_preferred := false) -> Dictionary:
+		prefer: Callable = Callable(), only_preferred := false, difficulty := 0) -> Dictionary:
 	var pool := _matching(skill, level, recovery)
 	if pool.is_empty() and recovery:
 		pool = _matching(skill, level, false)
@@ -91,7 +91,8 @@ func pick(skill: String, level: int, recovery: bool, avoid: Array = [], last_id:
 		pool = pool.filter(prefer)
 	if pool.is_empty():
 		return {}
-	var fresh := pool.filter(func(it): return not avoid.has(it.id))
+	# An easy or hard version of a question already asked counts as asked ("base" = the question's id).
+	var fresh := pool.filter(func(it): return not avoid.has(it.id) and not avoid.has(str(it.get("base", it.id))))
 	if fresh.is_empty():
 		fresh = pool.filter(func(it): return it.id != last_id)
 	if fresh.is_empty():
@@ -104,6 +105,10 @@ func pick(skill: String, level: int, recovery: bool, avoid: Array = [], last_id:
 		var liked := fresh.filter(prefer)
 		if not liked.is_empty():
 			fresh = liked
+	if difficulty > 0:   # easy 1, medium 2, hard 3: the closest the pool has (an item without one counts as 2)
+		var gap := func(it): return absi(int(it.get("difficulty", 2)) - difficulty)
+		var best: int = fresh.map(gap).min()
+		fresh = fresh.filter(func(it): return gap.call(it) == best)
 	var i := rng.randi_range(0, fresh.size() - 1) if rng else randi_range(0, fresh.size() - 1)
 	return fresh[i]
 

@@ -165,7 +165,21 @@ func _place(i: int, key: String) -> void:
 		for s in _slots:
 			s.accepting = false
 		await get_tree().create_timer(0.35).timeout
-		answered.emit("|".join(_placed), Time.get_ticks_msec() - _started)
+		answered.emit("|".join(_same_text_as_answer()), Time.get_ticks_msec() - _started)
+
+
+## The placed keys, but a tile that looks like the right one in its slot (the second "na" of banana,
+## the second "the") counts as that one, so look-alike tiles can swap places.
+func _same_text_as_answer() -> Array:
+	var right := str(_item.answer).split("|")
+	var texts := {}
+	for t in _item.tiles:
+		texts[QuestionBank.tile_key(t)] = _tile_text(t)
+	var out := []
+	for i in _placed.size():
+		var k: String = _placed[i]
+		out.append(right[i] if i < right.size() and texts.get(k, k) == texts.get(right[i], right[i]) else k)
+	return out
 
 
 func _on_slot_input(event: InputEvent, i: int) -> void:

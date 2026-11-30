@@ -1030,6 +1030,10 @@ func _test_content(track: String) -> void:
 			sorted_answer.sort()
 			keys.sort()
 			check(keys == sorted_answer, "%s answer uses every tile once" % it.id)
+			var uniq := {}
+			for k in keys:
+				uniq[k] = true
+			check(uniq.size() == keys.size(), "%s has no two tiles with the same id (repeats get na#2)" % it.id)
 			check(keys.size() >= 2 and keys.size() <= (9 if it.get("variant", "") == "sentence" else 7),
 					"%s has 2-7 tiles (a sentence up to 9)" % it.id)
 			for t in it.tiles:
@@ -1231,8 +1235,10 @@ func _check_shape(it: Dictionary) -> void:
 	match str(it.task_type):
 		"combo_lock":
 			var parts := str(it.answer).split("|")
-			check(it.rings.size() == 2 and (it.rings[0] as Array).has(parts[0])
-					and (it.rings[1] as Array).has(parts[1]), "%s rings hold the answer" % it.id)
+			var holds: bool = it.rings.size() == parts.size() and it.rings.size() >= 2
+			for r in mini(it.rings.size(), parts.size()):
+				holds = holds and (it.rings[r] as Array).has(parts[r])
+			check(holds, "%s rings hold the answer (one ring per part)" % it.id)
 		"word_search":
 			var at: Array = it.at
 			var found := ""
@@ -1350,6 +1356,64 @@ func test_game_styles() -> void:
 
 
 ## Word Match: a line per word; it answers once every word has one; a second try keeps the right lines.
+## Easy, medium and hard: every lesson has 8+ questions of all three, and the lesson asks the one that fits
+## the child's P(L) for the skill (low: easy, high: hard; the rescue: easy).
+func test_difficulty() -> void:
+	for track in QuestionBank.TRACKS:
+		var b := bank(track)
+		for it in b.items:
+			check(int(it.get("difficulty", 0)) in [1, 2, 3], "%s %s has a difficulty" % [track, it.id])
+		for w in GameStyles.WORLD_LESSONS:
+			for st in GameStyles.WORLD_LESSONS[w]:
+				var tiers := {}
+				var bases := {}
+				for it in b.items:
+					if int(it.level) == w and not it.recovery and GameStyles.lesson_takes(st, it):
+						bases[str(it.get("base", it.id))] = true
+						tiers[int(it.difficulty)] = true
+				check(bases.size() >= 8 and tiers.size() == 3,
+						"%s world %d %s: 8+ different questions, easy to hard (%d, %d kinds)" % [track, w, st, bases.size(), tiers.size()])
+	var b := bank()
+	for d in [1, 2, 3]:
+		var it := b.pick(PA, 1, false, [], "", null, "", Callable(), false, d)
+		check(int(it.difficulty) == d, "the bank picks a difficulty %d question" % d)
+	var s := LessonSession.new(StudentModel.new(), b, 1, 3)
+	check(s.difficulty_for(PA, 1) == 1, "a new child gets easy questions")
+	s.model.state(PA, 1).p = 0.6
+	check(s.difficulty_for(PA, 1) == 2, "halfway there: medium")
+	s.model.state(PA, 1).p = 0.9
+	check(s.difficulty_for(PA, 1) == 3, "nearly mastered: hard")
+	s.mode = LessonSession.Mode.RECOVERY
+	check(s.difficulty_for(PA, 1) == 1, "the rescue asks easy ones")
+	# A lesson never asks two versions (easy, medium, hard) of the same question.
+	for st in GameStyles.WORLD_LESSONS[1]:
+		var ls := LessonSession.new(StudentModel.new(), b, 1, 5)
+		ls.style = st
+		var seen := {}
+		var twice := []
+		for i in LessonSession.LESSON_LENGTH:
+			var it := ls.next_item()
+			var key := str(it.get("base", it.id))
+			if seen.has(key):
+				twice.append(it.id)
+			seen[key] = true
+			ls.submit(it.answer)
+		check(twice.is_empty(), "%s lesson asks each question once (%s)" % [st, str(twice)])
+
+
+## Look-alike tiles (ba-na-na) can swap places: either "na" in either slot is right.
+func test_lookalike_tiles() -> void:
+	var item := {"id": "tt-test", "task_type": "order_tiles", "variant": "syllables", "answer": "ba|na|na#2",
+		"tiles": [{"id": "ba", "text": "ba"}, {"id": "na", "text": "na"}, {"id": "na#2", "text": "na"}]}
+	var task = GameStyles.make("syllable_train", item)
+	task.set("_item", item)
+	task.set("_placed", ["ba", "na#2", "na"])
+	check("|".join(task.call("_same_text_as_answer")) == item.answer, "the two na tiles can swap")
+	task.set("_placed", ["na", "ba", "na#2"])
+	check("|".join(task.call("_same_text_as_answer")) != item.answer, "a wrong order is still wrong")
+	task.free()
+
+
 func test_word_match_task() -> void:
 	var item := {"id": "wm-test", "task_type": "word_match", "answer": "ant|bag|cup", "pairs": [
 		{"id": "ant", "picture": "ant", "label": "ant"}, {"id": "bag", "picture": "bag", "label": "bag"},

@@ -65,9 +65,16 @@ static func picture_color(name: String) -> Color:
 	return PICTURE_COLORS.get(name, Palette.INK)
 
 
-## True when `name` has a full-colour picture.
+## True when `name` has a full-colour picture. Remembered per name: the lesson asks this for every
+## choice of every question when it picks one, and a file check each time made picking slow.
+static var _has_picture := {}
+
 static func has_picture(name: String) -> bool:
-	return name != "" and ResourceLoader.exists(PICTURE_DIR % name)
+	if name == "":
+		return false
+	if not _has_picture.has(name):
+		_has_picture[name] = ResourceLoader.exists(PICTURE_DIR % name)
+	return _has_picture[name]
 
 
 ## The full-colour picture, or null when there is none.

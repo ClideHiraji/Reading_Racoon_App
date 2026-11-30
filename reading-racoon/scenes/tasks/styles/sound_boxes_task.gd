@@ -49,7 +49,12 @@ func build(_item_data: Dictionary) -> void:
 	_go.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 	_go.disabled = true
 	_go.pressed.connect(func(): pick(str(_filled)))
-	if land:
+	if SceneStage.of(self):   # on the grove path: the check button (a check mark only) centred under the boxes
+		_go.text = ""
+		_go.custom_minimum_size = Vector2(160 if land else 130, 110)
+		add_child(holder)
+		add_child(_go)
+	elif land:
 		add_child(holder)
 		add_child(_go)
 	else:

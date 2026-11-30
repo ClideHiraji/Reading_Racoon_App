@@ -1,8 +1,9 @@
 class_name SceneStage
 extends Control
-## The walking riverside scene behind some lessons (GameStyles.SCENES): a sky fade, then three SVG layers
+## The walking scene behind some lessons (GameStyles.SCENES): a sky fade, then three SVG layers
 ## (assets/scenes/<scene>_<laptop|phone>_<back|trees|ground>.svg, made by tools/scene-art) repeated side by
-## side, each scrolling at its own speed, and moving water (ui/river_water.gdshader).
+## side, each scrolling at its own speed, and moving water (ui/river_water.gdshader). The mango grove has no
+## river: a soil path runs along the bottom and Racoon walks on it (on_path()).
 ## Racoon and his bubble stand in it (the lesson moves them here); a game style places him with stand()
 ## and moves the journey on with walk() or slide(). The scroll stays for the whole lesson.
 ## Debug by hand: change `scroll` in the remote inspector and the layers slide.
@@ -15,9 +16,14 @@ const BANDS := {
 	"meadow_phone": [0.39, 0.40, 0.79, 0.81],
 	"riverbank_laptop": [0.56, 0.57, 0.60, 0.62],
 	"riverbank_phone": [0.46, 0.47, 0.50, 0.52],
+	"grove_laptop": [0.34, 0.35, 0.66, 1.0],   # grove: the shore is the path's top, no water
+	"grove_phone": [0.39, 0.40, 0.70, 1.0],
 }
 ## Where Racoon's feet stand, as a fraction of the height (on the grass, just above the shore).
-const FEET := {"meadow_laptop": 0.73, "meadow_phone": 0.77, "riverbank_laptop": 0.60, "riverbank_phone": 0.50}
+const FEET := {"meadow_laptop": 0.73, "meadow_phone": 0.77, "riverbank_laptop": 0.60, "riverbank_phone": 0.50,
+		"grove_laptop": 600.0 / 720.0, "grove_phone": 1080.0 / 1280.0}
+## On the path: Racoon's left edge and width in the art's pixels, the same in every lesson there.
+const PATH_RACOON := {"laptop": Vector2(40, 210), "phone": Vector2(22, 200)}
 ## One walk, in the art's pixels.
 const STEP := {"laptop": 520.0, "phone": 300.0}
 const WALK_TIME := 1.2
@@ -44,6 +50,10 @@ func setup(scene_name: String) -> void:
 	_tex.clear()
 	for l in LAYERS:
 		_tex.append(load("res://assets/scenes/%s_%s.svg" % [_key(), l[0]]))
+	if on_path():
+		resized.connect(_fit)
+		_fit()
+		return
 	_water = ColorRect.new()
 	_water.name = "Water"
 	_water.mouse_filter = Control.MOUSE_FILTER_IGNORE
@@ -53,6 +63,16 @@ func setup(scene_name: String) -> void:
 	add_child(_water)
 	resized.connect(_fit)
 	_fit()
+
+
+## The stage in the tree around `n` (a lesson's walking scene), or null (Practice).
+static func of(n: Node) -> SceneStage:
+	return n.get_tree().get_first_node_in_group(&"scene_stage") as SceneStage if n.is_inside_tree() else null
+
+
+## True on a scene with a soil path at the bottom instead of a river (the grove).
+func on_path() -> bool:
+	return BANDS[_key()][3] >= 1.0
 
 
 func _shape() -> String:
@@ -108,6 +128,8 @@ func stand(x: float, px := 0.0) -> Rect2:
 	if buddy == null:
 		return Rect2()
 	var h := px if px > 0.0 else (190.0 if Kit.landscape() else 230.0) * art_scale()
+	if px <= 0.0 and on_path():   # his drawing is 142 x 182: a box as tall as he is at his path width
+		h = PATH_RACOON[_shape()].y * 182.0 / 142.0 * art_scale()
 	buddy.size = Vector2(h, h)
 	buddy.position = Vector2(x - h / 2.0, FEET[_key()] * size.y - h)
 	return buddy.get_global_rect()
@@ -128,6 +150,15 @@ func slide(art_px: float, seconds := WALK_TIME) -> void:
 		bob.tween_property(buddy, "position:y", y - 10.0, 0.2)
 		bob.tween_property(buddy, "position:y", y, 0.2)
 	await t.finished
+
+
+## After a right answer on the path: the task's things stay behind (they slide back with the ground and fade)
+## while Racoon walks on.
+func walk_past(task: Control) -> void:
+	var t := task.create_tween().set_parallel().set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
+	t.tween_property(task, "position:x", task.position.x - step_on_screen(), WALK_TIME)
+	t.tween_property(task, "modulate:a", 0.0, WALK_TIME * 0.6)
+	await walk()
 
 
 ## How far one walk moves the ground on screen (for things lying on the grass to move with it).

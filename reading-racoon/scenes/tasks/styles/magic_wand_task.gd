@@ -3,6 +3,8 @@ extends ChoiceStyle
 ## it (or tap the letter) and the wand turns the word, and its picture, into a new one:
 ## bata -> baka. Without an old word it's the missing letter with a wand's sparkle.
 ## Content: a drag-letter item ("pattern" with one "_"), optional "from_word" / "from_picture".
+## On the grove path Racoon found the thing: on a phone the letters go on top and the thing lies at the bottom,
+## on the path (a laptop keeps the thing left of the word); right, he picks it up.
 
 var _slot: DropSlot
 var _picture: Control
@@ -49,6 +51,9 @@ func build(item: Dictionary) -> void:
 		t.pressed.connect(pick.bind(str(c.id)))
 		tiles.add_child(t)
 		_cards[str(c.id)] = t
+	if SceneStage.of(self) and not Kit.landscape():
+		move_child(tiles, 0)
+		move_child(_holder, -1)
 
 
 func _show_picture(name: String) -> void:
@@ -84,6 +89,10 @@ func show_result(chosen: String, answer: String) -> void:
 	var spark := Icons.picture_rect("sparkles", 90)
 	spark.position = Vector2(-50, -30)
 	_holder.add_child(spark)
+	if chosen == answer and SceneStage.of(self) and buddy():   # on the path: he picks the thing up
+		await get_tree().create_timer(0.7).timeout
+		if is_inside_tree():
+			fly(_holder, buddy().get_global_rect().get_center())
 
 
 func _letter_box(ch: String) -> Control:

@@ -11,6 +11,8 @@ const GROUP := &"drop_slot"
 
 ## False while the task waits on an answer: a dragged tile then goes back.
 var accepting := true
+## A filled slot's own colour (the train's wooden parts); none: a pale tint of its colour. A result colour wins.
+var fill := Color(0, 0, 0, 0)
 
 var _label: Label
 var _color := Palette.MANGO_DEEP
@@ -47,7 +49,7 @@ func _draw() -> void:
 	var r := Rect2(Vector2(3, 3), size - Vector2(6, 6))
 	if _filled:
 		var sb := PaperBox.new()
-		sb.bg_color = Palette.pale(_color, 0.75)
+		sb.bg_color = fill if fill.a > 0.0 else Palette.pale(_color, 0.75)
 		sb.set_corner_radius_all(20)
 		sb.shadow_color = Color(Palette.SHADOW, 0.16)
 		sb.shadow_offset = Vector2(0, 6)
@@ -129,5 +131,6 @@ func clear() -> void:
 
 func set_color(c: Color) -> void:
 	_color = c
+	fill = Color(0, 0, 0, 0)
 	_label.add_theme_color_override("font_color", c.darkened(0.35))
 	queue_redraw()

@@ -19,6 +19,16 @@ var left := 0.0:
 			c.remove_meta(&"fit_state")
 		queue_sort()
 
+## On a walking path the task stands in this part of the box (this node's pixels) at its own height, its
+## bottom on the area's bottom, and may grow up to `grow` times its size. Empty: it fills the box.
+var area := Rect2():
+	set(v):
+		area = v
+		for c in get_children():
+			c.remove_meta(&"fit_state")
+		queue_sort()
+var grow := 1.0
+
 
 func _get_minimum_size() -> Vector2:
 	return Vector2.ZERO
@@ -27,10 +37,10 @@ func _get_minimum_size() -> Vector2:
 ## The scale for a child that needs `need` in a box of size `box`, given its `current` scale and
 ## its fitting history (`state`, updated here): at most 1, small enough to fit, and not up to a
 ## size it already grew to once without it holding.
-static func next_scale(current: float, need: Vector2, box: Vector2, state: Dictionary) -> float:
+static func next_scale(current: float, need: Vector2, box: Vector2, state: Dictionary, most := 1.0) -> float:
 	if need.x <= 0.0 or need.y <= 0.0 or box.x <= 0.0 or box.y <= 0.0:
 		return current
-	var want := minf(1.0, minf(box.x / need.x, box.y / need.y))
+	var want := minf(most, minf(box.x / need.x, box.y / need.y))
 	var grew: bool = state.get("grew", false)
 	state.grew = false
 	if want > current + EPS:
@@ -57,8 +67,15 @@ func _notification(what: int) -> void:
 			continue
 		if not c.has_meta(&"fit_state"):
 			c.set_meta(&"fit_state", {})
+		var need: Vector2 = c.get_combined_minimum_size()
+		if area.has_area():
+			var s := next_scale(c.scale.x, need, area.size, c.get_meta(&"fit_state"), grow)
+			c.scale = Vector2(s, s)
+			c.size = Vector2(area.size.x / s, need.y)
+			c.position = Vector2(area.position.x, area.end.y - need.y * s)
+			continue
 		var box := size - Vector2(left, 0)
-		var s := next_scale(c.scale.x, c.get_combined_minimum_size(), box, c.get_meta(&"fit_state"))
+		var s := next_scale(c.scale.x, need, box, c.get_meta(&"fit_state"))
 		c.scale = Vector2(s, s)
 		c.position = Vector2(left, 0)
 		c.size = box / s

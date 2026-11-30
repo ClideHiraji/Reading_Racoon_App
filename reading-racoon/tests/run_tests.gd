@@ -1327,7 +1327,20 @@ func test_game_styles() -> void:
 	food.free()
 	held.free()
 	check(GameStyles.scene_of("river_hop") == "riverbank" and GameStyles.scene_of("feed_buddy") == "meadow"
-			and GameStyles.scene_of("jumble") == "", "the walking scenes")
+			and GameStyles.WORLD_LESSONS[2].all(func(st): return GameStyles.scene_of(st) == "grove")
+			and GameStyles.scene_of("combo_lock") == "", "the walking scenes: every World 2 lesson walks the grove")
+	# On the path a task stands on the area's bottom at its own height, growing at most `grow` times.
+	var fb := FitBox.new()
+	fb.size = Vector2(700, 900)
+	var standing := Control.new()
+	standing.custom_minimum_size = Vector2(200, 100)
+	fb.add_child(standing)
+	fb.area = Rect2(250, 100, 400, 700)
+	fb.grow = 1.3
+	fb.notification(Container.NOTIFICATION_SORT_CHILDREN)
+	check(is_equal_approx(standing.scale.x, 1.3) and is_equal_approx(standing.position.y + 100 * 1.3, 800.0)
+			and is_equal_approx(standing.position.x, 250.0), "a path task stands on the area's bottom, grown 1.3x")
+	fb.free()
 	check(GameStyles.WORLD_LESSONS[1][4] == "river_hop" and GameStyles.WORLD_LESSONS[2][4] == "syllable_train"
 			and GameStyles.WORLD_LESSONS[2].has("sound_boxes") and not GameStyles.info("bingo")
 			and not GameStyles.info("piko") and not GameStyles.info("hidden_hunt"),

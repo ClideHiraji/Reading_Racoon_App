@@ -78,9 +78,12 @@ const TREE_FOOD := ["apple", "banana", "coconut", "mango", "pear", "grapes"]
 ## question in the lesson, the rescue too, is worded for that game. The content generator makes them.
 const OWN_QUESTIONS := ["feed_buddy", "sound_baskets", "fishing", "river_hop"]
 
-## Styles that play on a walking riverside scene with Racoon inside the task (see SceneStage).
+## Styles that play on a walking scene with Racoon inside the task (see SceneStage). World 2 walks the mango
+## grove's soil path.
 const SCENES := {"feed_buddy": "meadow", "sound_baskets": "meadow", "rhyme_pop": "meadow",
-		"fishing": "riverbank", "river_hop": "riverbank"}
+		"fishing": "riverbank", "river_hop": "riverbank",
+		"sound_boxes": "grove", "magic_wand": "grove", "spin_words": "grove", "jumble": "grove",
+		"syllable_train": "grove"}
 
 
 static func info(style: String) -> Dictionary:

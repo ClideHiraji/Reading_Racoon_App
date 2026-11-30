@@ -281,6 +281,18 @@ func mark_profile_uploaded(text: String, saved_at: String, at_store: SaveStore =
 	SaveStore.write_json(s.server_copy_path, {"hash": text.sha256_text(), "saved_at": saved_at})
 
 
+## Another laptop saved newer progress for this child (Sync got 409): it replaces this save.
+## Returns false if the file can't be written; then nothing changes.
+func take_profile(copy: Dictionary, saved_at: String) -> bool:
+	if not store.save_profile(copy):
+		return false
+	mark_profile_uploaded(FileAccess.get_file_as_string(store.profile_path), saved_at)
+	load_profile()
+	outfit_changed.emit()
+	wallet_changed.emit()
+	return true
+
+
 ## The server no longer accepts the token (401): ask for the code again, but keep the
 ## same student's profile and unsent answers; they upload after signing in.
 func forget_token() -> void:

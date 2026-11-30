@@ -215,6 +215,23 @@ class StudentReplayTest extends TestCase
         $this->assertSame(['1' => ['done' => 2, 'chest' => true, 'bonus' => []]], $replay->worlds);
     }
 
+    /** Like LessonSession.summary(): a right answer on the second try counts half (stars) and earns 5 XP. */
+    public function test_second_tries_count_half_like_the_game(): void
+    {
+        $replay = $this->replay([
+            ['lesson_end', ['level' => 1, 'node' => 0, 'correct' => 6, 'second_try' => 4, 'total' => 10]],
+            ['lesson_end', ['level' => 1, 'node' => 1, 'correct' => 6, 'total' => 10]],
+            // More second tries than wrong first tries can't happen: capped at 1.
+            ['lesson_end', ['level' => 1, 'node' => 2, 'correct' => 9, 'second_try' => 5, 'total' => 10]],
+        ]);
+
+        // (6 + 2) / 10 = 0.8 = 2 stars, as the child saw; an older build without second_try: 0.6 = 1 star; (9 + 0.5) / 10 = 3 stars.
+        $this->assertSame([2, 1, 3], array_column($replay->lessons, 'stars'));
+        $this->assertSame([4, 0, 1], array_column($replay->lessons, 'second_try'));
+        $this->assertSame((6 * 10 + 4 * 5) + 6 * 10 + (9 * 10 + 1 * 5), $replay->xp);
+        $this->assertSame((2 + 1 + 3) * 5, $replay->coins);
+    }
+
     public function test_a_level_up_adds_the_bonus_to_the_next_lesson_end(): void
     {
         $replay = $this->replay([

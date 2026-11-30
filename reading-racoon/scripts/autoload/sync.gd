@@ -138,6 +138,8 @@ func _take_server_profile(token: String, student_id: int) -> String:
 
 ## Sends the save file's copy when the server's is out of date. Runs after the answers,
 ## so the server's copy is never ahead of its answers. Returns the HTTP code (200 = done).
+## If another laptop saved a newer copy since this save started (409), this laptop takes
+## that copy instead, so an old laptop never overwrites newer progress.
 func _upload_profile() -> int:
 	if GameState.profile_uploaded():
 		return 200
@@ -146,10 +148,19 @@ func _upload_profile() -> int:
 	var profile = JSON.parse_string(text)
 	if typeof(profile) != TYPE_DICTIONARY:
 		return 200   # nothing readable to send; the next save writes a good file
+	# The server copy this save started from ("" = none yet).
+	var based_on := str(SaveStore.read_json(store.server_copy_path).get("saved_at", ""))
 	var res := await _request("/api/student/profile", HTTPClient.METHOD_PUT,
-			JSON.stringify({"profile": profile}), true)
+			JSON.stringify({"profile": profile, "based_on": based_on}), true)
 	if res.code == 200 and typeof(res.body) == TYPE_DICTIONARY:
 		GameState.mark_profile_uploaded(text, str(res.body.get("saved_at", "")), store)
+	elif res.code == 409 and typeof(res.body) == TYPE_DICTIONARY and store == GameState.store:
+		var copy = res.body.get("profile")
+		var saved_at := str(res.body.get("saved_at", ""))
+		# Same rule as at sign-in; with answers still waiting here, try again next round.
+		if typeof(copy) == TYPE_DICTIONARY and SyncProtocol.take_server_profile(saved_at, based_on, store.queue_size()) \
+				and GameState.take_profile(copy, saved_at):
+			return 200
 	return res.code
 
 

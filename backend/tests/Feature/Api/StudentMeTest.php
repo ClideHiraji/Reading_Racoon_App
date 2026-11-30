@@ -102,6 +102,31 @@ class StudentMeTest extends TestCase
         $this->assertGreaterThan($saved, $later, 'a newer copy sorts after an older one as text');
     }
 
+    /** Laptop A was left signed in with an old save while the child played on laptop B. */
+    public function test_an_old_laptop_cannot_overwrite_a_newer_save(): void
+    {
+        Sanctum::actingAs($this->student->user);
+        $monday = $this->putJson('/api/student/profile', ['profile' => ['day' => 'monday'], 'based_on' => ''])->assertOk()->json('saved_at');
+        $tuesday = $this->putJson('/api/student/profile', ['profile' => ['day' => 'tuesday'], 'based_on' => $monday])->assertOk()->json('saved_at');
+
+        // Laptop A still started from Monday's copy: refused, and it gets Tuesday's copy back.
+        $this->putJson('/api/student/profile', ['profile' => ['day' => 'monday again'], 'based_on' => $monday])
+            ->assertStatus(409)
+            ->assertJsonPath('profile', ['day' => 'tuesday'])
+            ->assertJsonPath('saved_at', $tuesday);
+        // A laptop that never had a copy can't overwrite one either.
+        $this->putJson('/api/student/profile', ['profile' => ['day' => 'fresh'], 'based_on' => ''])->assertStatus(409);
+        $this->assertSame(['day' => 'tuesday'], json_decode($this->student->fresh()->profile, true));
+
+        // Built on the newest copy: accepted.
+        $this->putJson('/api/student/profile', ['profile' => ['day' => 'wednesday'], 'based_on' => $tuesday])->assertOk();
+        // Older game builds send no based_on and still overwrite, as before.
+        $this->putJson('/api/student/profile', ['profile' => ['day' => 'old build']])->assertOk();
+        $this->assertSame(['day' => 'old build'], json_decode($this->student->fresh()->profile, true));
+
+        $this->putJson('/api/student/profile', ['profile' => ['day' => 'x'], 'based_on' => 'not a time'])->assertStatus(422);
+    }
+
     public function test_a_bad_save_file_is_refused(): void
     {
         Sanctum::actingAs($this->student->user);

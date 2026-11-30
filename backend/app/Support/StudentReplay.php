@@ -96,7 +96,7 @@ final class StudentReplay
 
     private float $demoteCap;
 
-    /** @var array{xp_per_correct: int, coins_per_star: int, level_up_coins: int, chest_coins: int, lessons_per_world: int} */
+    /** @var array{xp_per_correct: int, xp_per_second_try: int, coins_per_star: int, level_up_coins: int, chest_coins: int, lessons_per_world: int} */
     private array $rewards;
 
     /** @var array<string, array{slot: string, price: int}> */
@@ -210,10 +210,10 @@ final class StudentReplay
         return ['states' => $states, 'highest_unlocked' => $this->highestUnlocked];
     }
 
-    /** Stars for a lesson, same as LessonSession.summary() in the game. */
-    public static function stars(int $correct, int $total): int
+    /** Stars for a lesson, same as LessonSession.summary() in the game: a second try counts half. */
+    public static function stars(int $correct, int $total, int $secondTry = 0): int
     {
-        $accuracy = $total > 0 ? $correct / $total : 0.0;
+        $accuracy = $total > 0 ? ($correct + 0.5 * $secondTry) / $total : 0.0;
 
         return $accuracy >= 0.9 ? 3 : ($accuracy >= 0.7 ? 2 : 1);
     }
@@ -480,9 +480,11 @@ final class StudentReplay
         }
         $total = max(0, min(100, self::int($p['total'] ?? null) ?? 0));
         $correct = max(0, min($total, self::int($p['correct'] ?? null) ?? 0));
+        // Right on the second try (older game builds don't send it: 0).
+        $secondTry = max(0, min($total - $correct, self::int($p['second_try'] ?? null) ?? 0));
         $node = max(0, self::int($p['node'] ?? null) ?? 0);
-        $stars = self::stars($correct, $total);
-        $xp = $correct * $this->rewards['xp_per_correct'];
+        $stars = self::stars($correct, $total, $secondTry);
+        $xp = $correct * $this->rewards['xp_per_correct'] + $secondTry * $this->rewards['xp_per_second_try'];
         $coins = $stars * $this->rewards['coins_per_star'] + ($this->levelUpSinceLesson ? $this->rewards['level_up_coins'] : 0);
 
         $this->xp += $xp;
@@ -495,7 +497,7 @@ final class StudentReplay
             $this->worlds[(string) $level] = $world;
         }
         $this->lessons[] = [
-            'time' => $time, 'level' => $level, 'node' => $node, 'correct' => $correct, 'total' => $total,
+            'time' => $time, 'level' => $level, 'node' => $node, 'correct' => $correct, 'second_try' => $secondTry, 'total' => $total,
             'stars' => $stars, 'xp' => $xp, 'coins' => $coins, 'level_up' => $this->levelUpSinceLesson,
         ];
         $this->levelUpSinceLesson = false;

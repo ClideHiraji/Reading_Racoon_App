@@ -11,8 +11,8 @@ use Illuminate\Http\Request;
 
 /**
  * GET /api/student/me: the official (server-replayed) state of the signed-in student.
- * `model` has exactly the shape of the game's StudentModel.to_dict(), so the game takes it
- * with from_dict(): the server wins on conflict.
+ * `model` has exactly the shape of the game's StudentModel.to_dict(). The game reads only
+ * `profile` and `profile_saved_at` from here today (at sign-in); the rest is for checking by hand.
  */
 class StudentMeController extends Controller
 {

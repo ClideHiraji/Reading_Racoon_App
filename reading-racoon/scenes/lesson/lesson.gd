@@ -426,6 +426,7 @@ func _on_continue() -> void:
 ## question or the end. Other styles have nothing to do here.
 func _leave_task() -> void:
 	if _task and _task.has_method("leave"):
+		sheet.hide()   # the answer sheet would cover him while he walks
 		await _task.leave()
 
 

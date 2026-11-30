@@ -181,12 +181,16 @@ func walk_on(kept: String) -> void:
 		if id == kept:
 			continue
 		for n: Control in [_cards[id], shades.get(id)]:
-			if n == null:   # a letter card has no shadow
-				continue
-			var t := n.create_tween().set_parallel().set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
-			t.tween_property(n, "position:x", n.position.x - dx, SceneStage.WALK_TIME)
-			t.tween_property(n, "modulate:a", 0.0, SceneStage.WALK_TIME * 0.6)
+			if n != null:   # a letter card has no shadow
+				stay_behind(n, dx)
 	await s.walk()
+
+
+## A thing left on the grass: it slides back `dx` pixels with the ground while he walks, and fades.
+func stay_behind(n: Control, dx: float) -> void:
+	var t := n.create_tween().set_parallel().set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
+	t.tween_property(n, "position:x", n.position.x - dx, SceneStage.WALK_TIME)
+	t.tween_property(n, "modulate:a", 0.0, SceneStage.WALK_TIME * 0.6)
 
 
 ## The choice with this id.

@@ -143,8 +143,12 @@ return [
         'max_words' => 150,
         'max_tokens' => (int) env('LLM_REPORT_MAX_TOKENS', 600),
         // Per call, and calls per report (1 + 2 retries); then the template is used.
-        'timeout_seconds' => 30,
+        // A local model on the laptop's CPU needs more time than Gemini (about 25 s, 85 s the
+        // first time it loads): set LLM_TIMEOUT_SECONDS=180 and the job limit to fit 3 calls.
+        'timeout_seconds' => (int) env('LLM_TIMEOUT_SECONDS', 30),
         'attempts' => 3,
+        // The whole report job (its calls plus the replay). Keep it under DB_QUEUE_RETRY_AFTER.
+        'job_timeout_seconds' => (int) env('LLM_JOB_TIMEOUT_SECONDS', 150),
         // Wait this long after a sync before writing, so one play session
         // (several syncs) gives one report.
         'delay_minutes' => (int) env('LLM_REPORT_DELAY_MINUTES', 10),

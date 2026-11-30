@@ -196,7 +196,7 @@
                             @if ($row['kind'] === 'lesson')
                                 <td data-label="What">Lesson {{ $row['node'] + 1 }} · L{{ $row['level'] }} {{ SkillCatalog::level($row['level'])['world'] }}</td>
                                 <td data-label="Result">
-                                    {{ $row['correct'] }}/{{ $row['total'] }} correct · <span aria-label="{{ $row['stars'] }} of 3 stars">{{ $row['stars'] }}/3 stars</span>
+                                    {{ $row['correct'] }}/{{ $row['total'] }} correct{{ ($row['second_try'] ?? 0) ? " (+{$row['second_try']} on 2nd try)" : '' }} · <span aria-label="{{ $row['stars'] }} of 3 stars">{{ $row['stars'] }}/3 stars</span>
                                     @if ($row['level_up']) <span class="badge badge-green">Level up</span> @endif
                                 </td>
                             @else

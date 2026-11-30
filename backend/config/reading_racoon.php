@@ -71,6 +71,8 @@ return [
     // Must match LessonSession and PathProgress in the game.
     'rewards' => [
         'xp_per_correct' => 10,
+        // A right answer on the second try counts half: 5 XP, and half toward the stars.
+        'xp_per_second_try' => 5,
         'coins_per_star' => 5,
         'level_up_coins' => 20,
         'chest_coins' => 15,

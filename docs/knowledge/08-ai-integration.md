@@ -20,7 +20,10 @@ Each prompt template has a role definition, a BKT JSON data-injection block, and
 5. **Integration**: async HTTP calls. Reports go after the session, dialogue at BKT decision points. A **local fallback dialogue library** covers offline play.
 6. **Monitoring**: log every output with timestamp + input. Store outputs in the PostgreSQL `ai_logs` table. Prompts live on the server (Laravel), so they can be revised without rebuilding the app.
 
-## Model and hosting (decided 2026-10-17, open issue 2)
+## Model now: a free local model (D-057, 2026-11-30)
+The teacher report runs on **Qwen 2.5 3B through Ollama** on the home-server laptop (`LLM_BASE_URL=http://127.0.0.1:11434/v1/`, `LLM_MODEL=qwen2.5:3b`, any key). Nothing leaves the laptop and it costs nothing. Measured: about 24 s per report on the CPU (85 s right after the model loads). The time limits are settings: `LLM_TIMEOUT_SECONDS=180`, `LLM_JOB_TIMEOUT_SECONDS=600`, `DB_QUEUE_RETRY_AFTER=660`. Ollama starts with the user's login; when it's off, the template report is used. To go back to Gemini, set the three `LLM_*` lines below again. See [D-057](../../brain/decisions/D-057%20A%20free%20local%20model%20writes%20the%20teacher%20report.md).
+
+## Model and hosting (decided 2026-10-17, open issue 2; replaced for the report by D-057)
 - **Model:** Google **Gemini**, a cost-efficient **Flash / Flash-Lite** model. Pin the exact model ID from Google's current model list in `.env`, and don't rely on a "latest" alias, so outputs stay consistent during the study.
 - **Billing:** the **Google Cloud credits included in the team's Google AI Pro subscription** (~US$10/month), applied to a **billing-enabled** Google Cloud project. Create the API key in Google AI Studio under that project.
 - **Caller:** Laravel only. The Godot app calls our own API (`POST /api/companion/dialogue`), never Gemini. Thesis Stage 5 says the game client (Unity) calls the LLM directly. Change that, because the key would ship inside the APK.

@@ -31,7 +31,11 @@ final class WriteAiReport implements ShouldBeUnique, ShouldQueue
     /** A lock left by a lost job expires after an hour. */
     public int $uniqueFor = 3600;
 
-    public function __construct(public readonly int $studentId, public readonly bool $force = false) {}
+    public function __construct(public readonly int $studentId, public readonly bool $force = false)
+    {
+        // Longer for a local model (LLM_JOB_TIMEOUT_SECONDS); see config reading_racoon.ai_report.
+        $this->timeout = (int) config('reading_racoon.ai_report.job_timeout_seconds', 150);
+    }
 
     public function uniqueId(): string
     {

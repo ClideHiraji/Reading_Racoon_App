@@ -1,0 +1,1281 @@
+<!doctype html>
+<html lang="fil">
+<head>
+<meta charset="utf-8">
+<title>Game style player</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&amp;family=Andika:wght@700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.rr-btn{border:0;margin:0;padding:0;font:inherit;color:inherit;background:none}
+.rr-btn:focus-visible{outline:4px solid #3a2a1f;outline-offset:3px}
+@keyframes rr-bob{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-14px) rotate(-6deg)}}
+.rr-point{animation:rr-bob 1s ease-in-out infinite}
+@keyframes rr-shake{0%,100%{transform:rotate(0)}20%{transform:rotate(-9deg)}40%{transform:rotate(8deg)}60%{transform:rotate(-6deg)}80%{transform:rotate(4deg)}}
+@keyframes rr-swim0{0%,100%{transform:translate(0,0)}50%{transform:translate(70px,26px)}}
+@keyframes rr-swim1{0%,100%{transform:translate(0,0)}50%{transform:translate(-80px,20px)}}
+@keyframes rr-swim2{0%,100%{transform:translate(0,0)}50%{transform:translate(60px,-24px)}}
+@keyframes rr-swim3{0%,100%{transform:translate(0,0)}50%{transform:translate(-60px,-22px)}}
+@keyframes rr-river0{0%,100%{transform:translate(0,0)}50%{transform:translate(220px,30px)}}
+@keyframes rr-river1{0%,100%{transform:translate(0,0)}50%{transform:translate(-240px,-20px)}}
+@keyframes rr-river2{0%,100%{transform:translate(0,0)}50%{transform:translate(-200px,40px)}}
+@keyframes rr-river3{0%,100%{transform:translate(0,0)}50%{transform:translate(260px,-30px)}}
+@keyframes rr-fL0{0.00%{transform:translate(0px,0px) scaleX(-1)}4.80%{transform:translate(0px,0px) scaleX(1)}25.00%{transform:translate(370px,-11px) scaleX(1)}29.80%{transform:translate(370px,-11px) scaleX(-1)}50.01%{transform:translate(0px,4px) scaleX(-1)}54.81%{transform:translate(0px,4px) scaleX(1)}75.01%{transform:translate(370px,-8px) scaleX(1)}79.81%{transform:translate(370px,-8px) scaleX(-1)}100.00%{transform:translate(0px,0px) scaleX(-1)}}
+@keyframes rr-lL0{0.00%{transform:translate(0px,0px)}4.80%{transform:translate(0px,0px)}25.00%{transform:translate(370px,-11px)}29.80%{transform:translate(370px,-11px)}50.01%{transform:translate(0px,4px)}54.81%{transform:translate(0px,4px)}75.01%{transform:translate(370px,-8px)}79.81%{transform:translate(370px,-8px)}100.00%{transform:translate(0px,0px)}}
+@keyframes rr-fL1{0.00%{transform:translate(0px,0px) scaleX(1)}4.70%{transform:translate(0px,0px) scaleX(-1)}25.00%{transform:translate(-380px,-3px) scaleX(-1)}29.70%{transform:translate(-380px,-3px) scaleX(1)}50.00%{transform:translate(0px,-2px) scaleX(1)}54.70%{transform:translate(0px,-2px) scaleX(-1)}75.00%{transform:translate(-380px,-5px) scaleX(-1)}79.70%{transform:translate(-380px,-5px) scaleX(1)}100.00%{transform:translate(0px,0px) scaleX(1)}}
+@keyframes rr-lL1{0.00%{transform:translate(0px,0px)}4.70%{transform:translate(0px,0px)}25.00%{transform:translate(-380px,-3px)}29.70%{transform:translate(-380px,-3px)}50.00%{transform:translate(0px,-2px)}54.70%{transform:translate(0px,-2px)}75.00%{transform:translate(-380px,-5px)}79.70%{transform:translate(-380px,-5px)}100.00%{transform:translate(0px,0px)}}
+@keyframes rr-fL2{0.00%{transform:translate(0px,0px) scaleX(-1)}4.80%{transform:translate(0px,0px) scaleX(1)}25.01%{transform:translate(370px,14px) scaleX(1)}29.81%{transform:translate(370px,14px) scaleX(-1)}50.01%{transform:translate(0px,7px) scaleX(-1)}54.81%{transform:translate(0px,7px) scaleX(1)}75.01%{transform:translate(370px,1px) scaleX(1)}79.81%{transform:translate(370px,1px) scaleX(-1)}100.00%{transform:translate(0px,0px) scaleX(-1)}}
+@keyframes rr-lL2{0.00%{transform:translate(0px,0px)}4.80%{transform:translate(0px,0px)}25.01%{transform:translate(370px,14px)}29.81%{transform:translate(370px,14px)}50.01%{transform:translate(0px,7px)}54.81%{transform:translate(0px,7px)}75.01%{transform:translate(370px,1px)}79.81%{transform:translate(370px,1px)}100.00%{transform:translate(0px,0px)}}
+@keyframes rr-fL3{0.00%{transform:translate(0px,0px) scaleX(1)}4.70%{transform:translate(0px,0px) scaleX(-1)}25.00%{transform:translate(-380px,-2px) scaleX(-1)}29.70%{transform:translate(-380px,-2px) scaleX(1)}50.00%{transform:translate(0px,6px) scaleX(1)}54.70%{transform:translate(0px,6px) scaleX(-1)}75.00%{transform:translate(-380px,10px) scaleX(-1)}79.70%{transform:translate(-380px,10px) scaleX(1)}100.00%{transform:translate(0px,0px) scaleX(1)}}
+@keyframes rr-lL3{0.00%{transform:translate(0px,0px)}4.70%{transform:translate(0px,0px)}25.00%{transform:translate(-380px,-2px)}29.70%{transform:translate(-380px,-2px)}50.00%{transform:translate(0px,6px)}54.70%{transform:translate(0px,6px)}75.00%{transform:translate(-380px,10px)}79.70%{transform:translate(-380px,10px)}100.00%{transform:translate(0px,0px)}}
+@keyframes rr-fP0{0.00%{transform:translate(0px,0px) scaleX(-1)}11.40%{transform:translate(0px,0px) scaleX(1)}24.54%{transform:translate(100px,17px) scaleX(1)}35.94%{transform:translate(100px,17px) scaleX(-1)}49.18%{transform:translate(0px,38px) scaleX(-1)}60.58%{transform:translate(0px,38px) scaleX(1)}75.43%{transform:translate(100px,-18px) scaleX(1)}86.84%{transform:translate(100px,-18px) scaleX(-1)}100.00%{transform:translate(0px,0px) scaleX(-1)}}
+@keyframes rr-lP0{0.00%{transform:translate(0px,0px)}11.40%{transform:translate(0px,0px)}24.54%{transform:translate(100px,17px)}35.94%{transform:translate(100px,17px)}49.18%{transform:translate(0px,38px)}60.58%{transform:translate(0px,38px)}75.43%{transform:translate(100px,-18px)}86.84%{transform:translate(100px,-18px)}100.00%{transform:translate(0px,0px)}}
+@keyframes rr-fP1{0.00%{transform:translate(0px,0px) scaleX(1)}10.96%{transform:translate(0px,0px) scaleX(-1)}24.47%{transform:translate(-100px,-42px) scaleX(-1)}35.44%{transform:translate(-100px,-42px) scaleX(1)}48.44%{transform:translate(0px,-72px) scaleX(1)}59.41%{transform:translate(0px,-72px) scaleX(-1)}76.33%{transform:translate(-100px,20px) scaleX(-1)}87.30%{transform:translate(-100px,20px) scaleX(1)}100.00%{transform:translate(0px,0px) scaleX(1)}}
+@keyframes rr-lP1{0.00%{transform:translate(0px,0px)}10.96%{transform:translate(0px,0px)}24.47%{transform:translate(-100px,-42px)}35.44%{transform:translate(-100px,-42px)}48.44%{transform:translate(0px,-72px)}59.41%{transform:translate(0px,-72px)}76.33%{transform:translate(-100px,20px)}87.30%{transform:translate(-100px,20px)}100.00%{transform:translate(0px,0px)}}
+@keyframes rr-fP2{0.00%{transform:translate(0px,0px) scaleX(-1)}11.40%{transform:translate(0px,0px) scaleX(1)}25.82%{transform:translate(100px,49px) scaleX(1)}37.22%{transform:translate(100px,49px) scaleX(-1)}50.85%{transform:translate(0px,16px) scaleX(-1)}62.25%{transform:translate(0px,16px) scaleX(1)}75.60%{transform:translate(100px,-9px) scaleX(1)}87.00%{transform:translate(100px,-9px) scaleX(-1)}100.00%{transform:translate(0px,0px) scaleX(-1)}}
+@keyframes rr-lP2{0.00%{transform:translate(0px,0px)}11.40%{transform:translate(0px,0px)}25.82%{transform:translate(100px,49px)}37.22%{transform:translate(100px,49px)}50.85%{transform:translate(0px,16px)}62.25%{transform:translate(0px,16px)}75.60%{transform:translate(100px,-9px)}87.00%{transform:translate(100px,-9px)}100.00%{transform:translate(0px,0px)}}
+@keyframes rr-fP3{0.00%{transform:translate(0px,0px) scaleX(1)}11.13%{transform:translate(0px,0px) scaleX(-1)}25.81%{transform:translate(-100px,-59px) scaleX(-1)}36.94%{transform:translate(-100px,-59px) scaleX(1)}49.89%{transform:translate(0px,-81px) scaleX(1)}61.02%{transform:translate(0px,-81px) scaleX(-1)}73.85%{transform:translate(-100px,-64px) scaleX(-1)}84.98%{transform:translate(-100px,-64px) scaleX(1)}100.00%{transform:translate(0px,0px) scaleX(1)}}
+@keyframes rr-lP3{0.00%{transform:translate(0px,0px)}11.13%{transform:translate(0px,0px)}25.81%{transform:translate(-100px,-59px)}36.94%{transform:translate(-100px,-59px)}49.89%{transform:translate(0px,-81px)}61.02%{transform:translate(0px,-81px)}73.85%{transform:translate(-100px,-64px)}84.98%{transform:translate(-100px,-64px)}100.00%{transform:translate(0px,0px)}}
+@keyframes rr-wind{0%{transform:translate(0,0) rotate(-7deg)}25%{transform:translate(10px,-6px) rotate(4deg)}50%{transform:translate(18px,2px) rotate(9deg)}75%{transform:translate(6px,-4px) rotate(-2deg)}100%{transform:translate(0,0) rotate(-7deg)}}
+@keyframes rr-falla{0%{transform:translateY(-270px);opacity:0}10%{opacity:1}70%{transform:translateY(0)}82%{transform:translateY(-22px)}100%{transform:translateY(0)}}
+@keyframes rr-fallb{0%{transform:translateY(-270px);opacity:0}10%{opacity:1}70%{transform:translateY(0)}82%{transform:translateY(-22px)}100%{transform:translateY(0)}}
+@keyframes rr-risea{0%{transform:translateY(40px) scale(0.2);opacity:0}60%{transform:translateY(-10px) scale(1.08);opacity:1}100%{transform:translateY(0) scale(1)}}
+@keyframes rr-riseb{0%{transform:translateY(40px) scale(0.2);opacity:0}60%{transform:translateY(-10px) scale(1.08);opacity:1}100%{transform:translateY(0) scale(1)}}
+@keyframes rr-walk{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-10px) rotate(3deg)}}
+@keyframes rr-popa{0%{transform:scale(0.3);opacity:0}70%{transform:scale(1.08);opacity:1}100%{transform:scale(1)}}
+@keyframes rr-popb{0%{transform:scale(0.3);opacity:0}70%{transform:scale(1.08);opacity:1}100%{transform:scale(1)}}
+</style>
+</helmet>
+<div style="width: 1400px; height: 800px; box-sizing: border-box; padding: 16px 20px; background: #f6f1dc; color: #3a2a1f; font-family: Nunito, system-ui, sans-serif; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; align-items: center; gap: 14px">
+<img src="{{info.icon}}" alt="" style="width: 54px; height: 54px">
+<div style="display: flex; flex-direction: column; gap: 3px; flex-grow: 1; min-width: 0">
+<div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap">
+<h1 style="margin: 0; font-size: 24px; font-weight: 900">{{info.name}}</h1>
+<span style="padding: 2px 10px; border-radius: 10px; background: #d9ecea; color: #1d7166; font-size: 12px; font-weight: 800">{{info.lesson}}</span>
+<span style="padding: 2px 10px; border-radius: 10px; background: #efe0cc; color: #845837; font-size: 12px; font-weight: 800">{{info.skill}}</span>
+</div>
+<p style="margin: 0; font-size: 13px; color: #5b4a3b">{{info.how}}</p>
+</div>
+<div role="group" aria-label="Screen" style="display: flex; border-radius: 14px; background: #e9e0c0; padding: 3px">
+<button type="button" onClick="{{toBoth}}" aria-pressed="{{isBoth}}" style="{{bothTab}}">Both</button>
+<button type="button" onClick="{{toLaptop}}" aria-pressed="{{isLaptop}}" style="{{laptopTab}}">Laptop</button>
+<button type="button" onClick="{{toPhone}}" aria-pressed="{{isPhone}}" style="{{phoneTab}}">Phone</button>
+</div>
+<div role="group" aria-label="Practice level" style="display: flex; align-items: center; border-radius: 14px; background: #e9e0c0; padding: 3px">
+<span style="padding: 0 8px 0 10px; font: 800 13px Nunito, sans-serif; color: #5b4a3b">Level</span>
+<sc-for list="{{levelTabs}}" as="lt" hint-placeholder-count="4"><button type="button" onClick="{{lt.go}}" aria-pressed="{{lt.pressed}}" style="{{lt.style}}">{{lt.label}}</button></sc-for>
+</div>
+<button type="button" onClick="{{restart}}" style="height: 40px; padding: 0 14px; border: 2px solid #d9c9a0; border-radius: 14px; background: #fffef4; color: #3a2a1f; font: 800 14px Nunito, sans-serif; cursor: pointer">Restart</button>
+<button type="button" onClick="{{next}}" style="height: 40px; padding: 0 14px; border: 0; border-radius: 14px; background: #e9801f; color: #2b1a0c; font: 800 14px Nunito, sans-serif; cursor: pointer">Next question</button>
+</div>
+<sc-if value="{{loading}}" hint-placeholder-val="{{ false }}">
+<p style="margin: 0; font-size: 16px">Loading the game's words...</p>
+</sc-if>
+<div style="display: flex; gap: 56px; align-items: center; justify-content: center; flex-grow: 1; min-height: 0">
+<sc-for list="{{devices}}" as="d" hint-placeholder-count="2">
+<div style="{{d.deviceStyle}}">
+<div style="{{d.screenStyle}}" onPointerMove="{{d.move}}" onPointerUp="{{d.up}}" onPointerCancel="{{d.up}}">
+<sc-if value="{{d.inRescue}}" hint-placeholder-val="{{ false }}"><div style="position: absolute; inset: 0; background: rgba(170, 210, 232, 0.4)"></div></sc-if>
+<img src="{{d.art.close}}" alt="" style="{{d.closeStyle}}">
+<div style="{{d.progStyle}}"><div style="{{d.progFill}}"></div></div>
+<div role="img" aria-label="{{d.heartsLabel}}" style="{{d.heartsStyle}}">
+<sc-for list="{{d.hearts}}" as="h" hint-placeholder-count="3"><img src="{{d.art.heart}}" alt="" style="{{h.style}}"></sc-for>
+</div>
+<sc-if value="{{d.inRescue}}" hint-placeholder-val="{{ false }}"><div style="{{d.bannerStyle}}">{{d.bannerText}}</div></sc-if>
+<div style="{{d.promptStyle}}">
+<sc-if value="{{d.hasSpeaker}}" hint-placeholder-val="{{ false }}">
+<span style="position: relative; flex-shrink: 0; display: flex">
+<button type="button" class="rr-btn" onClick="{{d.hear}}" aria-label="Hear the word" style="{{d.speakerStyle}}"><img src="{{d.pics.speaker}}" alt="" style="width: 56%; height: 56%; filter: brightness(0) opacity(0.78)"></button>
+<sc-if value="{{d.showPoint}}" hint-placeholder-val="{{ true }}"><img src="{{d.art.point}}" alt="" class="rr-point" style="{{d.pointStyle}}"></sc-if>
+</span>
+</sc-if>
+<span style="flex-grow: 1">{{d.item.prompt}}</span>
+<sc-if value="{{d.hasStory}}" hint-placeholder-val="{{ false }}">
+<button type="button" class="rr-btn" onClick="{{d.openStory}}" aria-label="Read the story" style="{{d.bookStyle}}"><img src="{{d.pics.book}}" alt="" style="width: 60%; height: 60%"></button>
+</sc-if>
+</div>
+<div style="{{d.stageStyle}}">
+<sc-for list="{{d.nodes}}" as="n" hint-placeholder-count="4">
+<sc-if value="{{n.tappable}}" hint-placeholder-val="{{ true }}">
+<button type="button" class="rr-btn" onClick="{{n.tap}}" onPointerDown="{{n.down}}" aria-label="{{n.aria}}" style="{{n.style}}">
+<sc-if value="{{n.hasImg}}" hint-placeholder-val="{{ false }}"><img src="{{n.img}}" alt="" style="{{n.imgStyle}}"></sc-if>
+<sc-if value="{{n.hasText}}" hint-placeholder-val="{{ true }}"><span style="{{n.textStyle}}">{{n.text}}</span></sc-if>
+</button>
+</sc-if>
+<sc-if value="{{n.still}}" hint-placeholder-val="{{ false }}">
+<div aria-hidden="true" style="{{n.style}}">
+<sc-if value="{{n.hasImg}}" hint-placeholder-val="{{ false }}"><img src="{{n.img}}" alt="" style="{{n.imgStyle}}"></sc-if>
+<sc-if value="{{n.hasText}}" hint-placeholder-val="{{ false }}"><span style="{{n.textStyle}}">{{n.text}}</span></sc-if>
+</div>
+</sc-if>
+</sc-for>
+</div>
+<sc-if value="{{d.showBuddy}}" hint-placeholder-val="{{ true }}">
+<div style="{{d.bubbleStyle}}">{{d.bubble}}<span style="{{d.tailStyle}}"></span></div>
+<img src="{{d.art.racoon}}" alt="Racoon" style="{{d.racoonStyle}}">
+</sc-if>
+<sc-if value="{{d.hasSheet}}" hint-placeholder-val="{{ false }}">
+<div style="{{d.sheetStyle}}">
+<span style="{{d.discStyle}}"><img src="{{d.pics.bulb}}" alt="" style="width: 62%; height: 62%"></span>
+<div style="display: flex; flex-direction: column; gap: 4px; min-width: 0">
+<b style="{{d.sheetTitleStyle}}">{{d.sheetTitle}}</b>
+<span style="{{d.sheetTextStyle}}">{{d.sheetText}}</span>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{d.hasOverlay}}" hint-placeholder-val="{{ false }}">
+<div style="position: absolute; inset: 0; background: rgba(58, 42, 31, 0.45); display: flex; align-items: center; justify-content: center; z-index: 20">
+<div style="{{d.overlayCard}}">
+<sc-if value="{{d.overlay.hasImg}}" hint-placeholder-val="{{ false }}"><img src="{{d.overlay.img}}" alt="" style="width: 150px; height: 150px"></sc-if>
+<b style="font-size: 44px; font-weight: 900">{{d.overlay.title}}</b>
+<span style="{{d.overlayText}}">{{d.overlay.text}}</span>
+<button type="button" class="rr-btn" onClick="{{d.overlay.go}}" style="height: 110px; padding: 0 48px; border-radius: 28px; background: #e9801f; box-shadow: 0 7px 0 #bd6212; font: 900 38px Nunito, sans-serif; cursor: pointer">{{d.overlay.button}}</button>
+</div>
+</div>
+</sc-if>
+</div>
+</div>
+</sc-for>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"game":{"editor":"enum","options":["feed_buddy","river_hop","sound_baskets","rhyme_pop","sound_boxes","fishing","hidden_hunt","magic_wand","spin_words","word_catch","syllable_train","piko","combo_lock","sentence_builder","what_next","read_make","story_detective","story_shuffle","word_search","crossword","word_match"],"default":"feed_buddy"},"view":{"editor":"enum","options":["both","laptop","phone"],"default":"both"},"level":{"editor":"enum","options":["1","4","7","10"],"default":"1"},"targetSide":{"editor":"enum","options":["auto","top","left"],"default":"auto"},"companion":{"editor":"enum","options":["auto","bottom","left","hidden"],"default":"auto"},"cardScale":{"editor":"range","min":60,"max":160,"step":5,"default":100,"unit":"%"},"showWords":{"editor":"boolean","default":true},"$preview":{"width":1400,"height":800}}'>
+const B = '/_blob/';
+const ART = {
+  racoon: B + '82e0a2940f605257911831c9ce65c66c', close: B + '6682a9fa80ecf9b9bb6c74ba0343cf08', heart: B + 'f7dcfc3e74877b86b08b1cf508faef80',
+  point: B + '62996d43d54d67232e24ccfc017640b8', meadow: B + 'ce782e69122434a223f44a84506914ed', meadowPhone: B + '6923fec0e0d6267dc9bb8ea38a174381', kidlap: B + '7dcf69f1addc9a6252344f0657d83089', riverPhone: B + 'f937295d04442fd12137f6b215d18175', river: B + '5d04a1dcda35b257efacb0378d1751a2', basketCalm: B + '1c0ecaa2b8b11ff6294ef07935595b1b',
+  basketHappy: B + 'dfccc3b3e0bd0951f2b612c9fa999bca', basketSad: B + '1731e44ef7cafca6e535c675802391ac',
+  laptop: ['1794b9287c24cc51b1db387ed6a5172e', '67df2b9bfa1e3ddca07536dd98487e2e', '28db2ef80e126d9f43d7a99e0a77a77e', '2459df216ff250a06bc84d4c98889451', '2bb8cbbb72a1ec6179f8a9bca47e269b'],
+  phone: ['426b22ae3921a544de77984b993318f8', '7938c10a0b21f280ba4236ac220025cd', 'bdc6b049a46b94fc2831900c5cd83db6', 'bbe95c48e6df685a285c66ae6b560384', '7f6c27d3ddda5cecee6ad6b305b42b1a']
+};
+const PICS = {
+  airplane: '5897a315307032d3df5a9cf622bc87fc', apple: '44212485c9fee72976e902465af0e501', bag: '520ea89c449e850df8de4ab47f40524a',
+  ball: 'ffc0ae774f6b1c11e467e0bede5b9d62', balloon: '64b5b1db14d3feab6b71313489a1768c', bear: 'c98d0cf71eb8ecae7dcdefdd87b8d2a9',
+  bee: 'b89189e9caa75f85872457f4f5113ab7', book: '3f84e605edb42c52394efb43bf7a0237', box: '1a64fba0e7a95907c029bd93935e4c8f',
+  bread: '03360e06c44209026e103c3622771c95', bus: 'b886d27b070952bae35c6d2c445b1582', butterfly: 'ba2c3568d1a57678cbfacc344164b87c',
+  cake: '533a7731a244d39bc041d5b106395558', car: 'f38a04185ba23ac465d49cf0caf12f5d', cat: 'e5592f4c83c3ae3f907fd1f56e8e3cd6',
+  chair: 'bea719785959ff66853cabe609c98ae4', cloud: '63a26601f2df1a25a7d16eb1302f0856', crown: 'afb3ab18c924d5de4331ce0463b88fb3',
+  cup: 'd517307e7ff0f6caf926f39e785695f1', dog: '451c2e177c5011e1668aa6ef376b78bf', elephant: 'd3883675030bccfd8f0ee5f31968b674',
+  flower: '6a04cc8b7beda8d072df137333c2d4ef', glass: '53b0dde312dd510373b620e562d47d00', goat: '5c9fa1d5640f6d6f7fc94f1b4c87e2ec',
+  heart: '1f446f159a9cd074bb8eb4173c81a2f8', mango: '401dedcb14073b415eadaeea9b8bc6e9', moon: '62c5a5a4b960175c6accf6fa0413f75b',
+  shoes: 'be3bfae5357de0a4978532c628615307', snake: '5e6207afa3871d14436f8a021472b060', star: 'd22e897ea210c51eaed36b043dc9207b',
+  sun: '2a6e8e0b57e00e91a3638d3e47dfb87a', table: '8b8aa5591a52fd3fc0bc98e3f65786a8', umbrella: '6d4bf68a12626aff4015c404bcfafc90',
+  water: '717b433ca3a6b329ef8f82272190024e', watermelon: '8382b133be70b609b3f2005bf83be207', tree: '2cc2987debfb971536ca94418b1e93ab',
+  palm: '35642789a915b49b6c630f8097c9b93a', raccoon: 'aa76d576c36f1e8171f623dc2e724121', basket: '7b4110f0c87ba649cf6df9a9c4a75358',
+  magnifier: '13bb01e56723e059abeb22ba343533e7', piko: '34b408e78591dce775539b724e7d97b0', sparkles: '65d5412fffd597fc08343eaabfd60d29',
+  lock: '59f5a346428017891af538d20aae0905', bulb: 'f75cd0a8e1f614b191179d68ff920e58', speaker: 'b098a20acb7b9ef481980f8d0f357b72',
+  stories: '77ca576855b214f86449cb5c68f5af52', pencil: '2b674b4d17dbc4c51d3cf0ee1a190ff9', fish: '2bbda4ca673eff46a35541d02b136673',
+  hand: '27c8296aadc1eb3b76bb6a9e492a70c2', wordbook: '907ccd3435f0cd352bde99d4958eb2d3', ant: '411becaa50f22c21813ffe50487dc155',
+  bird: 'b6149906bf118d9f5f357da54af90590', ear: '213655a3001fa20b71358d938ac4532b', hen: 'a7a73087612001cc0be4f7a80fb8e105',
+  house: '30ba318defcd8421da26092fb8dffffa', mountain: 'e397a590a369c04311b5b10c56863c59', pig: 'f72b8551a3ae4a77988491f5e6871569',
+  pumpkin: 'b9e53a27b7034bfec4ebbc01a0037df5', waves: 'c95e3bb1f0ec3798e83d8ff1850e54f6',
+  banana: '13ed1563b2c953a64bc83d39db57ed15', boat: 'd9be2e88e6c3ac813e4ccfe059e85871', carabao: '324019b8794ed40c338c67e89c03473b',
+  coconut: 'eecff43fb3fe0abd513806e06a1a8031', corn: 'fe6dcfd5eda6d1da2e62c813a7d2c6fb', cow: '6d592a6eceb458bf853e22df1c7fb0d5',
+  duck: 'd65c3feb1322e9404ebe19eddece14a2', frog: '0e9824eb6870847cafc6f9cc6a8b207f', gift: '42f9371df110071e50c0d1895ad1b5e8',
+  grapes: '9909ae045538d7594aba2d1f6f726202', hat: 'bd4501f44391da82c9f8372ee13b22bc', hut: '91e98e2bf3b8ec9d41f22d4362f9f804',
+  leaf: 'c13bbd6142e2f38d39cf939edf9ee875', monkey: '0bbc4a72a4278a857b446f949079684d', mouse: '9c858a0b1b1feaf4c5b24153d5254902',
+  pear: '5e7ec9970f17ad0e331cfabc51a3d678', rabbit: '275f02fafb0cc102ded2b9b5a07367a8', scissors: '7c7d9baa2c6dc3035f94ab7bc54dce77',
+  shirt: 'd9a3824ceea94b6b0b4be97c63ff67c8', tomato: '1a3298544bc67400b3a340bc62082aae'
+};
+Object.keys(PICS).forEach((k) => { PICS[k] = B + PICS[k]; });
+const C = { blue: '#74a6cb', blueDeep: '#4a7ea6', card: '#fffef4', ink: '#3a2a1f', soft: '#7d6857', paperDeep: '#f1e6b4',
+  yellow: '#ffc918', mangoDeep: '#cc8a00', orange: '#e9801f', coralDeep: '#bd6212', leaf: '#6aab4c', leafDeep: '#487f33',
+  plum: '#8e6aa0', plumDeep: '#684c7a', nipa: '#b9875b', nipaDeep: '#845837', teal: '#2a9d8f', sky: '#d4e6f2' };
+const LIFT = '0 7px 0 rgba(58, 42, 31, 0.16)';
+// name, path stop, Practice skill, icon, how it plays.
+const INFO = {
+  river_hop: ['River Hop', 'World 1 · lesson 5', 'Sounds, words', 'waves', 'Tap the speaker to hear the word, then tap the rock with its picture. Right: Racoon hops onto it and the river moves on. Wrong: the rock cracks, he splashes into the shallow water and goes back.'],
+  feed_buddy: ['Feed the Buddy', 'World 1 · lesson 1', 'Sounds', 'apple', 'Racoon is lost and hungry. Food falls from the trees by the river: hear the word, then drag (or tap) that food to him. Right: he eats it and walks on along the river. Wrong: he tosses it back.'],
+  sound_baskets: ['Sound Baskets', 'World 1 · lesson 2', 'Sounds', 'basket', 'Racoon walks along the river with his basket. Tap the speaker to hear the sound, then put the thing on the grass that starts with it into the basket. Right: the basket hops, the rest is left behind and he walks on. Wrong: the basket shakes and tosses it back.'],
+  rhyme_pop: ['Rhyme Pop', 'World 1 · lesson 3', 'Sounds', 'bee', 'On the meadow by the river: tap the picture to hear its word again, then tap the balloon that rhymes. Racoon throws a pebble and pops it. Wrong ones are gone; the right one: he catches its word, the other balloons drift away and he walks on.'],
+  sound_boxes: ['Sound Boxes', 'World 3 · lesson 3', 'Sounds', 'box', 'Tap the speaker to hear the word. Tap a box and Racoon throws a stone into it: one stone for each part you hear, then DONE. Tap a full box to take stones out.'],
+  fishing: ['Fishing', 'World 1 · lesson 4', 'Sounds', 'fish', 'Tap the speaker to hear the word, then tap the fish that has it: Racoon casts his line, hooks it and reels it in. Right: he keeps it in his bucket. Wrong: he throws it away.'],
+  hidden_hunt: ['Hidden Picture Hunt', 'World 2 · lesson 1', 'Words', 'tree', 'Find the picture you hear hiding in the scene. The scenery isn’t an answer.'],
+  magic_wand: ['Magic Wand Swap', 'World 2 · lesson 2', 'Letters', 'sparkles', 'Put the missing letter in the gap.'],
+  spin_words: ['Spin the Words', 'World 2 · lesson 3', 'Letters', 'repeat', 'Pick the wheel part that, with the ending, makes the word for the picture.'],
+  word_catch: ['Word Catch', 'World 2 · lesson 4', 'Words', 'hand', 'Catch the word for the picture.'],
+  syllable_train: ['Syllable Train', 'World 2 · lesson 5', 'Letters', 'bus', 'Hook the parts on the train in order. Tap a car to take its part back.'],
+  piko: ['Piko', 'World 3 · lesson 1', 'Letters', 'piko', 'Hop the stone onto the part you hear.'],
+  combo_lock: ['Combination Lock', 'World 3 · lesson 2', 'Letters', 'lock', 'Turn the two rings to make the word you hear, then OPEN.'],
+  bingo: ['Bingo', 'World 3 · lesson 3', 'Words', 'star', 'Mark the word you hear. The stars are free squares.'],
+  sentence_builder: ['Sentence Builder', 'World 3 · lesson 4 (and 5-4)', 'Reading', 'pencil', 'Tap the words in order. Tap a placed word to take it back.'],
+  what_next: ['What Happens Next?', 'World 3 · lesson 5 (and 5-2)', 'Stories', 'bulb', 'Read the story (the book button), then pick what fits.'],
+  read_make: ['Read It, Make It Happen', 'World 4 · lesson 1', 'Stories', 'house', 'Read the sentence, then put the picture where it says.'],
+  story_detective: ['Story Detective', 'World 4 · lesson 2 (and 5-3)', 'Stories', 'magnifier', 'Read the clues, then pick who did it.'],
+  story_shuffle: ['Story Shuffle', 'World 4 · lesson 3 (and 5-5)', 'Stories', 'stories', 'Tap the events in the order they happened.'],
+  word_search: ['Word Search', 'World 4 · lesson 4', 'Words', 'book', 'Tap the hidden word’s letters in order, across or down.'],
+  crossword: ['Picture Crossword', 'World 4 · lesson 5', 'Words', 'wordbook', 'Fill the glowing word from the letter tray. Tap a square to clear its word.'],
+  word_match: ['Word Match', 'World 5 · lesson 1', 'Reading', 'book', 'Tap a word, then its picture, to draw a line. Every word needs a line.']
+};
+const WORLD = { river_hop: 1, feed_buddy: 1, sound_baskets: 1, rhyme_pop: 1, sound_boxes: 3, fishing: 1, hidden_hunt: 2, magic_wand: 2, spin_words: 2,
+  word_catch: 2, syllable_train: 2, piko: 3, combo_lock: 3, bingo: 3, sentence_builder: 3, what_next: 3, read_make: 4,
+  story_detective: 4, story_shuffle: 4, word_search: 4, crossword: 4, word_match: 5 };
+// The game's own layouts, in game pixels (laptop 1280 x 720, phone 720 x 1280).
+const VIEW = {
+  laptop: { W: 1280, H: 720, scale: { one: 0.92, both: 0.7 }, close: [52, 28, 72], prog: [152, 50, 926, 28], hearts: [1099, 47, 50, 37],
+    prompt: { x: 364, y: 128, w: 876, fs: 34, lh: 52, pad: 14 }, task: { x: 364, right: 40, bottom: 12 },
+    racoon: [126, 530, 142, 182], bubble: { x: 40, w: 300, bottom: 236, fs: 26 }, sheet: { x: 352, h: 200 } },
+  phone: { W: 720, H: 1280, scale: { one: 0.53, both: 0.5 }, close: [30, 30, 60], prog: [115, 46, 450, 24], hearts: [582, 42, 42, 33],
+    prompt: { x: 22, y: 113, w: 676, fs: 29, lh: 45, pad: 12 }, task: { x: 22, right: 22, bottom: 190 },
+    racoon: [52, 1131, 105, 133], bubble: { x: 190, w: 508, bottom: 62, fs: 22 }, sheet: { x: 0, h: 250 } }
+};
+const LINES = { start: 'Ready? Let’s go!', idle: ['Let’s play!', 'Let’s read together!', 'I’m here with you!'],
+  right: ['Wow, nice work!', 'You’re a reading star!', 'Great job!'], retry: ['You got it on the second try!', 'You kept trying. Yes!'],
+  answer: 'Nice try! Here’s the answer.', rescue: 'You did it! Back to the lesson.', rescuePart: 'Good effort! Let’s keep practicing.' };
+const LESSON = 8;
+// River Hop: the front spot (x, starting height) and where the next rocks wait, per screen.
+const HOP = { L: { sx: 170, sy: 610, SP: [[480, 560], [700, 670], [920, 560], [1140, 670]] },
+  P: { sx: 110, sy: 1150, SP: [[330, 840], [560, 930], [330, 1060], [570, 1160]] } };
+// Feed the Buddy: food that grows on trees falls from them; the rest comes up from the ground.
+const TREE_FOOD = ['apple', 'banana', 'coconut', 'mango', 'pear', 'grapes', 'papaya', 'guava', 'calamansi', 'avocado', 'rambutan', 'lanzones', 'santol', 'chico', 'star_apple', 'jackfruit', 'durian', 'orange'];
+const WALK = 1.2;   // seconds Racoon walks on (and the meadow scrolls) after a right answer
+const SLIDE = 0.6;   // seconds for the slide and the scroll (same pace)
+// Fishing: where each fish starts and how long one lap of its swim path takes (seconds).
+const FISH = { L: [[30, 464], [1020, 470], [30, 585], [1020, 590]], P: [[20, 721], [470, 763], [20, 985], [470, 1029]], secs: {"L0": 22.9, "L1": 23.4, "L2": 22.9, "L3": 23.4, "P0": 9.6, "P1": 10.0, "P2": 9.7, "P3": 9.9} };
+
+// One drawn thing on the task stage: a card, a tile, a fish, a line...
+// Canvas stand-in for Feed the Buddy until the content generator makes food-only items: the same question with
+// food choices (picture + Bisaya word). The real items come from tools/content-gen with a food word list.
+const FOODS = [['apple', 'mansanas'], ['banana', 'saging'], ['coconut', 'lubi'], ['corn', 'mais'], ['grapes', 'ubas'],
+  ['mango', 'mangga'], ['pear', 'peras'], ['pumpkin', 'kalabasa'], ['tomato', 'kamatis'], ['watermelon', 'pakwan']];
+function foodItem(item, i) {
+  const n = Math.max(2, (item.choices || []).length);
+  const choices = [];
+  for (let k = 0; k < n; k++) { const f = FOODS[(i * 3 + k * 4) % FOODS.length]; choices.push({ id: f[0], picture: f[0], label: f[1], say: f[1] }); }
+  const a = choices[i % n];
+  return Object.assign({}, item, { choices, answer: a.id, audio: { kind: 'word', value: a.label }, word: a.label, explain: a.label });
+}
+function N(x, y, w, h, o) { return Object.assign({ x, y, w, h }, o || {}); }
+function shift(list, dx, dy) { return list.map((n) => Object.assign({}, n, { x: n.x + dx, y: n.y + dy })); }
+function textW(t, fs) { return String(t).length * fs * 0.52; }
+function fitFs(t, fs, w) { const tw = textW(t, fs); return tw > w ? Math.max(18, Math.floor(fs * w / tw)) : fs; }
+function speaker(text, fs) {
+  fs = fs || 56;
+  const w = Math.max(220, textW(text, fs) + 120);
+  return { w, h: 110, nodes: [N(0, 0, w, 110, { bg: C.blue, radius: 28, shadow: '0 6px 0 ' + C.blueDeep, row: true, img: PICS.speaker, imgPx: 46, dark: true, text, fs, aria: 'Hear ' + text })] };
+}
+function photo(pic, px) {
+  px = px || 150;
+  const s = px + 26;
+  return { w: s + 10, h: s + 10, nodes: [
+    N(5, 5, s, s, { bg: '#f7efda', radius: 16, rotate: -3, border: '3px dashed rgba(125, 104, 87, 0.35)', shadow: '0 6px 0 rgba(58, 42, 31, 0.12)', img: PICS[pic], imgPx: px * 0.82 }),
+    N(-6, -2, 66, 22, { bg: 'rgba(255, 201, 24, 0.8)', rotate: -38 })] };
+}
+function grid(cards, cols, cw, ch, gap) {
+  return cards.map((c, k) => Object.assign(c, { x: (k % cols) * (cw + gap), y: Math.floor(k / cols) * (ch + gap), w: cw, h: ch }));
+}
+function block(nodes) {
+  let w = 0, h = 0;
+  nodes.forEach((n) => { w = Math.max(w, n.x + n.w); h = Math.max(h, n.y + n.h); });
+  return { w, h, nodes };
+}
+function stack(parts, gap, across) {
+  const W = Math.max(...parts.map((p) => across ? 0 : p.w), 0);
+  const Hh = Math.max(...parts.map((p) => across ? p.h : 0), 0);
+  let at = 0;
+  const nodes = [];
+  parts.forEach((p) => {
+    const dx = across ? at : (W - p.w) / 2;
+    const dy = across ? (Hh - p.h) / 2 : at;
+    nodes.push(...shift(p.nodes, dx, dy));
+    at += (across ? p.w : p.h) + gap;
+  });
+  return { w: across ? at - gap : W, h: across ? Hh : at - gap, nodes };
+}
+
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = Object.assign({ data: null, view: null, level: null, i: 0, done: 0, hearts: 3, rescue: null, rescues: 0, overlay: null,
+      bubble: LINES.start, storyOpen: false, token: 0, hopY: { L: HOP.L.sy, P: HOP.P.sy }, hopScroll: { L: 0, P: 0 }, feedScroll: { L: 0, P: 0 } }, this.fresh());
+  }
+  componentDidMount() {
+    fetch('/_blob/86597bd56a4a2209d167cf3325d85e95').then((r) => r.json())
+      .then((d) => this.setState({ data: d })).catch(() => this.setState({ data: { levels: {}, passages: {} } }));
+  }
+  fresh() {
+    return { tries: 0, status: 'play', tried: [], chosen: '', placed: [], stones: 0, ring: null, sel: [], fill: {}, active: 0,
+      clue: 1, links: {}, kept: {}, selWord: -1, selPic: '', held: '', phase: '', moved: false, drag: null, skipTap: false, heard: false, playing: false };
+  }
+  later(ms, fn) {
+    const token = this.state.token + 1;
+    this.setState({ token });
+    setTimeout(() => { if (this.state.token === token) fn(); }, ms);
+  }
+  advance() {
+    const s = this.state;
+    if (s.overlay) return;
+    if (s.done >= LESSON && !s.rescue) { this.setState({ overlay: 'done' }); return; }
+    this.setState(Object.assign(this.fresh(), { i: s.i + 1, bubble: LINES.idle[(s.i + 1) % LINES.idle.length], storyOpen: false }));
+  }
+  // Scores one answer like the lesson: two tries, a hint after the first wrong one, the answer after the second.
+  judge(item, ans) {
+    const s = this.state;
+    if (s.status === 'right' || s.status === 'answer' || s.overlay) return;
+    const ok = String(ans) === String(item.answer);
+    if (ok || s.tries + 1 >= 2 || s.rescue) {
+      if (!ok && !s.rescue) {
+        const hearts = s.hearts - 1;
+        if (hearts <= 0) { this.loseAll(); return; }
+        this.setState({ status: 'answer', chosen: String(ans), hearts, tries: s.tries + 1, done: s.done + 1, bubble: LINES.answer });
+        this.later(5000, () => this.advance());
+        return;
+      }
+      if (!ok && s.rescue && s.tries === 0) { this.setState({ tries: 1, tried: s.tried.concat([String(ans)]), bubble: item.hint || 'Look again.' }); this.retryInput(item, ans); return; }
+      const st = { status: ok ? 'right' : 'answer', chosen: String(ans), bubble: ok ? (s.tries ? LINES.retry[s.i % 2] : LINES.right[s.i % 3]) : LINES.answer };
+      if (s.rescue) {
+        const r = { done: s.rescue.done + 1, right: s.rescue.right + (ok ? 1 : 0) };
+        if (r.done >= 3) {
+          st.rescue = null;
+          st.hearts = Math.max(1, Math.min(3, r.right));
+          st.bubble = r.right >= 3 ? LINES.rescue : LINES.rescuePart;
+        } else st.rescue = r;
+      } else st.done = s.done + 1;
+      this.setState(st);
+      this.later(ok ? 1400 : 5000, () => this.advance());
+      return;
+    }
+    const hearts = s.hearts - 1;
+    if (hearts <= 0) { this.loseAll(); return; }
+    this.setState({ status: 'hint', tries: 1, hearts, tried: s.tried.concat([String(ans)]), bubble: item.hint || 'Look again carefully.' });
+    this.retryInput(item, ans);
+  }
+  // No hearts left: Racoon's Rescue (at most twice a lesson), then the lesson ends kindly.
+  loseAll() {
+    const s = this.state;
+    if (s.rescues >= 2) { this.setState({ hearts: 0, overlay: 'end', done: s.done + 1 }); return; }
+    this.setState({ hearts: 0, overlay: 'rescue', done: s.done + 1 });
+  }
+  // Feed the Buddy: the card goes to Racoon's hand and is checked there (its colour shows right or wrong).
+  // Right: he eats it and it doesn't come back. Wrong: he tosses it back to its spot, then the usual hint.
+  feed(item, id) {
+    const s = this.state;
+    if (s.held || s.status === 'right' || s.status === 'answer' || s.overlay || s.tried.indexOf(id) >= 0) return;
+    if ((this.props.game ?? 'feed_buddy') === 'sound_baskets') { this.basketFlow(item, id); return; }
+    if ((this.props.game ?? 'feed_buddy') === 'rhyme_pop') { this.popFlow(item, id); return; }
+    const ok = id === String(item.answer);
+    this.setState({ held: id, phase: 'check', drag: null });
+    this.later(450, () => {
+      this.setState({ phase: 'check2' });
+      this.later(550, () => {
+        if (ok) {
+          this.setState({ phase: 'yum', bubble: 'Yum, yum! Thank you!' });
+          this.later(550, () => {
+            const sc = this.state.feedScroll;
+            this.setState({ phase: 'walk', feedScroll: { L: sc.L + 520, P: sc.P + 300 } });
+            this.later(WALK * 1000, () => { this.setState({ phase: '' }); this.judge(item, id); });
+          });
+        } else {
+          this.setState({ held: '', phase: 'toss', bubble: 'Hmm, not this one!' });
+          this.later(450, () => { this.setState({ phase: '' }); this.judge(item, id); });
+        }
+      });
+    });
+  }
+  // Rhyme Pop: Racoon throws a pebble at the balloon; it pops. Wrong: it is just gone. Right: Racoon catches its word.
+  popFlow(item, id) {
+    const ok = id === String(item.answer);
+    this.setState({ held: id, phase: 'throw' });
+    this.later(450, () => {
+      this.setState({ phase: 'pop' });
+      this.later(350, () => {
+        if (ok) {
+          this.setState({ phase: 'catch', bubble: 'I got it!' });
+          this.later(550, () => {   // then the other balloons fade and he walks on along the river
+            const sc = this.state.feedScroll;
+            this.setState({ phase: 'walk', feedScroll: { L: sc.L + 520, P: sc.P + 300 } });
+            this.later(WALK * 1000, () => { this.setState({ phase: '' }); this.judge(item, id); });
+          });
+        } else { this.setState({ phase: '', held: '' }); this.judge(item, id); }   // let go of it, or the next tap is blocked
+      });
+    });
+  }
+  // Sound Boxes, after DONE: right, the boxes turn green and the stones fade; wrong, the full boxes shake red,
+  // the stones jump out and fade, the boxes turn back to normal, then the usual hint.
+  boxFlow(item, count) {
+    const s = this.state;
+    if (s.phase || s.status === 'right' || s.status === 'answer' || s.overlay) return;
+    const ok = String(count) === String(item.answer);
+    this.setState({ phase: ok ? 'good' : 'bad', bubble: ok ? 'Yes! That many parts!' : 'Hmm, count again.' });
+    this.later(ok ? 700 : 500, () => {
+      if (ok) { this.setState({ phase: '' }); this.judge(item, String(count)); return; }
+      this.setState({ phase: 'out' });
+      this.later(450, () => { this.setState({ phase: '', stones: 0 }); this.judge(item, String(count)); });
+    });
+  }
+  // Fishing: the line flies to the fish where it is now, hooks it and reels it up. Right: Racoon keeps it in his
+  // bucket. Wrong: he throws it away (it is gone), then the usual hint.
+  fishFlow(item, id, at, flip) {
+    const s = this.state;
+    if (s.held || s.status === 'right' || s.status === 'answer' || s.overlay || s.tried.indexOf(id) >= 0) return;
+    const ok = id === String(item.answer);
+    this.setState({ held: id, phase: 'cast', fishAt: at, fishFlip: flip });
+    this.later(450, () => {
+      this.setState({ phase: 'reel' });
+      this.later(550, () => {
+        this.setState(ok ? { phase: 'keep', bubble: 'A keeper!' } : { phase: 'toss', bubble: 'Not this one. Splash!' });
+        this.later(550, () => { this.setState(ok ? { phase: '' } : { phase: '', held: '' }); this.judge(item, id); });
+      });
+    });
+  }
+  // River Hop: Racoon hops to the picked rock. Right: he stays on it, then the river slides on to the next rocks.
+  // Wrong: the rock cracks, he falls into the shallow water, then climbs back onto his rock; the usual hint.
+  hopFlow(item, id) {
+    const s = this.state;
+    if (s.held || s.status === 'right' || s.status === 'answer' || s.overlay || s.tried.indexOf(id) >= 0) return;
+    const ok = id === String(item.answer);
+    const k = (item.choices || []).findIndex((c) => String(c.id) === id);
+    this.setState({ held: id, phase: 'jump' });   // up in an arc...
+    this.later(260, () => { this.setState({ phase: 'hop' }); this.later(300, () => {   // ...and down onto the rock
+      if (ok) {
+        // the landed rock (with him) slides to the front spot at its own height; the river scrolls by the
+        // same distance in the same time, so they move as one
+        const L = HOP.L.SP[k % 4], P = HOP.P.SP[k % 4], sc = this.state.hopScroll;
+        this.setState({ phase: 'travel', moved: true, bubble: 'Hop! Safe and dry!',
+          hopY: { L: L[1], P: P[1] }, hopScroll: { L: sc.L + (L[0] - HOP.L.sx), P: sc.P + (P[0] - HOP.P.sx) } });
+        this.later(SLIDE * 1000 + 150, () => { this.setState({ phase: '' }); this.judge(item, id); });
+        return;
+      }
+      this.setState({ phase: 'crack', bubble: 'Oh no, it cracks!' });
+      this.later(450, () => {
+        this.setState({ phase: 'fall', bubble: 'Splash! Back I go.' });
+        this.later(650, () => { this.setState({ phase: '', held: '' }); this.judge(item, id); });
+      });
+    }); });
+  }
+  // Sound Baskets: the card hangs over the basket, drops in, then the basket reacts:
+  // right, it hops with a happy face and keeps the card; wrong, it shakes, looks sad and tosses the card out and back.
+  basketFlow(item, id) {
+    const ok = id === String(item.answer);
+    this.setState({ held: id, phase: 'check', drag: null });
+    this.later(380, () => {
+      this.setState({ phase: 'in' });
+      this.later(420, () => {
+        if (ok) {
+          this.setState({ phase: 'yum', bubble: 'In it goes!' });
+          this.later(600, () => {   // then he walks on with his basket
+            const sc = this.state.feedScroll;
+            this.setState({ phase: 'walk', feedScroll: { L: sc.L + 520, P: sc.P + 300 } });
+            this.later(WALK * 1000, () => { this.setState({ phase: '' }); this.judge(item, id); });
+          });
+        } else {
+          this.setState({ phase: 'shake', bubble: 'Hmm, not this sound!' });
+          this.later(520, () => {
+            this.setState({ phase: 'out' });
+            this.later(380, () => { this.setState({ held: '', phase: 'toss' }); this.later(450, () => { this.setState({ phase: '' }); this.judge(item, id); }); });
+          });
+        }
+      });
+    });
+  }
+  // A drag starts on a card; the screen's pointer moves carry it (see move/up in screen()).
+  dragStart(e, id) {
+    const s = this.state;
+    if (s.held || s.status === 'right' || s.status === 'answer' || s.overlay || s.tried.indexOf(id) >= 0) return;
+    try { e.currentTarget.setPointerCapture(e.pointerId); } catch (x) { /* no capture: moves still bubble */ }
+    this.setState({ drag: { id, cx: e.clientX, cy: e.clientY, x: 0, y: 0, moved: false }, skipTap: false });
+  }
+  // What each style keeps after a wrong first try.
+  retryInput(item, ans) {
+    const s = this.state;
+    if (item.task_type === 'word_match') {
+      const links = {}, kept = {};
+      Object.keys(s.links).forEach((k) => { if (s.links[k] === String(item.pairs[k].id)) { links[k] = s.links[k]; kept[k] = true; } });
+      this.setState({ links, kept, selWord: -1, selPic: '' });
+    } else this.setState({ placed: [], stones: 0, sel: [], fill: {}, active: 0 });
+  }
+  answerText(item) {
+    for (const c of item.choices || []) if (String(c.id) === String(item.answer)) return c.label || c.say || c.id;
+    if (item.pairs) return item.pairs.map((p) => p.label).join(', ');
+    if (item.variant === 'sequence') return item.tiles.map((t) => t.text).join(' → ');
+    return String(item.answer).split('|').join(item.variant === 'syllables' ? '-' : (item.task_type === 'crossword' ? ', ' : ' '));
+  }
+
+  // One screen (laptop or phone). Both screens read the same state, so a tap on either moves both.
+  screen(view, both) {
+    const s = this.state;
+    const p = this.props;
+    const game = p.game ?? 'feed_buddy';
+    const V = VIEW[view];
+    const laptop = view === 'laptop';
+    const cs = (p.cardScale ?? 100) / 100;
+    const words = p.showWords ?? true;
+    const side = (p.targetSide ?? 'auto') === 'auto' ? (laptop ? 'left' : 'top') : p.targetSide;
+    const onStage = game === 'feed_buddy' || game === 'sound_baskets' || game === 'rhyme_pop' || game === 'sound_boxes' || game === 'fishing' || game === 'river_hop';   // Racoon is part of the task, not in the corner
+    const comp = onStage ? 'hidden' : (p.companion ?? 'auto') === 'auto' ? (laptop ? 'left' : 'bottom') : p.companion;
+    const set = (st) => this.setState(st);
+    const inf = INFO[game] || INFO.feed_buddy;
+    const data = s.data || { levels: {}, passages: {} };
+    // Practice level 1-3 has 2 choices, 4-6 has 3, 7-10 has 4 (some games differ).
+    const lv = data.levels[this.level()] || {};
+    const rounds = lv[game] || (game === 'river_hop' ? lv.feed_buddy : null) || [];
+    let item = rounds.length ? rounds[s.i % rounds.length] : { prompt: '', choices: [], answer: '' };
+    if (game === 'feed_buddy' && rounds.length) item = foodItem(item, s.i);   // canvas stand-in: every choice is food
+    const judge = (a) => this.judge(item, a);
+    const done = s.status === 'right' || s.status === 'answer';
+    const right = String(item.answer);
+    const choices = item.choices || [];
+    const n = choices.length;
+    const audio = item.audio || {};
+    // Colours a choice like the game: green right, orange the wrong pick, faded the rest; a tried one fades.
+    const look = (id, base) => {
+      id = String(id);
+      if (done && id === right) return { bg: C.leaf, opacity: 1 };
+      if (done && id === s.chosen) return { bg: C.orange, opacity: 1 };
+      if (done) return { bg: base, opacity: 0.45 };
+      return { bg: base, opacity: s.tried.indexOf(id) >= 0 ? 0.4 : 1 };
+    };
+    const pick = (id) => () => { if (!done && s.tried.indexOf(String(id)) < 0) judge(id); };
+    const paper = (c, w, h, o) => {
+      const lk = look(c.id, C.card);
+      const label = words || !c.picture ? (c.label || '') : '';
+      const pic = c.picture && PICS[c.picture] ? PICS[c.picture] : '';
+      const nd = N(0, 0, w, h, Object.assign({ bg: lk.bg, opacity: lk.opacity, radius: 26, shadow: LIFT, img: pic, imgPx: Math.min(w, h) * (label ? 0.62 : 0.78),
+        text: label, tap: pick(c.id), aria: label || c.say || c.id }, o || {}));
+      nd.fs = fitFs(nd.text || '', (o && o.fs) || 44, w - 24);
+      return nd;
+    };
+    let target = null;
+    let body = { w: 0, h: 0, nodes: [] };
+    let feedGeo = null;
+    let dropBox = null;   // where a dragged card counts as given (stage units)   // Feed the Buddy: where Racoon stands, for drops
+    const say = audio.value || item.word || '';
+
+    if (game === 'feed_buddy' || game === 'sound_baskets' || game === 'hidden_hunt' || game === 'fishing' || game === 'piko' || game === 'bingo' || game === 'sound_boxes' || game === 'combo_lock') {
+      if (say) target = speaker(say, game === 'combo_lock' ? 44 : 56);
+    }
+    if (game === 'feed_buddy') {
+      // Racoon walks along the river on the meadow under the fruit trees. Food falls from the trees (or comes up
+      // from the ground) onto the grass in front of him; feed him the word you heard. The speaker is in the question.
+      target = null;
+      const RW = laptop ? 160 : 210, RH = Math.round(RW * 182 / 142);
+      const feet = laptop ? { x: 150, y: 525 } : { x: 125, y: 985 };   // on the grass, just above the river bank
+      const rx = feet.x - RW / 2, ry = feet.y - RH;
+      // where the food lands (centre x, ground y): in front of him; on a phone two rows
+      const SPOT = laptop ? [[400, 500], [600, 520], [800, 500], [1000, 520]] : [[365, 770], [585, 770], [365, 975], [585, 975]];
+      const fp = laptop ? 130 : 175;   // picture size
+      const hand = { x: rx + RW * 0.5, y: ry + RH * 0.66 }, mouth = { x: rx + RW * 0.5, y: ry + RH * 0.4 };
+      const walking = s.phase === 'walk';
+      const eaten = s.held === right && (s.phase === 'yum' || walking || s.status === 'right');
+      feedGeo = { rx, RW, RH, ry, river: true };
+      dropBox = { x0: rx, y0: ry, x1: rx + RW, y1: ry + RH };
+      const nodes = [N(rx, ry, RW, RH, { img: ART.racoon, imgFull: true, anim: true, z: 6,
+        pop: walking ? 'rr-walk 0.4s ease-in-out infinite' : '', rotate: s.phase === 'yum' ? -4 : 0 })];
+      choices.forEach((c, k) => {
+        const id = String(c.id);
+        const lk = look(c.id, 'transparent');
+        const spot = SPOT[k % 4];
+        const fromTree = TREE_FOOD.indexOf(c.picture) >= 0 || !c.picture;
+        const arrive = (fromTree ? 'rr-fall' : 'rr-rise') + (s.i % 2 ? 'b' : 'a') + ' 0.9s ease-in ' + (0.15 * k) + 's backwards';
+        const gone = (walking || s.status === 'right') && id !== right;   // fades as he walks on, and stays gone until the next food falls
+        // a soft shadow on the grass, then the food itself (a button you can drag or tap)
+        nodes.push(N(spot[0] - fp * 0.4, spot[1] - 10, fp * 0.8, 22, { bg: 'rgba(30, 80, 40, 0.25)', radius: '50%', opacity: gone || s.held === id || eaten && id === right ? 0 : 1, anim: !!s.phase }));
+        const nd = N(spot[0] - fp / 2, spot[1] - fp, fp, fp, { img: PICS[c.picture] || '', imgPx: fp, bg: done && lk.bg !== 'transparent' ? lk.bg : '', radius: 26,
+          opacity: gone ? 0 : lk.opacity, anim: !!(s.held || s.phase), pop: arrive, grab: true, aria: c.say || c.label || id,
+          tap: () => { if (this.state.skipTap) { set({ skipTap: false }); return; } this.feed(item, id); },
+          down: (e) => this.dragStart(e, id) });
+        if (gone) Object.assign(nd, { x: nd.x - (laptop ? 520 : 300) });   // it stays behind on the grass as he walks
+        if (s.drag && s.drag.id === id && s.drag.moved) Object.assign(nd, { x: s.drag.x - fp / 2, y: s.drag.y - fp / 2, anim: false, z: 9, scale: 1.06 });
+        else if (s.held === id || eaten && id === right) {
+          const at = eaten ? mouth : hand;
+          Object.assign(nd, { x: at.x - fp / 2, y: at.y - fp / 2, scale: eaten ? 0.12 : 0.6, z: 8 });
+          if (eaten) nd.opacity = 0;
+          else if (s.phase === 'check2') nd.bg = id === right ? C.leaf : C.orange;
+        }
+        nodes.push(nd);
+      });
+      body = { w: V.W, h: V.H, nodes, screen: true };
+    } else if (game === 'sound_baskets') {
+      // The riverside meadow: Racoon walks along the river with his basket beside him (its tag shows the sound);
+      // things lie on the grass ahead. Put the one that starts with the sound into the basket (drag or tap).
+      target = null;
+      const RW = laptop ? 150 : 190, RH = Math.round(RW * 182 / 142);
+      const feet = laptop ? { x: 230, y: 525 } : { x: 110, y: 985 };
+      const rx = feet.x - RW / 2, ry = feet.y - RH;
+      const BW = 210, BH = Math.round(BW * 250 / 300);
+      const bx = laptop ? 320 : 230, by = feet.y - BH + 6;   // the basket on the grass, right beside him
+      const SPOT = laptop ? [[740, 500], [880, 520], [1020, 500], [1165, 520]] : [[230, 770], [420, 770], [610, 770], [600, 975]];
+      const fp = laptop ? 120 : 150;
+      const walking = s.phase === 'walk';
+      const inBasket = s.held === right && (s.phase === 'yum' || walking || s.status === 'right');
+      const face = s.phase === 'yum' || inBasket ? ART.basketHappy : (s.phase === 'shake' || s.phase === 'out' ? ART.basketSad : ART.basketCalm);
+      const lift = s.phase === 'yum' ? -24 : 0, shake = s.phase === 'shake' ? 'rr-shake' : (walking ? 'rr-walk 0.4s ease-in-out infinite' : '');
+      dropBox = { x0: bx, y0: by - 40, x1: bx + BW, y1: by + BH };
+      feedGeo = { rx, RW, RH, ry, river: true };
+      const nodes = [
+        N(rx, ry, RW, RH, { img: ART.racoon, imgFull: true, anim: true, z: 6, pop: walking ? 'rr-walk 0.4s ease-in-out infinite' : '' }),
+        N(bx, by + lift, BW, BH, { img: face, imgFull: true, anim: true, pop: shake, aria: 'Basket', z: 5 }),
+        N(bx + BW / 2 - 30, by - 2 + lift, 60, 52, { bg: C.card, radius: 12, shadow: LIFT, text: audio.value || '', fs: 38, anim: true, pop: shake, z: 5 })
+      ];
+      choices.forEach((c, k) => {
+        const id = String(c.id);
+        const lk = look(c.id, 'transparent');
+        const spot = SPOT[k % 4];
+        const gone = (walking || s.status === 'right') && id !== right;   // left behind as he walks on
+        const arrive = 'rr-rise' + (s.i % 2 ? 'b' : 'a') + ' 0.8s ease-out ' + (0.12 * k) + 's backwards';
+        nodes.push(N(spot[0] - fp * 0.4, spot[1] - 10, fp * 0.8, 22, { bg: 'rgba(30, 80, 40, 0.25)', radius: '50%',
+          opacity: gone || s.held === id || inBasket && id === right ? 0 : 1, anim: !!s.phase }));
+        const nd = N(spot[0] - fp / 2, spot[1] - fp, fp, fp, { img: PICS[c.picture] || '', imgPx: fp * 0.9, bg: done && lk.bg !== 'transparent' ? lk.bg : '', radius: 24,
+          opacity: gone ? 0 : lk.opacity, anim: !!(s.held || s.phase), pop: arrive, grab: true, aria: c.say || c.label || id,
+          tap: () => { if (this.state.skipTap) { set({ skipTap: false }); return; } this.feed(item, id); },
+          down: (e) => this.dragStart(e, id) });
+        if (gone) nd.x -= laptop ? 520 : 300;
+        if (s.drag && s.drag.id === id && s.drag.moved) Object.assign(nd, { x: s.drag.x - fp / 2, y: s.drag.y - fp / 2, anim: false, z: 9, scale: 1.06 });
+        else if (s.held === id || inBasket && id === right) {
+          const ph = inBasket ? 'in' : s.phase;
+          // [centre x, centre y, scale, opacity, tilt]: over the basket, tossed out beside it, or inside it
+          const at = ph === 'check' ? [bx + BW / 2, by - fp * 0.45, 0.7, 1, 0] : ph === 'out' ? [bx + BW + 60, by - 60, 0.7, 1, 24] : [bx + BW / 2, by + BH * 0.42, 0.3, 0, 0];
+          Object.assign(nd, { x: at[0] - fp / 2, y: at[1] - fp / 2, scale: at[2], opacity: at[3], rotate: at[4], z: 8 });
+        }
+        nodes.push(nd);
+      });
+      body = { w: V.W, h: V.H, nodes, screen: true };
+    } else if (game === 'rhyme_pop') {
+      // The riverside meadow: the picture (no word; tap it to hear again) stands on the grass, the balloons float
+      // over the meadow on strings, and Racoon throws his pebble from the grass. Screen units.
+      target = null;
+      const walking = s.phase === 'walk';
+      const TW = laptop ? 210 : 190, TH = laptop ? 230 : 210;
+      const tx = laptop ? 40 : 24, ty = laptop ? 300 : 545;
+      const BW = laptop ? 160 : 140, BHt = Math.round(BW * 1.1), SL = laptop ? 60 : 50;   // balloon size, string length
+      const BP = laptop ? [[455, 262], [645, 290], [835, 262], [1025, 290]] : [[250, 560], [470, 575], [250, 800], [470, 815]];
+      const RW = laptop ? 140 : 170, RH = Math.round(RW * 182 / 142);
+      const feet = laptop ? { x: 335, y: 550 } : { x: 120, y: 1000 };
+      const rx = feet.x - RW / 2, ry = feet.y - RH;
+      const hand = { x: rx + RW * 0.72, y: ry + RH * 0.45 }, catchAt = { x: rx + RW * 0.5, y: ry + RH * 0.62 };
+      feedGeo = { rx, RW, RH, ry, river: true };
+      const nodes = [
+        N(tx, ty, TW, TH, { bg: '#f3f1e2', radius: 16, rotate: -2, border: '3px dashed rgba(125, 104, 87, 0.3)', img: PICS[item.picture], imgPx: TW * 0.74, aria: 'Hear the word again', tap: () => set({ heard: true }) }),
+        N(tx - 10, ty - 4, 70, 22, { bg: 'rgba(255, 201, 24, 0.8)', rotate: -38 })
+      ];
+      if (!s.heard) nodes.push(N(tx + TW / 2 - 10, ty + TH - 40, 70, 86, { img: ART.point, imgFull: true, pop: 'rr-bob 1s ease-in-out infinite' }));
+      const cols = [C.blue, C.orange, C.yellow, C.leaf];
+      let target0 = null;
+      choices.forEach((c, k) => {
+        const id = String(c.id);
+        const x = BP[k % 4][0], y = BP[k % 4][1];
+        const lk = look(c.id, cols[k % 4]);
+        const popped = s.tried.indexOf(id) >= 0 || (s.held === id && (s.phase === 'pop' || s.phase === 'catch' || walking || s.status === 'right'));
+        const left = (walking || s.status === 'right') && s.held !== id;   // the other balloons fade as he walks on
+        if (s.held === id) target0 = { x: x + BW / 2, y: y + BHt / 2, c };
+        // blown by the wind: string and balloon sway together around the string's lower end
+        const wind = popped || done || s.held === id ? '' : 'rr-wind ' + (3.2 + k * 0.7) + 's ease-in-out ' + (-k * 0.9) + 's infinite';
+        const foot = { x: x + BW / 2, y: y + BHt + SL };
+        nodes.push(N(foot.x - 1.5, y + BHt - 2, 3, SL + 2, { bg: C.ink, opacity: popped || left ? 0 : 0.5 * lk.opacity, anim: true, pop: wind, origin: '1.5px ' + (SL + 2) + 'px' }));
+        const b = Object.assign(paper(c, BW, BHt, { fs: laptop ? 30 : 28 }), { x, y, bg: lk.bg, radius: '50% 50% 48% 48%', shadow: 'inset -10px -12px 0 rgba(0, 0, 0, 0.08)', imgPx: BW * 0.45, anim: true,
+          pop: wind, origin: popped ? 'center' : (foot.x - x) + 'px ' + (foot.y - y) + 'px', tap: () => this.feed(item, id) });
+        if (popped) Object.assign(b, { scale: 1.5, opacity: 0 });   // popped: it bursts and is gone (stays a button so nothing rebuilds)
+        else if (left) Object.assign(b, { opacity: 0, y: y - 60 });   // drifts up and fades
+        nodes.push(b);
+      });
+      // Racoon (leans back while he throws, bounces while he walks), the pebble, and the word he catches.
+      nodes.push(N(rx, ry, RW, RH, { img: ART.racoon, imgFull: true, anim: true, z: 6, rotate: s.phase === 'throw' ? -8 : 0, pop: walking ? 'rr-walk 0.4s ease-in-out infinite' : '' }));
+      const throwing = s.phase === 'throw' && target0;
+      nodes.push(N((throwing ? target0.x : hand.x) - 17, (throwing ? target0.y : hand.y) - 17, 34, 34, { bg: '#8a8077', radius: '50%', border: '4px solid ' + C.ink, opacity: throwing ? 1 : 0, anim: !!throwing, z: 9 }));
+      const caught = s.held === right && (s.phase === 'catch' || walking || s.status === 'right');
+      const fromB = s.phase === 'pop' && target0 && s.held === right;
+      const pc = choices.find((c) => String(c.id) === right) || { label: '' };
+      const at = fromB ? target0 : catchAt;
+      nodes.push(N(at.x - 70, at.y - 34, 140, 68, { bg: C.leaf, radius: 18, shadow: LIFT, text: pc.label || '', fs: 32, opacity: caught ? 1 : 0, anim: caught || fromB, z: 8 }));
+      body = { w: V.W, h: V.H, nodes, screen: true };
+    } else if (game === 'sound_boxes') {
+      // Racoon on the left faces the boxes; each tap throws a stone into the next empty box.
+      target = null;
+      const bw = 140 * cs, gap = 22;
+      const RW = 200, RH = Math.round(RW * 182 / 142);
+      // Laptop: the boxes in a row. Phone: the boxes stacked in a column, which uses the tall screen.
+      const x0 = RW + 60, by = 40;
+      const pos = (k) => laptop ? { x: x0 + k * (bw + gap), y: by } : { x: x0, y: k * (bw + gap) };
+      const colH = 4 * bw + 3 * gap;
+      const rx = 0, ry = laptop ? by + bw + 150 - RH : (colH - RH) / 2;
+      feedGeo = { rx, RW, RH, ry, above: true };
+      const paw = { x: rx + RW * 0.8, y: ry + RH * 0.42 };
+      const wood = 'repeating-linear-gradient(0deg, #e3ad6e 0 24px, #c88c4e 24px 28px)';
+      const tint = s.phase === 'good' || (done && s.status === 'right') ? 'repeating-linear-gradient(0deg, #8fc477 0 24px, #6aab4c 24px 28px)'
+        : s.phase === 'bad' ? 'repeating-linear-gradient(0deg, #f0907f 0 24px, #d9685a 24px 28px)' : wood;
+      const throwing = s.phase === 'throw';
+      const nodes = [N(rx, ry, RW, RH, { img: ART.racoon, imgFull: true, anim: true, rotate: throwing ? 8 : 0 })];
+      const stones = [];
+      [0, 1, 2, 3].map((k) => {
+        const full = k < s.stones;
+        const shown = done && s.status === 'answer' ? k < Number(right) : full;
+        const bx = pos(k).x, byk = pos(k).y;
+        const lit = full && (s.phase === 'good' || s.phase === 'bad');
+        nodes.push(N(bx, byk, bw, bw, { bg: lit ? tint : (done && s.status === 'answer' && k < Number(right) ? 'repeating-linear-gradient(0deg, #8fc477 0 24px, #6aab4c 24px 28px)' : wood),
+          radius: 12, border: '5px solid #8a5a2b', shadow: '0 5px 0 rgba(58, 42, 31, 0.22)', aria: 'Box ' + (k + 1), pop: lit && s.phase === 'bad' ? 'rr-shake' : '',
+          tap: () => { if (done || s.phase) return; if (k < s.stones) { set({ stones: k }); return; }
+            if (s.stones >= 4) return; set({ stones: s.stones + 1, phase: 'throw', throwK: s.stones }); this.later(420, () => this.setState({ phase: '' })); } }));
+        nodes.push(N(bx - 4, byk - 4, bw + 8, 18, { bg: '#8a5a2b', radius: 8 }));   // the box's top rim
+        // the stone sits on top of the box so it stays visible; it lands after the throw
+        const landing = throwing && k === s.throwK;
+        const gone = s.phase === 'out' || s.phase === 'good' || s.status === 'right';
+        // always 4 stone nodes (hidden when empty) so the screen keeps the same pieces between taps
+        stones.push(N(bx + bw / 2 - 34, byk + bw / 2 - 26 - (s.phase === 'out' ? 90 : 0), 68, 46,
+          { bg: '#8d8a86', radius: '50%', border: '3px solid #5e5a56', shadow: 'inset 6px 5px 0 #b3afaa', anim: true, opacity: shown && !landing && !gone ? 1 : 0, z: 3 }));
+      });
+      // the stone in the air: from his paw to the box it was thrown at
+      const tk = s.throwK || 0, tx = pos(tk).x + bw / 2, ty = pos(tk).y + bw / 2;
+      nodes.push(N((throwing ? tx : paw.x) - 30, (throwing ? ty : paw.y) - 22, 60, 42, { bg: '#8d8a86', radius: '50%', border: '3px solid #5e5a56', opacity: throwing ? 1 : 0, anim: throwing, z: 9 }));
+      const rowW = 4 * bw + 3 * gap;
+      nodes.push(...stones);
+      const doneAt = laptop ? { x: x0 + (rowW - 300) / 2, y: by + bw + 40 } : { x: x0 + bw + 40, y: (colH - 110) / 2 };
+      nodes.push(N(doneAt.x, doneAt.y, laptop ? 300 : 230, 110, { bg: C.orange, radius: 28, shadow: '0 7px 0 ' + C.coralDeep, text: '✓ DONE', fs: 38, nunito: true,
+        tap: () => this.boxFlow(item, s.stones), aria: 'Done' }));
+      body = laptop ? { w: x0 + rowW, h: Math.max(ry + RH, by + bw + 150), nodes } : { w: x0 + bw + 270, h: colH, nodes };
+    } else if (game === 'fishing') {
+      // The whole screen is the river scene (trees, bank, river). Racoon stands on the bank with a fishing rod;
+      // the fish swim anywhere in the river and turn to face where they go. Tapping a fish casts the line to it.
+      target = null;
+      const v = laptop ? 'L' : 'P';
+      const cols = ['#f2a65a', '#7cc4c4', '#f3c94b', '#c69be0'];
+      const fw = 230, fh = 120;
+      const R0 = laptop ? [569, 248] : [110, 470], dir = laptop ? -1 : 1;
+      const hand = laptop ? { x: 593, y: 340 } : { x: 228, y: 562 };
+      const len = laptop ? 190 : 170, a = 35 * Math.PI / 180;
+      const tip = { x: hand.x + dir * len * Math.cos(a), y: hand.y - len * Math.sin(a) };
+      const bucket = laptop ? { x: 740, y: 372 } : { x: 12, y: 590 };
+      feedGeo = { rx: R0[0], RW: 142, RH: 182, ry: R0[1], above: !laptop };
+      const nodes = [N(R0[0], R0[1], 142, 182, { img: ART.racoon, imgFull: true, anim: true, rotate: s.phase === 'reel' ? dir * -6 : 0 })];
+      // the rod, from his paw up and out
+      nodes.push(N(hand.x, hand.y - 4, len, 8, { bg: '#7a5233', radius: 4, rotate: dir > 0 ? -35 : -145, origin: '0 50%', z: 5 }));
+      nodes.push(N(bucket.x, bucket.y, 80, 62, { bg: C.blue, radius: '8px 8px 24px 24px', border: '4px solid ' + C.ink, z: 4 }));
+      const heldId = s.held;
+      const lineTo = (x, y) => { const dx = x - tip.x, dy = y - tip.y; return { w: Math.max(4, Math.hypot(dx, dy)), ang: Math.atan2(dy, dx) * 180 / Math.PI }; };
+      choices.forEach((c, k) => {
+        const id = String(c.id);
+        const lk = look(c.id, cols[k % 4]);
+        const start = FISH[v][k % 4];
+        let x = start[0], y = start[1], sc = 1, rot = 0, op = lk.opacity, flipX = false, anim = false;
+        let swim = done ? '' : 'rr-f' + v + (k % 4) + ' ' + FISH.secs[v + (k % 4)] + 's linear infinite';
+        let lswim = done ? '' : 'rr-l' + v + (k % 4) + ' ' + FISH.secs[v + (k % 4)] + 's linear infinite';
+        const kept = id === right && heldId === id && (s.phase === 'keep' || s.status === 'right');
+        if (s.tried.indexOf(id) >= 0) { op = 0; swim = lswim = ''; }
+        if (heldId === id || kept) {
+          swim = lswim = '';
+          flipX = !!s.fishFlip;
+          if (s.phase === 'cast') { x = s.fishAt.x; y = s.fishAt.y; }
+          else if (s.phase === 'reel') { x = tip.x - fw * 0.56; y = tip.y + 40; rot = flipX ? 70 : -70; anim = true; }
+          else if (kept) { x = bucket.x + 40 - fw * 0.56; y = bucket.y + 10 - fh / 2; sc = 0.32; anim = true; }
+          else if (s.phase === 'toss') { x = tip.x + dir * 520; y = tip.y - 320; rot = 200; op = 0; anim = true; }
+        }
+        const cx = x + fw * 0.56, cy = y + fh / 2;
+        const part = (nx, ny, w, h, o) => {
+          const nd = N(nx, ny, w, h, Object.assign({ opacity: op, pop: swim, scale: sc, rotate: rot, flipX, anim, z: heldId === id ? 7 : 3 }, o));
+          nd.origin = (cx - nx) + 'px ' + (cy - ny) + 'px';   // all parts turn and shrink around the fish's middle
+          return nd;
+        };
+        nodes.push(part(x, y + fh * 0.18, fw * 0.2, fh * 0.64, { bg: lk.bg, clip: 'polygon(0 0, 100% 50%, 0 100%)' }));
+        nodes.push(part(x + fw * 0.16, y, fw * 0.8, fh, { bg: lk.bg, radius: '50%', shadow: '0 6px 0 rgba(58, 42, 31, 0.18)', aria: c.label,
+          tap: op === 0 ? null : (e) => {
+            // where the fish is right now (it is swimming), in screen units, and which way it faces
+            const el = e && e.currentTarget, scr = el && el.parentElement && el.parentElement.parentElement;
+            let at = { x: start[0], y: start[1] }, fl = false;
+            if (el && scr && el.getBoundingClientRect) {
+              const b = el.getBoundingClientRect(), rr = scr.getBoundingClientRect(), f = V.W / rr.width;
+              at = { x: (b.left - rr.left) * f - fw * 0.16, y: (b.top - rr.top) * f };
+              fl = /matrix\(-1/.test(getComputedStyle(el).transform || '');
+            }
+            this.fishFlow(item, id, at, fl);
+          } }));
+        nodes.push(part(x + fw * 0.8, y + fh * 0.32, 12, 12, { bg: C.ink, radius: '50%' }));
+        nodes.push(part(x + fw * 0.16, y, fw * 0.8, fh, { text: c.label, fs: fitFs(c.label, String(c.label).length <= 5 ? 40 : 30, fw * 0.66), pop: lswim, flipX: false }));
+      });
+      // the fishing line: hanging with a float, or out to the hooked fish
+      let end = { x: tip.x, y: tip.y + 80 };
+      if (heldId && s.phase === 'cast') end = { x: s.fishAt.x + (s.fishFlip ? fw * 0.16 : fw * 0.96), y: s.fishAt.y + fh / 2 };
+      if (heldId && s.phase === 'reel') end = { x: tip.x, y: tip.y + 40 };
+      const ln = lineTo(end.x, end.y);
+      nodes.push(N(tip.x, tip.y - 2, ln.w, 4, { bg: '#fffef4', rotate: ln.ang, origin: '0 50%', z: 8 }));
+      nodes.push(N(end.x - 11, end.y - 11, 22, 22, { bg: 'linear-gradient(#e2574c 0 50%, #fffef4 50% 100%)', radius: '50%', border: '3px solid ' + C.ink, z: 8,
+        opacity: heldId && (s.phase === 'cast' || s.phase === 'reel') ? 0 : 1 }));
+      body = { w: V.W, h: V.H, nodes, screen: true };
+    } else if (game === 'river_hop') {
+      // Racoon stands on a rock in the river; the next rocks wait ahead, each with a picture. Tap the rock with
+      // the word you heard. The picture card sits on the rock; the whole rock is the button.
+      target = null;
+      const G = HOP[laptop ? 'L' : 'P'];
+      const start = { x: G.sx, y: s.hopY[laptop ? 'L' : 'P'] };   // the front rock keeps the height he landed at
+      const SP = G.SP;
+      const slideDur = s.phase === 'travel' ? SLIDE : 0;
+      const RW = 142, RH = 182;
+      const nodes = [];
+      const rock = (cx, cy, o) => N(cx - 95, cy - 30, 190, 66, Object.assign({ bg: '#a59d92', radius: '50%', shadow: 'inset 0 -10px 0 #8a8277, 0 8px 0 rgba(20, 60, 70, 0.25)' }, o || {}));
+      // his old rock drops out of sight once he has moved on (the rock he landed on takes its place)
+      nodes.push(rock(start.x, start.y, { opacity: s.moved ? 0 : 1 }));
+      const hk = choices.findIndex((c) => String(c.id) === s.held);
+      choices.forEach((c, k) => {
+        const id = String(c.id);
+        const mine = s.moved && s.held === id;   // the rock he landed on, now carried to the front spot
+        const at = mine ? { x: start.x, y: start.y } : { x: SP[k % 4][0], y: SP[k % 4][1] };
+        const left = s.moved && s.held !== id;   // the rocks he didn't pick fade away
+        const tried = s.tried.indexOf(id) >= 0;
+        const broken = tried || (s.held === id && (s.phase === 'crack' || s.phase === 'fall'));
+        const sunk = tried || (s.held === id && s.phase === 'fall');
+        // keep every rock a button while it moves or fades (switching it to a plain box would rebuild it and skip
+        // the animation); hopFlow ignores taps while Racoon is busy
+        const go = () => this.hopFlow(item, id);
+        // rocks only glide while something happens; a new question's rocks pop in where they belong
+        nodes.push(rock(at.x, at.y + (sunk ? 30 : 0), { bg: broken ? '#8f877c' : '#a59d92', opacity: sunk || left ? 0 : 1, anim: !!(s.held || s.phase), dur: mine ? slideDur || 0.45 : 0.45, tap: sunk ? null : go, aria: c.say || c.label || id,
+          pop: broken && !sunk ? 'rr-shake' : (s.held ? '' : (s.i % 2 ? 'rr-popb' : 'rr-popa')) }));
+        if (broken && !sunk) {   // crack lines across the rock
+          nodes.push(N(at.x - 60, at.y - 4, 120, 5, { bg: C.ink, rotate: 18, z: 4 }));
+          nodes.push(N(at.x - 10, at.y - 16, 70, 4, { bg: C.ink, rotate: -40, z: 4 }));
+        }
+        const lk = look(c.id, C.card);
+        const card = paper(c, 110, 110, { text: '' });
+        const under = s.held === id && !sunk && (s.phase === 'hop' || s.phase === 'crack' || s.status === 'right');   // Racoon stands here now
+        Object.assign(card, { x: at.x - 55, y: at.y - 120 + (sunk ? 30 : 0), bg: lk.bg, opacity: sunk || under || left || mine ? 0 : lk.opacity, anim: !!(s.held || s.phase), tap: sunk ? null : go,
+          pop: s.i % 2 ? 'rr-popb' : 'rr-popa' });
+        nodes.push(card);
+      });
+      // Racoon: on his rock, mid-hop on the picked rock, or in the water after a fall
+      let feet = { x: start.x, y: start.y - 8 };
+      if (s.moved) feet = { x: start.x, y: start.y - 8 };   // carried to the front with his rock
+      else if (s.held && hk >= 0 && s.phase === 'jump') feet = { x: (start.x + SP[hk % 4][0]) / 2, y: Math.min(start.y, SP[hk % 4][1]) - 150 };
+      else if (s.held && hk >= 0 && (s.phase === 'hop' || s.phase === 'crack' || s.status === 'right')) feet = { x: SP[hk % 4][0], y: SP[hk % 4][1] - 8 };
+      if (s.held && hk >= 0 && s.phase === 'fall') feet = { x: SP[hk % 4][0], y: SP[hk % 4][1] + 90 };
+      const rx = feet.x - RW / 2, ry = feet.y - RH + 12;
+      nodes.push(N(rx, ry, RW, RH, { img: ART.racoon, imgFull: true, anim: true, z: 6, opacity: s.phase === 'fall' ? 0.45 : 1, rotate: s.phase === 'jump' ? 10 : 0,
+        dur: s.phase === 'jump' ? 0.26 : (s.phase === 'hop' ? 0.3 : (slideDur || 0.45)), ease: s.phase === 'jump' ? 'ease-out' : (s.phase === 'hop' ? 'ease-in' : 'ease-in-out') }));
+      if (s.phase === 'fall') nodes.push(N(feet.x - 90, feet.y - 50, 180, 50, { radius: '50%', border: '6px solid rgba(255, 255, 255, 0.85)', z: 7 }));   // splash ring
+      feedGeo = { rx, RW, RH, ry, above: true };   // bubble over his head, clear of the rocks ahead
+      body = { w: V.W, h: V.H, nodes, screen: true };
+    } else if (game === 'hidden_hunt') {
+      const nodes = [N(0, 0, 640, 440, { bg: 'linear-gradient(#d4e6f2 0 46%, #a9d38a 46% 72%, #3fa7a0 72% 100%)', radius: 18, border: '10px solid #fffef4', shadow: LIFT })];
+      [['sun', 470, 30, 130, 0.95], ['cloud', 130, 20, 90, 1], ['mountain', 250, 40, 90, 1], ['tree', 20, 160, 90, 1], ['tree', 330, 150, 80, 1], ['palm', 500, 180, 90, 1], ['waves', 60, 330, 80, 0.9]]
+        .forEach((d) => nodes.push(N(d[1], d[2], d[3], d[3], { img: PICS[d[0]], imgPx: d[3], opacity: d[4] })));
+      const SP = [[250, 250], [450, 280], [120, 220], [400, 160]];
+      choices.forEach((c, k) => {
+        const lk = look(c.id, 'transparent');
+        nodes.push(N(SP[k % 4][0], SP[k % 4][1], 118 * cs, 118 * cs, { bg: done && lk.bg !== 'transparent' ? lk.bg : 'transparent', radius: 20, opacity: lk.opacity, img: PICS[c.picture], imgPx: 96 * cs, tap: pick(c.id), aria: c.say || c.id }));
+      });
+      body = { w: 640, h: 440, nodes };
+    } else if (game === 'magic_wand') {
+      target = { w: 170, h: 170, nodes: [N(0, 0, 170, 170, { img: PICS[item.picture], imgPx: 160 })] };
+      const pat = Array.isArray(item.pattern) ? item.pattern : String(item.pattern || '').split('');
+      const tw = 120 * cs, th = 130 * cs;
+      const tiles = pat.map((ch, k) => ch === '_'
+        ? N(k * (tw + 10), 0, tw, th, { bg: done ? C.leaf : '#fff4cf', radius: 18, border: done ? '' : '4px dashed #c9a86a', text: done ? this.answerText(item) : '?', fs: 72 })
+        : N(k * (tw + 10), 0, tw, th, { bg: C.card, radius: 18, shadow: LIFT, text: ch, fs: 72 }));
+      const letters = choices.map((c, k) => { const lk = look(c.id, C.plum); return N(k * (110 * cs + 14), 0, 110 * cs, th, { bg: lk.bg, opacity: lk.opacity, radius: 20, shadow: '0 7px 0 ' + C.plumDeep, text: c.label, fs: 72, light: true, tap: pick(c.id), aria: c.label }); });
+      body = stack([block(tiles), block(letters)], 26);
+    } else if (game === 'spin_words') {
+      target = photo(item.picture);
+      const R = 150;
+      const cols = [C.orange, C.leaf, C.yellow, C.blue];
+      const stops = choices.map((c, k) => cols[k % 4] + ' ' + Math.round(k * 360 / n) + 'deg ' + Math.round((k + 1) * 360 / n) + 'deg').join(', ');
+      const nodes = [N(0, 0, R * 2, R * 2, { bg: 'conic-gradient(' + stops + ')', radius: '50%', border: '6px solid #fffef4', shadow: LIFT })];
+      choices.forEach((c, k) => {
+        const a = ((k + 0.5) * 2 * Math.PI) / n - Math.PI / 2;
+        const lk = look(c.id, 'rgba(255, 255, 255, 0)');
+        nodes.push(N(R + Math.cos(a) * R * 0.6 - 48, R + Math.sin(a) * R * 0.6 - 34, 96, 68, { bg: done && lk.bg.indexOf('rgba') < 0 ? lk.bg : 'transparent', radius: 14, opacity: lk.opacity, text: c.label, fs: 46, rotate: Math.round((a + Math.PI / 2) * 180 / Math.PI), tap: pick(c.id), aria: c.label }));
+      });
+      nodes.push(N(R - 32, R - 32, 64, 64, { bg: C.card, radius: '50%', text: '↻', fs: 40 }));
+      nodes.push(N(R * 2 + 14, R - 18, 30, 36, { bg: C.ink, clip: 'polygon(0 50%, 100% 0, 100% 100%)' }));
+      nodes.push(N(R * 2 + 54, R - 40, 62, 80, { bg: done ? C.leaf : '#fff4cf', radius: 12, border: done ? '' : '3px dashed #c9a86a', text: done ? this.answerText(item) : '?', fs: 50 }));
+      nodes.push(N(R * 2 + 124, R - 40, Math.max(70, textW(item.rime || '', 52) + 30), 80, { bg: C.card, radius: 14, shadow: LIFT, text: item.rime || '', fs: 52 }));
+      body = block(nodes);
+    } else if (game === 'word_catch') {
+      target = photo(item.picture);
+      const SPOTS = { 2: [[40, 90], [360, 210]], 3: [[0, 40], [380, 110], [190, 270]], 4: [[0, 20], [380, 70], [40, 240], [400, 290]] };
+      const cw = 240 * cs, ch = 120 * cs;
+      body = { w: 640, h: 420, nodes: choices.map((c, k) => { const at = (SPOTS[n] || SPOTS[4])[k]; return Object.assign(paper(c, cw, ch, { fs: 56 }), { x: at[0], y: at[1], radius: 18 }); }) };
+    } else if (game === 'syllable_train' || game === 'sentence_builder' || game === 'story_shuffle') {
+      const tiles0 = item.tiles || [];
+      const key = (t) => (typeof t === 'object' ? String(t.id) : String(t));
+      const txt = (t) => (typeof t === 'object' ? String(t.text) : String(t));
+      const seq = item.variant === 'sequence';
+      const syl = item.variant === 'syllables';
+      const ans = right.split('|');
+      const tw = (t) => seq ? 620 : Math.max(syl ? 150 : 110, textW(txt(t), syl ? 64 : 44) + 44) * cs;
+      const th = (syl ? 120 : 96) * (seq ? 1 : cs);
+      const fs = seq ? 32 : (syl ? 64 : 44);
+      const shuffled = tiles0.slice().reverse();
+      if (shuffled.length > 2) shuffled.push(shuffled.shift());
+      const slots = tiles0.map((t, k) => {
+        const k2 = done ? ans[k] : s.placed[k];
+        const tile = tiles0.find((x) => key(x) === k2);
+        const ok = done && s.chosen.split('|')[k] === ans[k];
+        return N(0, 0, tile ? tw(tile) : (seq ? 620 : (syl ? 150 : 110) * cs), th, { bg: done ? (ok ? '#cfe6bf' : '#f8d6b5') : (tile ? (seq ? C.card : C.blue) : 'rgba(255, 201, 24, 0.16)'),
+          radius: 14, border: tile && !done ? '' : '3px dashed #d9b85c', text: tile ? txt(tile) : (seq ? String(k + 1) : ''), fs: tile ? fs : 32, faint: !tile,
+          img: tile && typeof tile === 'object' && tile.picture ? PICS[tile.picture] : '', imgPx: 46, row: true,
+          tap: () => { if (!done && k < s.placed.length) set({ placed: s.placed.slice(0, k) }); }, aria: 'Place ' + (k + 1) });
+      });
+      const left = shuffled.filter((t) => s.placed.indexOf(key(t)) < 0).map((t) => N(0, 0, tw(t), th, { bg: seq ? C.card : C.blue, radius: 16, shadow: seq ? LIFT : '0 6px 0 ' + C.blueDeep, text: txt(t), fs,
+        img: typeof t === 'object' && t.picture ? PICS[t.picture] : '', imgPx: 46, row: true, aria: txt(t),
+        tap: () => { if (done) return; const placed = s.placed.concat([key(t)]); set({ placed }); if (placed.length === tiles0.length) this.judge(item, placed.join('|')); } }));
+      const rowOf = (list) => seq ? stack(list.map((x) => ({ w: x.w, h: x.h, nodes: [x] })), 12) : stack(list.map((x) => ({ w: x.w, h: x.h, nodes: [x] })), 12, true);
+      let top = rowOf(slots);
+      if (syl) {
+        const train = [N(0, 30, 120, 70, { bg: C.orange, radius: 10 }), N(66, 0, 54, 50, { bg: C.coralDeep, radius: 8 }), N(10, 6, 24, 30, { bg: C.coralDeep, radius: 4 }),
+          N(14, 88, 30, 30, { bg: C.ink, radius: '50%', border: '6px solid #ffc918' }), N(76, 88, 30, 30, { bg: C.ink, radius: '50%', border: '6px solid #ffc918' })];
+        top = stack([block(train), top], 14, true);
+        top.nodes.push(N(-40, top.h + 4, top.w + 80, 6, { bg: C.nipaDeep, radius: 3 }));
+        top.h += 14;
+        target = photo(item.picture);
+      }
+      body = stack([top, left.length ? rowOf(left) : { w: 0, h: th, nodes: [] }], seq ? 22 : 34);
+    } else if (game === 'piko') {
+      const ROWS = { 2: [1, 1], 3: [1, 2], 4: [1, 2, 1], 5: [1, 2, 1, 1], 6: [1, 2, 1, 2] };
+      const tw = 150 * cs, th = 118 * cs, W = tw * 2 + 24;
+      const nodes = [];
+      let k = 0;
+      (ROWS[n] || [1, 1]).forEach((cnt, r) => {
+        for (let j = 0; j < cnt && k < n; j++, k++) {
+          const c = choices[k];
+          const x = cnt === 1 ? (W - tw) / 2 : j * (tw + 24);
+          nodes.push(Object.assign(paper(c, tw - 8, th - 8, { fs: 56 }), { x, y: r * th, radius: 12, border: '3px solid #efe6c9' }));
+        }
+      });
+      const rows = (ROWS[n] || [1, 1]).length;
+      nodes.push(N(W / 2 - 28, rows * th + 30, 56, 40, { bg: '#8d8a86', radius: '50%', shadow: 'inset 6px 4px 0 #b9b5b0' }));
+      body = { w: W, h: rows * th + 90, nodes };
+    } else if (game === 'combo_lock') {
+      const rings0 = item.rings || [];
+      const ans = right.split('|');
+      const at = s.ring || rings0.map((r, k) => (Math.max(0, r.indexOf(ans[k])) + 3) % Math.max(r.length, 1));
+      const shown = done ? rings0.map((r, k) => Math.max(0, r.indexOf(ans[k]))) : at;
+      const nodes = [N(0, 0, 2 * 170 + 60, 340, { bg: C.yellow, radius: 28, shadow: '0 8px 0 ' + C.mangoDeep })];
+      rings0.forEach((r, k) => {
+        const x = 20 + k * (170 + 20);
+        const turn = (d) => () => { if (done) return; const a = at.slice(); a[k] = (a[k] + r.length + d) % r.length; set({ ring: a }); };
+        nodes.push(N(x, 20, 170, 64, { bg: C.mangoDeep, radius: 14, text: '▲', fs: 34, light: true, nunito: true, tap: turn(-1), aria: 'Turn up' }));
+        nodes.push(N(x, 96, 170, 120, { bg: done ? (s.chosen.split('|')[k] === ans[k] ? '#cfe6bf' : '#f8d6b5') : C.card, radius: 18, text: r[shown[k]] || '', fs: 60 }));
+        nodes.push(N(x, 228, 170, 64, { bg: C.mangoDeep, radius: 14, text: '▼', fs: 34, light: true, nunito: true, tap: turn(1), aria: 'Turn down' }));
+      });
+      const lock = block(nodes);
+      const wordNow = rings0.map((r, k) => r[shown[k]] || '').join('');
+      const word = { w: 400, h: 80, nodes: [N(0, 0, 400, 80, { text: wordNow, fs: 64 })] };
+      const go = { w: 300, h: 110, nodes: [N(0, 0, 300, 110, { bg: C.orange, radius: 28, shadow: '0 7px 0 ' + C.coralDeep, img: PICS.lock, imgPx: 40, row: true, text: 'OPEN', fs: 38, nunito: true, tap: () => judge(at.map((x, k) => rings0[k][x]).join('|')), aria: 'Open' })] };
+      body = stack([lock, word, go], 12);
+    } else if (game === 'bingo') {
+      const cw = 176 * cs, ch = 132 * cs;
+      const FREE = [0, 2, 4, 6, 8], EDGES = [1, 3, 5, 7];
+      const nodes = [N(0, 0, cw * 3 + 16 + 28, ch * 3 + 16 + 28, { bg: C.orange, radius: 26, shadow: '0 8px 0 ' + C.coralDeep })];
+      for (let k = 0; k < 9; k++) {
+        const x = 14 + (k % 3) * (cw + 8), y = 14 + Math.floor(k / 3) * (ch + 8);
+        const e = EDGES.indexOf(k);
+        if (FREE.indexOf(k) >= 0) nodes.push(N(x, y, cw, ch, { bg: '#ffe58a', radius: 14, img: PICS.star, imgPx: 58 }));
+        else if (e >= 0 && e < n) nodes.push(Object.assign(paper(choices[e], cw, ch, { fs: 40 }), { x, y, radius: 14 }));
+        else nodes.push(N(x, y, cw, ch, { bg: C.paperDeep, radius: 14 }));
+      }
+      body = block(nodes);
+    } else if (game === 'what_next') {
+      const scene = 'url(' + B + ART[laptop ? 'laptop' : 'phone'][2] + ') 22% 100% / 300% auto';
+      const blank = done ? (choices.find((c) => String(c.id) === right) || {}) : {};
+      const panels = { w: 520, h: 190, nodes: [N(0, 0, 250, 190, { bg: scene, radius: 12, border: '6px solid #fffef4', shadow: LIFT }),
+        N(270, 0, 250, 190, { bg: done ? '#cfe6bf' : '#fff1b8', radius: 12, img: blank.picture ? PICS[blank.picture] : '', imgPx: 140, text: done ? '' : '?', fs: 96, gold: true })] };
+      const pics = choices.every((c) => c.picture);
+      const list = choices.map((c) => pics ? paper(c, 200 * cs, 180 * cs) : paper(c, 620, 96, { fs: 32, img: '' }));
+      body = stack([panels, pics ? block(grid(list, n, 200 * cs, 180 * cs, 16)) : stack(list.map((x) => ({ w: x.w, h: x.h, nodes: [x] })), 12)], 22);
+    } else if (game === 'read_make') {
+      const SPOTS = { on: [310, 88], under: [310, 360], beside: [520, 230], inside: [310, 236], front: [110, 300] };
+      const sentence = { w: 620, h: 120, nodes: [N(0, 0, 620, 120, { text: item.sentence || '', fs: 44, wrap: true })] };
+      const nodes = [N(0, 0, 620, 420, { bg: C.card, radius: 26, shadow: LIFT }), N(215, 141, 190, 190, { img: PICS[item.picture], imgPx: 190 })];
+      choices.forEach((c) => {
+        const at = SPOTS[c.spot] || [100, 100];
+        const lk = look(c.id, 'rgba(255, 201, 24, 0.14)');
+        nodes.push(N(at[0] - 65, at[1] - 65, 130, 130, { bg: lk.bg, opacity: lk.opacity, radius: 16, border: '4px dashed #d9b85c', tap: pick(c.id), aria: c.label || c.spot, text: words ? '' : '', fs: 28 }));
+      });
+      const chosen = choices.find((c) => String(c.id) === (done ? (s.status === 'right' ? right : s.chosen) : ''));
+      const mAt = chosen ? SPOTS[chosen.spot] : [80, 80];
+      nodes.push(N(mAt[0] - 65, mAt[1] - 65, 130, 130, { bg: chosen ? 'transparent' : C.card, radius: 16, shadow: chosen ? '' : LIFT, img: PICS[item.mover], imgPx: 96, z: 3 }));
+      body = stack([sentence, { w: 620, h: 420, nodes }], 10);
+    } else if (game === 'story_detective') {
+      const clues0 = item.clues || [];
+      const shownClues = clues0.slice(0, s.clue);
+      const file = { w: 620, h: 40 + shownClues.length * 56, nodes: [N(0, 0, 620, 40 + shownClues.length * 56, { bg: '#ecdcbc', radius: 20, shadow: LIFT })]
+        .concat(shownClues.map((t, k) => N(30, 20 + k * 56, 560, 56, { text: t, fs: 34, alignLeft: true }))) };
+      const parts = [file];
+      if (s.clue < clues0.length) parts.push({ w: 300, h: 90, nodes: [N(0, 0, 300, 90, { bg: C.blue, radius: 24, shadow: '0 6px 0 ' + C.blueDeep, text: 'NEXT CLUE', fs: 32, nunito: true, tap: () => set({ clue: s.clue + 1 }), aria: 'Next clue' })] });
+      const pics = choices.every((c) => c.picture);
+      const list = choices.map((c) => pics ? paper(c, 190 * cs, 190 * cs, { fs: 40 }) : paper(c, 620, 96, { fs: 32 }));
+      parts.push(pics ? block(grid(list, n, 190 * cs, 190 * cs, 16)) : stack(list.map((x) => ({ w: x.w, h: x.h, nodes: [x] })), 12));
+      body = stack(parts, 18);
+    } else if (game === 'word_search') {
+      target = stack([{ w: 96, h: 96, nodes: [N(0, 0, 96, 96, { img: PICS[item.picture], imgPx: 90 })] }, speaker(right, 56)], 16, true);
+      const g = item.grid || [];
+      const at = item.at || [0, 0, 0];
+      const inWord = (r, c) => { for (let k = 0; k < right.length; k++) if (at[0] + (at[2] ? k : 0) === r && at[1] + (at[2] ? 0 : k) === c) return true; return false; };
+      const cw = 78 * cs;
+      const nodes = [N(0, 0, g.length ? String(g[0]).length * cw + 28 : 0, g.length * cw + 28, { bg: C.card, radius: 22, shadow: LIFT })];
+      g.forEach((row, r) => String(row).split('').forEach((ch, c) => {
+        const k = r + ',' + c;
+        const on = s.sel.indexOf(k) >= 0;
+        nodes.push(N(14 + c * cw, 14 + r * cw, cw - 4, cw - 4, { bg: done && inWord(r, c) ? (s.status === 'right' ? C.leaf : C.orange) : (on ? C.yellow : 'transparent'), radius: 14, text: ch, fs: 44, aria: ch,
+          tap: () => {
+            if (done || on) return;
+            let sel = s.sel.slice();
+            if (sel.length) {
+              const last = sel[sel.length - 1].split(',').map(Number);
+              const dr = r - last[0], dc = c - last[1];
+              let ok = (dr === 0 && dc === 1) || (dr === 1 && dc === 0);
+              if (sel.length > 1) { const a = sel[0].split(',').map(Number), b2 = sel[1].split(',').map(Number); ok = dr === b2[0] - a[0] && dc === b2[1] - a[1]; }
+              if (!ok) sel = [];
+            }
+            sel.push(k);
+            set({ sel });
+            if (sel.length >= right.length) this.judge(item, sel.map((x) => { const q = x.split(',').map(Number); return String(g[q[0]])[q[1]]; }).join(''));
+          } }));
+      }));
+      body = block(nodes);
+    } else if (game === 'crossword') {
+      const cw = item.words || [];
+      const cellsOf = (w) => String(w.word).split('').map((ch, k) => (w.row + (w.down ? k : 0)) + ',' + (w.col + (w.down ? 0 : k)));
+      const all = {};
+      cw.forEach((w, wi) => cellsOf(w).forEach((k, ci) => { if (!(k in all)) all[k] = w.word[ci]; }));
+      const activeCells = cw[s.active] ? cellsOf(cw[s.active]) : [];
+      const C84 = 84 * cs;
+      const clues = stack(cw.map((w, k) => ({ w: 130, h: 120, nodes: [N(0, 0, 130, 120, { bg: C.card, radius: 20, shadow: LIFT, opacity: k === s.active || done ? 1 : 0.6, img: PICS[w.picture], imgPx: 84 }), N(10, 6, 30, 34, { text: String(k + 1), fs: 30, nunito: true, soft: true })] })), 20, true);
+      const board = block(Object.keys(all).map((k) => {
+        const q = k.split(',').map(Number);
+        const shownCh = done ? all[k] : (s.fill[k] || '');
+        return N(q[1] * C84, q[0] * C84, C84 - 6, C84 - 6, { bg: done ? (s.fill[k] === all[k] ? '#cfe6bf' : '#f8d6b5') : (activeCells.indexOf(k) >= 0 ? '#ffe58a' : C.card), radius: 12, shadow: '0 4px 0 rgba(58, 42, 31, 0.14)', text: shownCh, fs: 46, aria: 'Square',
+          tap: () => { if (done) return; const wi = cw.findIndex((w) => cellsOf(w).indexOf(k) >= 0); const fill = Object.assign({}, s.fill); cellsOf(cw[wi]).forEach((c) => delete fill[c]); set({ fill, active: wi }); } });
+      }));
+      const letters = (item.letters || []).map((l) => N(0, 0, 90, 90, { bg: C.blue, radius: 18, shadow: '0 6px 0 ' + C.blueDeep, text: l, fs: 48, aria: l,
+        tap: () => {
+          if (done) return;
+          const fill = Object.assign({}, s.fill);
+          const empty = activeCells.find((k) => !fill[k]);
+          if (empty) fill[empty] = l;
+          let active = -1;
+          for (let k = 0; k < cw.length; k++) { const wi = (s.active + k) % cw.length; if (cellsOf(cw[wi]).some((c) => !fill[c])) { active = wi; break; } }
+          if (active === -1) { set({ fill }); this.judge(item, cw.map((w) => cellsOf(w).map((c) => fill[c] || '').join('')).join('|')); }
+          else set({ fill, active });
+        } }));
+      const perRow = 5;   // the game's tray wraps at 560 px
+      body = stack([clues, board, block(grid(letters, perRow, 90, 90, 10))], 22);
+    } else if (game === 'word_match') {
+      const pairs = item.pairs || [];
+      const m = pairs.length;
+      const ch = (laptop ? (m > 3 ? 92 : 116) : (m > 3 ? 124 : 140)) * cs;
+      const ww = (laptop ? 250 : 240) * cs;
+      const gapX = laptop ? 200 : 130, gapY = laptop ? 16 : 22;
+      const mixed = pairs.slice().reverse();
+      if (mixed.length > 2) mixed.push(mixed.shift());
+      const px = ww + gapX;
+      const keptPic = (id) => Object.keys(s.kept).some((k) => s.links[k] === id);
+      const nodes = [];
+      const yOf = (k) => k * (ch + gapY);
+      const join = (wi, id) => {
+        const links = {};
+        Object.keys(s.links).forEach((k) => { if (s.links[k] !== id) links[k] = s.links[k]; });
+        links[wi] = id;
+        set({ links, selWord: -1, selPic: '' });
+        if (Object.keys(links).length === m) this.judge(item, pairs.map((p2, k) => links[k] || '').join('|'));
+      };
+      Object.keys(done ? pairs : s.links).forEach((k) => {
+        const id = done ? String(pairs[k].id) : s.links[k];
+        const pi = mixed.findIndex((p2) => String(p2.id) === id);
+        if (pi < 0) return;
+        const had = s.links[k] === String(pairs[k].id) || s.kept[k];
+        const col = done ? (had ? C.leaf : C.orange) : (s.kept[k] ? C.leaf : C.blue);
+        const x1 = ww, y1 = yOf(Number(k)) + ch / 2, x2 = px, y2 = yOf(pi) + ch / 2;
+        const len = Math.hypot(x2 - x1, y2 - y1), ang = Math.atan2(y2 - y1, x2 - x1) * 180 / Math.PI;
+        nodes.push(N(x1, y1 - 4, len, 8, { bg: col, radius: 4, rotate: ang, origin: '0 50%', z: 2 }));
+        nodes.push(N(x1 - 8, y1 - 8, 16, 16, { bg: col, radius: '50%', z: 2 }));
+        nodes.push(N(x2 - 8, y2 - 8, 16, 16, { bg: col, radius: '50%', z: 2 }));
+      });
+      pairs.forEach((p2, k) => {
+        const glow = s.kept[k] ? C.leaf : (s.selWord === k ? '#ffe58a' : C.card);
+        const ok = done && s.links[k] === String(p2.id);
+        nodes.push(N(0, yOf(k), ww, ch, { bg: done ? (ok || s.kept[k] ? C.leaf : C.orange) : glow, radius: 26, shadow: LIFT, text: p2.label, fs: fitFs(p2.label, 46, ww - 24), aria: p2.label,
+          tap: () => { if (done || s.kept[k]) return; if (s.selPic) join(k, s.selPic); else set({ selWord: k }); } }));
+      });
+      mixed.forEach((p2, k) => {
+        const id = String(p2.id);
+        nodes.push(N(px, yOf(k), ch, ch, { bg: keptPic(id) ? C.leaf : (s.selPic === id ? '#ffe58a' : C.card), radius: 26, shadow: LIFT, img: PICS[p2.picture], imgPx: ch * 0.78, aria: 'Picture ' + (k + 1),
+          tap: () => { if (done || keptPic(id)) return; if (s.selWord >= 0) join(s.selWord, id); else set({ selPic: id }); } }));
+      });
+      body = { w: px + ch, h: m * ch + (m - 1) * gapY, nodes };
+    } else {
+      body = block(grid(choices.map((c) => paper(c, 190 * cs, 190 * cs)), Math.min(n, 3), 190 * cs, 190 * cs, 18));
+    }
+
+    // Prompt card height, then the task area, then fit the task into it like the game's TaskHolder.
+    const P = V.prompt;
+    const hideBuddy = comp === 'hidden';
+    const buddyLeft = comp === 'left';
+    const buddyBottom = comp === 'bottom';
+    // Racoon beside the task (the game's laptop look) or under it (the phone look).
+    const promptX = buddyLeft ? (laptop ? 364 : 250) : (laptop ? 40 : 22);
+    const promptW = V.W - promptX - (laptop ? 40 : 22);
+    const hasSpeaker = (game === 'feed_buddy' || game === 'sound_baskets' || game === 'sound_boxes' || game === 'fishing' || game === 'river_hop') && !!say;
+    const lines = Math.max(1, Math.ceil(textW(item.prompt || '', P.fs) * 1.04 / (promptW - 36 - (item.passage ? 90 : 0) - (hasSpeaker ? 100 : 0))));
+    const promptH = lines * P.lh + P.pad * 2;
+    const taskX = promptX;
+    const top = P.y + promptH + (s.rescue ? 70 : 0) + 22;
+    const taskBottom = buddyBottom ? 190 : (laptop ? 12 : 40);
+    const area = { x: taskX, y: top, w: V.W - taskX - V.task.right, h: V.H - top - taskBottom - (s.status === 'answer' ? V.sheet.h * (laptop ? 0.9 : 0.75) : 0) };
+    const content = target ? stack([target, body], side === 'left' ? 40 : 22, side === 'left') : body;
+    // A body drawn in screen units (the PC river) is not fitted into the task area.
+    const k = content.screen ? 1 : Math.min(1, area.w / Math.max(content.w, 1), area.h / Math.max(content.h, 1));
+    const ox = content.screen ? 0 : area.x + (area.w - content.w * k) / 2;
+    const oy = content.screen ? 0 : area.y + (area.h - content.h * k) / 2;
+    const nodes = content.nodes.map((nd) => {
+      const tap = nd.tap;
+      const hasImg = !!nd.img;
+      const hasText = nd.text !== undefined && nd.text !== '';
+      const ink = nd.light ? '#fffef4' : (nd.soft ? C.soft : (nd.gold ? '#d9a400' : (nd.faint ? 'rgba(160, 130, 70, 0.55)' : C.ink)));
+      let st = 'position: absolute; left: ' + Math.round(nd.x) + 'px; top: ' + Math.round(nd.y) + 'px; width: ' + Math.round(nd.w) + 'px; height: ' + Math.round(nd.h) + 'px; box-sizing: border-box;' +
+        ' display: flex; flex-direction: ' + (nd.row ? 'row' : 'column') + '; align-items: center; justify-content: ' + (nd.alignLeft ? 'flex-start' : 'center') + '; gap: ' + (nd.row ? 14 : 2) + 'px;';
+      if (nd.bg) st += ' background: ' + nd.bg + ';';
+      if (nd.radius !== undefined) st += ' border-radius: ' + (typeof nd.radius === 'number' ? nd.radius + 'px' : nd.radius) + ';';
+      if (nd.shadow) st += ' box-shadow: ' + nd.shadow + ';';
+      if (nd.border) st += ' border: ' + nd.border + ';';
+      if (nd.clip) st += ' clip-path: ' + nd.clip + ';';
+      if (nd.opacity !== undefined && nd.opacity !== 1) st += ' opacity: ' + nd.opacity + ';';
+      const tf = (nd.rotate ? 'rotate(' + nd.rotate + 'deg) ' : '') + (nd.scale !== undefined && nd.scale !== 1 ? 'scale(' + nd.scale + ') ' : '') + (nd.flipX ? 'scaleX(-1)' : '');
+      if (tf) st += ' transform: ' + tf + ';';
+      // the pivot also counts for animations (a swimming fish turns around its middle), so always set it
+      if (tf || nd.origin) st += ' transform-origin: ' + (nd.origin || 'center') + ';';
+      if (nd.z) st += ' z-index: ' + nd.z + ';';
+      if (nd.pop) st += ' animation: ' + (nd.pop.indexOf(' ') > 0 ? nd.pop : nd.pop + ' 0.35s ease-out') + ';';
+      st += tap ? (nd.grab ? ' cursor: grab; touch-action: none;' : ' cursor: pointer;') : ' pointer-events: none;';
+      const du = (nd.dur || 0.45) + 's ' + (nd.ease || 'ease-in-out');
+      st += nd.anim ? ' transition: left ' + du + ', top ' + du + ', transform ' + du + ', opacity 0.4s, background 0.2s;' : (tap && !nd.grab ? ' transition: opacity 0.2s;' : '');
+      const ts = 'font: ' + (nd.nunito ? '900 ' : '700 ') + (nd.fs || 40) + 'px ' + (nd.nunito ? 'Nunito' : 'Andika') + ', sans-serif; color: ' + ink + '; line-height: 1.15; text-align: ' + (nd.alignLeft ? 'left' : 'center') + ';' + (nd.wrap ? '' : ' white-space: nowrap;');
+      const ip = nd.imgPx || Math.min(nd.w, nd.h) * 0.7;
+      return { tappable: !!tap, still: !tap, tap: tap || (() => {}), down: nd.down || (() => {}), aria: nd.aria || '', style: st, hasImg, img: nd.img || '',
+        imgStyle: (nd.imgFull ? 'width: 100%; height: 100%;' : 'width: ' + Math.round(ip) + 'px; height: ' + Math.round(ip) + 'px;') + ' object-fit: contain;' + (nd.dark ? ' filter: brightness(0) opacity(0.78);' : ''),
+        hasText, text: hasText ? String(nd.text) : '', textStyle: ts };
+    });
+
+    // The frame around the task: close, progress, hearts, prompt, Racoon and his bubble, the answer sheet.
+    const W = V.W, H = V.H, sc = both ? V.scale.both : V.scale.one;
+    const riverBg = game === 'fishing' || game === 'river_hop';
+    const feedBg = game === 'feed_buddy' || game === 'sound_baskets' || game === 'rhyme_pop' ? 'url(' + (laptop ? ART.meadow : ART.meadowPhone) + ') ' + (-s.feedScroll[laptop ? 'L' : 'P']) + 'px bottom / 100% auto repeat-x, #f9f4dc' : '';
+    const slide = game === 'river_hop' ? -s.hopScroll[laptop ? 'L' : 'P'] : 0;   // River Hop: scrolled by how far the rocks slid
+    const bg = feedBg ? feedBg : game === 'river_hop' ? 'url(' + (laptop ? ART.river : ART.riverPhone) + ') ' + slide + 'px bottom / 100% auto repeat-x, #f9f4dc'
+      : 'url(' + (riverBg ? (laptop ? ART.river : ART.riverPhone) : B + ART[view][(WORLD[game] || 1) - 1]) + ') center bottom / 100% auto no-repeat, #f9f4dc';
+    const heartsShown = s.rescue ? s.rescue.right : s.hearts;
+    const hs = [0, 1, 2].map((x) => ({ style: 'width: ' + V.hearts[3] + 'px; height: auto;' + (x < heartsShown ? '' : ' filter: grayscale(1) sepia(0.6) brightness(1.5);') }));
+    const fsB = V.bubble.fs;
+    const sideW = laptop ? 300 : 210;
+    const R = buddyLeft ? [laptop ? 126 : 40, H - 190, 142, 182] : (laptop ? [40, H - 166, 117, 150] : V.racoon);
+    let bubbleStyle = 'position: absolute; z-index: 4; box-sizing: border-box; background: #fffef4; border-radius: 22px; box-shadow: 0 6px 0 rgba(58, 42, 31, 0.14); font: 800 ' + fsB + 'px Nunito, sans-serif; line-height: 1.4; padding: 14px 22px; ' +
+      (buddyLeft ? 'left: ' + (laptop ? 40 : 22) + 'px; width: ' + sideW + 'px; bottom: ' + (H - R[1] + 50) + 'px;'
+        : 'left: ' + (R[0] + R[2] + 34) + 'px; right: ' + (laptop ? 40 : 22) + 'px; bottom: ' + (laptop ? 50 : V.bubble.bottom) + 'px;');
+    let tailStyle = 'position: absolute; width: 0; height: 0; ' + (buddyLeft
+      ? 'left: ' + (laptop ? 96 : 60) + 'px; bottom: -18px; border-left: 16px solid transparent; border-right: 16px solid transparent; border-top: 20px solid #fffef4;'
+      : 'left: -18px; top: 50%; margin-top: -14px; border-top: 14px solid transparent; border-bottom: 14px solid transparent; border-right: 20px solid #fffef4;');
+    let racoonStyle = 'position: absolute; z-index: 4; left: ' + R[0] + 'px; top: ' + R[1] + 'px; width: ' + R[2] + 'px; height: ' + R[3] + 'px';
+    if (feedGeo) {
+      // His bubble: right of him on a laptop, over his head on a phone (there is no room beside him).
+      const bub = 'position: absolute; z-index: 4; box-sizing: border-box; background: #fffef4; border-radius: 22px; box-shadow: 0 6px 0 rgba(58, 42, 31, 0.14); font: 800 ' + fsB + 'px Nunito, sans-serif; line-height: 1.4; padding: 12px 20px;';
+      if (feedGeo.river) {
+        // On the meadow scenes the bubble sits on the river under him (the water is only scenery there), so it
+        // never covers the question, the pointing hand, the food, the basket or the balloons. Its tail points up at him.
+        const cx = Math.round(ox + k * (feedGeo.rx + feedGeo.RW / 2));
+        const bw = laptop ? 420 : 520, left = Math.min(W - bw - (laptop ? 40 : 22), Math.max(laptop ? 40 : 22, cx - 90));
+        bubbleStyle = bub + ' left: ' + left + 'px; width: ' + bw + 'px; top: ' + (laptop ? 612 : 1072) + 'px;';
+        tailStyle = 'position: absolute; width: 0; height: 0; left: ' + Math.max(20, cx - left - 16) + 'px; top: -18px; border-left: 16px solid transparent; border-right: 16px solid transparent; border-bottom: 20px solid #fffef4;';
+      } else if (!feedGeo.above && (laptop || feedGeo.ry)) {   // Rhyme Pop's balloons fill the space over his head, so his bubble goes beside him
+        const bx = Math.round(ox + k * (feedGeo.rx + feedGeo.RW) + 22);
+        bubbleStyle = bub + ' left: ' + bx + 'px; max-width: ' + Math.max(160, W - bx - (laptop ? 40 : 22)) + 'px; top: ' + Math.round(oy + k * ((feedGeo.ry || 0) + feedGeo.RH * 0.12)) + 'px;';
+        tailStyle = 'position: absolute; width: 0; height: 0; left: -18px; top: 50%; margin-top: -14px; border-top: 14px solid transparent; border-bottom: 14px solid transparent; border-right: 20px solid #fffef4;';
+      } else {
+        const cx = Math.round(ox + k * (feedGeo.rx + feedGeo.RW / 2));
+        bubbleStyle = bub + ' left: ' + Math.max(laptop ? 40 : 22, cx - (feedGeo.above ? 150 : 240)) + 'px; width: ' + (feedGeo.above ? (laptop ? 300 : 250) : 480) + 'px; text-align: center; bottom: ' + Math.round(H - oy - k * (feedGeo.ry || 0) + 22) + 'px;';
+        tailStyle = 'position: absolute; width: 0; height: 0; left: 50%; margin-left: -16px; bottom: -18px; border-left: 16px solid transparent; border-right: 16px solid transparent; border-top: 20px solid #fffef4;';
+      }
+      racoonStyle = 'display: none';
+    }
+    // Drags: the pointer in stage units (the screen and the stage are both scaled).
+    const toStage = (e) => { const r = e.currentTarget.getBoundingClientRect(); return { x: ((e.clientX - r.left) * W / r.width - ox) / k, y: ((e.clientY - r.top) * H / r.height - oy) / k }; };
+    const move = (e) => {
+      const d = this.state.drag;
+      if (!d || (!d.moved && Math.abs(e.clientX - d.cx) + Math.abs(e.clientY - d.cy) < 8)) return;
+      this.setState({ drag: Object.assign({}, d, toStage(e), { moved: true }) });
+    };
+    const up = (e) => {
+      const d = this.state.drag;
+      if (!d) return;
+      if (!d.moved) { this.setState({ drag: null }); return; }
+      const at = toStage(e), g = dropBox;
+      // Let go on Racoon or within 70 px of him (like the game's REACH); anywhere else the card flies back.
+      const near = g && at.x > g.x0 - 70 && at.x < g.x1 + 70 && at.y > g.y0 - 70 && at.y < g.y1 + 70;
+      this.setState({ drag: null, skipTap: true, phase: near ? this.state.phase : 'back' });
+      if (near) this.feed(item, d.id);
+      else setTimeout(() => { if (this.state.phase === 'back') this.setState({ phase: '' }); }, 450);
+    };
+    const sheetStyle = 'position: absolute; z-index: 6; box-sizing: border-box; left: ' + V.sheet.x + 'px; right: 0; bottom: 0; height: ' + V.sheet.h + 'px; background: #f8dcb5; border-radius: 32px 32px 0 0;' +
+      ' box-shadow: 0 -6px 0 rgba(189, 98, 18, 0.18); display: flex; align-items: flex-start; gap: 22px; padding: 30px 36px';
+    const overlays = {
+      rescue: { title: 'Racoon’s Rescue!', text: 'No hearts left. Let’s do 3 easier ones together. Each right one gives a heart back.', button: 'LET’S GO',
+        go: () => set(Object.assign(this.fresh(), { overlay: null, rescue: { done: 0, right: 0 }, rescues: s.rescues + 1, i: s.i + 1, bubble: 'I’ll help you!' })) },
+      end: { title: 'Let’s rest for now', text: 'The hearts ran out a third time, so the lesson ends kindly. Nothing is saved and the teacher is told.', button: 'START AGAIN',
+        go: () => this.restartAll() },
+      // River Hop is World 1's last lesson: on the far bank Kidlap, the guardian, talks, gives his light and shows
+      // the path to Mango Grove. (In the game only when the child finished World 1 by playing it.)
+      done: game === 'river_hop'
+        ? { title: 'The other side!', hasImg: true, img: ART.kidlap,
+          text: 'Kidlap, the guardian of Agusan River: “Kidlap-kidlap! You heard every sound of the river! Here’s my light for you!” You got Kidlap’s firefly light. Follow the glowing path to Mango Grove (World 2).',
+          button: 'TO MANGO GROVE', go: () => this.restartAll() }
+        : { title: 'Lesson done!', text: 'All ' + LESSON + ' questions answered.', button: 'PLAY AGAIN', go: () => this.restartAll() }
+    };
+    const ov = s.overlay === 'story' ? null : overlays[s.overlay] || null;
+    const passage = item.passage ? (data.passages[item.passage] || {}) : null;
+    const storyOv = s.storyOpen && passage ? { title: passage.title || 'Story', text: passage.text || '', button: 'I READ IT!', go: () => set({ storyOpen: false }) } : null;
+    const overlay = storyOv || ov;
+    return {
+      info: { name: inf[0], lesson: inf[1], skill: inf[2], icon: PICS[inf[3]] || PICS.book, how: inf[4] },
+      pics: PICS, art: ART, item, loading: !s.data,
+      restart: () => this.restartAll(), next: () => { set({ token: s.token + 1 }); this.advance(); },
+      deviceStyle: 'position: relative; align-self: center; flex-shrink: 0; width: ' + Math.round(W * sc) + 'px; height: ' + Math.round(H * sc) + 'px; border-radius: ' + (laptop ? 14 : 30) + 'px; overflow: hidden; box-shadow: 0 0 0 ' + (laptop ? 10 : 12) + 'px #3a2a1f, 0 14px 30px rgba(0, 0, 0, 0.25)',
+      screenStyle: 'position: absolute; left: 0; top: 0; width: ' + W + 'px; height: ' + H + 'px; transform: scale(' + sc + '); transform-origin: 0 0; background: ' + bg + '; transition: background-position ' + (game === 'feed_buddy' || game === 'sound_baskets' || game === 'rhyme_pop' ? WALK : SLIDE) + 's ease-in-out; font-family: Nunito, sans-serif; color: #3a2a1f; overflow: hidden',
+      inRescue: !!s.rescue, bannerText: 'Racoon’s Rescue  ' + (s.rescue ? s.rescue.done : 0) + ' / 3',
+      bannerStyle: 'position: absolute; left: ' + promptX + 'px; width: ' + promptW + 'px; top: ' + (P.y + promptH + 10) + 'px; height: 56px; border-radius: 18px; background: #74a6cb; font: 900 28px Nunito, sans-serif; display: flex; align-items: center; justify-content: center',
+      closeStyle: 'position: absolute; left: ' + V.close[0] + 'px; top: ' + V.close[1] + 'px; width: ' + V.close[2] + 'px; height: ' + V.close[2] + 'px',
+      progStyle: 'position: absolute; left: ' + V.prog[0] + 'px; top: ' + V.prog[1] + 'px; width: ' + V.prog[2] + 'px; height: ' + V.prog[3] + 'px; border-radius: ' + V.prog[3] + 'px; background: #f1e6b4; overflow: hidden',
+      progFill: 'height: 100%; width: ' + Math.round(Math.min(s.done, LESSON) / LESSON * 100) + '%; background: #6aab4c; border-radius: inherit',
+      heartsLabel: heartsShown + ' of 3 hearts', hearts: hs,
+      heartsStyle: 'position: absolute; left: ' + V.hearts[0] + 'px; top: ' + V.hearts[1] + 'px; display: flex; gap: ' + (V.hearts[2] - V.hearts[3]) + 'px',
+      promptStyle: 'position: absolute; box-sizing: border-box; left: ' + promptX + 'px; top: ' + P.y + 'px; width: ' + promptW + 'px; min-height: ' + promptH + 'px;' +
+        ' padding: ' + P.pad + 'px 18px; border-radius: 24px; background: #fffef4; box-shadow: 0 6px 0 rgba(58, 42, 31, 0.13); font: 800 ' + P.fs + 'px Nunito, sans-serif; line-height: ' + P.lh + 'px; display: flex; align-items: center; gap: 12px',
+      hasStory: !!passage, openStory: () => set({ storyOpen: true }), move, up,
+      hasSpeaker, showPoint: hasSpeaker && !s.heard,
+      hear: () => { set({ heard: true, playing: true }); setTimeout(() => this.setState({ playing: false }), 1200); },
+      speakerStyle: 'width: ' + (laptop ? 76 : 66) + 'px; height: ' + (laptop ? 76 : 66) + 'px; border-radius: 50%; background: ' + C.blue + '; box-shadow: 0 5px 0 ' + C.blueDeep + (s.playing ? ', 0 0 0 10px rgba(116, 166, 203, 0.35)' : '') + '; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: box-shadow 0.2s',
+      pointStyle: 'position: absolute; z-index: 5; left: ' + (laptop ? 30 : 26) + 'px; top: ' + (laptop ? 64 : 56) + 'px; width: ' + (laptop ? 70 : 62) + 'px; height: auto; pointer-events: none',
+      bookStyle: 'flex-shrink: 0; width: 64px; height: 64px; border-radius: 50%; background: #b9875b; box-shadow: 0 5px 0 #845837; display: flex; align-items: center; justify-content: center; cursor: pointer',
+      stageStyle: 'position: absolute; left: ' + Math.round(ox) + 'px; top: ' + Math.round(oy) + 'px; width: ' + Math.round(content.w) + 'px; height: ' + Math.round(content.h) + 'px; transform: scale(' + k.toFixed(3) + '); transform-origin: 0 0',
+      nodes, showBuddy: !hideBuddy || onStage, bubble: s.bubble, bubbleStyle, tailStyle, racoonStyle,
+      hasSheet: s.status === 'answer', sheetStyle, sheetTitle: 'The answer is: ' + this.answerText(item), sheetText: item.explain || '',
+      discStyle: 'flex-shrink: 0; width: 76px; height: 76px; border-radius: 50%; background: #e9801f; display: flex; align-items: center; justify-content: center',
+      sheetTitleStyle: 'font: 900 ' + (laptop ? 40 : 36) + 'px Nunito, sans-serif; color: #bd6212',
+      sheetTextStyle: 'font: 800 ' + (laptop ? 28 : 26) + 'px Nunito, sans-serif; line-height: 1.35',
+      hasOverlay: !!overlay, overlay: Object.assign({ hasImg: false, img: '' }, overlay || { title: '', text: '', button: '', go: () => {} }),
+      overlayCard: 'width: ' + (laptop ? 640 : 600) + 'px; box-sizing: border-box; padding: 44px; border-radius: 36px; background: #fffef4; box-shadow: 0 10px 0 rgba(58, 42, 31, 0.2); display: flex; flex-direction: column; gap: 22px; align-items: center; text-align: center',
+      overlayText: 'font: 700 ' + (storyOv ? 34 : 28) + 'px ' + (storyOv ? 'Andika' : 'Nunito') + ', sans-serif; line-height: 1.45'
+    };
+  }
+  level() { return this.state.level || String(this.props.level ?? '1'); }
+  renderVals() {
+    const mode = this.state.view || (this.props.view ?? 'both');
+    const both = mode === 'both';
+    const devices = (both ? ['laptop', 'phone'] : [mode]).map((v) => this.screen(v, both));
+    const tab = (on) => 'height: 34px; padding: 0 14px; border: 0; border-radius: 11px; font: 800 14px Nunito, sans-serif; cursor: pointer; background: ' + (on ? '#3a2a1f' : 'transparent') + '; color: ' + (on ? '#fffef4' : '#3a2a1f');
+    const set = (st) => this.setState(st);
+    return Object.assign({}, devices[0], { devices,
+      isBoth: String(both), isLaptop: String(mode === 'laptop'), isPhone: String(mode === 'phone'),
+      bothTab: tab(both), laptopTab: tab(mode === 'laptop'), phoneTab: tab(mode === 'phone'),
+      toBoth: () => set({ view: 'both' }), toLaptop: () => set({ view: 'laptop' }), toPhone: () => set({ view: 'phone' }),
+      levelTabs: ['1', '4', '7', '10'].map((lv) => ({ label: lv, pressed: String(lv === this.level()), style: tab(lv === this.level()).replace('padding: 0 14px', 'padding: 0 11px'),
+        go: () => { set({ level: lv }); this.restartAll(); } })) });
+  }
+  restartAll() {
+    this.setState(Object.assign(this.fresh(), { i: 0, done: 0, hearts: 3, rescue: null, rescues: 0, overlay: null, storyOpen: false,
+      bubble: LINES.start, token: this.state.token + 1, hopY: { L: HOP.L.sy, P: HOP.P.sy }, hopScroll: { L: 0, P: 0 }, feedScroll: { L: 0, P: 0 } }));
+  }
+}
+</script>
+</body>
+</html>

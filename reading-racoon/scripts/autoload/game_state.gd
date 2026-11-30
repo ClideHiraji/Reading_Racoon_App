@@ -169,6 +169,8 @@ func load_profile() -> void:
 		model.params = SyncProtocol.params_from_config({"bkt": {"skills": data.bkt_params}})
 	track = str(data.get("track", "bridge")) if str(data.get("track", "")) in QuestionBank.TRACKS else "bridge"
 	practice = data.get("practice", {})
+	for gone in ["bingo", "piko", "hidden_hunt"]:   # games that left; their old stars would show a game that no longer exists
+		practice.erase(gone)
 	story = {"seen": [], "charms": []}
 	story.merge(data.get("story", {}), true)
 	_load_content()
@@ -854,18 +856,17 @@ func named(text: String) -> String:
 
 # --- The way-home story (storybook pages) ----------------------------------------------------
 
-## Stories waiting to be told, in order: the opening the first time Adventure opens (before
-## the pre-test), a guardian for each world cleared (its finish line if the child played there,
-## its skip line if the pre-test placed them past it), and the homecoming after Mount Mayapay.
+## Stories waiting to be told, in order: the opening (the first time the map opens after the
+## pre-test is finished), a guardian for each world cleared (its finish line if the child played
+## there, its skip line if the pre-test placed them past it), and the homecoming after Mount Mayapay.
+## Before the pre-test is finished there is no story at all, like the lessons on the map.
 func pending_stories() -> Array:
 	var out := []
-	if story_data.is_empty():
+	if story_data.is_empty() or needs_pretest():
 		return out
 	var seen: Array = story.seen
 	if not seen.has("opening"):
 		out.append("opening")
-	if needs_pretest():
-		return out
 	for g in story_data.get("guardians", []):
 		var w := int(g.world)
 		if world_cleared(w) and not seen.has("guardian_%d" % w):

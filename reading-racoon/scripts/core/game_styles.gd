@@ -3,23 +3,23 @@ extends RefCounted
 ## Game styles: how a question looks. Each lesson features one style, and each style is also
 ## a Practice game with 10 levels. A style only changes the look: the item's skill, answer and
 ## scoring stay the same, so BKT reads every look the same way.
-## Debug by hand: GameStyles.accepts("bingo", item) says if a lesson can show that item as Bingo.
+## Debug by hand: GameStyles.accepts("feed_buddy", item) says if a lesson can show that item as Feed the Buddy.
 
 ## Styles drawn by their own script in scenes/tasks/styles/.
 const DIR := "res://scenes/tasks/styles/%s_task.gd"
 ## Styles that reuse a lesson task scene.
-const SCENES := {
-	"rhyme_pop": "res://scenes/tasks/rhyme_pop_task.tscn",
+const TASK_SCENES := {
 	"word_catch": "res://scenes/tasks/word_catch_task.tscn",
 	"spin_words": "res://scenes/tasks/spin_words_task.tscn",
 	"syllable_train": "res://scenes/tasks/order_tiles_task.tscn",
+	"jumble": "res://scenes/tasks/order_tiles_task.tscn",
 	"sentence_builder": "res://scenes/tasks/order_tiles_task.tscn",
 	"story_shuffle": "res://scenes/tasks/order_tiles_task.tscn",
 }
 
 ## name, Racoon's one-line how-to, Practice skill tag, picture.
 const STYLES := {
-	"feed_buddy": {"name": "Feed the Buddy", "line": "Give your buddy the right picture to eat",
+	"feed_buddy": {"name": "Feed the Buddy", "line": "Racoon is hungry: feed him the right food",
 			"skill": "Sounds", "icon": "apple"},
 	"sound_baskets": {"name": "Sound Baskets", "line": "Drop the right picture in the basket",
 			"skill": "Sounds", "icon": "basket"},
@@ -28,8 +28,8 @@ const STYLES := {
 			"skill": "Sounds", "icon": "box"},
 	"fishing": {"name": "Fishing", "line": "Catch the fish with the right word", "skill": "Sounds",
 			"icon": "fish"},
-	"hidden_hunt": {"name": "Hidden Picture Hunt", "line": "Find the picture hiding in the grove",
-			"skill": "Words", "icon": "tree"},
+	"river_hop": {"name": "River Hop", "line": "Hop across the river on the right rocks", "skill": "Sounds",
+			"icon": "waves"},
 	"magic_wand": {"name": "Magic Wand Swap", "line": "Change one letter to make a new word",
 			"skill": "Letters", "icon": "sparkles"},
 	"spin_words": {"name": "Spin the Words", "line": "Spin to make new words", "skill": "Letters",
@@ -37,10 +37,10 @@ const STYLES := {
 	"word_catch": {"name": "Word Catch", "line": "Catch the word you hear", "skill": "Words", "icon": "hand"},
 	"syllable_train": {"name": "Syllable Train", "line": "Hook the parts to make a word",
 			"skill": "Letters", "icon": "bus"},
-	"piko": {"name": "Piko", "line": "Hop on the part you hear", "skill": "Letters", "icon": "piko"},
+	"jumble": {"name": "Letter Jumble", "line": "Put the letters in order to spell the word",
+			"skill": "Words", "icon": "pencil"},
 	"combo_lock": {"name": "Combination Lock", "line": "Turn the rings to open the lock",
 			"skill": "Letters", "icon": "lock"},
-	"bingo": {"name": "Bingo", "line": "Mark the word and make a line", "skill": "Words", "icon": "star"},
 	"sentence_builder": {"name": "Sentence Builder", "line": "Put the words in order", "skill": "Reading",
 			"icon": "pencil"},
 	"what_next": {"name": "What Happens Next?", "line": "Pick what happens next in the story",
@@ -54,21 +54,33 @@ const STYLES := {
 	"word_search": {"name": "Word Search", "line": "Find the hidden word", "skill": "Words", "icon": "book"},
 	"crossword": {"name": "Picture Crossword", "line": "Fill in the words from the pictures",
 			"skill": "Words", "icon": "wordbook"},
-	"echo_reading": {"name": "Echo Reading", "line": "Read it out loud, then hear yourself",
-			"skill": "Reading", "icon": "speaker"},
+	"word_match": {"name": "Word Match", "line": "Draw a line from each word to its picture",
+			"skill": "Reading", "icon": "notebook"},
 }
 
 ## The featured style of each world's 5 lessons (world 1 = Agusan River ... 5 = Mount Mayapay).
+## Inside a world the lessons go by skill, easiest first: phonological awareness, phonics, vocabulary,
+## fluency, comprehension. The world's story lesson stays last (River Hop, Syllable Train).
 const WORLD_LESSONS := {
-	1: ["feed_buddy", "sound_baskets", "rhyme_pop", "sound_boxes", "fishing"],
-	2: ["hidden_hunt", "magic_wand", "spin_words", "word_catch", "syllable_train"],
-	3: ["piko", "combo_lock", "bingo", "sentence_builder", "what_next"],
-	4: ["read_make", "story_detective", "story_shuffle", "word_search", "crossword"],
-	5: ["echo_reading", "what_next", "story_detective", "sentence_builder", "story_shuffle"],
+	1: ["feed_buddy", "rhyme_pop", "sound_baskets", "fishing", "river_hop"],
+	2: ["sound_boxes", "magic_wand", "spin_words", "jumble", "syllable_train"],
+	3: ["combo_lock", "word_match", "word_catch", "sentence_builder", "what_next"],
+	4: ["word_search", "crossword", "read_make", "story_detective", "story_shuffle"],
+	5: ["read_make", "sentence_builder", "what_next", "story_detective", "story_shuffle"],
 }
 
-## Styles that change the story page, not the question.
-const PAGE_STYLES := ["echo_reading"]
+## Feed the Buddy feeds Racoon, so every choice must be food (tools/content-gen FOOD is the same list).
+const FOOD := ["apple", "banana", "coconut", "corn", "grapes", "mango", "pear", "pumpkin", "tomato", "watermelon"]
+## Food that grows on trees falls from them in Feed the Buddy; the rest comes up from the ground.
+const TREE_FOOD := ["apple", "banana", "coconut", "mango", "pear", "grapes"]
+
+## Lessons that ask only the questions written for their game (the item's "variant" is the game), so every
+## question in the lesson, the rescue too, is worded for that game. The content generator makes them.
+const OWN_QUESTIONS := ["feed_buddy", "sound_baskets", "fishing", "river_hop"]
+
+## Styles that play on a walking riverside scene with Racoon inside the task (see SceneStage).
+const SCENES := {"feed_buddy": "meadow", "sound_baskets": "meadow", "rhyme_pop": "meadow",
+		"fishing": "riverbank", "river_hop": "riverbank"}
 
 
 static func info(style: String) -> Dictionary:
@@ -101,30 +113,29 @@ static func accepts(style: String, item: Dictionary) -> bool:
 	var plain := t == "tap_choice" and not story and n >= 2 and n <= 4 and not item.has("count") \
 			and not choices.any(func(c): return c.has("spot") or c.has("repeat"))
 	match style:
-		"feed_buddy":
+		"feed_buddy":   # only food: Racoon eats it (food to pick, or one food and the letter it starts with)
+			return plain and ((pictures and choices.all(func(c): return FOOD.has(str(c.get("picture", ""))))) \
+					or (labels and FOOD.has(str(item.get("picture", "")))))
+		"river_hop":   # a picture on each rock
 			return plain and pictures
-		"hidden_hunt":   # "find the word you hear": vocabulary only, never a rhyme
-			return plain and pictures and str(item.get("sub_skill", "")) == SkillCatalog.VOCAB
 		"sound_baskets":   # the basket wears a first sound
 			return plain and pictures and str(item.get("audio", {}).get("kind", "")) == "sound"
-		"rhyme_pop", "fishing":
+		"rhyme_pop":   # the picture to rhyme with stands on the grass
+			return plain and (pictures or labels) and item.has("picture") and str(item.get("competency", "")) == "RL1PA-I-3"
+		"fishing":
 			return plain and (pictures or labels)
 		"word_catch":
 			return plain and labels
-		"bingo":
-			return plain and labels and choices.all(func(c): return str(c.label).length() <= 10)
-		"piko":   # syllables and letters, not sight words
-			return t == "tap_choice" and not story and labels and n >= 2 and n <= 6 \
-					and str(item.get("sub_skill", "")) == SkillCatalog.PHONICS \
-					and choices.all(func(c): return str(c.label).length() <= 4 and not c.has("picture"))
 		"sound_boxes":
 			return item.has("count")
 		"magic_wand":
 			return t == "drag_letter"
-		"spin_words", "combo_lock", "word_search", "crossword":
+		"spin_words", "combo_lock", "word_search", "crossword", "word_match":
 			return t == style
 		"syllable_train":
 			return t == "order_tiles" and variant == "syllables"
+		"jumble":   # spell the pictured word from its jumbled letters
+			return t == "order_tiles" and variant == "letters"
 		"sentence_builder":
 			return t == "order_tiles" and variant == "sentence"
 		"story_shuffle":
@@ -134,26 +145,33 @@ static func accepts(style: String, item: Dictionary) -> bool:
 					and str(item.get("sub_skill", "")) == SkillCatalog.LIT_COMP
 		"read_make":
 			return t == "tap_choice" and n >= 2 and choices.all(func(c): return c.has("spot"))
-		"echo_reading":
-			return story or t == "echo"
 	return false
 
 
-## True when the style draws the question itself (page styles only change the story page).
+## True when the style draws the question itself.
 static func shows(style: String, item: Dictionary) -> bool:
-	if style == "echo_reading":
-		return str(item.get("task_type", "")) == "echo"
 	return accepts(style, item)
+
+
+## True when a lesson in `style` takes `item`: the style can show it and, for OWN_QUESTIONS, it was written
+## for that game.
+static func lesson_takes(style: String, item: Dictionary) -> bool:
+	return accepts(style, item) and (not OWN_QUESTIONS.has(style) or str(item.get("variant", "")) == style)
+
+
+## The walking scene a style plays on ("meadow", "riverbank"), or "" for the world's usual landscape.
+static func scene_of(style: String) -> String:
+	return str(SCENES.get(style, ""))
 
 
 ## A new task node for `item` in `style`. Same calls as the lesson task scenes:
 ## setup(item), signal answered(answer, ms), try_again(chosen), show_result(chosen, answer).
 static func make(style: String, item: Dictionary) -> Control:
 	var task: Control
-	if SCENES.has(style):
-		task = (load(SCENES[style]) as PackedScene).instantiate()
+	if TASK_SCENES.has(style):
+		task = (load(TASK_SCENES[style]) as PackedScene).instantiate()
 	else:
-		task = (load((DIR % ("echo" if style == "echo_reading" else style))) as GDScript).new()
+		task = (load(DIR % style) as GDScript).new()
 	if style == "syllable_train":
 		task.set("look", "train")
 	return task

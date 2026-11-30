@@ -69,7 +69,9 @@
    "recovery": false,
    "hint": "Isipin ang lasa ng hinog na mangga. Parang ano ito?",
    "explain": "Ang matamis ay parang asukal. Maalat naman ang asin.",
-   "tier": 2
+   "tier": 2,
+   "base": "vo4-01",
+   "difficulty": 2
   },
   {
    "id": "vo4-02",
@@ -104,7 +106,8 @@
    "recovery": false,
    "hint": "Bilangin ang isda sa bawat larawan: isa, dalawa, tatlo.",
    "explain": "Isa, dalawa, tatlo. Tatlong isda!",
-   "tier": 1
+   "tier": 1,
+   "difficulty": 2
   },
   {
    "id": "vo4-03",
@@ -139,7 +142,8 @@
    "recovery": false,
    "hint": "Bilangin ang bituin sa bawat larawan: isa, dalawa, tatlo, apat.",
    "explain": "Isa, dalawa, tatlo, apat. Apat na bituin!",
-   "tier": 1
+   "tier": 1,
+   "difficulty": 2
   },
   {
    "id": "vo4-04",
@@ -166,7 +170,8 @@
    "recovery": false,
    "hint": "Alin ang prutas? Ang prutas ay nagpapalakas ng katawan.",
    "explain": "Ang mansanas ay prutas. Nagpapalakas ito ng katawan.",
-   "tier": 2
+   "tier": 2,
+   "difficulty": 1
   },
   {
    "id": "vo4-05",
@@ -198,7 +203,9 @@
    "recovery": false,
    "hint": "Aling hayop ang lumalangoy?",
    "explain": "Ang isda ay nakatira sa tubig. Lumalangoy ito.",
-   "tier": 1
+   "tier": 1,
+   "base": "vo4-05",
+   "difficulty": 2
   },
   {
    "id": "vo4-06",
@@ -227,7 +234,9 @@
    "recovery": false,
    "hint": "Ano ang sinasabi natin kapag may tumulong sa atin?",
    "explain": "Kapag may tumulong sa iyo, sabihin: Salamat po.",
-   "tier": 1
+   "tier": 1,
+   "base": "vo4-06",
+   "difficulty": 2
   },
   {
    "id": "vo4-07",
@@ -256,7 +265,9 @@
    "recovery": false,
    "hint": "Ano ang sinasabi natin kapag may nagawa tayong mali sa iba?",
    "explain": "Kapag may nabangga ka, sabihin: Pasensya na po.",
-   "tier": 2
+   "tier": 2,
+   "base": "vo4-07",
+   "difficulty": 2
   },
   {
    "id": "vo4-08",
@@ -285,7 +296,9 @@
    "recovery": false,
    "hint": "Ang salitang naglalarawan ay nagsasabi kung ano ang itsura ng isang bagay.",
    "explain": "Ang maganda ay naglalarawan. Ang bahay ay bagay, at ang tumakbo ay kilos.",
-   "tier": 2
+   "tier": 2,
+   "base": "vo4-08",
+   "difficulty": 2
   },
   {
    "id": "fl4-01",
@@ -309,7 +322,8 @@
    "recovery": false,
    "tier": 1,
    "hint": "Nagsisimula ang pangungusap sa malaking titik at nagtatapos sa tuldok.",
-   "explain": "Ang tamang ayos: Ang balangay ay mahabang bangka."
+   "explain": "Ang tamang ayos: Ang balangay ay mahabang bangka.",
+   "difficulty": 2
   },
   {
    "id": "fl4-02",
@@ -333,7 +347,8 @@
    "recovery": false,
    "tier": 1,
    "hint": "Nagsisimula ang pangungusap sa malaking titik at nagtatapos sa tuldok.",
-   "explain": "Ang tamang ayos: Nagdidilig si Rico ng halaman."
+   "explain": "Ang tamang ayos: Nagdidilig si Rico ng halaman.",
+   "difficulty": 2
   },
   {
    "id": "fl4-03",
@@ -356,7 +371,8 @@
    "recovery": false,
    "tier": 1,
    "hint": "Nagsisimula ang pangungusap sa malaking titik at nagtatapos sa tuldok.",
-   "explain": "Ang tamang ayos: Bumuhos ang malakas na ulan."
+   "explain": "Ang tamang ayos: Bumuhos ang malakas na ulan.",
+   "difficulty": 2
   },
   {
    "id": "fl4-04",
@@ -380,7 +396,8 @@
    "recovery": false,
    "tier": 2,
    "hint": "Nagsisimula ang pangungusap sa malaking titik at nagtatapos sa tuldok.",
-   "explain": "Ang tamang ayos: Masaya ang mga bata sa palaruan."
+   "explain": "Ang tamang ayos: Masaya ang mga bata sa palaruan.",
+   "difficulty": 2
   },
   {
    "id": "fl4-05",
@@ -410,7 +427,9 @@
    "recovery": false,
    "tier": 2,
    "hint": "Basahin muli ang pangungusap. Aling salita ang bagay?",
-   "explain": "Ang buo: Uminom sila ng mainit na tsokolate."
+   "explain": "Ang buo: Uminom sila ng mainit na tsokolate.",
+   "base": "fl4-05",
+   "difficulty": 2
   },
   {
    "id": "fl4-06",
@@ -441,7 +460,9 @@
    "recovery": false,
    "tier": 1,
    "hint": "Basahin muli ang pangungusap. Aling salita ang bagay?",
-   "explain": "Ang buo: Lumalangoy ang isda sa tubig."
+   "explain": "Ang buo: Lumalangoy ang isda sa tubig.",
+   "base": "fl4-06",
+   "difficulty": 2
   },
   {
    "id": "fl4-07",
@@ -472,7 +493,9 @@
    "recovery": false,
    "tier": 1,
    "hint": "Basahin muli ang pangungusap. Aling salita ang bagay?",
-   "explain": "Ang buo: Sumisikat ang araw sa umaga."
+   "explain": "Ang buo: Sumisikat ang araw sa umaga.",
+   "base": "fl4-07",
+   "difficulty": 2
   },
   {
    "id": "fl4-08",
@@ -496,7 +519,8 @@
    "recovery": false,
    "tier": 2,
    "hint": "Nagsisimula ang pangungusap sa malaking titik at nagtatapos sa tuldok.",
-   "explain": "Ang tamang ayos: Pumitas sila ng hinog na mangga."
+   "explain": "Ang tamang ayos: Pumitas sila ng hinog na mangga.",
+   "difficulty": 2
   },
   {
    "id": "lc4-01",
@@ -529,7 +553,9 @@
    "recovery": false,
    "hint": "Saan sumasakay ang maraming tao para maglayag sa dagat?",
    "explain": "Sabi sa kuwento: Ang balangay ay mahabang bangka.",
-   "tier": 1
+   "tier": 1,
+   "base": "lc4-01",
+   "difficulty": 2
   },
   {
    "id": "lc4-02",
@@ -559,7 +585,9 @@
    "recovery": false,
    "hint": "Ang balangay ay galing sa matibay na puno.",
    "explain": "Sabi sa kuwento: Gawa ito sa matibay na kahoy.",
-   "tier": 1
+   "tier": 1,
+   "base": "lc4-02",
+   "difficulty": 2
   },
   {
    "id": "lc4-03",
@@ -589,7 +617,9 @@
    "recovery": false,
    "hint": "Saan inilalagay ang mga lumang bagay para makita ng lahat?",
    "explain": "Sabi sa kuwento: Makikita pa rin ang balangay sa museo ng Butuan.",
-   "tier": 2
+   "tier": 2,
+   "base": "lc4-03",
+   "difficulty": 2
   },
   {
    "id": "lc4-04",
@@ -619,7 +649,9 @@
    "recovery": false,
    "hint": "Pakinggan ang huling pangungusap ng kuwento.",
    "explain": "Sabi sa kuwento: Ipinagmamalaki ito ng mga taga-Butuan.",
-   "tier": 2
+   "tier": 2,
+   "base": "lc4-04",
+   "difficulty": 2
   },
   {
    "id": "lc4-05",
@@ -649,7 +681,9 @@
    "recovery": false,
    "hint": "Hindi ito umaga at hindi rin gabi.",
    "explain": "Sabi sa kuwento: Isang hapon, biglang dumilim ang langit.",
-   "tier": 1
+   "tier": 1,
+   "base": "lc4-05",
+   "difficulty": 2
   },
   {
    "id": "lc4-06",
@@ -679,7 +713,9 @@
    "recovery": false,
    "hint": "Ano ang sinabi ni Nanay kay Mila?",
    "explain": "Sabi ni Nanay: Mila, umuwi ka na! Uulan na!",
-   "tier": 2
+   "tier": 2,
+   "base": "lc4-06",
+   "difficulty": 2
   },
   {
    "id": "lc4-07",
@@ -709,7 +745,9 @@
    "recovery": false,
    "hint": "Kailan bumuhos ang ulan: bago o pagkatapos makauwi ni Mila?",
    "explain": "Sabi sa kuwento: Pagdating niya, saka bumuhos ang ulan. Nakauwi siya bago umulan.",
-   "tier": 2
+   "tier": 2,
+   "base": "lc4-07",
+   "difficulty": 2
   },
   {
    "id": "lc4-08",
@@ -746,7 +784,8 @@
    "recovery": false,
    "tier": 2,
    "hint": "Ano ang unang nangyari? Doon magsimula.",
-   "explain": "Una: Dumilim ang langit."
+   "explain": "Una: Dumilim ang langit.",
+   "difficulty": 1
   },
   {
    "id": "lc4-09",
@@ -776,7 +815,9 @@
    "recovery": false,
    "hint": "Sino ang batang kasama ni Lolo tuwing Sabado?",
    "explain": "Sabi sa kuwento: Tuwing Sabado, tinutulungan siya ni Rico.",
-   "tier": 1
+   "tier": 1,
+   "base": "lc4-09",
+   "difficulty": 2
   },
   {
    "id": "lc4-10",
@@ -806,7 +847,9 @@
    "recovery": false,
    "hint": "Anong araw sila nagdidilig ng mga halaman?",
    "explain": "Sabi sa kuwento: Tuwing Sabado, tinutulungan siya ni Rico.",
-   "tier": 1
+   "tier": 1,
+   "base": "lc4-10",
+   "difficulty": 2
   },
   {
    "id": "lc4-11",
@@ -836,7 +879,9 @@
    "recovery": false,
    "hint": "Bilangin gamit ang lahat ng daliri mo.",
    "explain": "Sabi sa kuwento: Pumitas sila ng sampung mangga.",
-   "tier": 2
+   "tier": 2,
+   "base": "lc4-11",
+   "difficulty": 2
   },
   {
    "id": "lc4-12",
@@ -866,7 +911,9 @@
    "recovery": false,
    "hint": "Natuwa ang mga kapitbahay. Bakit kaya?",
    "explain": "Sabi sa kuwento: Ibinahagi nila ang mga mangga sa mga kapitbahay.",
-   "tier": 2
+   "tier": 2,
+   "base": "lc4-12",
+   "difficulty": 2
   },
   {
    "id": "vo4-09",
@@ -895,7 +942,9 @@
    ],
    "answer": "pulot",
    "recovery": false,
-   "tier": 1
+   "tier": 1,
+   "base": "vo4-09",
+   "difficulty": 2
   },
   {
    "id": "vo4-10",
@@ -927,7 +976,9 @@
    ],
    "answer": "ball",
    "recovery": false,
-   "tier": 1
+   "tier": 1,
+   "base": "vo4-10",
+   "difficulty": 2
   },
   {
    "id": "vo4-11",
@@ -956,7 +1007,9 @@
    ],
    "answer": "masipag",
    "recovery": false,
-   "tier": 2
+   "tier": 2,
+   "base": "vo4-11",
+   "difficulty": 2
   },
   {
    "id": "vo4-12",
@@ -985,7 +1038,9 @@
    ],
    "answer": "trabaho",
    "recovery": false,
-   "tier": 2
+   "tier": 2,
+   "base": "vo4-12",
+   "difficulty": 2
   },
   {
    "id": "fl4-09",
@@ -1009,7 +1064,8 @@
    "recovery": false,
    "tier": 1,
    "hint": "Nagsisimula ang pangungusap sa malaking titik at nagtatapos sa tuldok.",
-   "explain": "Ang tamang ayos: Nagbabasa ang bata ng aklat."
+   "explain": "Ang tamang ayos: Nagbabasa ang bata ng aklat.",
+   "difficulty": 2
   },
   {
    "id": "fl4-10",
@@ -1033,7 +1089,8 @@
    "recovery": false,
    "tier": 2,
    "hint": "Nagsisimula ang pangungusap sa malaking titik at nagtatapos sa tuldok.",
-   "explain": "Ang tamang ayos: Sumulat si Ana sa kanyang kuwaderno."
+   "explain": "Ang tamang ayos: Sumulat si Ana sa kanyang kuwaderno.",
+   "difficulty": 2
   },
   {
    "id": "fl4-11",
@@ -1057,7 +1114,8 @@
    "recovery": false,
    "tier": 2,
    "hint": "Nagsisimula ang pangungusap sa malaking titik at nagtatapos sa tuldok.",
-   "explain": "Ang tamang ayos: Tumunog ang kampana sa paaralan kanina."
+   "explain": "Ang tamang ayos: Tumunog ang kampana sa paaralan kanina.",
+   "difficulty": 2
   },
   {
    "id": "fl4-12",
@@ -1087,7 +1145,9 @@
    "recovery": false,
    "tier": 2,
    "hint": "Basahin muli ang pangungusap. Aling salita ang bagay?",
-   "explain": "Ang buo: Nagsusulat ako gamit ang lapis."
+   "explain": "Ang buo: Nagsusulat ako gamit ang lapis.",
+   "base": "fl4-12",
+   "difficulty": 2
   },
   {
    "id": "vo4-13",
@@ -1122,7 +1182,8 @@
    ],
    "answer": "5",
    "recovery": false,
-   "tier": 1
+   "tier": 1,
+   "difficulty": 2
   },
   {
    "id": "vo4-14",
@@ -1151,7 +1212,9 @@
    ],
    "answer": "hugas",
    "recovery": false,
-   "tier": 1
+   "tier": 1,
+   "base": "vo4-14",
+   "difficulty": 2
   },
   {
    "id": "vo4-15",
@@ -1183,7 +1246,9 @@
    ],
    "answer": "carabao",
    "recovery": false,
-   "tier": 1
+   "tier": 1,
+   "base": "vo4-15",
+   "difficulty": 2
   },
   {
    "id": "vo4-16",
@@ -1212,7 +1277,9 @@
    ],
    "answer": "pulot",
    "recovery": false,
-   "tier": 1
+   "tier": 1,
+   "base": "vo4-16",
+   "difficulty": 2
   },
   {
    "id": "vo4-17",
@@ -1247,7 +1314,8 @@
    ],
    "answer": "5",
    "recovery": false,
-   "tier": 2
+   "tier": 2,
+   "difficulty": 2
   },
   {
    "id": "vo4-18",
@@ -1276,7 +1344,9 @@
    ],
    "answer": "walang",
    "recovery": false,
-   "tier": 2
+   "tier": 2,
+   "base": "vo4-18",
+   "difficulty": 2
   },
   {
    "id": "vo4-19",
@@ -1305,7 +1375,9 @@
    ],
    "answer": "matangkad",
    "recovery": false,
-   "tier": 2
+   "tier": 2,
+   "base": "vo4-19",
+   "difficulty": 2
   },
   {
    "id": "vo4-20",
@@ -1337,7 +1409,9 @@
    ],
    "answer": "chair",
    "recovery": false,
-   "tier": 2
+   "tier": 2,
+   "base": "vo4-20",
+   "difficulty": 2
   },
   {
    "id": "fl4-13",
@@ -1360,7 +1434,8 @@
    "recovery": false,
    "tier": 1,
    "hint": "Nagsisimula ang pangungusap sa malaking titik at nagtatapos sa tuldok.",
-   "explain": "Ang tamang ayos: Naglilinis kami ng aming silid."
+   "explain": "Ang tamang ayos: Naglilinis kami ng aming silid.",
+   "difficulty": 2
   },
   {
    "id": "fl4-14",
@@ -1384,7 +1459,8 @@
    "recovery": false,
    "tier": 1,
    "hint": "Nagsisimula ang pangungusap sa malaking titik at nagtatapos sa tuldok.",
-   "explain": "Ang tamang ayos: Nagtanim si Lolo ng mais."
+   "explain": "Ang tamang ayos: Nagtanim si Lolo ng mais.",
+   "difficulty": 2
   },
   {
    "id": "fl4-15",
@@ -1415,7 +1491,9 @@
    "recovery": false,
    "tier": 1,
    "hint": "Basahin muli ang pangungusap. Aling salita ang bagay?",
-   "explain": "Ang buo: Ang kalabaw ay tumutulong sa bukid."
+   "explain": "Ang buo: Ang kalabaw ay tumutulong sa bukid.",
+   "base": "fl4-15",
+   "difficulty": 2
   },
   {
    "id": "fl4-16",
@@ -1446,7 +1524,9 @@
    "recovery": false,
    "tier": 1,
    "hint": "Basahin muli ang pangungusap. Aling salita ang bagay?",
-   "explain": "Ang buo: Gumamit ako ng payong dahil umuulan."
+   "explain": "Ang buo: Gumamit ako ng payong dahil umuulan.",
+   "base": "fl4-16",
+   "difficulty": 2
   },
   {
    "id": "fl4-17",
@@ -1470,7 +1550,8 @@
    "recovery": false,
    "tier": 2,
    "hint": "Nagsisimula ang pangungusap sa malaking titik at nagtatapos sa tuldok.",
-   "explain": "Ang tamang ayos: Pumila ang mga bata sa labas."
+   "explain": "Ang tamang ayos: Pumila ang mga bata sa labas.",
+   "difficulty": 2
   },
   {
    "id": "fl4-18",
@@ -1494,7 +1575,8 @@
    "recovery": false,
    "tier": 2,
    "hint": "Nagsisimula ang pangungusap sa malaking titik at nagtatapos sa tuldok.",
-   "explain": "Ang tamang ayos: Binasa ni Titser ang isang kuwento."
+   "explain": "Ang tamang ayos: Binasa ni Titser ang isang kuwento.",
+   "difficulty": 2
   },
   {
    "id": "fl4-19",
@@ -1524,7 +1606,9 @@
    "recovery": false,
    "tier": 2,
    "hint": "Basahin muli ang pangungusap. Aling salita ang bagay?",
-   "explain": "Ang buo: Maaga akong gumising para pumasok sa paaralan."
+   "explain": "Ang buo: Maaga akong gumising para pumasok sa paaralan.",
+   "base": "fl4-19",
+   "difficulty": 2
   },
   {
    "id": "fl4-20",
@@ -1554,7 +1638,9 @@
    "recovery": false,
    "tier": 2,
    "hint": "Basahin muli ang pangungusap. Aling salita ang bagay?",
-   "explain": "Ang buo: Itinapon ko ang balat ng saging sa basurahan."
+   "explain": "Ang buo: Itinapon ko ang balat ng saging sa basurahan.",
+   "base": "fl4-20",
+   "difficulty": 2
   },
   {
    "id": "lc4-13",
@@ -1584,7 +1670,9 @@
    ],
    "answer": "lapis",
    "recovery": false,
-   "tier": 1
+   "tier": 1,
+   "base": "lc4-13",
+   "difficulty": 2
   },
   {
    "id": "lc4-14",
@@ -1614,7 +1702,9 @@
    ],
    "answer": "ben",
    "recovery": false,
-   "tier": 1
+   "tier": 1,
+   "base": "lc4-14",
+   "difficulty": 2
   },
   {
    "id": "lc4-15",
@@ -1644,7 +1734,9 @@
    ],
    "answer": "kuwaderno",
    "recovery": false,
-   "tier": 2
+   "tier": 2,
+   "base": "lc4-15",
+   "difficulty": 2
   },
   {
    "id": "lc4-16",
@@ -1674,7 +1766,9 @@
    ],
    "answer": "pagsusulit",
    "recovery": false,
-   "tier": 2
+   "tier": 2,
+   "base": "lc4-16",
+   "difficulty": 2
   },
   {
    "id": "lc4-17",
@@ -1704,7 +1798,9 @@
    ],
    "answer": "kumain",
    "recovery": false,
-   "tier": 1
+   "tier": 1,
+   "base": "lc4-17",
+   "difficulty": 2
   },
   {
    "id": "lc4-18",
@@ -1734,7 +1830,9 @@
    ],
    "answer": "sabon",
    "recovery": false,
-   "tier": 1
+   "tier": 1,
+   "base": "lc4-18",
+   "difficulty": 2
   },
   {
    "id": "lc4-19",
@@ -1764,7 +1862,9 @@
    ],
    "answer": "tuwalya",
    "recovery": false,
-   "tier": 1
+   "tier": 1,
+   "base": "lc4-19",
+   "difficulty": 2
   },
   {
    "id": "lc4-20",
@@ -1794,13 +1894,15 @@
    ],
    "answer": "sakit",
    "recovery": false,
-   "tier": 2
+   "tier": 2,
+   "base": "lc4-20",
+   "difficulty": 2
   },
   {
    "id": "xb-rm4-01",
-   "sub_skill": "literal_comprehension",
+   "sub_skill": "fluency",
    "level": 4,
-   "competency": "RL1CAT-I-2a",
+   "competency": "RL1CAT-I-1",
    "language": "fil-placeholder",
    "task_type": "tap_choice",
    "prompt": "Basahin, saka gawin ito.",
@@ -1829,13 +1931,14 @@
    ],
    "answer": "on",
    "hint": "Basahin muli ang pangungusap. Saan ito ilalagay?",
-   "explain": "Ang pusa ay nasa ibabaw ng mesa."
+   "explain": "Ang pusa ay nasa ibabaw ng mesa.",
+   "difficulty": 2
   },
   {
    "id": "xb-rm4-02",
-   "sub_skill": "literal_comprehension",
+   "sub_skill": "fluency",
    "level": 4,
-   "competency": "RL1CAT-I-2a",
+   "competency": "RL1CAT-I-1",
    "language": "fil-placeholder",
    "task_type": "tap_choice",
    "prompt": "Basahin, saka gawin ito.",
@@ -1864,13 +1967,14 @@
    ],
    "answer": "on",
    "hint": "Basahin muli ang pangungusap. Saan ito ilalagay?",
-   "explain": "Ang aso ay nasa ibabaw ng upuan."
+   "explain": "Ang aso ay nasa ibabaw ng upuan.",
+   "difficulty": 2
   },
   {
    "id": "xb-rm4-03",
-   "sub_skill": "literal_comprehension",
+   "sub_skill": "fluency",
    "level": 4,
-   "competency": "RL1CAT-I-2a",
+   "competency": "RL1CAT-I-1",
    "language": "fil-placeholder",
    "task_type": "tap_choice",
    "prompt": "Basahin, saka gawin ito.",
@@ -1899,13 +2003,14 @@
    ],
    "answer": "beside",
    "hint": "Basahin muli ang pangungusap. Saan ito ilalagay?",
-   "explain": "Ang bola ay nasa tabi ng kahon."
+   "explain": "Ang bola ay nasa tabi ng kahon.",
+   "difficulty": 3
   },
   {
    "id": "xb-rm4-04",
-   "sub_skill": "literal_comprehension",
+   "sub_skill": "fluency",
    "level": 4,
-   "competency": "RL1CAT-I-2a",
+   "competency": "RL1CAT-I-1",
    "language": "fil-placeholder",
    "task_type": "tap_choice",
    "prompt": "Basahin, saka gawin ito.",
@@ -1934,13 +2039,14 @@
    ],
    "answer": "on",
    "hint": "Basahin muli ang pangungusap. Saan ito ilalagay?",
-   "explain": "Ang ibon ay nasa ibabaw ng bahay."
+   "explain": "Ang ibon ay nasa ibabaw ng bahay.",
+   "difficulty": 2
   },
   {
    "id": "xb-rm4-05",
-   "sub_skill": "literal_comprehension",
+   "sub_skill": "fluency",
    "level": 4,
-   "competency": "RL1CAT-I-2a",
+   "competency": "RL1CAT-I-1",
    "language": "fil-placeholder",
    "task_type": "tap_choice",
    "prompt": "Basahin, saka gawin ito.",
@@ -1964,13 +2070,14 @@
    ],
    "answer": "beside",
    "hint": "Basahin muli ang pangungusap. Saan ito ilalagay?",
-   "explain": "Ang palaka ay nasa tabi ng puno."
+   "explain": "Ang palaka ay nasa tabi ng puno.",
+   "difficulty": 1
   },
   {
    "id": "xb-rm4-06",
-   "sub_skill": "literal_comprehension",
+   "sub_skill": "fluency",
    "level": 4,
-   "competency": "RL1CAT-I-2a",
+   "competency": "RL1CAT-I-1",
    "language": "fil-placeholder",
    "task_type": "tap_choice",
    "prompt": "Basahin, saka gawin ito.",
@@ -1994,13 +2101,14 @@
    ],
    "answer": "inside",
    "hint": "Basahin muli ang pangungusap. Saan ito ilalagay?",
-   "explain": "Ang manok ay nasa loob ng bangka."
+   "explain": "Ang manok ay nasa loob ng bangka.",
+   "difficulty": 1
   },
   {
    "id": "xb-rm4-07",
-   "sub_skill": "literal_comprehension",
+   "sub_skill": "fluency",
    "level": 4,
-   "competency": "RL1CAT-I-2a",
+   "competency": "RL1CAT-I-1",
    "language": "fil-placeholder",
    "task_type": "tap_choice",
    "prompt": "Basahin, saka gawin ito.",
@@ -2029,13 +2137,14 @@
    ],
    "answer": "on",
    "hint": "Basahin muli ang pangungusap. Saan ito ilalagay?",
-   "explain": "Ang kuneho ay nasa ibabaw ng bag."
+   "explain": "Ang kuneho ay nasa ibabaw ng bag.",
+   "difficulty": 2
   },
   {
    "id": "xb-rm4-08",
-   "sub_skill": "literal_comprehension",
+   "sub_skill": "fluency",
    "level": 4,
-   "competency": "RL1CAT-I-2a",
+   "competency": "RL1CAT-I-1",
    "language": "fil-placeholder",
    "task_type": "tap_choice",
    "prompt": "Basahin, saka gawin ito.",
@@ -2059,7 +2168,8 @@
    ],
    "answer": "inside",
    "hint": "Basahin muli ang pangungusap. Saan ito ilalagay?",
-   "explain": "Ang daga ay nasa loob ng kubo."
+   "explain": "Ang daga ay nasa loob ng kubo.",
+   "difficulty": 1
   },
   {
    "id": "xb-sd4-01",
@@ -2096,7 +2206,9 @@
    ],
    "answer": "mouse",
    "hint": "Basahin ang bawat palatandaan. Alin ang bagay sa lahat?",
-   "explain": "Napakaliit nito. Malambot ang balahibo nito."
+   "explain": "Napakaliit nito. Malambot ang balahibo nito.",
+   "base": "xb-sd4-01",
+   "difficulty": 2
   },
   {
    "id": "xb-sd4-02",
@@ -2133,7 +2245,9 @@
    ],
    "answer": "cat",
    "hint": "Basahin ang bawat palatandaan. Alin ang bagay sa lahat?",
-   "explain": "Mahaba ang buntot nito. Nakaaakyat ito sa puno."
+   "explain": "Mahaba ang buntot nito. Nakaaakyat ito sa puno.",
+   "base": "xb-sd4-02",
+   "difficulty": 2
   },
   {
    "id": "xb-sd4-03",
@@ -2170,7 +2284,9 @@
    ],
    "answer": "rabbit",
    "hint": "Basahin ang bawat palatandaan. Alin ang bagay sa lahat?",
-   "explain": "Apat ang paa nito. Napakaliit nito."
+   "explain": "Apat ang paa nito. Napakaliit nito.",
+   "base": "xb-sd4-03",
+   "difficulty": 2
   },
   {
    "id": "xb-sd4-04",
@@ -2207,7 +2323,9 @@
    ],
    "answer": "mouse",
    "hint": "Basahin ang bawat palatandaan. Alin ang bagay sa lahat?",
-   "explain": "Napakaliit nito. Malambot ang balahibo nito."
+   "explain": "Napakaliit nito. Malambot ang balahibo nito.",
+   "base": "xb-sd4-04",
+   "difficulty": 2
   },
   {
    "id": "xb-ss4-01",
@@ -2244,7 +2362,8 @@
    ],
    "answer": "e0|e1|e2|e3",
    "hint": "Ano ang unang nangyari?",
-   "explain": "Kumuha si Lito ng lapis. Isinulat niya ang pangalan niya. Ipinakita niya ito sa guro. Ngumiti ang guro."
+   "explain": "Kumuha si Lito ng lapis. Isinulat niya ang pangalan niya. Ipinakita niya ito sa guro. Ngumiti ang guro.",
+   "difficulty": 2
   },
   {
    "id": "xb-ss4-02",
@@ -2281,7 +2400,8 @@
    ],
    "answer": "e0|e1|e2|e3",
    "hint": "Ano ang unang nangyari?",
-   "explain": "Nagtanim ng mais ang magsasaka. Dinilig ng ulan ang mais. Tumaas ang mais. Inani ng magsasaka ang mais."
+   "explain": "Nagtanim ng mais ang magsasaka. Dinilig ng ulan ang mais. Tumaas ang mais. Inani ng magsasaka ang mais.",
+   "difficulty": 2
   },
   {
    "id": "xb-ss4-03",
@@ -2318,7 +2438,8 @@
    ],
    "answer": "e0|e1|e2|e3",
    "hint": "Ano ang unang nangyari?",
-   "explain": "Isinuot ni Mia ang sapatos. Naglakad siya papunta sa parke. Naglaro siya sa duyan. Umuwi siya sa bahay."
+   "explain": "Isinuot ni Mia ang sapatos. Naglakad siya papunta sa parke. Naglaro siya sa duyan. Umuwi siya sa bahay.",
+   "difficulty": 2
   },
   {
    "id": "xb-ss4-04",
@@ -2354,7 +2475,8 @@
    ],
    "answer": "e0|e1|e2|e3",
    "hint": "Ano ang unang nangyari?",
-   "explain": "Nakakita ang ibon ng sanga. Gumawa ito ng pugad. Nangitlog ito ng tatlo. Napisa ang tatlong sisiw."
+   "explain": "Nakakita ang ibon ng sanga. Gumawa ito ng pugad. Nangitlog ito ng tatlo. Napisa ang tatlong sisiw.",
+   "difficulty": 2
   },
   {
    "id": "xb-ws4-01",
@@ -2383,7 +2505,8 @@
    ],
    "hint": "Hanapin ang unang titik, saka tumingin pakanan at pababa.",
    "explain": "Ito ay bag.",
-   "picture": "bag"
+   "picture": "bag",
+   "difficulty": 3
   },
   {
    "id": "xb-ws4-02",
@@ -2412,7 +2535,8 @@
    ],
    "hint": "Hanapin ang unang titik, saka tumingin pakanan at pababa.",
    "explain": "Ito ay oso.",
-   "picture": "bear"
+   "picture": "bear",
+   "difficulty": 3
   },
   {
    "id": "xb-ws4-03",
@@ -2441,7 +2565,8 @@
    ],
    "hint": "Hanapin ang unang titik, saka tumingin pakanan at pababa.",
    "explain": "Ito ay bus.",
-   "picture": "bus"
+   "picture": "bus",
+   "difficulty": 3
   },
   {
    "id": "xb-ws4-04",
@@ -2470,7 +2595,8 @@
    ],
    "hint": "Hanapin ang unang titik, saka tumingin pakanan at pababa.",
    "explain": "Ito ay aso.",
-   "picture": "dog"
+   "picture": "dog",
+   "difficulty": 3
   },
   {
    "id": "xb-ws4-05",
@@ -2499,7 +2625,8 @@
    ],
    "hint": "Hanapin ang unang titik, saka tumingin pakanan at pababa.",
    "explain": "Ito ay bola.",
-   "picture": "ball"
+   "picture": "ball",
+   "difficulty": 3
   },
   {
    "id": "xb-ws4-06",
@@ -2528,7 +2655,8 @@
    ],
    "hint": "Hanapin ang unang titik, saka tumingin pakanan at pababa.",
    "explain": "Ito ay lobo.",
-   "picture": "balloon"
+   "picture": "balloon",
+   "difficulty": 3
   },
   {
    "id": "xb-cw4-01",
@@ -2568,7 +2696,8 @@
    ],
    "answer": "BAG|BUS",
    "hint": "Sabihin nang dahan-dahan ang pangalan ng larawan.",
-   "explain": "bag, bus"
+   "explain": "bag, bus",
+   "difficulty": 1
   },
   {
    "id": "xb-cw4-02",
@@ -2608,7 +2737,8 @@
    ],
    "answer": "BAG|ASO",
    "hint": "Sabihin nang dahan-dahan ang pangalan ng larawan.",
-   "explain": "bag, aso"
+   "explain": "bag, aso",
+   "difficulty": 1
   },
   {
    "id": "xb-cw4-03",
@@ -2648,7 +2778,8 @@
    ],
    "answer": "BAG|BOLA",
    "hint": "Sabihin nang dahan-dahan ang pangalan ng larawan.",
-   "explain": "bag, bola"
+   "explain": "bag, bola",
+   "difficulty": 1
   },
   {
    "id": "xb-cw4-04",
@@ -2688,7 +2819,3640 @@
    ],
    "answer": "BAG|LOBO",
    "hint": "Sabihin nang dahan-dahan ang pangalan ng larawan.",
-   "explain": "bag, lobo"
+   "explain": "bag, lobo",
+   "difficulty": 1
+  },
+  {
+   "id": "xb-cx4-01",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "crossword",
+   "prompt": "Punan ang mga salita ng mga larawan.",
+   "tts_text": "Punan ang mga salita ng mga larawan.",
+   "recovery": false,
+   "tier": 1,
+   "words": [
+    {
+     "word": "BAKA",
+     "picture": "cow",
+     "row": 0,
+     "col": 0,
+     "down": false
+    },
+    {
+     "word": "BABOY",
+     "picture": "pig",
+     "row": 0,
+     "col": 0,
+     "down": true
+    }
+   ],
+   "letters": [
+    "L",
+    "B",
+    "K",
+    "I",
+    "O",
+    "Y",
+    "A"
+   ],
+   "answer": "BAKA|BABOY",
+   "hint": "Sabihin nang dahan-dahan ang pangalan ng larawan.",
+   "explain": "baka, baboy",
+   "difficulty": 2
+  },
+  {
+   "id": "xb-cx4-02",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "crossword",
+   "prompt": "Punan ang mga salita ng mga larawan.",
+   "tts_text": "Punan ang mga salita ng mga larawan.",
+   "recovery": false,
+   "tier": 1,
+   "words": [
+    {
+     "word": "AHAS",
+     "picture": "snake",
+     "row": 1,
+     "col": 0,
+     "down": false
+    },
+    {
+     "word": "MAIS",
+     "picture": "corn",
+     "row": 0,
+     "col": 0,
+     "down": true
+    }
+   ],
+   "letters": [
+    "E",
+    "M",
+    "H",
+    "A",
+    "S",
+    "I",
+    "O"
+   ],
+   "answer": "AHAS|MAIS",
+   "hint": "Sabihin nang dahan-dahan ang pangalan ng larawan.",
+   "explain": "ahas, mais",
+   "difficulty": 1
+  },
+  {
+   "id": "xb-cx4-03",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "crossword",
+   "prompt": "Punan ang mga salita ng mga larawan.",
+   "tts_text": "Punan ang mga salita ng mga larawan.",
+   "recovery": false,
+   "tier": 1,
+   "words": [
+    {
+     "word": "DAGA",
+     "picture": "mouse",
+     "row": 1,
+     "col": 0,
+     "down": false
+    },
+    {
+     "word": "BABOY",
+     "picture": "pig",
+     "row": 0,
+     "col": 1,
+     "down": true
+    },
+    {
+     "word": "TASA",
+     "picture": "cup",
+     "row": 0,
+     "col": 3,
+     "down": true
+    }
+   ],
+   "letters": [
+    "T",
+    "B",
+    "Y",
+    "S",
+    "O",
+    "I",
+    "A",
+    "D",
+    "U",
+    "G"
+   ],
+   "answer": "DAGA|BABOY|TASA",
+   "hint": "Sabihin nang dahan-dahan ang pangalan ng larawan.",
+   "explain": "daga, baboy, tasa",
+   "difficulty": 3
+  },
+  {
+   "id": "xb-cx4-04",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "crossword",
+   "prompt": "Punan ang mga salita ng mga larawan.",
+   "tts_text": "Punan ang mga salita ng mga larawan.",
+   "recovery": false,
+   "tier": 1,
+   "words": [
+    {
+     "word": "ARAW",
+     "picture": "sun",
+     "row": 1,
+     "col": 0,
+     "down": false
+    },
+    {
+     "word": "PATO",
+     "picture": "duck",
+     "row": 0,
+     "col": 0,
+     "down": true
+    },
+    {
+     "word": "KAHON",
+     "picture": "box",
+     "row": 0,
+     "col": 2,
+     "down": true
+    }
+   ],
+   "letters": [
+    "O",
+    "T",
+    "R",
+    "W",
+    "P",
+    "U",
+    "N",
+    "A",
+    "K",
+    "S",
+    "H"
+   ],
+   "answer": "ARAW|PATO|KAHON",
+   "hint": "Sabihin nang dahan-dahan ang pangalan ng larawan.",
+   "explain": "araw, pato, kahon",
+   "difficulty": 3
+  },
+  {
+   "id": "xb-wx4-01",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "word_search",
+   "prompt": "Hanapin ang salita sa mga titik.",
+   "tts_text": "Hanapin ang salita sa mga titik. bag",
+   "recovery": false,
+   "tier": 1,
+   "grid": [
+    "SNPY",
+    "SWHB",
+    "DRYA",
+    "TODG"
+   ],
+   "answer": "BAG",
+   "at": [
+    1,
+    3,
+    1
+   ],
+   "hint": "Hanapin ang unang titik, saka tumingin pakanan at pababa.",
+   "explain": "Ito ay bag.",
+   "picture": "bag",
+   "difficulty": 1
+  },
+  {
+   "id": "xb-wx4-02",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "word_search",
+   "prompt": "Hanapin ang salita sa mga titik.",
+   "tts_text": "Hanapin ang salita sa mga titik. oso",
+   "recovery": false,
+   "tier": 1,
+   "grid": [
+    "OEKR",
+    "SKDU",
+    "IOSO",
+    "IOHG"
+   ],
+   "answer": "OSO",
+   "at": [
+    2,
+    1,
+    0
+   ],
+   "hint": "Hanapin ang unang titik, saka tumingin pakanan at pababa.",
+   "explain": "Ito ay oso.",
+   "picture": "bear",
+   "difficulty": 1
+  },
+  {
+   "id": "xb-wx4-03",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "word_search",
+   "prompt": "Hanapin ang salita sa mga titik.",
+   "tts_text": "Hanapin ang salita sa mga titik. bus",
+   "recovery": false,
+   "tier": 1,
+   "grid": [
+    "BUSE",
+    "BDIE",
+    "AWND",
+    "AEAM"
+   ],
+   "answer": "BUS",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "hint": "Hanapin ang unang titik, saka tumingin pakanan at pababa.",
+   "explain": "Ito ay bus.",
+   "picture": "bus",
+   "difficulty": 1
+  },
+  {
+   "id": "xb-wm4-01",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "word_search",
+   "prompt": "Hanapin ang salita sa mga titik.",
+   "tts_text": "Hanapin ang salita sa mga titik. bola",
+   "recovery": false,
+   "tier": 1,
+   "grid": [
+    "KBGYY",
+    "DBEUU",
+    "BOLAY",
+    "BWWBS",
+    "PATMS"
+   ],
+   "answer": "BOLA",
+   "at": [
+    2,
+    0,
+    0
+   ],
+   "hint": "Hanapin ang unang titik, saka tumingin pakanan at pababa.",
+   "explain": "Ito ay bola.",
+   "picture": "ball",
+   "difficulty": 2
+  },
+  {
+   "id": "xb-wm4-02",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "word_search",
+   "prompt": "Hanapin ang salita sa mga titik.",
+   "tts_text": "Hanapin ang salita sa mga titik. lobo",
+   "recovery": false,
+   "tier": 1,
+   "grid": [
+    "TLOBO",
+    "DGRWD",
+    "AWLGS",
+    "OWIIE",
+    "NRRYR"
+   ],
+   "answer": "LOBO",
+   "at": [
+    0,
+    1,
+    0
+   ],
+   "hint": "Hanapin ang unang titik, saka tumingin pakanan at pababa.",
+   "explain": "Ito ay lobo.",
+   "picture": "balloon",
+   "difficulty": 2
+  },
+  {
+   "id": "xb-wm4-03",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "word_search",
+   "prompt": "Hanapin ang salita sa mga titik.",
+   "tts_text": "Hanapin ang salita sa mga titik. ibon",
+   "recovery": false,
+   "tier": 1,
+   "grid": [
+    "GMSGA",
+    "MBIMD",
+    "UABAB",
+    "UBOUE",
+    "LUNWH"
+   ],
+   "answer": "IBON",
+   "at": [
+    1,
+    2,
+    1
+   ],
+   "hint": "Hanapin ang unang titik, saka tumingin pakanan at pababa.",
+   "explain": "Ito ay ibon.",
+   "picture": "bird",
+   "difficulty": 2
+  },
+  {
+   "id": "xb-sx4-01",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2b",
+   "language": "fil-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Ayusin ang kuwento.",
+   "tts_text": "Ayusin ang kuwento.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "sequence",
+   "tiles": [
+    {
+     "id": "e0",
+     "text": "Nagising si Ana.",
+     "picture": "sun"
+    },
+    {
+     "id": "e1",
+     "text": "Kumain siya ng almusal.",
+     "picture": "bread"
+    },
+    {
+     "id": "e2",
+     "text": "Pumasok siya sa paaralan.",
+     "picture": "bag"
+    }
+   ],
+   "answer": "e0|e1|e2",
+   "hint": "Ano ang unang nangyari?",
+   "explain": "Nagising si Ana. Kumain siya ng almusal. Pumasok siya sa paaralan.",
+   "difficulty": 1
+  },
+  {
+   "id": "xb-sx4-02",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2b",
+   "language": "fil-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Ayusin ang kuwento.",
+   "tts_text": "Ayusin ang kuwento.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "sequence",
+   "tiles": [
+    {
+     "id": "e0",
+     "text": "Itinanim ang buto."
+    },
+    {
+     "id": "e1",
+     "text": "Dinilig ito araw-araw.",
+     "picture": "water"
+    },
+    {
+     "id": "e2",
+     "text": "Namulaklak ito.",
+     "picture": "flower"
+    }
+   ],
+   "answer": "e0|e1|e2",
+   "hint": "Ano ang unang nangyari?",
+   "explain": "Itinanim ang buto. Dinilig ito araw-araw. Namulaklak ito.",
+   "difficulty": 1
+  },
+  {
+   "id": "xb-sx4-03",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2b",
+   "language": "fil-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Ayusin ang kuwento.",
+   "tts_text": "Ayusin ang kuwento.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "sequence",
+   "tiles": [
+    {
+     "id": "e0",
+     "text": "Nangitlog ang manok.",
+     "picture": "hen"
+    },
+    {
+     "id": "e1",
+     "text": "Nabasag ang itlog."
+    },
+    {
+     "id": "e2",
+     "text": "Lumabas ang sisiw."
+    }
+   ],
+   "answer": "e0|e1|e2",
+   "hint": "Ano ang unang nangyari?",
+   "explain": "Nangitlog ang manok. Nabasag ang itlog. Lumabas ang sisiw.",
+   "difficulty": 1
+  },
+  {
+   "id": "xb-sx4-04",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2b",
+   "language": "fil-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Ayusin ang kuwento.",
+   "tts_text": "Ayusin ang kuwento.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "sequence",
+   "tiles": [
+    {
+     "id": "e0",
+     "text": "Dumating ang maitim na ulap.",
+     "picture": "cloud"
+    },
+    {
+     "id": "e1",
+     "text": "Umulan nang malakas.",
+     "picture": "umbrella"
+    },
+    {
+     "id": "e2",
+     "text": "Sumikat ang araw.",
+     "picture": "sun"
+    }
+   ],
+   "answer": "e0|e1|e2",
+   "hint": "Ano ang unang nangyari?",
+   "explain": "Dumating ang maitim na ulap. Umulan nang malakas. Sumikat ang araw.",
+   "difficulty": 1
+  },
+  {
+   "id": "xb-sl4-01",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2b",
+   "language": "fil-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Ayusin ang kuwento.",
+   "tts_text": "Ayusin ang kuwento.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "sequence",
+   "tiles": [
+    {
+     "id": "e0",
+     "text": "Nagtanim si Ben ng buto.",
+     "picture": "flower"
+    },
+    {
+     "id": "e1",
+     "text": "Dinilig niya ito araw-araw.",
+     "picture": "water"
+    },
+    {
+     "id": "e2",
+     "text": "May lumabas na maliit na dahon.",
+     "picture": "leaf"
+    },
+    {
+     "id": "e3",
+     "text": "Tumaas ang halaman.",
+     "picture": "tree"
+    },
+    {
+     "id": "e4",
+     "text": "Namukadkad ang pulang bulaklak.",
+     "picture": "flower"
+    }
+   ],
+   "answer": "e0|e1|e2|e3|e4",
+   "hint": "Ano ang unang nangyari?",
+   "explain": "Nagtanim si Ben ng buto. Dinilig niya ito araw-araw. May lumabas na maliit na dahon. Tumaas ang halaman. Namukadkad ang pulang bulaklak.",
+   "difficulty": 3
+  },
+  {
+   "id": "xb-sl4-02",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2b",
+   "language": "fil-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Ayusin ang kuwento.",
+   "tts_text": "Ayusin ang kuwento.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "sequence",
+   "tiles": [
+    {
+     "id": "e0",
+     "text": "Gutom si Ana."
+    },
+    {
+     "id": "e1",
+     "text": "Kumuha siya ng saging.",
+     "picture": "banana"
+    },
+    {
+     "id": "e2",
+     "text": "Binalatan niya ang saging.",
+     "picture": "banana"
+    },
+    {
+     "id": "e3",
+     "text": "Kinain niya ito lahat."
+    },
+    {
+     "id": "e4",
+     "text": "Itinapon niya ang balat sa basurahan."
+    }
+   ],
+   "answer": "e0|e1|e2|e3|e4",
+   "hint": "Ano ang unang nangyari?",
+   "explain": "Gutom si Ana. Kumuha siya ng saging. Binalatan niya ang saging. Kinain niya ito lahat. Itinapon niya ang balat sa basurahan.",
+   "difficulty": 3
+  },
+  {
+   "id": "xb-sl4-03",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2b",
+   "language": "fil-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Ayusin ang kuwento.",
+   "tts_text": "Ayusin ang kuwento.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "sequence",
+   "tiles": [
+    {
+     "id": "e0",
+     "text": "Nangitlog ang inahin.",
+     "picture": "hen"
+    },
+    {
+     "id": "e1",
+     "text": "Uminit ang itlog."
+    },
+    {
+     "id": "e2",
+     "text": "Nabasag ang itlog."
+    },
+    {
+     "id": "e3",
+     "text": "Lumabas ang sisiw.",
+     "picture": "bird"
+    },
+    {
+     "id": "e4",
+     "text": "Naglakad ang sisiw kasama ang inahin.",
+     "picture": "hen"
+    }
+   ],
+   "answer": "e0|e1|e2|e3|e4",
+   "hint": "Ano ang unang nangyari?",
+   "explain": "Nangitlog ang inahin. Uminit ang itlog. Nabasag ang itlog. Lumabas ang sisiw. Naglakad ang sisiw kasama ang inahin.",
+   "difficulty": 3
+  },
+  {
+   "id": "vo4-01-e",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-2b",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Ano ang ibig sabihin ng matamis?",
+   "tts_text": "Matamis ang hinog na mangga. Ano ang ibig sabihin ng matamis?",
+   "sentence": "Matamis ang hinog na mangga.",
+   "choices": [
+    {
+     "id": "asukal",
+     "label": "parang asukal"
+    },
+    {
+     "id": "asin",
+     "label": "parang asin"
+    }
+   ],
+   "answer": "asukal",
+   "recovery": false,
+   "hint": "Isipin ang lasa ng hinog na mangga. Parang ano ito?",
+   "explain": "Ang matamis ay parang asukal. Maalat naman ang asin.",
+   "tier": 2,
+   "base": "vo4-01",
+   "difficulty": 1
+  },
+  {
+   "id": "vo4-01-h",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-2b",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Ano ang ibig sabihin ng matamis?",
+   "tts_text": "Matamis ang hinog na mangga. Ano ang ibig sabihin ng matamis?",
+   "sentence": "Matamis ang hinog na mangga.",
+   "choices": [
+    {
+     "id": "asin",
+     "label": "parang asin"
+    },
+    {
+     "id": "cat",
+     "label": "pusa"
+    },
+    {
+     "id": "asukal",
+     "label": "parang asukal"
+    },
+    {
+     "id": "yelo",
+     "label": "parang yelo"
+    }
+   ],
+   "answer": "asukal",
+   "recovery": false,
+   "hint": "Isipin ang lasa ng hinog na mangga. Parang ano ito?",
+   "explain": "Ang matamis ay parang asukal. Maalat naman ang asin.",
+   "tier": 2,
+   "base": "vo4-01",
+   "difficulty": 3
+  },
+  {
+   "id": "vo4-05-e",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-4",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Alin ang nakatira sa tubig?",
+   "tts_text": "Alin ang nakatira sa tubig?",
+   "choices": [
+    {
+     "id": "dog",
+     "picture": "dog",
+     "say": "aso"
+    },
+    {
+     "id": "fish",
+     "picture": "fish",
+     "say": "isda"
+    }
+   ],
+   "answer": "fish",
+   "recovery": false,
+   "hint": "Aling hayop ang lumalangoy?",
+   "explain": "Ang isda ay nakatira sa tubig. Lumalangoy ito.",
+   "tier": 1,
+   "base": "vo4-05",
+   "difficulty": 1
+  },
+  {
+   "id": "vo4-05-h",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-4",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Alin ang nakatira sa tubig?",
+   "tts_text": "Alin ang nakatira sa tubig?",
+   "choices": [
+    {
+     "id": "bird",
+     "picture": "bird",
+     "say": "ibon"
+    },
+    {
+     "id": "dog",
+     "picture": "dog",
+     "say": "aso"
+    },
+    {
+     "id": "fish",
+     "picture": "fish",
+     "say": "isda"
+    },
+    {
+     "id": "hen",
+     "picture": "hen",
+     "say": "manok"
+    }
+   ],
+   "answer": "fish",
+   "recovery": false,
+   "hint": "Aling hayop ang lumalangoy?",
+   "explain": "Ang isda ay nakatira sa tubig. Lumalangoy ito.",
+   "tier": 1,
+   "base": "vo4-05",
+   "difficulty": 3
+  },
+  {
+   "id": "vo4-06-e",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-4",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Tinulungan ka ng kaibigan mo. Ano ang sasabihin mo?",
+   "tts_text": "Tinulungan ka ng kaibigan mo. Ano ang sasabihin mo?",
+   "choices": [
+    {
+     "id": "salamat",
+     "label": "Salamat po."
+    },
+    {
+     "id": "alis",
+     "label": "Umalis ka."
+    }
+   ],
+   "answer": "salamat",
+   "recovery": false,
+   "hint": "Ano ang sinasabi natin kapag may tumulong sa atin?",
+   "explain": "Kapag may tumulong sa iyo, sabihin: Salamat po.",
+   "tier": 1,
+   "base": "vo4-06",
+   "difficulty": 1
+  },
+  {
+   "id": "vo4-06-h",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-4",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Tinulungan ka ng kaibigan mo. Ano ang sasabihin mo?",
+   "tts_text": "Tinulungan ka ng kaibigan mo. Ano ang sasabihin mo?",
+   "choices": [
+    {
+     "id": "ayoko",
+     "label": "Ayoko."
+    },
+    {
+     "id": "hat",
+     "label": "sumbrero"
+    },
+    {
+     "id": "salamat",
+     "label": "Salamat po."
+    },
+    {
+     "id": "alis",
+     "label": "Umalis ka."
+    }
+   ],
+   "answer": "salamat",
+   "recovery": false,
+   "hint": "Ano ang sinasabi natin kapag may tumulong sa atin?",
+   "explain": "Kapag may tumulong sa iyo, sabihin: Salamat po.",
+   "tier": 1,
+   "base": "vo4-06",
+   "difficulty": 3
+  },
+  {
+   "id": "vo4-07-e",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-4",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Nabangga mo ang kaklase mo. Ano ang sasabihin mo?",
+   "tts_text": "Nabangga mo ang kaklase mo. Ano ang sasabihin mo?",
+   "choices": [
+    {
+     "id": "pasensya",
+     "label": "Pasensya na po."
+    },
+    {
+     "id": "salamat",
+     "label": "Salamat."
+    }
+   ],
+   "answer": "pasensya",
+   "recovery": false,
+   "hint": "Ano ang sinasabi natin kapag may nagawa tayong mali sa iba?",
+   "explain": "Kapag may nabangga ka, sabihin: Pasensya na po.",
+   "tier": 2,
+   "base": "vo4-07",
+   "difficulty": 1
+  },
+  {
+   "id": "vo4-07-h",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-4",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Nabangga mo ang kaklase mo. Ano ang sasabihin mo?",
+   "tts_text": "Nabangga mo ang kaklase mo. Ano ang sasabihin mo?",
+   "choices": [
+    {
+     "id": "salamat",
+     "label": "Salamat."
+    },
+    {
+     "id": "umaga",
+     "label": "Magandang umaga."
+    },
+    {
+     "id": "cat",
+     "label": "pusa"
+    },
+    {
+     "id": "pasensya",
+     "label": "Pasensya na po."
+    }
+   ],
+   "answer": "pasensya",
+   "recovery": false,
+   "hint": "Ano ang sinasabi natin kapag may nagawa tayong mali sa iba?",
+   "explain": "Kapag may nabangga ka, sabihin: Pasensya na po.",
+   "tier": 2,
+   "base": "vo4-07",
+   "difficulty": 3
+  },
+  {
+   "id": "vo4-08-e",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-2b",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Alin ang salitang naglalarawan?",
+   "tts_text": "Alin ang salitang naglalarawan? Bahay, maganda, o tumakbo?",
+   "choices": [
+    {
+     "id": "bahay",
+     "label": "bahay"
+    },
+    {
+     "id": "maganda",
+     "label": "maganda"
+    }
+   ],
+   "answer": "maganda",
+   "recovery": false,
+   "hint": "Ang salitang naglalarawan ay nagsasabi kung ano ang itsura ng isang bagay.",
+   "explain": "Ang maganda ay naglalarawan. Ang bahay ay bagay, at ang tumakbo ay kilos.",
+   "tier": 2,
+   "base": "vo4-08",
+   "difficulty": 1
+  },
+  {
+   "id": "vo4-08-h",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-I-2b",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Alin ang salitang naglalarawan?",
+   "tts_text": "Alin ang salitang naglalarawan? Bahay, maganda, o tumakbo?",
+   "choices": [
+    {
+     "id": "bahay",
+     "label": "bahay"
+    },
+    {
+     "id": "hen",
+     "label": "manok"
+    },
+    {
+     "id": "tumakbo",
+     "label": "tumakbo"
+    },
+    {
+     "id": "maganda",
+     "label": "maganda"
+    }
+   ],
+   "answer": "maganda",
+   "recovery": false,
+   "hint": "Ang salitang naglalarawan ay nagsasabi kung ano ang itsura ng isang bagay.",
+   "explain": "Ang maganda ay naglalarawan. Ang bahay ay bagay, at ang tumakbo ay kilos.",
+   "tier": 2,
+   "base": "vo4-08",
+   "difficulty": 3
+  },
+  {
+   "id": "fl4-05-e",
+   "sub_skill": "fluency",
+   "level": 4,
+   "competency": "RL1PWS-I-5",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Ano ang kulang?",
+   "tts_text": "Uminom sila ng mainit na ano? Piliin ang tamang salita.",
+   "sentence": "Uminom sila ng mainit na ___.",
+   "choices": [
+    {
+     "id": "tsokolate",
+     "label": "tsokolate"
+    },
+    {
+     "id": "bato",
+     "label": "bato"
+    }
+   ],
+   "answer": "tsokolate",
+   "recovery": false,
+   "tier": 2,
+   "hint": "Basahin muli ang pangungusap. Aling salita ang bagay?",
+   "explain": "Ang buo: Uminom sila ng mainit na tsokolate.",
+   "base": "fl4-05",
+   "difficulty": 1
+  },
+  {
+   "id": "fl4-05-h",
+   "sub_skill": "fluency",
+   "level": 4,
+   "competency": "RL1PWS-I-5",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Ano ang kulang?",
+   "tts_text": "Uminom sila ng mainit na ano? Piliin ang tamang salita.",
+   "sentence": "Uminom sila ng mainit na ___.",
+   "choices": [
+    {
+     "id": "bato",
+     "label": "bato"
+    },
+    {
+     "id": "sapatos",
+     "label": "sapatos"
+    },
+    {
+     "id": "tsokolate",
+     "label": "tsokolate"
+    },
+    {
+     "id": "ear",
+     "label": "tainga"
+    }
+   ],
+   "answer": "tsokolate",
+   "recovery": false,
+   "tier": 2,
+   "hint": "Basahin muli ang pangungusap. Aling salita ang bagay?",
+   "explain": "Ang buo: Uminom sila ng mainit na tsokolate.",
+   "base": "fl4-05",
+   "difficulty": 3
+  },
+  {
+   "id": "fl4-06-e",
+   "sub_skill": "fluency",
+   "level": 4,
+   "competency": "RL1PWS-I-5",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Ano ang kulang?",
+   "tts_text": "Lumalangoy ang isda sa ano? Piliin ang tamang salita.",
+   "picture": "fish",
+   "sentence": "Lumalangoy ang isda sa ___.",
+   "choices": [
+    {
+     "id": "tubig",
+     "label": "tubig"
+    },
+    {
+     "id": "bahay",
+     "label": "bahay"
+    }
+   ],
+   "answer": "tubig",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Basahin muli ang pangungusap. Aling salita ang bagay?",
+   "explain": "Ang buo: Lumalangoy ang isda sa tubig.",
+   "base": "fl4-06",
+   "difficulty": 1
+  },
+  {
+   "id": "fl4-06-h",
+   "sub_skill": "fluency",
+   "level": 4,
+   "competency": "RL1PWS-I-5",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Ano ang kulang?",
+   "tts_text": "Lumalangoy ang isda sa ano? Piliin ang tamang salita.",
+   "picture": "fish",
+   "sentence": "Lumalangoy ang isda sa ___.",
+   "choices": [
+    {
+     "id": "puno",
+     "label": "puno"
+    },
+    {
+     "id": "ear",
+     "label": "tainga"
+    },
+    {
+     "id": "tubig",
+     "label": "tubig"
+    },
+    {
+     "id": "bahay",
+     "label": "bahay"
+    }
+   ],
+   "answer": "tubig",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Basahin muli ang pangungusap. Aling salita ang bagay?",
+   "explain": "Ang buo: Lumalangoy ang isda sa tubig.",
+   "base": "fl4-06",
+   "difficulty": 3
+  },
+  {
+   "id": "fl4-07-e",
+   "sub_skill": "fluency",
+   "level": 4,
+   "competency": "RL1PWS-I-5",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Ano ang kulang?",
+   "tts_text": "Sumisikat ang araw sa ano? Piliin ang tamang salita.",
+   "picture": "sun",
+   "sentence": "Sumisikat ang araw sa ___.",
+   "choices": [
+    {
+     "id": "gabi",
+     "label": "gabi"
+    },
+    {
+     "id": "umaga",
+     "label": "umaga"
+    }
+   ],
+   "answer": "umaga",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Basahin muli ang pangungusap. Aling salita ang bagay?",
+   "explain": "Ang buo: Sumisikat ang araw sa umaga.",
+   "base": "fl4-07",
+   "difficulty": 1
+  },
+  {
+   "id": "fl4-07-h",
+   "sub_skill": "fluency",
+   "level": 4,
+   "competency": "RL1PWS-I-5",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Ano ang kulang?",
+   "tts_text": "Sumisikat ang araw sa ano? Piliin ang tamang salita.",
+   "picture": "sun",
+   "sentence": "Sumisikat ang araw sa ___.",
+   "choices": [
+    {
+     "id": "cloud",
+     "label": "ulap"
+    },
+    {
+     "id": "gabi",
+     "label": "gabi"
+    },
+    {
+     "id": "umaga",
+     "label": "umaga"
+    },
+    {
+     "id": "hatinggabi",
+     "label": "hatinggabi"
+    }
+   ],
+   "answer": "umaga",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Basahin muli ang pangungusap. Aling salita ang bagay?",
+   "explain": "Ang buo: Sumisikat ang araw sa umaga.",
+   "base": "fl4-07",
+   "difficulty": 3
+  },
+  {
+   "id": "lc4-01-e",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-3a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "p4-balangay",
+   "prompt": "Ano ang balangay?",
+   "tts_text": "Ano ang balangay?",
+   "choices": [
+    {
+     "id": "bangka",
+     "picture": "boat",
+     "say": "isang mahabang bangka"
+    },
+    {
+     "id": "bahay",
+     "picture": "house",
+     "say": "isang malaking bahay"
+    }
+   ],
+   "answer": "bangka",
+   "recovery": false,
+   "hint": "Saan sumasakay ang maraming tao para maglayag sa dagat?",
+   "explain": "Sabi sa kuwento: Ang balangay ay mahabang bangka.",
+   "tier": 1,
+   "base": "lc4-01",
+   "difficulty": 1
+  },
+  {
+   "id": "lc4-01-h",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-3a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "p4-balangay",
+   "prompt": "Ano ang balangay?",
+   "tts_text": "Ano ang balangay?",
+   "choices": [
+    {
+     "id": "proud",
+     "label": "Ipinagmamalaki nila ito."
+    },
+    {
+     "id": "bangka",
+     "picture": "boat",
+     "say": "isang mahabang bangka"
+    },
+    {
+     "id": "bahay",
+     "picture": "house",
+     "say": "isang malaking bahay"
+    },
+    {
+     "id": "puno",
+     "picture": "tree",
+     "say": "isang matandang puno"
+    }
+   ],
+   "answer": "bangka",
+   "recovery": false,
+   "hint": "Saan sumasakay ang maraming tao para maglayag sa dagat?",
+   "explain": "Sabi sa kuwento: Ang balangay ay mahabang bangka.",
+   "tier": 1,
+   "base": "lc4-01",
+   "difficulty": 3
+  },
+  {
+   "id": "lc4-02-e",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-3a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "p4-balangay",
+   "prompt": "Saan gawa ang balangay?",
+   "tts_text": "Saan gawa ang balangay?",
+   "choices": [
+    {
+     "id": "bato",
+     "label": "bato"
+    },
+    {
+     "id": "kahoy",
+     "label": "kahoy"
+    }
+   ],
+   "answer": "kahoy",
+   "recovery": false,
+   "hint": "Ang balangay ay galing sa matibay na puno.",
+   "explain": "Sabi sa kuwento: Gawa ito sa matibay na kahoy.",
+   "tier": 1,
+   "base": "lc4-02",
+   "difficulty": 1
+  },
+  {
+   "id": "lc4-02-h",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-3a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "p4-balangay",
+   "prompt": "Saan gawa ang balangay?",
+   "tts_text": "Saan gawa ang balangay?",
+   "choices": [
+    {
+     "id": "kahoy",
+     "label": "kahoy"
+    },
+    {
+     "id": "papel",
+     "label": "papel"
+    },
+    {
+     "id": "bato",
+     "label": "bato"
+    },
+    {
+     "id": "puno",
+     "picture": "tree",
+     "say": "isang matandang puno"
+    }
+   ],
+   "answer": "kahoy",
+   "recovery": false,
+   "hint": "Ang balangay ay galing sa matibay na puno.",
+   "explain": "Sabi sa kuwento: Gawa ito sa matibay na kahoy.",
+   "tier": 1,
+   "base": "lc4-02",
+   "difficulty": 3
+  },
+  {
+   "id": "lc4-03-e",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-3a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "p4-balangay",
+   "prompt": "Saan makikita ngayon ang balangay?",
+   "tts_text": "Saan makikita ngayon ang balangay?",
+   "choices": [
+    {
+     "id": "paaralan",
+     "label": "sa paaralan"
+    },
+    {
+     "id": "museo",
+     "label": "sa museo ng Butuan"
+    }
+   ],
+   "answer": "museo",
+   "recovery": false,
+   "hint": "Saan inilalagay ang mga lumang bagay para makita ng lahat?",
+   "explain": "Sabi sa kuwento: Makikita pa rin ang balangay sa museo ng Butuan.",
+   "tier": 2,
+   "base": "lc4-03",
+   "difficulty": 1
+  },
+  {
+   "id": "lc4-03-h",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-3a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "p4-balangay",
+   "prompt": "Saan makikita ngayon ang balangay?",
+   "tts_text": "Saan makikita ngayon ang balangay?",
+   "choices": [
+    {
+     "id": "puno",
+     "picture": "tree",
+     "say": "isang matandang puno"
+    },
+    {
+     "id": "paaralan",
+     "label": "sa paaralan"
+    },
+    {
+     "id": "museo",
+     "label": "sa museo ng Butuan"
+    },
+    {
+     "id": "palengke",
+     "label": "sa palengke"
+    }
+   ],
+   "answer": "museo",
+   "recovery": false,
+   "hint": "Saan inilalagay ang mga lumang bagay para makita ng lahat?",
+   "explain": "Sabi sa kuwento: Makikita pa rin ang balangay sa museo ng Butuan.",
+   "tier": 2,
+   "base": "lc4-03",
+   "difficulty": 3
+  },
+  {
+   "id": "lc4-04-e",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2c",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "p4-balangay",
+   "prompt": "Ano ang nararamdaman ng mga taga-Butuan sa balangay?",
+   "tts_text": "Ano ang nararamdaman ng mga taga-Butuan sa balangay?",
+   "choices": [
+    {
+     "id": "proud",
+     "label": "Ipinagmamalaki nila ito."
+    },
+    {
+     "id": "galit",
+     "label": "Galit sila rito."
+    }
+   ],
+   "answer": "proud",
+   "recovery": false,
+   "hint": "Pakinggan ang huling pangungusap ng kuwento.",
+   "explain": "Sabi sa kuwento: Ipinagmamalaki ito ng mga taga-Butuan.",
+   "tier": 2,
+   "base": "lc4-04",
+   "difficulty": 1
+  },
+  {
+   "id": "lc4-04-h",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2c",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "p4-balangay",
+   "prompt": "Ano ang nararamdaman ng mga taga-Butuan sa balangay?",
+   "tts_text": "Ano ang nararamdaman ng mga taga-Butuan sa balangay?",
+   "choices": [
+    {
+     "id": "galit",
+     "label": "Galit sila rito."
+    },
+    {
+     "id": "puno",
+     "picture": "tree",
+     "say": "isang matandang puno"
+    },
+    {
+     "id": "proud",
+     "label": "Ipinagmamalaki nila ito."
+    },
+    {
+     "id": "takot",
+     "label": "Takot sila rito."
+    }
+   ],
+   "answer": "proud",
+   "recovery": false,
+   "hint": "Pakinggan ang huling pangungusap ng kuwento.",
+   "explain": "Sabi sa kuwento: Ipinagmamalaki ito ng mga taga-Butuan.",
+   "tier": 2,
+   "base": "lc4-04",
+   "difficulty": 3
+  },
+  {
+   "id": "lc4-05-e",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "p4-ulan",
+   "prompt": "Kailan nangyari ang kuwento?",
+   "tts_text": "Kailan nangyari ang kuwento?",
+   "choices": [
+    {
+     "id": "hapon",
+     "label": "isang hapon"
+    },
+    {
+     "id": "gabi",
+     "label": "isang gabi"
+    }
+   ],
+   "answer": "hapon",
+   "recovery": false,
+   "hint": "Hindi ito umaga at hindi rin gabi.",
+   "explain": "Sabi sa kuwento: Isang hapon, biglang dumilim ang langit.",
+   "tier": 1,
+   "base": "lc4-05",
+   "difficulty": 1
+  },
+  {
+   "id": "lc4-05-h",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "p4-ulan",
+   "prompt": "Kailan nangyari ang kuwento?",
+   "tts_text": "Kailan nangyari ang kuwento?",
+   "choices": [
+    {
+     "id": "uwi",
+     "label": "Nakauwi siya bago umulan."
+    },
+    {
+     "id": "gabi",
+     "label": "isang gabi"
+    },
+    {
+     "id": "hapon",
+     "label": "isang hapon"
+    },
+    {
+     "id": "umaga",
+     "label": "isang umaga"
+    }
+   ],
+   "answer": "hapon",
+   "recovery": false,
+   "hint": "Hindi ito umaga at hindi rin gabi.",
+   "explain": "Sabi sa kuwento: Isang hapon, biglang dumilim ang langit.",
+   "tier": 1,
+   "base": "lc4-05",
+   "difficulty": 3
+  },
+  {
+   "id": "lc4-06-e",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2f",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "p4-ulan",
+   "prompt": "Bakit tumakbo pauwi si Mila?",
+   "tts_text": "Bakit tumakbo pauwi si Mila?",
+   "choices": [
+    {
+     "id": "ulan",
+     "label": "Uulan na."
+    },
+    {
+     "id": "aso",
+     "label": "May humahabol na aso."
+    }
+   ],
+   "answer": "ulan",
+   "recovery": false,
+   "hint": "Ano ang sinabi ni Nanay kay Mila?",
+   "explain": "Sabi ni Nanay: Mila, umuwi ka na! Uulan na!",
+   "tier": 2,
+   "base": "lc4-06",
+   "difficulty": 1
+  },
+  {
+   "id": "lc4-06-h",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2f",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "p4-ulan",
+   "prompt": "Bakit tumakbo pauwi si Mila?",
+   "tts_text": "Bakit tumakbo pauwi si Mila?",
+   "choices": [
+    {
+     "id": "ulan",
+     "label": "Uulan na."
+    },
+    {
+     "id": "aso",
+     "label": "May humahabol na aso."
+    },
+    {
+     "id": "uwi",
+     "label": "Nakauwi siya bago umulan."
+    },
+    {
+     "id": "gutom",
+     "label": "Gutom na siya."
+    }
+   ],
+   "answer": "ulan",
+   "recovery": false,
+   "hint": "Ano ang sinabi ni Nanay kay Mila?",
+   "explain": "Sabi ni Nanay: Mila, umuwi ka na! Uulan na!",
+   "tier": 2,
+   "base": "lc4-06",
+   "difficulty": 3
+  },
+  {
+   "id": "lc4-07-e",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2f",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "p4-ulan",
+   "prompt": "Bakit hindi nabasa si Mila?",
+   "tts_text": "Bakit hindi nabasa si Mila?",
+   "choices": [
+    {
+     "id": "uwi",
+     "label": "Nakauwi siya bago umulan."
+    },
+    {
+     "id": "hindi",
+     "label": "Hindi umulan."
+    }
+   ],
+   "answer": "uwi",
+   "recovery": false,
+   "hint": "Kailan bumuhos ang ulan: bago o pagkatapos makauwi ni Mila?",
+   "explain": "Sabi sa kuwento: Pagdating niya, saka bumuhos ang ulan. Nakauwi siya bago umulan.",
+   "tier": 2,
+   "base": "lc4-07",
+   "difficulty": 1
+  },
+  {
+   "id": "lc4-07-h",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2f",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "p4-ulan",
+   "prompt": "Bakit hindi nabasa si Mila?",
+   "tts_text": "Bakit hindi nabasa si Mila?",
+   "choices": [
+    {
+     "id": "hindi",
+     "label": "Hindi umulan."
+    },
+    {
+     "id": "uwi",
+     "label": "Nakauwi siya bago umulan."
+    },
+    {
+     "id": "aso",
+     "label": "May humahabol na aso."
+    },
+    {
+     "id": "payong",
+     "label": "May payong siya."
+    }
+   ],
+   "answer": "uwi",
+   "recovery": false,
+   "hint": "Kailan bumuhos ang ulan: bago o pagkatapos makauwi ni Mila?",
+   "explain": "Sabi sa kuwento: Pagdating niya, saka bumuhos ang ulan. Nakauwi siya bago umulan.",
+   "tier": 2,
+   "base": "lc4-07",
+   "difficulty": 3
+  },
+  {
+   "id": "lc4-09-e",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "p4-hardin",
+   "prompt": "Sino ang tumutulong kay Lolo Pedro?",
+   "tts_text": "Sino ang tumutulong kay Lolo Pedro?",
+   "choices": [
+    {
+     "id": "rico",
+     "label": "Si Rico"
+    },
+    {
+     "id": "ben",
+     "label": "Si Ben"
+    }
+   ],
+   "answer": "rico",
+   "recovery": false,
+   "hint": "Sino ang batang kasama ni Lolo tuwing Sabado?",
+   "explain": "Sabi sa kuwento: Tuwing Sabado, tinutulungan siya ni Rico.",
+   "tier": 1,
+   "base": "lc4-09",
+   "difficulty": 1
+  },
+  {
+   "id": "lc4-09-h",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "p4-hardin",
+   "prompt": "Sino ang tumutulong kay Lolo Pedro?",
+   "tts_text": "Sino ang tumutulong kay Lolo Pedro?",
+   "choices": [
+    {
+     "id": "10",
+     "label": "sampu"
+    },
+    {
+     "id": "ben",
+     "label": "Si Ben"
+    },
+    {
+     "id": "mila",
+     "label": "Si Mila"
+    },
+    {
+     "id": "rico",
+     "label": "Si Rico"
+    }
+   ],
+   "answer": "rico",
+   "recovery": false,
+   "hint": "Sino ang batang kasama ni Lolo tuwing Sabado?",
+   "explain": "Sabi sa kuwento: Tuwing Sabado, tinutulungan siya ni Rico.",
+   "tier": 1,
+   "base": "lc4-09",
+   "difficulty": 3
+  },
+  {
+   "id": "lc4-10-e",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "p4-hardin",
+   "prompt": "Kailan tumutulong si Rico?",
+   "tts_text": "Kailan tumutulong si Rico?",
+   "choices": [
+    {
+     "id": "sabado",
+     "label": "tuwing Sabado"
+    },
+    {
+     "id": "gabi",
+     "label": "tuwing gabi"
+    }
+   ],
+   "answer": "sabado",
+   "recovery": false,
+   "hint": "Anong araw sila nagdidilig ng mga halaman?",
+   "explain": "Sabi sa kuwento: Tuwing Sabado, tinutulungan siya ni Rico.",
+   "tier": 1,
+   "base": "lc4-10",
+   "difficulty": 1
+  },
+  {
+   "id": "lc4-10-h",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "p4-hardin",
+   "prompt": "Kailan tumutulong si Rico?",
+   "tts_text": "Kailan tumutulong si Rico?",
+   "choices": [
+    {
+     "id": "lunes",
+     "label": "tuwing Lunes"
+    },
+    {
+     "id": "sabado",
+     "label": "tuwing Sabado"
+    },
+    {
+     "id": "5",
+     "label": "lima"
+    },
+    {
+     "id": "gabi",
+     "label": "tuwing gabi"
+    }
+   ],
+   "answer": "sabado",
+   "recovery": false,
+   "hint": "Anong araw sila nagdidilig ng mga halaman?",
+   "explain": "Sabi sa kuwento: Tuwing Sabado, tinutulungan siya ni Rico.",
+   "tier": 1,
+   "base": "lc4-10",
+   "difficulty": 3
+  },
+  {
+   "id": "lc4-11-e",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "p4-hardin",
+   "prompt": "Ilang mangga ang pinitas nila?",
+   "tts_text": "Ilang mangga ang pinitas nila?",
+   "choices": [
+    {
+     "id": "10",
+     "label": "sampu"
+    },
+    {
+     "id": "2",
+     "label": "dalawa"
+    }
+   ],
+   "answer": "10",
+   "recovery": false,
+   "hint": "Bilangin gamit ang lahat ng daliri mo.",
+   "explain": "Sabi sa kuwento: Pumitas sila ng sampung mangga.",
+   "tier": 2,
+   "base": "lc4-11",
+   "difficulty": 1
+  },
+  {
+   "id": "lc4-11-h",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "p4-hardin",
+   "prompt": "Ilang mangga ang pinitas nila?",
+   "tts_text": "Ilang mangga ang pinitas nila?",
+   "choices": [
+    {
+     "id": "10",
+     "label": "sampu"
+    },
+    {
+     "id": "ben",
+     "label": "Si Ben"
+    },
+    {
+     "id": "2",
+     "label": "dalawa"
+    },
+    {
+     "id": "5",
+     "label": "lima"
+    }
+   ],
+   "answer": "10",
+   "recovery": false,
+   "hint": "Bilangin gamit ang lahat ng daliri mo.",
+   "explain": "Sabi sa kuwento: Pumitas sila ng sampung mangga.",
+   "tier": 2,
+   "base": "lc4-11",
+   "difficulty": 3
+  },
+  {
+   "id": "lc4-12-e",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-3b",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "p4-hardin",
+   "prompt": "Ano ang ginawa nila sa mga mangga?",
+   "tts_text": "Ano ang ginawa nila sa mga mangga?",
+   "choices": [
+    {
+     "id": "bahagi",
+     "label": "Ibinahagi sa mga kapitbahay."
+    },
+    {
+     "id": "tago",
+     "label": "Itinago nilang lahat."
+    }
+   ],
+   "answer": "bahagi",
+   "recovery": false,
+   "hint": "Natuwa ang mga kapitbahay. Bakit kaya?",
+   "explain": "Sabi sa kuwento: Ibinahagi nila ang mga mangga sa mga kapitbahay.",
+   "tier": 2,
+   "base": "lc4-12",
+   "difficulty": 1
+  },
+  {
+   "id": "lc4-12-h",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-3b",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "p4-hardin",
+   "prompt": "Ano ang ginawa nila sa mga mangga?",
+   "tts_text": "Ano ang ginawa nila sa mga mangga?",
+   "choices": [
+    {
+     "id": "bahagi",
+     "label": "Ibinahagi sa mga kapitbahay."
+    },
+    {
+     "id": "tago",
+     "label": "Itinago nilang lahat."
+    },
+    {
+     "id": "tapon",
+     "label": "Itinapon nila."
+    },
+    {
+     "id": "5",
+     "label": "lima"
+    }
+   ],
+   "answer": "bahagi",
+   "recovery": false,
+   "hint": "Natuwa ang mga kapitbahay. Bakit kaya?",
+   "explain": "Sabi sa kuwento: Ibinahagi nila ang mga mangga sa mga kapitbahay.",
+   "tier": 2,
+   "base": "lc4-12",
+   "difficulty": 3
+  },
+  {
+   "id": "vo4-09-e",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-II-4",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Nahulog ang lapis ng kaklase mo. Ano ang gagawin mo?",
+   "tts_text": "Nahulog ang lapis ng kaklase mo. Ano ang gagawin mo?",
+   "hint": "Ano ang ginagawa ng mabuting kaklase?",
+   "explain": "Pinupulot natin ito at ibinibigay sa kanya.",
+   "choices": [
+    {
+     "id": "pulot",
+     "label": "Pulutin at ibigay sa kanya."
+    },
+    {
+     "id": "tago",
+     "label": "Itago ang lapis."
+    }
+   ],
+   "answer": "pulot",
+   "recovery": false,
+   "tier": 1,
+   "base": "vo4-09",
+   "difficulty": 1
+  },
+  {
+   "id": "vo4-09-h",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-II-4",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Nahulog ang lapis ng kaklase mo. Ano ang gagawin mo?",
+   "tts_text": "Nahulog ang lapis ng kaklase mo. Ano ang gagawin mo?",
+   "hint": "Ano ang ginagawa ng mabuting kaklase?",
+   "explain": "Pinupulot natin ito at ibinibigay sa kanya.",
+   "choices": [
+    {
+     "id": "tago",
+     "label": "Itago ang lapis."
+    },
+    {
+     "id": "cat",
+     "label": "pusa"
+    },
+    {
+     "id": "tawa",
+     "label": "Tawanan siya."
+    },
+    {
+     "id": "pulot",
+     "label": "Pulutin at ibigay sa kanya."
+    }
+   ],
+   "answer": "pulot",
+   "recovery": false,
+   "tier": 1,
+   "base": "vo4-09",
+   "difficulty": 3
+  },
+  {
+   "id": "vo4-10-e",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-II-4",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Alin ang bilog?",
+   "tts_text": "Alin ang hugis bilog?",
+   "hint": "Ang bilog ay walang kanto.",
+   "explain": "Ang bola ay bilog.",
+   "choices": [
+    {
+     "id": "book",
+     "picture": "book",
+     "say": "libro"
+    },
+    {
+     "id": "ball",
+     "picture": "ball",
+     "say": "bola"
+    }
+   ],
+   "answer": "ball",
+   "recovery": false,
+   "tier": 1,
+   "base": "vo4-10",
+   "difficulty": 1
+  },
+  {
+   "id": "vo4-10-h",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-II-4",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Alin ang bilog?",
+   "tts_text": "Alin ang hugis bilog?",
+   "hint": "Ang bilog ay walang kanto.",
+   "explain": "Ang bola ay bilog.",
+   "choices": [
+    {
+     "id": "book",
+     "picture": "book",
+     "say": "libro"
+    },
+    {
+     "id": "ball",
+     "picture": "ball",
+     "say": "bola"
+    },
+    {
+     "id": "box",
+     "picture": "box",
+     "say": "kahon"
+    },
+    {
+     "id": "pig",
+     "picture": "pig",
+     "say": "baboy"
+    }
+   ],
+   "answer": "ball",
+   "recovery": false,
+   "tier": 1,
+   "base": "vo4-10",
+   "difficulty": 3
+  },
+  {
+   "id": "vo4-11-e",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-II-2b",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Alin ang salitang naglalarawan?",
+   "tts_text": "Alin ang salitang naglalarawan?",
+   "hint": "Ang salitang naglalarawan ay nagsasabi kung ano ang isang tao o bagay.",
+   "explain": "Ang masipag ay naglalarawan sa isang tao.",
+   "choices": [
+    {
+     "id": "paaralan",
+     "label": "paaralan"
+    },
+    {
+     "id": "masipag",
+     "label": "masipag"
+    }
+   ],
+   "answer": "masipag",
+   "recovery": false,
+   "tier": 2,
+   "base": "vo4-11",
+   "difficulty": 1
+  },
+  {
+   "id": "vo4-11-h",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-II-2b",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Alin ang salitang naglalarawan?",
+   "tts_text": "Alin ang salitang naglalarawan?",
+   "hint": "Ang salitang naglalarawan ay nagsasabi kung ano ang isang tao o bagay.",
+   "explain": "Ang masipag ay naglalarawan sa isang tao.",
+   "choices": [
+    {
+     "id": "paaralan",
+     "label": "paaralan"
+    },
+    {
+     "id": "hen",
+     "label": "manok"
+    },
+    {
+     "id": "sumulat",
+     "label": "sumulat"
+    },
+    {
+     "id": "masipag",
+     "label": "masipag"
+    }
+   ],
+   "answer": "masipag",
+   "recovery": false,
+   "tier": 2,
+   "base": "vo4-11",
+   "difficulty": 3
+  },
+  {
+   "id": "vo4-12-e",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-II-2b",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Ano ang ibig sabihin ng masipag?",
+   "tts_text": "Ano ang ibig sabihin ng masipag?",
+   "hint": "Ang batang masipag ay laging tumutulong at gumagawa.",
+   "explain": "Ang masipag ay laging gumagawa nang mabuti.",
+   "choices": [
+    {
+     "id": "trabaho",
+     "label": "laging gumagawa nang mabuti"
+    },
+    {
+     "id": "iyak",
+     "label": "laging umiiyak"
+    }
+   ],
+   "answer": "trabaho",
+   "recovery": false,
+   "tier": 2,
+   "base": "vo4-12",
+   "difficulty": 1
+  },
+  {
+   "id": "vo4-12-h",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-II-2b",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Ano ang ibig sabihin ng masipag?",
+   "tts_text": "Ano ang ibig sabihin ng masipag?",
+   "hint": "Ang batang masipag ay laging tumutulong at gumagawa.",
+   "explain": "Ang masipag ay laging gumagawa nang mabuti.",
+   "choices": [
+    {
+     "id": "trabaho",
+     "label": "laging gumagawa nang mabuti"
+    },
+    {
+     "id": "tulog",
+     "label": "laging natutulog"
+    },
+    {
+     "id": "ant",
+     "label": "langgam"
+    },
+    {
+     "id": "iyak",
+     "label": "laging umiiyak"
+    }
+   ],
+   "answer": "trabaho",
+   "recovery": false,
+   "tier": 2,
+   "base": "vo4-12",
+   "difficulty": 3
+  },
+  {
+   "id": "fl4-12-e",
+   "sub_skill": "fluency",
+   "level": 4,
+   "competency": "RL1PWS-II-5",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Ano ang kulang?",
+   "tts_text": "Nagsusulat ako gamit ang ano? Piliin ang tamang salita.",
+   "sentence": "Nagsusulat ako gamit ang ___.",
+   "choices": [
+    {
+     "id": "kutsara",
+     "label": "kutsara"
+    },
+    {
+     "id": "lapis",
+     "label": "lapis"
+    }
+   ],
+   "answer": "lapis",
+   "recovery": false,
+   "tier": 2,
+   "hint": "Basahin muli ang pangungusap. Aling salita ang bagay?",
+   "explain": "Ang buo: Nagsusulat ako gamit ang lapis.",
+   "base": "fl4-12",
+   "difficulty": 1
+  },
+  {
+   "id": "fl4-12-h",
+   "sub_skill": "fluency",
+   "level": 4,
+   "competency": "RL1PWS-II-5",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Ano ang kulang?",
+   "tts_text": "Nagsusulat ako gamit ang ano? Piliin ang tamang salita.",
+   "sentence": "Nagsusulat ako gamit ang ___.",
+   "choices": [
+    {
+     "id": "kutsara",
+     "label": "kutsara"
+    },
+    {
+     "id": "ant",
+     "label": "langgam"
+    },
+    {
+     "id": "lapis",
+     "label": "lapis"
+    },
+    {
+     "id": "payong",
+     "label": "payong"
+    }
+   ],
+   "answer": "lapis",
+   "recovery": false,
+   "tier": 2,
+   "hint": "Basahin muli ang pangungusap. Aling salita ang bagay?",
+   "explain": "Ang buo: Nagsusulat ako gamit ang lapis.",
+   "base": "fl4-12",
+   "difficulty": 3
+  },
+  {
+   "id": "vo4-14-e",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-II-4",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Bago kumain, ano ang dapat mong gawin?",
+   "tts_text": "Bago kumain, ano ang dapat mong gawin?",
+   "hint": "Ano ang ginagawa natin para malinis ang kamay?",
+   "explain": "Bago kumain, maghugas ng kamay.",
+   "choices": [
+    {
+     "id": "hugas",
+     "label": "Maghugas ng kamay."
+    },
+    {
+     "id": "laro",
+     "label": "Maglaro sa labas."
+    }
+   ],
+   "answer": "hugas",
+   "recovery": false,
+   "tier": 1,
+   "base": "vo4-14",
+   "difficulty": 1
+  },
+  {
+   "id": "vo4-14-h",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-II-4",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Bago kumain, ano ang dapat mong gawin?",
+   "tts_text": "Bago kumain, ano ang dapat mong gawin?",
+   "hint": "Ano ang ginagawa natin para malinis ang kamay?",
+   "explain": "Bago kumain, maghugas ng kamay.",
+   "choices": [
+    {
+     "id": "hen",
+     "label": "manok"
+    },
+    {
+     "id": "laro",
+     "label": "Maglaro sa labas."
+    },
+    {
+     "id": "hugas",
+     "label": "Maghugas ng kamay."
+    },
+    {
+     "id": "tulog",
+     "label": "Matulog."
+    }
+   ],
+   "answer": "hugas",
+   "recovery": false,
+   "tier": 1,
+   "base": "vo4-14",
+   "difficulty": 3
+  },
+  {
+   "id": "vo4-15-e",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-II-4",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Alin ang hayop?",
+   "tts_text": "Alin ang hayop?",
+   "hint": "Ang hayop ay buhay at gumagalaw.",
+   "explain": "Ang kalabaw ay hayop.",
+   "choices": [
+    {
+     "id": "carabao",
+     "picture": "carabao",
+     "say": "kalabaw"
+    },
+    {
+     "id": "ball",
+     "picture": "ball",
+     "say": "bola"
+    }
+   ],
+   "answer": "carabao",
+   "recovery": false,
+   "tier": 1,
+   "base": "vo4-15",
+   "difficulty": 1
+  },
+  {
+   "id": "vo4-15-h",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-II-4",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Alin ang hayop?",
+   "tts_text": "Alin ang hayop?",
+   "hint": "Ang hayop ay buhay at gumagalaw.",
+   "explain": "Ang kalabaw ay hayop.",
+   "choices": [
+    {
+     "id": "hut",
+     "picture": "hut",
+     "say": "kubo"
+    },
+    {
+     "id": "carabao",
+     "picture": "carabao",
+     "say": "kalabaw"
+    },
+    {
+     "id": "chair",
+     "picture": "chair",
+     "say": "upuan"
+    },
+    {
+     "id": "ball",
+     "picture": "ball",
+     "say": "bola"
+    }
+   ],
+   "answer": "carabao",
+   "recovery": false,
+   "tier": 1,
+   "base": "vo4-15",
+   "difficulty": 3
+  },
+  {
+   "id": "vo4-16-e",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-II-4",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "May basura sa sahig ng silid. Ano ang gagawin mo?",
+   "tts_text": "May basura sa sahig ng silid. Ano ang gagawin mo?",
+   "hint": "Ano ang ginagawa ng batang malinis?",
+   "explain": "Pinupulot natin ang basura at itinatapon sa basurahan.",
+   "choices": [
+    {
+     "id": "iwan",
+     "label": "Iwanan ito."
+    },
+    {
+     "id": "pulot",
+     "label": "Pulutin at itapon sa basurahan."
+    }
+   ],
+   "answer": "pulot",
+   "recovery": false,
+   "tier": 1,
+   "base": "vo4-16",
+   "difficulty": 1
+  },
+  {
+   "id": "vo4-16-h",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-II-4",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "May basura sa sahig ng silid. Ano ang gagawin mo?",
+   "tts_text": "May basura sa sahig ng silid. Ano ang gagawin mo?",
+   "hint": "Ano ang ginagawa ng batang malinis?",
+   "explain": "Pinupulot natin ang basura at itinatapon sa basurahan.",
+   "choices": [
+    {
+     "id": "pulot",
+     "label": "Pulutin at itapon sa basurahan."
+    },
+    {
+     "id": "sipa",
+     "label": "Sipain ito."
+    },
+    {
+     "id": "iwan",
+     "label": "Iwanan ito."
+    },
+    {
+     "id": "cat",
+     "label": "pusa"
+    }
+   ],
+   "answer": "pulot",
+   "recovery": false,
+   "tier": 1,
+   "base": "vo4-16",
+   "difficulty": 3
+  },
+  {
+   "id": "vo4-18-e",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-II-2b",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Ano ang ibig sabihin ng malinis?",
+   "tts_text": "Ano ang ibig sabihin ng malinis?",
+   "hint": "Ang malinis na kamay ay walang dumi.",
+   "explain": "Ang malinis ay walang dumi.",
+   "choices": [
+    {
+     "id": "walang",
+     "label": "walang dumi"
+    },
+    {
+     "id": "basa",
+     "label": "basang-basa"
+    }
+   ],
+   "answer": "walang",
+   "recovery": false,
+   "tier": 2,
+   "base": "vo4-18",
+   "difficulty": 1
+  },
+  {
+   "id": "vo4-18-h",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-II-2b",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Ano ang ibig sabihin ng malinis?",
+   "tts_text": "Ano ang ibig sabihin ng malinis?",
+   "hint": "Ang malinis na kamay ay walang dumi.",
+   "explain": "Ang malinis ay walang dumi.",
+   "choices": [
+    {
+     "id": "sun",
+     "label": "araw"
+    },
+    {
+     "id": "basa",
+     "label": "basang-basa"
+    },
+    {
+     "id": "dumi",
+     "label": "maraming dumi"
+    },
+    {
+     "id": "walang",
+     "label": "walang dumi"
+    }
+   ],
+   "answer": "walang",
+   "recovery": false,
+   "tier": 2,
+   "base": "vo4-18",
+   "difficulty": 3
+  },
+  {
+   "id": "vo4-19-e",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-II-2b",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Alin ang salitang naglalarawan?",
+   "tts_text": "Alin ang salitang naglalarawan?",
+   "hint": "Ang salitang naglalarawan ay nagsasabi kung ano ang tao o bagay.",
+   "explain": "Ang matangkad ay naglalarawan.",
+   "choices": [
+    {
+     "id": "guro",
+     "label": "guro"
+    },
+    {
+     "id": "matangkad",
+     "label": "matangkad"
+    }
+   ],
+   "answer": "matangkad",
+   "recovery": false,
+   "tier": 2,
+   "base": "vo4-19",
+   "difficulty": 1
+  },
+  {
+   "id": "vo4-19-h",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-II-2b",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Alin ang salitang naglalarawan?",
+   "tts_text": "Alin ang salitang naglalarawan?",
+   "hint": "Ang salitang naglalarawan ay nagsasabi kung ano ang tao o bagay.",
+   "explain": "Ang matangkad ay naglalarawan.",
+   "choices": [
+    {
+     "id": "naglakad",
+     "label": "naglakad"
+    },
+    {
+     "id": "guro",
+     "label": "guro"
+    },
+    {
+     "id": "hen",
+     "label": "manok"
+    },
+    {
+     "id": "matangkad",
+     "label": "matangkad"
+    }
+   ],
+   "answer": "matangkad",
+   "recovery": false,
+   "tier": 2,
+   "base": "vo4-19",
+   "difficulty": 3
+  },
+  {
+   "id": "vo4-20-e",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-II-4",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Alin ang hindi hayop?",
+   "tts_text": "Alin ang hindi hayop?",
+   "hint": "Alin ang hindi buhay at hindi gumagalaw?",
+   "explain": "Ang upuan ay hindi hayop.",
+   "choices": [
+    {
+     "id": "carabao",
+     "picture": "carabao",
+     "say": "kalabaw"
+    },
+    {
+     "id": "chair",
+     "picture": "chair",
+     "say": "upuan"
+    }
+   ],
+   "answer": "chair",
+   "recovery": false,
+   "tier": 2,
+   "base": "vo4-20",
+   "difficulty": 1
+  },
+  {
+   "id": "vo4-20-h",
+   "sub_skill": "vocabulary",
+   "level": 4,
+   "competency": "RL1VWK-II-4",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Alin ang hindi hayop?",
+   "tts_text": "Alin ang hindi hayop?",
+   "hint": "Alin ang hindi buhay at hindi gumagalaw?",
+   "explain": "Ang upuan ay hindi hayop.",
+   "choices": [
+    {
+     "id": "chair",
+     "picture": "chair",
+     "say": "upuan"
+    },
+    {
+     "id": "carabao",
+     "picture": "carabao",
+     "say": "kalabaw"
+    },
+    {
+     "id": "cloud",
+     "picture": "cloud",
+     "say": "ulap"
+    },
+    {
+     "id": "cat",
+     "picture": "cat",
+     "say": "pusa"
+    }
+   ],
+   "answer": "chair",
+   "recovery": false,
+   "tier": 2,
+   "base": "vo4-20",
+   "difficulty": 3
+  },
+  {
+   "id": "fl4-15-e",
+   "sub_skill": "fluency",
+   "level": 4,
+   "competency": "RL1PWS-II-5",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Ano ang kulang?",
+   "tts_text": "Ang ano ay tumutulong sa bukid? Piliin ang tamang salita.",
+   "sentence": "Ang ___ ay tumutulong sa bukid.",
+   "picture": "carabao",
+   "choices": [
+    {
+     "id": "kalabaw",
+     "label": "kalabaw"
+    },
+    {
+     "id": "lobo",
+     "label": "lobo"
+    }
+   ],
+   "answer": "kalabaw",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Basahin muli ang pangungusap. Aling salita ang bagay?",
+   "explain": "Ang buo: Ang kalabaw ay tumutulong sa bukid.",
+   "base": "fl4-15",
+   "difficulty": 1
+  },
+  {
+   "id": "fl4-15-h",
+   "sub_skill": "fluency",
+   "level": 4,
+   "competency": "RL1PWS-II-5",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Ano ang kulang?",
+   "tts_text": "Ang ano ay tumutulong sa bukid? Piliin ang tamang salita.",
+   "sentence": "Ang ___ ay tumutulong sa bukid.",
+   "picture": "carabao",
+   "choices": [
+    {
+     "id": "lobo",
+     "label": "lobo"
+    },
+    {
+     "id": "kalabaw",
+     "label": "kalabaw"
+    },
+    {
+     "id": "hut",
+     "label": "kubo"
+    },
+    {
+     "id": "paruparo",
+     "label": "paruparo"
+    }
+   ],
+   "answer": "kalabaw",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Basahin muli ang pangungusap. Aling salita ang bagay?",
+   "explain": "Ang buo: Ang kalabaw ay tumutulong sa bukid.",
+   "base": "fl4-15",
+   "difficulty": 3
+  },
+  {
+   "id": "fl4-16-e",
+   "sub_skill": "fluency",
+   "level": 4,
+   "competency": "RL1PWS-II-5",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Ano ang kulang?",
+   "tts_text": "Gumamit ako ng ano dahil umuulan? Piliin ang tamang salita.",
+   "sentence": "Gumamit ako ng ___ dahil umuulan.",
+   "picture": "umbrella",
+   "choices": [
+    {
+     "id": "payong",
+     "label": "payong"
+    },
+    {
+     "id": "kutsara",
+     "label": "kutsara"
+    }
+   ],
+   "answer": "payong",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Basahin muli ang pangungusap. Aling salita ang bagay?",
+   "explain": "Ang buo: Gumamit ako ng payong dahil umuulan.",
+   "base": "fl4-16",
+   "difficulty": 1
+  },
+  {
+   "id": "fl4-16-h",
+   "sub_skill": "fluency",
+   "level": 4,
+   "competency": "RL1PWS-II-5",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Ano ang kulang?",
+   "tts_text": "Gumamit ako ng ano dahil umuulan? Piliin ang tamang salita.",
+   "sentence": "Gumamit ako ng ___ dahil umuulan.",
+   "picture": "umbrella",
+   "choices": [
+    {
+     "id": "payong",
+     "label": "payong"
+    },
+    {
+     "id": "kutsara",
+     "label": "kutsara"
+    },
+    {
+     "id": "lapis",
+     "label": "lapis"
+    },
+    {
+     "id": "cat",
+     "label": "pusa"
+    }
+   ],
+   "answer": "payong",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Basahin muli ang pangungusap. Aling salita ang bagay?",
+   "explain": "Ang buo: Gumamit ako ng payong dahil umuulan.",
+   "base": "fl4-16",
+   "difficulty": 3
+  },
+  {
+   "id": "fl4-19-e",
+   "sub_skill": "fluency",
+   "level": 4,
+   "competency": "RL1PWS-II-5",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Ano ang kulang?",
+   "tts_text": "Maaga akong ano para pumasok sa paaralan? Piliin ang tamang salita.",
+   "sentence": "Maaga akong ___ para pumasok sa paaralan.",
+   "choices": [
+    {
+     "id": "natulog",
+     "label": "natulog"
+    },
+    {
+     "id": "gumising",
+     "label": "gumising"
+    }
+   ],
+   "answer": "gumising",
+   "recovery": false,
+   "tier": 2,
+   "hint": "Basahin muli ang pangungusap. Aling salita ang bagay?",
+   "explain": "Ang buo: Maaga akong gumising para pumasok sa paaralan.",
+   "base": "fl4-19",
+   "difficulty": 1
+  },
+  {
+   "id": "fl4-19-h",
+   "sub_skill": "fluency",
+   "level": 4,
+   "competency": "RL1PWS-II-5",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Ano ang kulang?",
+   "tts_text": "Maaga akong ano para pumasok sa paaralan? Piliin ang tamang salita.",
+   "sentence": "Maaga akong ___ para pumasok sa paaralan.",
+   "choices": [
+    {
+     "id": "gumising",
+     "label": "gumising"
+    },
+    {
+     "id": "umiyak",
+     "label": "umiyak"
+    },
+    {
+     "id": "scissors",
+     "label": "gunting"
+    },
+    {
+     "id": "natulog",
+     "label": "natulog"
+    }
+   ],
+   "answer": "gumising",
+   "recovery": false,
+   "tier": 2,
+   "hint": "Basahin muli ang pangungusap. Aling salita ang bagay?",
+   "explain": "Ang buo: Maaga akong gumising para pumasok sa paaralan.",
+   "base": "fl4-19",
+   "difficulty": 3
+  },
+  {
+   "id": "fl4-20-e",
+   "sub_skill": "fluency",
+   "level": 4,
+   "competency": "RL1PWS-II-5",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Ano ang kulang?",
+   "tts_text": "Itinapon ko ang balat ng saging sa saan? Piliin ang tamang salita.",
+   "sentence": "Itinapon ko ang balat ng saging sa ___.",
+   "choices": [
+    {
+     "id": "kama",
+     "label": "kama"
+    },
+    {
+     "id": "basurahan",
+     "label": "basurahan"
+    }
+   ],
+   "answer": "basurahan",
+   "recovery": false,
+   "tier": 2,
+   "hint": "Basahin muli ang pangungusap. Aling salita ang bagay?",
+   "explain": "Ang buo: Itinapon ko ang balat ng saging sa basurahan.",
+   "base": "fl4-20",
+   "difficulty": 1
+  },
+  {
+   "id": "fl4-20-h",
+   "sub_skill": "fluency",
+   "level": 4,
+   "competency": "RL1PWS-II-5",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Ano ang kulang?",
+   "tts_text": "Itinapon ko ang balat ng saging sa saan? Piliin ang tamang salita.",
+   "sentence": "Itinapon ko ang balat ng saging sa ___.",
+   "choices": [
+    {
+     "id": "pig",
+     "label": "baboy"
+    },
+    {
+     "id": "kama",
+     "label": "kama"
+    },
+    {
+     "id": "basurahan",
+     "label": "basurahan"
+    },
+    {
+     "id": "bintana",
+     "label": "bintana"
+    }
+   ],
+   "answer": "basurahan",
+   "recovery": false,
+   "tier": 2,
+   "hint": "Basahin muli ang pangungusap. Aling salita ang bagay?",
+   "explain": "Ang buo: Itinapon ko ang balat ng saging sa basurahan.",
+   "base": "fl4-20",
+   "difficulty": 3
+  },
+  {
+   "id": "lc4-13-e",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-II-1a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Ano ang nawawala kay Rosa?",
+   "tts_text": "Ano ang nawawala kay Rosa?",
+   "passage": "p4-lapis",
+   "hint": "Basahin ang unang pangungusap.",
+   "explain": "Hindi makita ni Rosa ang kanyang lapis.",
+   "choices": [
+    {
+     "id": "lapis",
+     "label": "ang lapis niya"
+    },
+    {
+     "id": "bag",
+     "label": "ang bag niya"
+    }
+   ],
+   "answer": "lapis",
+   "recovery": false,
+   "tier": 1,
+   "base": "lc4-13",
+   "difficulty": 1
+  },
+  {
+   "id": "lc4-13-h",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-II-1a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Ano ang nawawala kay Rosa?",
+   "tts_text": "Ano ang nawawala kay Rosa?",
+   "passage": "p4-lapis",
+   "hint": "Basahin ang unang pangungusap.",
+   "explain": "Hindi makita ni Rosa ang kanyang lapis.",
+   "choices": [
+    {
+     "id": "lapis",
+     "label": "ang lapis niya"
+    },
+    {
+     "id": "ben",
+     "label": "Si Ben"
+    },
+    {
+     "id": "kuwaderno",
+     "label": "ang kuwaderno niya"
+    },
+    {
+     "id": "bag",
+     "label": "ang bag niya"
+    }
+   ],
+   "answer": "lapis",
+   "recovery": false,
+   "tier": 1,
+   "base": "lc4-13",
+   "difficulty": 3
+  },
+  {
+   "id": "lc4-14-e",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-II-1a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Sino ang nagpahiram ng lapis?",
+   "tts_text": "Sino ang nagpahiram ng lapis?",
+   "passage": "p4-lapis",
+   "hint": "Sino ang lumapit kay Rosa?",
+   "explain": "Si Ben ang nagpahiram ng lapis.",
+   "choices": [
+    {
+     "id": "ben",
+     "label": "Si Ben"
+    },
+    {
+     "id": "nanay",
+     "label": "Si Nanay"
+    }
+   ],
+   "answer": "ben",
+   "recovery": false,
+   "tier": 1,
+   "base": "lc4-14",
+   "difficulty": 1
+  },
+  {
+   "id": "lc4-14-h",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-II-1a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Sino ang nagpahiram ng lapis?",
+   "tts_text": "Sino ang nagpahiram ng lapis?",
+   "passage": "p4-lapis",
+   "hint": "Sino ang lumapit kay Rosa?",
+   "explain": "Si Ben ang nagpahiram ng lapis.",
+   "choices": [
+    {
+     "id": "bag",
+     "label": "sa loob ng bag"
+    },
+    {
+     "id": "ben",
+     "label": "Si Ben"
+    },
+    {
+     "id": "titser",
+     "label": "Si Titser"
+    },
+    {
+     "id": "nanay",
+     "label": "Si Nanay"
+    }
+   ],
+   "answer": "ben",
+   "recovery": false,
+   "tier": 1,
+   "base": "lc4-14",
+   "difficulty": 3
+  },
+  {
+   "id": "lc4-15-e",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-II-1a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Saan nakita ni Rosa ang lapis niya?",
+   "tts_text": "Saan nakita ni Rosa ang lapis niya?",
+   "passage": "p4-lapis",
+   "hint": "Ano ang nangyari pagkatapos ng klase?",
+   "explain": "Nakita niya ang lapis sa loob ng kanyang kuwaderno.",
+   "choices": [
+    {
+     "id": "bag",
+     "label": "sa loob ng bag"
+    },
+    {
+     "id": "kuwaderno",
+     "label": "sa loob ng kuwaderno"
+    }
+   ],
+   "answer": "kuwaderno",
+   "recovery": false,
+   "tier": 2,
+   "base": "lc4-15",
+   "difficulty": 1
+  },
+  {
+   "id": "lc4-15-h",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-II-1a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Saan nakita ni Rosa ang lapis niya?",
+   "tts_text": "Saan nakita ni Rosa ang lapis niya?",
+   "passage": "p4-lapis",
+   "hint": "Ano ang nangyari pagkatapos ng klase?",
+   "explain": "Nakita niya ang lapis sa loob ng kanyang kuwaderno.",
+   "choices": [
+    {
+     "id": "bag",
+     "label": "sa loob ng bag"
+    },
+    {
+     "id": "ben",
+     "label": "Si Ben"
+    },
+    {
+     "id": "upuan",
+     "label": "sa ilalim ng upuan"
+    },
+    {
+     "id": "kuwaderno",
+     "label": "sa loob ng kuwaderno"
+    }
+   ],
+   "answer": "kuwaderno",
+   "recovery": false,
+   "tier": 2,
+   "base": "lc4-15",
+   "difficulty": 3
+  },
+  {
+   "id": "lc4-16-e",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-II-1f",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Bakit malungkot si Rosa?",
+   "tts_text": "Bakit malungkot si Rosa?",
+   "passage": "p4-lapis",
+   "hint": "Ano ang mangyayari sa klase nila?",
+   "explain": "Malungkot siya dahil may pagsusulit at wala siyang lapis.",
+   "choices": [
+    {
+     "id": "pagsusulit",
+     "label": "May pagsusulit at wala siyang lapis."
+    },
+    {
+     "id": "baon",
+     "label": "Wala siyang baon."
+    }
+   ],
+   "answer": "pagsusulit",
+   "recovery": false,
+   "tier": 2,
+   "base": "lc4-16",
+   "difficulty": 1
+  },
+  {
+   "id": "lc4-16-h",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-II-1f",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Bakit malungkot si Rosa?",
+   "tts_text": "Bakit malungkot si Rosa?",
+   "passage": "p4-lapis",
+   "hint": "Ano ang mangyayari sa klase nila?",
+   "explain": "Malungkot siya dahil may pagsusulit at wala siyang lapis.",
+   "choices": [
+    {
+     "id": "pagsusulit",
+     "label": "May pagsusulit at wala siyang lapis."
+    },
+    {
+     "id": "baon",
+     "label": "Wala siyang baon."
+    },
+    {
+     "id": "ulan",
+     "label": "Umuulan sa labas."
+    },
+    {
+     "id": "ben",
+     "label": "Si Ben"
+    }
+   ],
+   "answer": "pagsusulit",
+   "recovery": false,
+   "tier": 2,
+   "base": "lc4-16",
+   "difficulty": 3
+  },
+  {
+   "id": "lc4-17-e",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-II-2a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Kailan dapat maghugas ng kamay?",
+   "tts_text": "Kailan dapat maghugas ng kamay?",
+   "passage": "p4-hugas",
+   "hint": "Basahin ang ikatlong pangungusap.",
+   "explain": "Maghugas ng kamay bago kumain.",
+   "choices": [
+    {
+     "id": "kumain",
+     "label": "bago kumain"
+    },
+    {
+     "id": "laro",
+     "label": "habang naglalaro"
+    }
+   ],
+   "answer": "kumain",
+   "recovery": false,
+   "tier": 1,
+   "base": "lc4-17",
+   "difficulty": 1
+  },
+  {
+   "id": "lc4-17-h",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-II-2a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Kailan dapat maghugas ng kamay?",
+   "tts_text": "Kailan dapat maghugas ng kamay?",
+   "passage": "p4-hugas",
+   "hint": "Basahin ang ikatlong pangungusap.",
+   "explain": "Maghugas ng kamay bago kumain.",
+   "choices": [
+    {
+     "id": "laro",
+     "label": "habang naglalaro"
+    },
+    {
+     "id": "tulog",
+     "label": "habang natutulog"
+    },
+    {
+     "id": "kumain",
+     "label": "bago kumain"
+    },
+    {
+     "id": "buhangin",
+     "label": "buhangin"
+    }
+   ],
+   "answer": "kumain",
+   "recovery": false,
+   "tier": 1,
+   "base": "lc4-17",
+   "difficulty": 3
+  },
+  {
+   "id": "lc4-18-e",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-II-2a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Ano ang ginagamit sa paghuhugas ng kamay?",
+   "tts_text": "Ano ang ginagamit sa paghuhugas ng kamay?",
+   "passage": "p4-hugas",
+   "hint": "Ano ang sinabi ng teksto na gamitin?",
+   "explain": "Gumamit ng sabon at malinis na tubig.",
+   "choices": [
+    {
+     "id": "sabon",
+     "label": "sabon at malinis na tubig"
+    },
+    {
+     "id": "buhangin",
+     "label": "buhangin"
+    }
+   ],
+   "answer": "sabon",
+   "recovery": false,
+   "tier": 1,
+   "base": "lc4-18",
+   "difficulty": 1
+  },
+  {
+   "id": "lc4-18-h",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-II-2a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Ano ang ginagamit sa paghuhugas ng kamay?",
+   "tts_text": "Ano ang ginagamit sa paghuhugas ng kamay?",
+   "passage": "p4-hugas",
+   "hint": "Ano ang sinabi ng teksto na gamitin?",
+   "explain": "Gumamit ng sabon at malinis na tubig.",
+   "choices": [
+    {
+     "id": "papel",
+     "label": "papel at lapis"
+    },
+    {
+     "id": "sabon",
+     "label": "sabon at malinis na tubig"
+    },
+    {
+     "id": "buhangin",
+     "label": "buhangin"
+    },
+    {
+     "id": "laro",
+     "label": "habang naglalaro"
+    }
+   ],
+   "answer": "sabon",
+   "recovery": false,
+   "tier": 1,
+   "base": "lc4-18",
+   "difficulty": 3
+  },
+  {
+   "id": "lc4-19-e",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-II-2a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Ano ang pampatuyo ng kamay?",
+   "tts_text": "Ano ang pampatuyo ng kamay?",
+   "passage": "p4-hugas",
+   "hint": "Basahin ang huling bahagi ng teksto.",
+   "explain": "Patuyuin ang kamay gamit ang malinis na tuwalya.",
+   "choices": [
+    {
+     "id": "damit",
+     "label": "damit"
+    },
+    {
+     "id": "tuwalya",
+     "label": "malinis na tuwalya"
+    }
+   ],
+   "answer": "tuwalya",
+   "recovery": false,
+   "tier": 1,
+   "base": "lc4-19",
+   "difficulty": 1
+  },
+  {
+   "id": "lc4-19-h",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-II-2a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Ano ang pampatuyo ng kamay?",
+   "tts_text": "Ano ang pampatuyo ng kamay?",
+   "passage": "p4-hugas",
+   "hint": "Basahin ang huling bahagi ng teksto.",
+   "explain": "Patuyuin ang kamay gamit ang malinis na tuwalya.",
+   "choices": [
+    {
+     "id": "damit",
+     "label": "damit"
+    },
+    {
+     "id": "kurtina",
+     "label": "kurtina"
+    },
+    {
+     "id": "tuwalya",
+     "label": "malinis na tuwalya"
+    },
+    {
+     "id": "laro",
+     "label": "habang naglalaro"
+    }
+   ],
+   "answer": "tuwalya",
+   "recovery": false,
+   "tier": 1,
+   "base": "lc4-19",
+   "difficulty": 3
+  },
+  {
+   "id": "lc4-20-e",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-II-2b",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Bakit mahalaga ang paghuhugas ng kamay?",
+   "tts_text": "Bakit mahalaga ang paghuhugas ng kamay?",
+   "passage": "p4-hugas",
+   "hint": "Ano ang dala ng maruming kamay?",
+   "explain": "Naghuhugas tayo ng kamay para hindi magkasakit.",
+   "choices": [
+    {
+     "id": "sakit",
+     "label": "Para hindi magkasakit."
+    },
+    {
+     "id": "buhok",
+     "label": "Para gumanda ang buhok."
+    }
+   ],
+   "answer": "sakit",
+   "recovery": false,
+   "tier": 2,
+   "base": "lc4-20",
+   "difficulty": 1
+  },
+  {
+   "id": "lc4-20-h",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-II-2b",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Bakit mahalaga ang paghuhugas ng kamay?",
+   "tts_text": "Bakit mahalaga ang paghuhugas ng kamay?",
+   "passage": "p4-hugas",
+   "hint": "Ano ang dala ng maruming kamay?",
+   "explain": "Naghuhugas tayo ng kamay para hindi magkasakit.",
+   "choices": [
+    {
+     "id": "sakit",
+     "label": "Para hindi magkasakit."
+    },
+    {
+     "id": "papel",
+     "label": "papel at lapis"
+    },
+    {
+     "id": "damit",
+     "label": "Para bumango ang damit."
+    },
+    {
+     "id": "buhok",
+     "label": "Para gumanda ang buhok."
+    }
+   ],
+   "answer": "sakit",
+   "recovery": false,
+   "tier": 2,
+   "base": "lc4-20",
+   "difficulty": 3
+  },
+  {
+   "id": "xb-sd4-01-e",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-3a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Basahin ang mga palatandaan. Sino ang kumain ng keyk?",
+   "tts_text": "Basahin ang mga palatandaan. Sino ang kumain ng keyk?",
+   "recovery": false,
+   "tier": 1,
+   "clues": [
+    "Napakaliit nito.",
+    "Malambot ang balahibo nito."
+   ],
+   "picture": "cake",
+   "choices": [
+    {
+     "id": "frog",
+     "picture": "frog",
+     "label": "palaka"
+    },
+    {
+     "id": "mouse",
+     "picture": "mouse",
+     "label": "daga"
+    }
+   ],
+   "answer": "mouse",
+   "hint": "Basahin ang bawat palatandaan. Alin ang bagay sa lahat?",
+   "explain": "Napakaliit nito. Malambot ang balahibo nito.",
+   "base": "xb-sd4-01",
+   "difficulty": 1
+  },
+  {
+   "id": "xb-sd4-01-h",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-3a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Basahin ang mga palatandaan. Sino ang kumain ng keyk?",
+   "tts_text": "Basahin ang mga palatandaan. Sino ang kumain ng keyk?",
+   "recovery": false,
+   "tier": 1,
+   "clues": [
+    "Napakaliit nito.",
+    "Malambot ang balahibo nito."
+   ],
+   "picture": "cake",
+   "choices": [
+    {
+     "id": "frog",
+     "picture": "frog",
+     "label": "palaka"
+    },
+    {
+     "id": "mouse",
+     "picture": "mouse",
+     "label": "daga"
+    },
+    {
+     "id": "hen",
+     "picture": "hen",
+     "label": "manok"
+    },
+    {
+     "id": "leaf",
+     "picture": "leaf",
+     "say": "dahon",
+     "label": "dahon"
+    }
+   ],
+   "answer": "mouse",
+   "hint": "Basahin ang bawat palatandaan. Alin ang bagay sa lahat?",
+   "explain": "Napakaliit nito. Malambot ang balahibo nito.",
+   "base": "xb-sd4-01",
+   "difficulty": 3
+  },
+  {
+   "id": "xb-sd4-02-e",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-3a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Basahin ang mga palatandaan. Sino ang kumuha ng sumbrero?",
+   "tts_text": "Basahin ang mga palatandaan. Sino ang kumuha ng sumbrero?",
+   "recovery": false,
+   "tier": 1,
+   "clues": [
+    "Mahaba ang buntot nito.",
+    "Nakaaakyat ito sa puno."
+   ],
+   "picture": "hat",
+   "choices": [
+    {
+     "id": "cat",
+     "picture": "cat",
+     "label": "pusa"
+    },
+    {
+     "id": "fish",
+     "picture": "fish",
+     "label": "isda"
+    }
+   ],
+   "answer": "cat",
+   "hint": "Basahin ang bawat palatandaan. Alin ang bagay sa lahat?",
+   "explain": "Mahaba ang buntot nito. Nakaaakyat ito sa puno.",
+   "base": "xb-sd4-02",
+   "difficulty": 1
+  },
+  {
+   "id": "xb-sd4-02-h",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-3a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Basahin ang mga palatandaan. Sino ang kumuha ng sumbrero?",
+   "tts_text": "Basahin ang mga palatandaan. Sino ang kumuha ng sumbrero?",
+   "recovery": false,
+   "tier": 1,
+   "clues": [
+    "Mahaba ang buntot nito.",
+    "Nakaaakyat ito sa puno."
+   ],
+   "picture": "hat",
+   "choices": [
+    {
+     "id": "tree",
+     "picture": "tree",
+     "say": "puno",
+     "label": "puno"
+    },
+    {
+     "id": "fish",
+     "picture": "fish",
+     "label": "isda"
+    },
+    {
+     "id": "cat",
+     "picture": "cat",
+     "label": "pusa"
+    },
+    {
+     "id": "snake",
+     "picture": "snake",
+     "label": "ahas"
+    }
+   ],
+   "answer": "cat",
+   "hint": "Basahin ang bawat palatandaan. Alin ang bagay sa lahat?",
+   "explain": "Mahaba ang buntot nito. Nakaaakyat ito sa puno.",
+   "base": "xb-sd4-02",
+   "difficulty": 3
+  },
+  {
+   "id": "xb-sd4-03-e",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-3a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Basahin ang mga palatandaan. Sino ang nagtago ng bola?",
+   "tts_text": "Basahin ang mga palatandaan. Sino ang nagtago ng bola?",
+   "recovery": false,
+   "tier": 1,
+   "clues": [
+    "Apat ang paa nito.",
+    "Napakaliit nito."
+   ],
+   "picture": "ball",
+   "choices": [
+    {
+     "id": "rabbit",
+     "picture": "rabbit",
+     "label": "kuneho"
+    },
+    {
+     "id": "bird",
+     "picture": "bird",
+     "label": "ibon"
+    }
+   ],
+   "answer": "rabbit",
+   "hint": "Basahin ang bawat palatandaan. Alin ang bagay sa lahat?",
+   "explain": "Apat ang paa nito. Napakaliit nito.",
+   "base": "xb-sd4-03",
+   "difficulty": 1
+  },
+  {
+   "id": "xb-sd4-03-h",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-3a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Basahin ang mga palatandaan. Sino ang nagtago ng bola?",
+   "tts_text": "Basahin ang mga palatandaan. Sino ang nagtago ng bola?",
+   "recovery": false,
+   "tier": 1,
+   "clues": [
+    "Apat ang paa nito.",
+    "Napakaliit nito."
+   ],
+   "picture": "ball",
+   "choices": [
+    {
+     "id": "rabbit",
+     "picture": "rabbit",
+     "label": "kuneho"
+    },
+    {
+     "id": "bird",
+     "picture": "bird",
+     "label": "ibon"
+    },
+    {
+     "id": "elephant",
+     "picture": "elephant",
+     "label": "elepante"
+    },
+    {
+     "id": "hut",
+     "picture": "hut",
+     "say": "kubo",
+     "label": "kubo"
+    }
+   ],
+   "answer": "rabbit",
+   "hint": "Basahin ang bawat palatandaan. Alin ang bagay sa lahat?",
+   "explain": "Apat ang paa nito. Napakaliit nito.",
+   "base": "xb-sd4-03",
+   "difficulty": 3
+  },
+  {
+   "id": "xb-sd4-04-e",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-3a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Basahin ang mga palatandaan. Sino ang kumain ng saging?",
+   "tts_text": "Basahin ang mga palatandaan. Sino ang kumain ng saging?",
+   "recovery": false,
+   "tier": 1,
+   "clues": [
+    "Napakaliit nito.",
+    "Malambot ang balahibo nito."
+   ],
+   "picture": "banana",
+   "choices": [
+    {
+     "id": "elephant",
+     "picture": "elephant",
+     "label": "elepante"
+    },
+    {
+     "id": "mouse",
+     "picture": "mouse",
+     "label": "daga"
+    }
+   ],
+   "answer": "mouse",
+   "hint": "Basahin ang bawat palatandaan. Alin ang bagay sa lahat?",
+   "explain": "Napakaliit nito. Malambot ang balahibo nito.",
+   "base": "xb-sd4-04",
+   "difficulty": 1
+  },
+  {
+   "id": "xb-sd4-04-h",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-3a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Basahin ang mga palatandaan. Sino ang kumain ng saging?",
+   "tts_text": "Basahin ang mga palatandaan. Sino ang kumain ng saging?",
+   "recovery": false,
+   "tier": 1,
+   "clues": [
+    "Napakaliit nito.",
+    "Malambot ang balahibo nito."
+   ],
+   "picture": "banana",
+   "choices": [
+    {
+     "id": "frog",
+     "picture": "frog",
+     "label": "palaka"
+    },
+    {
+     "id": "mouse",
+     "picture": "mouse",
+     "label": "daga"
+    },
+    {
+     "id": "elephant",
+     "picture": "elephant",
+     "label": "elepante"
+    },
+    {
+     "id": "leaf",
+     "picture": "leaf",
+     "say": "dahon",
+     "label": "dahon"
+    }
+   ],
+   "answer": "mouse",
+   "hint": "Basahin ang bawat palatandaan. Alin ang bagay sa lahat?",
+   "explain": "Napakaliit nito. Malambot ang balahibo nito.",
+   "base": "xb-sd4-04",
+   "difficulty": 3
   }
  ]
 }

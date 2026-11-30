@@ -45,6 +45,7 @@ var _waiting := false     # feedback is showing; the lesson moves on by itself
 var _wait_id := 0
 var _hearts_shown := -1   # hearts on screen, to see one come back
 var _task_id := 0         # a new question, or an answer, cancels Racoon's waiting moves
+var stage: SceneStage     # the walking scene, for the styles that have one (else null)
 
 @onready var raccoon: Raccoon = %Raccoon
 @onready var bubble: SpeechBubble = %Bubble
@@ -70,6 +71,9 @@ func _ready() -> void:
 	%OverlaySecondary.pressed.connect(func(): _close_overlay(_overlay_secondary))
 	_update_hearts(HeartSystem.MAX_HEARTS)
 	_testing = session is AssessmentSession
+	var scene_name := GameStyles.scene_of(str(session.get("style"))) if not _testing else ""
+	if scene_name != "":
+		_enter_scene(scene_name)
 	if _testing:
 		# Reading Adventure test: no hearts, no right/wrong, just do your best.
 		%Hearts.hide()
@@ -123,6 +127,90 @@ func _fit_shape() -> void:
 	Kit.fit_safe(margin)
 
 
+## Some styles play on a walking riverside scene (GameStyles.SCENES): Racoon and his bubble move from the
+## corner into the scene, where the style places him; the scene stays for the whole lesson.
+func _enter_scene(scene_name: String) -> void:
+	stage = SceneStage.new()
+	stage.name = "SceneStage"
+	stage.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	add_child(stage)
+	move_child(stage, %Scenery.get_index() + 1)
+	%Scenery.hide()
+	stage.setup(scene_name)
+	raccoon.reparent(stage, false)
+	bubble.reparent(stage, false)
+	stage.buddy = raccoon
+	raccoon.size_flags_horizontal = Control.SIZE_FILL
+	if Kit.landscape():
+		$Margin/VBox/Body/Side.hide()
+		sheet.offset_left = 40
+	else:
+		$Margin/VBox/CompanionRow.hide()
+	sheet.z_index = 2   # River Hop draws Racoon over the rocks (z 1): the answer card and the dialogs stay on top
+	%Overlay.z_index = 2
+	if str(session.get("style")) == "river_hop":
+		raccoon.z_index = 1   # he stands on the rocks, so he is in front of them (the rocks are in the task)
+	stage.stand(_home_x())
+	_queue_bubble()
+	for n: Control in [stage, raccoon, bubble]:
+		n.item_rect_changed.connect(_queue_bubble)
+
+
+## Where Racoon stands in the scene when the style doesn't place him.
+func _home_x() -> float:
+	return stage.size.x * (0.13 if Kit.landscape() else 0.17)
+
+
+## In the walking scenes the thing to hear is only the speaker in the question (never written), with a
+## pointing hand under it until it's tapped once in this question. If it stays silent, its clip isn't
+## recorded yet (docs/voice/needed-lines.json).
+func _point_at_speaker() -> void:
+	%SpeakButton.visible = true
+	var hand: TextureRect = %SpeakButton.get_node_or_null("Point")
+	if hand == null:
+		hand = Icons.picture_rect("point_hand", 64.0)
+		hand.name = "Point"
+		hand.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		%SpeakButton.add_child(hand)
+		%SpeakButton.pressed.connect(func(): hand.hide())
+		var bob := hand.create_tween().set_loops()
+		bob.tween_property(hand, "position:y", 52.0, 0.5).set_trans(Tween.TRANS_SINE)
+		bob.tween_property(hand, "position:y", 38.0, 0.5).set_trans(Tween.TRANS_SINE)
+	hand.position = Vector2(24.0, 40.0)
+	hand.show()
+
+
+## The bubble sits on the river under Racoon (only scenery there), so it never covers the question or the
+## choices; its tail points up at him. In River Hop he stands in the river among the rocks, so it goes over
+## his head instead, no lower than the far bank. In Fishing on a laptop the river is short and full of fish,
+## so it goes beside his head. It follows him when he moves (one move a frame at most).
+var _bubble_queued := false
+
+
+func _queue_bubble() -> void:
+	if not _bubble_queued:
+		_bubble_queued = true
+		_place_bubble.call_deferred()
+
+
+func _place_bubble() -> void:
+	if stage == null:
+		return
+	var k := stage.art_scale()
+	var w := (420.0 if Kit.landscape() else 520.0) * k
+	bubble.custom_minimum_size = Vector2(w, 0)
+	bubble.size = Vector2(w, 0)
+	var who := raccoon.get_rect()
+	var x := clampf(who.get_center().x - 90.0 * k, 22.0, stage.size.x - w - 22.0)
+	bubble.position = Vector2(x, stage.band(3) + 26.0 * k)
+	var style := str(session.get("style"))
+	if style == "river_hop":
+		bubble.position.y = minf(who.position.y - 12.0 * k, stage.band(0) - 8.0 * k) - bubble.size.y
+	elif style == "fishing" and Kit.landscape():
+		bubble.position = Vector2(minf(who.end.x + 16.0 * k, stage.size.x - w - 22.0), who.position.y + 20.0 * k)
+	_bubble_queued = false   # cleared last: moving the bubble here must not queue it again
+
+
 ## While the answer sheet is up, a gap under the task grows by as much as the sheet would cover,
 ## so the task shrinks above it and the right answer stays in view (long answers make it taller).
 func _add_sheet_gap() -> void:
@@ -159,6 +247,8 @@ func _next() -> void:
 		_update_hearts(session.hearts.hearts)
 	_update_progress()
 	%SpeakButton.visible = Speech.has_line(_item.get("tts_text", _item.get("prompt", "")), _lang())
+	if stage or str(session.get("style")) == "sound_boxes":   # the thing to hear is the speaker in the question
+		_point_at_speaker()
 	%StoryButton.visible = _item.has("passage")
 	var pid: String = _item.get("passage", "")
 	if pid != "" and pid != _shown_passage:
@@ -174,9 +264,16 @@ func _start_task() -> void:
 	var style: String = session.style
 	if style != "" and GameStyles.shows(style, _item):
 		_task = GameStyles.make(style, _item)
+	elif GameStyles.shows(str(_item.task_type), _item):   # an item with its own look (Word Search...)
+		_task = GameStyles.make(str(_item.task_type), _item)
 	else:
 		_task = TASKS.get(str(_item.get("variant", "")), TASKS.get(_item.task_type, TASKS.tap_choice)).instantiate()
 	%TaskHolder.add_child(_task)
+	if stage:   # a question the scene's style can't show: Racoon goes back to his spot, the cards keep clear of him
+		var own := _task is SceneStyle
+		if not own:
+			stage.stand(_home_x())
+		%TaskHolder.left = 0.0 if own else maxf(0.0, raccoon.get_global_rect().end.x - %TaskHolder.get_global_rect().position.x + 12.0)
 	_task.setup(_item)
 	_task.answered.connect(_on_answered)
 	%Prompt.text = _item.prompt
@@ -192,7 +289,7 @@ func _show_story(pid: String) -> void:
 	var p: Dictionary = session.bank.passage(pid)
 	_shown_passage = pid
 	var page := StoryPage.new()
-	page.setup(p, "I READ IT!", session.style == "echo_reading")
+	page.setup(p, "I READ IT!")
 	page.done.connect(_after_story)
 	_task = page
 	%TaskHolder.add_child(page)
@@ -311,14 +408,25 @@ func _on_continue() -> void:
 		"rescue_start":
 			_start_rescue_look()
 		"done":
-			_finish()
+			await _leave_task()
+			if is_inside_tree():
+				_finish()
 		"end_session":
 			sheet.hide()
 			_say(GameState.line("session_end"), "sleepy")
 			_open_overlay("night", Palette.PLUM_LIGHT, GameState.talk("lets_rest"), GameState.line("session_end"), "OK",
 					_finish)
 		_:
-			_next()
+			await _leave_task()
+			if is_inside_tree():   # the child may have left during the walk
+				_next()
+
+
+## After Racoon's praise: a walking-scene style walks on now (he speaks first, then walks), before the next
+## question or the end. Other styles have nothing to do here.
+func _leave_task() -> void:
+	if _task and _task.has_method("leave"):
+		await _task.leave()
 
 
 # --- Racoon's Rescue ------------------------------------------------------------------
@@ -488,7 +596,56 @@ func _leave() -> void:
 func _finish() -> void:
 	Speech.stop()
 	GameState.finish_lesson(session)
-	get_tree().change_scene_to_file("res://scenes/lesson/lesson_complete.tscn")
+	var w: int = GameState.lesson_world
+	# River Hop ends World 1's crossing: on the far bank the guardian meets Racoon, but only when the child
+	# finished the world by playing it (a child the pre-test skipped gets the skip pages on the map instead).
+	if stage and str(session.get("style")) == "river_hop" and GameState.world_cleared(w) 			and GameState.path.world(w).done > 0 and not GameState.story.seen.has("guardian_%d" % w):
+		await _far_bank(w)
+	if is_inside_tree():
+		get_tree().change_scene_to_file("res://scenes/lesson/lesson_complete.tscn")
+
+
+## The far bank: the scene walks on, the guardian flies in and talks, gives his charm (it lands on Racoon),
+## and a glowing arrow shows the path to the next world. Marks the story told so the map won't repeat it.
+func _far_bank(w: int) -> void:
+	sheet.hide()
+	await stage.walk()
+	var id := "guardian_%d_finish" % w
+	var picture := "firefly"
+	for g in GameState.story_data.get("guardians", []):
+		if int(g.world) == w:
+			picture = str(g.get("picture", picture))
+	var guardian := Icons.picture_rect(picture, 150.0)
+	stage.add_child(guardian)
+	guardian.position = Vector2(stage.size.x + 40.0, stage.size.y * 0.2)
+	var spot := raccoon.position + Vector2(raccoon.size.x + 30.0, -40.0)
+	var fly := guardian.create_tween().set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_OUT)
+	fly.tween_property(guardian, "position", spot, 1.2)
+	await fly.finished
+	for page in GameState.story_pages([id]):
+		var text := GameState.named(str(page.get("text", "")))
+		_say(text, "happy" if str(page.get("who", "")) == "buddy" else "celebrate")
+		Speech.say(text, str(page.get("lang", _lang())))
+		await get_tree().create_timer(2.5).timeout
+		var cap := PAUSE_SPEECH_CAP
+		while is_inside_tree() and Speech.speaking() and cap > 0.0:
+			await get_tree().create_timer(0.15).timeout
+			cap -= 0.15
+	var charm := Icons.picture_rect(picture, 70.0)
+	stage.add_child(charm)
+	charm.position = guardian.position + Vector2(40, 40)
+	var give := charm.create_tween().set_parallel()
+	give.tween_property(charm, "position", raccoon.position + raccoon.size * Vector2(0.4, 0.45), 0.8)
+	give.tween_property(charm, "modulate:a", 0.0, 0.8).set_delay(0.5)
+	GameState.story_queue = [id]
+	GameState.stories_done()   # marks it told and gives the charm (once)
+	var arrow := Icons.rect("arrow_right", 120.0, Palette.MANGO)
+	stage.add_child(arrow)
+	arrow.position = Vector2(stage.size.x - 200.0, raccoon.position.y + raccoon.size.y * 0.3)
+	var glow := arrow.create_tween().set_loops(3)
+	glow.tween_property(arrow, "modulate:a", 0.35, 0.4)
+	glow.tween_property(arrow, "modulate:a", 1.0, 0.4)
+	await glow.finished
 
 
 func _open_overlay(icon: String, icon_bg: Color, title: String, text: String, primary: String,

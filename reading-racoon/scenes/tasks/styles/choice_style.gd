@@ -1,8 +1,8 @@
 class_name ChoiceStyle
 extends BoxContainer
 ## The base of the game styles that show a tap-choice item: the child picks one answer.
-## Each style lays its answers out in its own little scene (a bowl, baskets, fish, a bingo
-## board...) and puts each answer's node in `_cards`; picking, the second try and the result
+## Each style lays its answers out in its own little scene (a plate, a basket, fish,
+## rocks...) and puts each answer's node in `_cards`; picking, the second try and the result
 ## colours live here. A tap always answers, and nothing moves so fast that speed decides.
 ## Debug by hand: print(_cards.keys()) shows the answer ids a style drew.
 
@@ -243,7 +243,7 @@ func fly(from: Control, to: Vector2, seconds: float = 0.45) -> void:
 
 ## A little pop sound (looked up by path: tests load these scripts without the autoloads).
 func pop() -> void:
-	var sfx := get_node_or_null("/root/Sfx")
+	var sfx := get_node_or_null("/root/Sfx") if is_inside_tree() else null
 	if sfx:
 		sfx.play("pop")
 

@@ -11,8 +11,7 @@ const ANDIKA_BOLD := preload("res://assets/fonts/Andika-Bold.ttf")
 var _text: ReadAlong
 
 
-## `echo`: Echo Reading's record and play-back buttons under the story (not scored).
-func setup(passage: Dictionary, button_text: String = "I READ IT!", echo: bool = false) -> void:
+func setup(passage: Dictionary, button_text: String = "I READ IT!") -> void:
 	add_theme_constant_override("separation", 18)
 	size_flags_vertical = Control.SIZE_EXPAND_FILL
 	var card := PanelContainer.new()
@@ -73,10 +72,6 @@ func setup(passage: Dictionary, button_text: String = "I READ IT!", echo: bool =
 	var row := HBoxContainer.new()
 	row.add_theme_constant_override("separation", 16)
 	add_child(row)
-	if echo:
-		var rec := EchoRecorder.new()
-		rec.recorded.connect(_text.stop)
-		row.add_child(rec)
 	var again := ChunkyButton.new()
 	again.icon_name = "speaker"
 	again.icon_px = 52

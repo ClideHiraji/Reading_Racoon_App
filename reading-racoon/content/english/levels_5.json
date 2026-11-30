@@ -40,7 +40,8 @@
     "water."
    ],
    "answer": "The|boat|floated|on|the|water.",
-   "recovery": false
+   "recovery": false,
+   "difficulty": 2
   },
   {
    "id": "fl5-02",
@@ -62,7 +63,8 @@
     "tree."
    ],
    "answer": "Joy|rested|under|a|tall|tree.",
-   "recovery": false
+   "recovery": false,
+   "difficulty": 2
   },
   {
    "id": "fl5-03",
@@ -84,7 +86,8 @@
     "hands."
    ],
    "answer": "Mia|laughed|and|clapped|her|hands.",
-   "recovery": false
+   "recovery": false,
+   "difficulty": 2
   },
   {
    "id": "fl5-04",
@@ -106,7 +109,8 @@
     "top."
    ],
    "answer": "We|are|almost|at|the|top.",
-   "recovery": false
+   "recovery": false,
+   "difficulty": 2
   },
   {
    "id": "fl5-05",
@@ -133,7 +137,9 @@
     }
    ],
    "answer": "cool",
-   "recovery": false
+   "recovery": false,
+   "base": "fl5-05",
+   "difficulty": 2
   },
   {
    "id": "fl5-06",
@@ -160,7 +166,9 @@
     }
    ],
    "answer": "canal",
-   "recovery": false
+   "recovery": false,
+   "base": "fl5-06",
+   "difficulty": 2
   },
   {
    "id": "fl5-07",
@@ -174,16 +182,38 @@
    "tts_text": "After the rain, the sun came out. Put the words in order.",
    "picture": "sun",
    "tiles": [
-    "After",
-    "the",
-    "rain,",
-    "the",
-    "sun",
-    "came",
-    "out."
+    {
+     "id": "After",
+     "text": "After"
+    },
+    {
+     "id": "the",
+     "text": "the"
+    },
+    {
+     "id": "rain,",
+     "text": "rain,"
+    },
+    {
+     "id": "the#2",
+     "text": "the"
+    },
+    {
+     "id": "sun",
+     "text": "sun"
+    },
+    {
+     "id": "came",
+     "text": "came"
+    },
+    {
+     "id": "out.",
+     "text": "out."
+    }
    ],
-   "answer": "After|the|rain,|the|sun|came|out.",
-   "recovery": false
+   "answer": "After|the|rain,|the#2|sun|came|out.",
+   "recovery": false,
+   "difficulty": 3
   },
   {
    "id": "fl5-08",
@@ -210,7 +240,9 @@
     }
    ],
    "answer": "water",
-   "recovery": false
+   "recovery": false,
+   "base": "fl5-08",
+   "difficulty": 2
   },
   {
    "id": "lc5-01",
@@ -239,7 +271,9 @@
    "answer": "carlo",
    "recovery": false,
    "hint": "Who is in Joy's family? Listen to the first sentence.",
-   "explain": "The story says: Joy and her big brother Carlo went to Mount Mayapay."
+   "explain": "The story says: Joy and her big brother Carlo went to Mount Mayapay.",
+   "base": "lc5-01",
+   "difficulty": 2
   },
   {
    "id": "lc5-02",
@@ -268,7 +302,9 @@
    "answer": "map",
    "recovery": false,
    "hint": "What would you need on a long walk up a mountain?",
-   "explain": "The story says: They brought water, bread and a small map."
+   "explain": "The story says: They brought water, bread and a small map.",
+   "base": "lc5-02",
+   "difficulty": 2
   },
   {
    "id": "lc5-03",
@@ -297,7 +333,9 @@
    "answer": "tired",
    "recovery": false,
    "hint": "How did Joy feel on the steep, rocky trail?",
-   "explain": "The story says: Joy felt tired, so they rested under a tall tree."
+   "explain": "The story says: Joy felt tired, so they rested under a tall tree.",
+   "base": "lc5-03",
+   "difficulty": 2
   },
   {
    "id": "lc5-04",
@@ -326,7 +364,9 @@
    "answer": "proud",
    "recovery": false,
    "hint": "Joy smiled and said, This was worth it! How do you feel when you finish something hard?",
-   "explain": "Joy smiled and said, This was worth it! She felt happy and proud."
+   "explain": "Joy smiled and said, This was worth it! She felt happy and proud.",
+   "base": "lc5-04",
+   "difficulty": 2
   },
   {
    "id": "lc5-05",
@@ -355,7 +395,9 @@
    "answer": "tell",
    "recovery": false,
    "hint": "What do you do when something exciting happens to you?",
-   "explain": "Joy had a great day, so she will probably tell Mama about the climb."
+   "explain": "Joy had a great day, so she will probably tell Mama about the climb.",
+   "base": "lc5-05",
+   "difficulty": 2
   },
   {
    "id": "lc5-06",
@@ -386,7 +428,8 @@
     }
    ],
    "answer": "a|b|c",
-   "recovery": false
+   "recovery": false,
+   "difficulty": 1
   },
   {
    "id": "lc5-07",
@@ -418,7 +461,9 @@
    "answer": "boat",
    "recovery": false,
    "hint": "She made it from a notebook page, and it floats on water.",
-   "explain": "The story says: Mia made a paper boat from an old notebook page."
+   "explain": "The story says: Mia made a paper boat from an old notebook page.",
+   "base": "lc5-07",
+   "difficulty": 2
   },
   {
    "id": "lc5-08",
@@ -450,7 +495,9 @@
    "answer": "star",
    "recovery": false,
    "hint": "It shines in the night sky, and this one is red.",
-   "explain": "The story says: She drew a red star on its sail."
+   "explain": "The story says: She drew a red star on its sail.",
+   "base": "lc5-08",
+   "difficulty": 2
   },
   {
    "id": "lc5-09",
@@ -479,7 +526,9 @@
    "answer": "stick",
    "recovery": false,
    "hint": "She used something long to reach the boat.",
-   "explain": "The story says: Mia used a long stick to free it."
+   "explain": "The story says: Mia used a long stick to free it.",
+   "base": "lc5-09",
+   "difficulty": 2
   },
   {
    "id": "lc5-10",
@@ -508,7 +557,9 @@
    "answer": "two",
    "recovery": false,
    "hint": "Listen to what Mia said at the end of the story.",
-   "explain": "Mia said: Tomorrow, I will make two more boats."
+   "explain": "Mia said: Tomorrow, I will make two more boats.",
+   "base": "lc5-10",
+   "difficulty": 2
   },
   {
    "id": "lc5-11",
@@ -539,7 +590,8 @@
     }
    ],
    "answer": "a|b|c",
-   "recovery": false
+   "recovery": false,
+   "difficulty": 1
   },
   {
    "id": "xe-ss5-01",
@@ -574,7 +626,8 @@
    ],
    "answer": "e0|e1|e2|e3",
    "hint": "What happened first?",
-   "explain": "Dad buys a cake. We sing a song. Ana blows the candle. We eat the cake."
+   "explain": "Dad buys a cake. We sing a song. Ana blows the candle. We eat the cake.",
+   "difficulty": 2
   },
   {
    "id": "xe-ss5-02",
@@ -611,7 +664,8 @@
    ],
    "answer": "e0|e1|e2|e3",
    "hint": "What happened first?",
-   "explain": "The monkey sees a banana. It climbs the tree. It picks the banana. It eats the banana."
+   "explain": "The monkey sees a banana. It climbs the tree. It picks the banana. It eats the banana.",
+   "difficulty": 2
   },
   {
    "id": "xe-ss5-03",
@@ -648,7 +702,1457 @@
    ],
    "answer": "e0|e1|e2|e3",
    "hint": "What happened first?",
-   "explain": "We get our umbrella. We walk in the rain. We get home. We dry our feet."
+   "explain": "We get our umbrella. We walk in the rain. We get home. We dry our feet.",
+   "difficulty": 2
+  },
+  {
+   "id": "xe-ss5e-01",
+   "sub_skill": "fluency",
+   "level": 5,
+   "competency": "RL1BPK-I-3a",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the words in order.",
+   "tts_text": "I see a cat. Put the words in order.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "sentence",
+   "tiles": [
+    "I",
+    "see",
+    "a",
+    "cat."
+   ],
+   "answer": "I|see|a|cat.",
+   "hint": "A sentence starts with a capital letter.",
+   "explain": "I see a cat.",
+   "difficulty": 1
+  },
+  {
+   "id": "xe-ss5e-02",
+   "sub_skill": "fluency",
+   "level": 5,
+   "competency": "RL1BPK-I-3a",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the words in order.",
+   "tts_text": "The dog is big. Put the words in order.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "sentence",
+   "tiles": [
+    "The",
+    "dog",
+    "is",
+    "big."
+   ],
+   "answer": "The|dog|is|big.",
+   "hint": "A sentence starts with a capital letter.",
+   "explain": "The dog is big.",
+   "difficulty": 1
+  },
+  {
+   "id": "xe-ss5e-03",
+   "sub_skill": "fluency",
+   "level": 5,
+   "competency": "RL1BPK-I-3a",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the words in order.",
+   "tts_text": "A bird can fly. Put the words in order.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "sentence",
+   "tiles": [
+    "A",
+    "bird",
+    "can",
+    "fly."
+   ],
+   "answer": "A|bird|can|fly.",
+   "hint": "A sentence starts with a capital letter.",
+   "explain": "A bird can fly.",
+   "difficulty": 1
+  },
+  {
+   "id": "xe-sx5-01",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2b",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the story in order.",
+   "tts_text": "Put the story in order.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "sequence",
+   "tiles": [
+    {
+     "id": "e0",
+     "text": "Ben gets a ball.",
+     "picture": "ball"
+    },
+    {
+     "id": "e1",
+     "text": "He kicks it."
+    },
+    {
+     "id": "e2",
+     "text": "It goes far away."
+    }
+   ],
+   "answer": "e0|e1|e2",
+   "hint": "What happened first?",
+   "explain": "Ben gets a ball. He kicks it. It goes far away.",
+   "difficulty": 1
+  },
+  {
+   "id": "xe-sx5-02",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2b",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the story in order.",
+   "tts_text": "Put the story in order.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "sequence",
+   "tiles": [
+    {
+     "id": "e0",
+     "text": "Mom buys a mango.",
+     "picture": "mango"
+    },
+    {
+     "id": "e1",
+     "text": "She cuts it."
+    },
+    {
+     "id": "e2",
+     "text": "We eat it."
+    }
+   ],
+   "answer": "e0|e1|e2",
+   "hint": "What happened first?",
+   "explain": "Mom buys a mango. She cuts it. We eat it.",
+   "difficulty": 1
+  },
+  {
+   "id": "xe-sx5-03",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2b",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the story in order.",
+   "tts_text": "Put the story in order.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "sequence",
+   "tiles": [
+    {
+     "id": "e0",
+     "text": "Lolo gets in the boat.",
+     "picture": "boat"
+    },
+    {
+     "id": "e1",
+     "text": "He casts his net."
+    },
+    {
+     "id": "e2",
+     "text": "He catches a fish.",
+     "picture": "fish"
+    }
+   ],
+   "answer": "e0|e1|e2",
+   "hint": "What happened first?",
+   "explain": "Lolo gets in the boat. He casts his net. He catches a fish.",
+   "difficulty": 1
+  },
+  {
+   "id": "xe-sx5-04",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2b",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the story in order.",
+   "tts_text": "Put the story in order.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "sequence",
+   "tiles": [
+    {
+     "id": "e0",
+     "text": "The cat sees a mouse.",
+     "picture": "cat"
+    },
+    {
+     "id": "e1",
+     "text": "The mouse runs.",
+     "picture": "mouse"
+    },
+    {
+     "id": "e2",
+     "text": "The mouse hides in a box.",
+     "picture": "box"
+    }
+   ],
+   "answer": "e0|e1|e2",
+   "hint": "What happened first?",
+   "explain": "The cat sees a mouse. The mouse runs. The mouse hides in a box.",
+   "difficulty": 1
+  },
+  {
+   "id": "xe-sl5-01",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2b",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the story in order.",
+   "tts_text": "Put the story in order.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "sequence",
+   "tiles": [
+    {
+     "id": "e0",
+     "text": "Ben plants a seed.",
+     "picture": "flower"
+    },
+    {
+     "id": "e1",
+     "text": "He waters it every day.",
+     "picture": "water"
+    },
+    {
+     "id": "e2",
+     "text": "A small leaf comes out.",
+     "picture": "leaf"
+    },
+    {
+     "id": "e3",
+     "text": "The plant grows tall.",
+     "picture": "tree"
+    },
+    {
+     "id": "e4",
+     "text": "A red flower opens.",
+     "picture": "flower"
+    }
+   ],
+   "answer": "e0|e1|e2|e3|e4",
+   "hint": "What happened first?",
+   "explain": "Ben plants a seed. He waters it every day. A small leaf comes out. The plant grows tall. A red flower opens.",
+   "difficulty": 3
+  },
+  {
+   "id": "xe-sl5-02",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2b",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the story in order.",
+   "tts_text": "Put the story in order.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "sequence",
+   "tiles": [
+    {
+     "id": "e0",
+     "text": "Ana is hungry."
+    },
+    {
+     "id": "e1",
+     "text": "She takes a banana.",
+     "picture": "banana"
+    },
+    {
+     "id": "e2",
+     "text": "She peels the banana.",
+     "picture": "banana"
+    },
+    {
+     "id": "e3",
+     "text": "She eats it all."
+    },
+    {
+     "id": "e4",
+     "text": "She throws the peel in the bin."
+    }
+   ],
+   "answer": "e0|e1|e2|e3|e4",
+   "hint": "What happened first?",
+   "explain": "Ana is hungry. She takes a banana. She peels the banana. She eats it all. She throws the peel in the bin.",
+   "difficulty": 3
+  },
+  {
+   "id": "xe-sl5-03",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2b",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the story in order.",
+   "tts_text": "Put the story in order.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "sequence",
+   "tiles": [
+    {
+     "id": "e0",
+     "text": "The hen lays an egg.",
+     "picture": "hen"
+    },
+    {
+     "id": "e1",
+     "text": "The egg gets warm."
+    },
+    {
+     "id": "e2",
+     "text": "The egg cracks."
+    },
+    {
+     "id": "e3",
+     "text": "A chick comes out.",
+     "picture": "bird"
+    },
+    {
+     "id": "e4",
+     "text": "The chick walks with the hen.",
+     "picture": "hen"
+    }
+   ],
+   "answer": "e0|e1|e2|e3|e4",
+   "hint": "What happened first?",
+   "explain": "The hen lays an egg. The egg gets warm. The egg cracks. A chick comes out. The chick walks with the hen.",
+   "difficulty": 3
+  },
+  {
+   "id": "xe-sx5b-01",
+   "sub_skill": "fluency",
+   "level": 5,
+   "competency": "RL1BPK-I-3a",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the words in order.",
+   "tts_text": "We wear our boots when it rains. Put the words in order.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "sentence",
+   "tiles": [
+    "We",
+    "wear",
+    "our",
+    "boots",
+    "when",
+    "it",
+    "rains."
+   ],
+   "answer": "We|wear|our|boots|when|it|rains.",
+   "hint": "A sentence starts with a capital letter.",
+   "explain": "We wear our boots when it rains.",
+   "difficulty": 3
+  },
+  {
+   "id": "xe-sx5b-02",
+   "sub_skill": "fluency",
+   "level": 5,
+   "competency": "RL1BPK-I-3a",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the words in order.",
+   "tts_text": "The eagle flies high above Mount Mayapay. Put the words in order.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "sentence",
+   "tiles": [
+    "The",
+    "eagle",
+    "flies",
+    "high",
+    "above",
+    "Mount",
+    "Mayapay."
+   ],
+   "answer": "The|eagle|flies|high|above|Mount|Mayapay.",
+   "hint": "A sentence starts with a capital letter.",
+   "explain": "The eagle flies high above Mount Mayapay.",
+   "difficulty": 3
+  },
+  {
+   "id": "xe-sx5b-03",
+   "sub_skill": "fluency",
+   "level": 5,
+   "competency": "RL1BPK-I-3a",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the words in order.",
+   "tts_text": "Lola tells us stories before we sleep. Put the words in order.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "sentence",
+   "tiles": [
+    "Lola",
+    "tells",
+    "us",
+    "stories",
+    "before",
+    "we",
+    "sleep."
+   ],
+   "answer": "Lola|tells|us|stories|before|we|sleep.",
+   "hint": "A sentence starts with a capital letter.",
+   "explain": "Lola tells us stories before we sleep.",
+   "difficulty": 3
+  },
+  {
+   "id": "xe-sx5b-04",
+   "sub_skill": "fluency",
+   "level": 5,
+   "competency": "RL1BPK-I-3a",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "prompt": "Put the words in order.",
+   "tts_text": "The school bell rings at seven o'clock. Put the words in order.",
+   "recovery": false,
+   "tier": 1,
+   "variant": "sentence",
+   "tiles": [
+    "The",
+    "school",
+    "bell",
+    "rings",
+    "at",
+    "seven",
+    "o'clock."
+   ],
+   "answer": "The|school|bell|rings|at|seven|o'clock.",
+   "hint": "A sentence starts with a capital letter.",
+   "explain": "The school bell rings at seven o'clock.",
+   "difficulty": 3
+  },
+  {
+   "id": "xe-rm5-01",
+   "sub_skill": "fluency",
+   "level": 5,
+   "competency": "RL1CAT-I-1",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read it, then make it happen.",
+   "tts_text": "The ball is on the house. Read it, then make it happen.",
+   "recovery": false,
+   "tier": 1,
+   "sentence": "The ball is on the house.",
+   "picture": "house",
+   "mover": "ball",
+   "choices": [
+    {
+     "id": "on",
+     "spot": "on",
+     "label": "on"
+    },
+    {
+     "id": "inside",
+     "spot": "inside",
+     "label": "inside"
+    },
+    {
+     "id": "beside",
+     "spot": "beside",
+     "label": "beside"
+    }
+   ],
+   "answer": "on",
+   "hint": "Read the sentence again. Where does it go?",
+   "explain": "The ball is on the house.",
+   "difficulty": 2
+  },
+  {
+   "id": "xe-rm5-02",
+   "sub_skill": "fluency",
+   "level": 5,
+   "competency": "RL1CAT-I-1",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read it, then make it happen.",
+   "tts_text": "The bird is beside the tree. Read it, then make it happen.",
+   "recovery": false,
+   "tier": 1,
+   "sentence": "The bird is beside the tree.",
+   "picture": "tree",
+   "mover": "bird",
+   "choices": [
+    {
+     "id": "under",
+     "spot": "under",
+     "label": "under"
+    },
+    {
+     "id": "beside",
+     "spot": "beside",
+     "label": "beside"
+    }
+   ],
+   "answer": "beside",
+   "hint": "Read the sentence again. Where does it go?",
+   "explain": "The bird is beside the tree.",
+   "difficulty": 1
+  },
+  {
+   "id": "xe-rm5-03",
+   "sub_skill": "fluency",
+   "level": 5,
+   "competency": "RL1CAT-I-1",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read it, then make it happen.",
+   "tts_text": "The frog is beside the boat. Read it, then make it happen.",
+   "recovery": false,
+   "tier": 1,
+   "sentence": "The frog is beside the boat.",
+   "picture": "boat",
+   "mover": "frog",
+   "choices": [
+    {
+     "id": "beside",
+     "spot": "beside",
+     "label": "beside"
+    },
+    {
+     "id": "inside",
+     "spot": "inside",
+     "label": "inside"
+    }
+   ],
+   "answer": "beside",
+   "hint": "Read the sentence again. Where does it go?",
+   "explain": "The frog is beside the boat.",
+   "difficulty": 1
+  },
+  {
+   "id": "xe-rm5-04",
+   "sub_skill": "fluency",
+   "level": 5,
+   "competency": "RL1CAT-I-1",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read it, then make it happen.",
+   "tts_text": "The hen is beside the bag. Read it, then make it happen.",
+   "recovery": false,
+   "tier": 1,
+   "sentence": "The hen is beside the bag.",
+   "picture": "bag",
+   "mover": "hen",
+   "choices": [
+    {
+     "id": "on",
+     "spot": "on",
+     "label": "on"
+    },
+    {
+     "id": "inside",
+     "spot": "inside",
+     "label": "inside"
+    },
+    {
+     "id": "beside",
+     "spot": "beside",
+     "label": "beside"
+    }
+   ],
+   "answer": "beside",
+   "hint": "Read the sentence again. Where does it go?",
+   "explain": "The hen is beside the bag.",
+   "difficulty": 3
+  },
+  {
+   "id": "xe-rm5-05",
+   "sub_skill": "fluency",
+   "level": 5,
+   "competency": "RL1CAT-I-1",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read it, then make it happen.",
+   "tts_text": "The rabbit is inside the hut. Read it, then make it happen.",
+   "recovery": false,
+   "tier": 1,
+   "sentence": "The rabbit is inside the hut.",
+   "picture": "hut",
+   "mover": "rabbit",
+   "choices": [
+    {
+     "id": "inside",
+     "spot": "inside",
+     "label": "inside"
+    },
+    {
+     "id": "beside",
+     "spot": "beside",
+     "label": "beside"
+    }
+   ],
+   "answer": "inside",
+   "hint": "Read the sentence again. Where does it go?",
+   "explain": "The rabbit is inside the hut.",
+   "difficulty": 1
+  },
+  {
+   "id": "xe-rm5-06",
+   "sub_skill": "fluency",
+   "level": 5,
+   "competency": "RL1CAT-I-1",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read it, then make it happen.",
+   "tts_text": "The mouse is under the table. Read it, then make it happen.",
+   "recovery": false,
+   "tier": 1,
+   "sentence": "The mouse is under the table.",
+   "picture": "table",
+   "mover": "mouse",
+   "choices": [
+    {
+     "id": "under",
+     "spot": "under",
+     "label": "under"
+    },
+    {
+     "id": "on",
+     "spot": "on",
+     "label": "on"
+    },
+    {
+     "id": "beside",
+     "spot": "beside",
+     "label": "beside"
+    }
+   ],
+   "answer": "under",
+   "hint": "Read the sentence again. Where does it go?",
+   "explain": "The mouse is under the table.",
+   "difficulty": 2
+  },
+  {
+   "id": "xe-rm5-07",
+   "sub_skill": "fluency",
+   "level": 5,
+   "competency": "RL1CAT-I-1",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read it, then make it happen.",
+   "tts_text": "The duck is on the chair. Read it, then make it happen.",
+   "recovery": false,
+   "tier": 1,
+   "sentence": "The duck is on the chair.",
+   "picture": "chair",
+   "mover": "duck",
+   "choices": [
+    {
+     "id": "under",
+     "spot": "under",
+     "label": "under"
+    },
+    {
+     "id": "beside",
+     "spot": "beside",
+     "label": "beside"
+    },
+    {
+     "id": "on",
+     "spot": "on",
+     "label": "on"
+    }
+   ],
+   "answer": "on",
+   "hint": "Read the sentence again. Where does it go?",
+   "explain": "The duck is on the chair.",
+   "difficulty": 2
+  },
+  {
+   "id": "xe-rm5-08",
+   "sub_skill": "fluency",
+   "level": 5,
+   "competency": "RL1CAT-I-1",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Read it, then make it happen.",
+   "tts_text": "The book is on the box. Read it, then make it happen.",
+   "recovery": false,
+   "tier": 1,
+   "sentence": "The book is on the box.",
+   "picture": "box",
+   "mover": "book",
+   "choices": [
+    {
+     "id": "beside",
+     "spot": "beside",
+     "label": "beside"
+    },
+    {
+     "id": "on",
+     "spot": "on",
+     "label": "on"
+    },
+    {
+     "id": "inside",
+     "spot": "inside",
+     "label": "inside"
+    }
+   ],
+   "answer": "on",
+   "hint": "Read the sentence again. Where does it go?",
+   "explain": "The book is on the box.",
+   "difficulty": 2
+  },
+  {
+   "id": "fl5-05-e",
+   "sub_skill": "fluency",
+   "level": 5,
+   "competency": "RL1PWS-I-5",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Which word fits?",
+   "tts_text": "The wind at the top was what? Pick the word that fits.",
+   "sentence": "The wind at the top was ___.",
+   "choices": [
+    {
+     "id": "cool",
+     "label": "cool"
+    },
+    {
+     "id": "purple",
+     "label": "purple"
+    }
+   ],
+   "answer": "cool",
+   "recovery": false,
+   "base": "fl5-05",
+   "difficulty": 1
+  },
+  {
+   "id": "fl5-05-h",
+   "sub_skill": "fluency",
+   "level": 5,
+   "competency": "RL1PWS-I-5",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Which word fits?",
+   "tts_text": "The wind at the top was what? Pick the word that fits.",
+   "sentence": "The wind at the top was ___.",
+   "choices": [
+    {
+     "id": "purple",
+     "label": "purple"
+    },
+    {
+     "id": "sleepy",
+     "label": "sleepy"
+    },
+    {
+     "id": "cup",
+     "label": "cup"
+    },
+    {
+     "id": "cool",
+     "label": "cool"
+    }
+   ],
+   "answer": "cool",
+   "recovery": false,
+   "base": "fl5-05",
+   "difficulty": 3
+  },
+  {
+   "id": "fl5-06-e",
+   "sub_skill": "fluency",
+   "level": 5,
+   "competency": "RL1PWS-I-5",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Which word fits?",
+   "tts_text": "Mia ran along the what? Pick the word that fits.",
+   "sentence": "Mia ran along the ___.",
+   "choices": [
+    {
+     "id": "canal",
+     "label": "canal"
+    },
+    {
+     "id": "book",
+     "label": "book"
+    }
+   ],
+   "answer": "canal",
+   "recovery": false,
+   "base": "fl5-06",
+   "difficulty": 1
+  },
+  {
+   "id": "fl5-06-h",
+   "sub_skill": "fluency",
+   "level": 5,
+   "competency": "RL1PWS-I-5",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Which word fits?",
+   "tts_text": "Mia ran along the what? Pick the word that fits.",
+   "sentence": "Mia ran along the ___.",
+   "choices": [
+    {
+     "id": "cup",
+     "label": "cup"
+    },
+    {
+     "id": "book",
+     "label": "book"
+    },
+    {
+     "id": "canal",
+     "label": "canal"
+    },
+    {
+     "id": "sky",
+     "label": "sky"
+    }
+   ],
+   "answer": "canal",
+   "recovery": false,
+   "base": "fl5-06",
+   "difficulty": 3
+  },
+  {
+   "id": "fl5-08-e",
+   "sub_skill": "fluency",
+   "level": 5,
+   "competency": "RL1PWS-I-5",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Which word fits?",
+   "tts_text": "Carlo gave Joy some what? Pick the word that fits.",
+   "sentence": "Carlo gave Joy some ___.",
+   "choices": [
+    {
+     "id": "shoes",
+     "label": "shoes"
+    },
+    {
+     "id": "water",
+     "label": "water"
+    }
+   ],
+   "answer": "water",
+   "recovery": false,
+   "base": "fl5-08",
+   "difficulty": 1
+  },
+  {
+   "id": "fl5-08-h",
+   "sub_skill": "fluency",
+   "level": 5,
+   "competency": "RL1PWS-I-5",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "prompt": "Which word fits?",
+   "tts_text": "Carlo gave Joy some what? Pick the word that fits.",
+   "sentence": "Carlo gave Joy some ___.",
+   "choices": [
+    {
+     "id": "water",
+     "label": "water"
+    },
+    {
+     "id": "stones",
+     "label": "stones"
+    },
+    {
+     "id": "shoes",
+     "label": "shoes"
+    },
+    {
+     "id": "waves",
+     "label": "waves"
+    }
+   ],
+   "answer": "water",
+   "recovery": false,
+   "base": "fl5-08",
+   "difficulty": 3
+  },
+  {
+   "id": "lc5-01-e",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "p5-mayapay",
+   "prompt": "Who went with Joy?",
+   "tts_text": "Who went with Joy?",
+   "choices": [
+    {
+     "id": "carlo",
+     "label": "her brother Carlo"
+    },
+    {
+     "id": "ana",
+     "label": "her friend Ana"
+    }
+   ],
+   "answer": "carlo",
+   "recovery": false,
+   "hint": "Who is in Joy's family? Listen to the first sentence.",
+   "explain": "The story says: Joy and her big brother Carlo went to Mount Mayapay.",
+   "base": "lc5-01",
+   "difficulty": 1
+  },
+  {
+   "id": "lc5-01-h",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "p5-mayapay",
+   "prompt": "Who went with Joy?",
+   "tts_text": "Who went with Joy?",
+   "choices": [
+    {
+     "id": "proud",
+     "label": "happy and proud"
+    },
+    {
+     "id": "carlo",
+     "label": "her brother Carlo"
+    },
+    {
+     "id": "ana",
+     "label": "her friend Ana"
+    },
+    {
+     "id": "mother",
+     "label": "her mother"
+    }
+   ],
+   "answer": "carlo",
+   "recovery": false,
+   "hint": "Who is in Joy's family? Listen to the first sentence.",
+   "explain": "The story says: Joy and her big brother Carlo went to Mount Mayapay.",
+   "base": "lc5-01",
+   "difficulty": 3
+  },
+  {
+   "id": "lc5-02-e",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "p5-mayapay",
+   "prompt": "What did they bring?",
+   "tts_text": "What did they bring?",
+   "choices": [
+    {
+     "id": "map",
+     "label": "water, bread and a map"
+    },
+    {
+     "id": "books",
+     "label": "books and pencils"
+    }
+   ],
+   "answer": "map",
+   "recovery": false,
+   "hint": "What would you need on a long walk up a mountain?",
+   "explain": "The story says: They brought water, bread and a small map.",
+   "base": "lc5-02",
+   "difficulty": 1
+  },
+  {
+   "id": "lc5-02-h",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "p5-mayapay",
+   "prompt": "What did they bring?",
+   "tts_text": "What did they bring?",
+   "choices": [
+    {
+     "id": "books",
+     "label": "books and pencils"
+    },
+    {
+     "id": "kite",
+     "label": "a ball and a kite"
+    },
+    {
+     "id": "map",
+     "label": "water, bread and a map"
+    },
+    {
+     "id": "ana",
+     "label": "her friend Ana"
+    }
+   ],
+   "answer": "map",
+   "recovery": false,
+   "hint": "What would you need on a long walk up a mountain?",
+   "explain": "The story says: They brought water, bread and a small map.",
+   "base": "lc5-02",
+   "difficulty": 3
+  },
+  {
+   "id": "lc5-03-e",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2f",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "p5-mayapay",
+   "prompt": "Why did they rest under a tree?",
+   "tts_text": "Why did they rest under a tree?",
+   "choices": [
+    {
+     "id": "lost",
+     "label": "They were lost."
+    },
+    {
+     "id": "tired",
+     "label": "Joy felt tired."
+    }
+   ],
+   "answer": "tired",
+   "recovery": false,
+   "hint": "How did Joy feel on the steep, rocky trail?",
+   "explain": "The story says: Joy felt tired, so they rested under a tall tree.",
+   "base": "lc5-03",
+   "difficulty": 1
+  },
+  {
+   "id": "lc5-03-h",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2f",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "p5-mayapay",
+   "prompt": "Why did they rest under a tree?",
+   "tts_text": "Why did they rest under a tree?",
+   "choices": [
+    {
+     "id": "map",
+     "label": "water, bread and a map"
+    },
+    {
+     "id": "lost",
+     "label": "They were lost."
+    },
+    {
+     "id": "tired",
+     "label": "Joy felt tired."
+    },
+    {
+     "id": "rain",
+     "label": "It was raining."
+    }
+   ],
+   "answer": "tired",
+   "recovery": false,
+   "hint": "How did Joy feel on the steep, rocky trail?",
+   "explain": "The story says: Joy felt tired, so they rested under a tall tree.",
+   "base": "lc5-03",
+   "difficulty": 3
+  },
+  {
+   "id": "lc5-04-e",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2c",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "p5-mayapay",
+   "prompt": "How did Joy feel at the top?",
+   "tts_text": "How did Joy feel at the top?",
+   "choices": [
+    {
+     "id": "proud",
+     "label": "happy and proud"
+    },
+    {
+     "id": "angry",
+     "label": "angry"
+    }
+   ],
+   "answer": "proud",
+   "recovery": false,
+   "hint": "Joy smiled and said, This was worth it! How do you feel when you finish something hard?",
+   "explain": "Joy smiled and said, This was worth it! She felt happy and proud.",
+   "base": "lc5-04",
+   "difficulty": 1
+  },
+  {
+   "id": "lc5-04-h",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2c",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "p5-mayapay",
+   "prompt": "How did Joy feel at the top?",
+   "tts_text": "How did Joy feel at the top?",
+   "choices": [
+    {
+     "id": "ana",
+     "label": "her friend Ana"
+    },
+    {
+     "id": "angry",
+     "label": "angry"
+    },
+    {
+     "id": "proud",
+     "label": "happy and proud"
+    },
+    {
+     "id": "scared",
+     "label": "scared"
+    }
+   ],
+   "answer": "proud",
+   "recovery": false,
+   "hint": "Joy smiled and said, This was worth it! How do you feel when you finish something hard?",
+   "explain": "Joy smiled and said, This was worth it! She felt happy and proud.",
+   "base": "lc5-04",
+   "difficulty": 3
+  },
+  {
+   "id": "lc5-05-e",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2d",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "p5-mayapay",
+   "prompt": "What will Joy probably do at home?",
+   "tts_text": "What will Joy probably do when she gets home?",
+   "choices": [
+    {
+     "id": "tell",
+     "label": "Tell Mama about the climb."
+    },
+    {
+     "id": "night",
+     "label": "Climb the mountain again at night."
+    }
+   ],
+   "answer": "tell",
+   "recovery": false,
+   "hint": "What do you do when something exciting happens to you?",
+   "explain": "Joy had a great day, so she will probably tell Mama about the climb.",
+   "base": "lc5-05",
+   "difficulty": 1
+  },
+  {
+   "id": "lc5-05-h",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2d",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "p5-mayapay",
+   "prompt": "What will Joy probably do at home?",
+   "tts_text": "What will Joy probably do when she gets home?",
+   "choices": [
+    {
+     "id": "tell",
+     "label": "Tell Mama about the climb."
+    },
+    {
+     "id": "night",
+     "label": "Climb the mountain again at night."
+    },
+    {
+     "id": "lost",
+     "label": "They were lost."
+    },
+    {
+     "id": "throw",
+     "label": "Throw away the map."
+    }
+   ],
+   "answer": "tell",
+   "recovery": false,
+   "hint": "What do you do when something exciting happens to you?",
+   "explain": "Joy had a great day, so she will probably tell Mama about the climb.",
+   "base": "lc5-05",
+   "difficulty": 3
+  },
+  {
+   "id": "lc5-07-e",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "p5-boat",
+   "prompt": "What did Mia make?",
+   "tts_text": "What did Mia make?",
+   "choices": [
+    {
+     "id": "boat",
+     "label": "a paper boat",
+     "picture": "boat"
+    },
+    {
+     "id": "hat",
+     "label": "a paper hat",
+     "picture": "hat"
+    }
+   ],
+   "answer": "boat",
+   "recovery": false,
+   "hint": "She made it from a notebook page, and it floats on water.",
+   "explain": "The story says: Mia made a paper boat from an old notebook page.",
+   "base": "lc5-07",
+   "difficulty": 1
+  },
+  {
+   "id": "lc5-07-h",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "p5-boat",
+   "prompt": "What did Mia make?",
+   "tts_text": "What did Mia make?",
+   "choices": [
+    {
+     "id": "hat",
+     "label": "a paper hat",
+     "picture": "hat"
+    },
+    {
+     "id": "star",
+     "label": "a paper star",
+     "picture": "star"
+    },
+    {
+     "id": "boat",
+     "label": "a paper boat",
+     "picture": "boat"
+    },
+    {
+     "id": "sun",
+     "label": "a yellow sun",
+     "picture": "sun"
+    }
+   ],
+   "answer": "boat",
+   "recovery": false,
+   "hint": "She made it from a notebook page, and it floats on water.",
+   "explain": "The story says: Mia made a paper boat from an old notebook page.",
+   "base": "lc5-07",
+   "difficulty": 3
+  },
+  {
+   "id": "lc5-08-e",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "p5-boat",
+   "prompt": "What did she draw on the sail?",
+   "tts_text": "What did she draw on the sail?",
+   "choices": [
+    {
+     "id": "fish",
+     "label": "a blue fish",
+     "picture": "fish"
+    },
+    {
+     "id": "star",
+     "label": "a red star",
+     "picture": "star"
+    }
+   ],
+   "answer": "star",
+   "recovery": false,
+   "hint": "It shines in the night sky, and this one is red.",
+   "explain": "The story says: She drew a red star on its sail.",
+   "base": "lc5-08",
+   "difficulty": 1
+  },
+  {
+   "id": "lc5-08-h",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "p5-boat",
+   "prompt": "What did she draw on the sail?",
+   "tts_text": "What did she draw on the sail?",
+   "choices": [
+    {
+     "id": "hat",
+     "label": "a paper hat",
+     "picture": "hat"
+    },
+    {
+     "id": "star",
+     "label": "a red star",
+     "picture": "star"
+    },
+    {
+     "id": "fish",
+     "label": "a blue fish",
+     "picture": "fish"
+    },
+    {
+     "id": "sun",
+     "label": "a yellow sun",
+     "picture": "sun"
+    }
+   ],
+   "answer": "star",
+   "recovery": false,
+   "hint": "It shines in the night sky, and this one is red.",
+   "explain": "The story says: She drew a red star on its sail.",
+   "base": "lc5-08",
+   "difficulty": 3
+  },
+  {
+   "id": "lc5-09-e",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-3b",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "p5-boat",
+   "prompt": "How did Mia free the boat?",
+   "tts_text": "The boat got stuck. How did Mia free the boat?",
+   "choices": [
+    {
+     "id": "rope",
+     "label": "with a rope"
+    },
+    {
+     "id": "stick",
+     "label": "with a long stick"
+    }
+   ],
+   "answer": "stick",
+   "recovery": false,
+   "hint": "She used something long to reach the boat.",
+   "explain": "The story says: Mia used a long stick to free it.",
+   "base": "lc5-09",
+   "difficulty": 1
+  },
+  {
+   "id": "lc5-09-h",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-3b",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "p5-boat",
+   "prompt": "How did Mia free the boat?",
+   "tts_text": "The boat got stuck. How did Mia free the boat?",
+   "choices": [
+    {
+     "id": "rope",
+     "label": "with a rope"
+    },
+    {
+     "id": "shoe",
+     "label": "with her shoe"
+    },
+    {
+     "id": "two",
+     "label": "Make two more boats."
+    },
+    {
+     "id": "stick",
+     "label": "with a long stick"
+    }
+   ],
+   "answer": "stick",
+   "recovery": false,
+   "hint": "She used something long to reach the boat.",
+   "explain": "The story says: Mia used a long stick to free it.",
+   "base": "lc5-09",
+   "difficulty": 3
+  },
+  {
+   "id": "lc5-10-e",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2d",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "p5-boat",
+   "prompt": "What will Mia do tomorrow?",
+   "tts_text": "What will Mia do tomorrow?",
+   "choices": [
+    {
+     "id": "two",
+     "label": "Make two more boats."
+    },
+    {
+     "id": "bed",
+     "label": "Stay in bed all day."
+    }
+   ],
+   "answer": "two",
+   "recovery": false,
+   "hint": "Listen to what Mia said at the end of the story.",
+   "explain": "Mia said: Tomorrow, I will make two more boats.",
+   "base": "lc5-10",
+   "difficulty": 1
+  },
+  {
+   "id": "lc5-10-h",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2d",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "p5-boat",
+   "prompt": "What will Mia do tomorrow?",
+   "tts_text": "What will Mia do tomorrow?",
+   "choices": [
+    {
+     "id": "throw",
+     "label": "Throw her boat away."
+    },
+    {
+     "id": "two",
+     "label": "Make two more boats."
+    },
+    {
+     "id": "bed",
+     "label": "Stay in bed all day."
+    },
+    {
+     "id": "sun",
+     "label": "a yellow sun",
+     "picture": "sun"
+    }
+   ],
+   "answer": "two",
+   "recovery": false,
+   "hint": "Listen to what Mia said at the end of the story.",
+   "explain": "Mia said: Tomorrow, I will make two more boats.",
+   "base": "lc5-10",
+   "difficulty": 3
   }
  ]
 }

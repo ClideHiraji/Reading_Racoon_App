@@ -11,6 +11,14 @@ extends Container
 
 const EPS := 0.001   # scales are stored as float32: compare with room to spare
 
+## Room kept free on the left (the lesson keeps a task clear of Racoon in the walking scenes).
+var left := 0.0:
+	set(v):
+		left = v
+		for c in get_children():
+			c.remove_meta(&"fit_state")
+		queue_sort()
+
 
 func _get_minimum_size() -> Vector2:
 	return Vector2.ZERO
@@ -49,7 +57,8 @@ func _notification(what: int) -> void:
 			continue
 		if not c.has_meta(&"fit_state"):
 			c.set_meta(&"fit_state", {})
-		var s := next_scale(c.scale.x, c.get_combined_minimum_size(), size, c.get_meta(&"fit_state"))
+		var box := size - Vector2(left, 0)
+		var s := next_scale(c.scale.x, c.get_combined_minimum_size(), box, c.get_meta(&"fit_state"))
 		c.scale = Vector2(s, s)
-		c.position = Vector2.ZERO
-		c.size = size / s
+		c.position = Vector2(left, 0)
+		c.size = box / s

@@ -431,7 +431,7 @@ func test_event_queue_uuids() -> void:
 # --- Content (FR-09) ------------------------------------------------------------------------
 
 const TASK_TYPES := ["tap_choice", "drag_letter", "order_tiles", "spin_words", "combo_lock", "word_search",
-		"crossword"]
+		"crossword", "word_match"]
 const WORD_CAPS := {3: 60, 4: 100, 5: 130}
 
 
@@ -1022,7 +1022,6 @@ func _test_content(track: String) -> void:
 		check(TASK_TYPES.has(it.task_type), "%s has a known task type" % it.id)
 		var want_lang := track_lang(track, it.level)
 		check(str(it.language).begins_with(want_lang), "%s %s is in %s (D-048)" % [track, it.id, want_lang])
-		check(it.task_type != "echo", "%s: Echo Reading is never scored in a lesson" % it.id)
 		if it.has("passage"):
 			check(not b.passage(it.passage).is_empty(), "%s story %s exists" % [it.id, it.passage])
 		if it.task_type == "order_tiles":
@@ -1031,6 +1030,10 @@ func _test_content(track: String) -> void:
 			sorted_answer.sort()
 			keys.sort()
 			check(keys == sorted_answer, "%s answer uses every tile once" % it.id)
+			var uniq := {}
+			for k in keys:
+				uniq[k] = true
+			check(uniq.size() == keys.size(), "%s has no two tiles with the same id (repeats get na#2)" % it.id)
 			check(keys.size() >= 2 and keys.size() <= (9 if it.get("variant", "") == "sentence" else 7),
 					"%s has 2-7 tiles (a sentence up to 9)" % it.id)
 			for t in it.tiles:
@@ -1038,7 +1041,7 @@ func _test_content(track: String) -> void:
 					check(Icons.exists(t.picture), "%s tile picture %s exists" % [it.id, t.picture])
 			check(not _has_emoji(JSON.stringify(it)), "%s has no emoji (D-009)" % it.id)
 			continue
-		if it.task_type in ["combo_lock", "word_search", "crossword"]:
+		if it.task_type in ["combo_lock", "word_search", "crossword", "word_match"]:
 			check(not ids.has(it.id), "unique id %s" % it.id)
 			ids[it.id] = true
 			_check_shape(it)
@@ -1051,8 +1054,8 @@ func _test_content(track: String) -> void:
 		check(SkillCatalog.is_active(it.sub_skill, it.level), "%s level in skill range" % it.id)
 		var choice_ids: Array = it.choices.map(func(c): return c.id)
 		check(choice_ids.has(it.answer), "%s answer is a choice" % it.id)
-		check(it.choices.size() >= 2 and it.choices.size() <= (6 if GameStyles.accepts("piko", it) else 4),
-				"%s has 2-4 choices (Piko up to 6)" % it.id)
+		check(it.choices.size() >= 2 and it.choices.size() <= (6 if it.id.contains("-pk3-") else 4),
+				"%s has 2-4 choices (the old Piko syllable questions up to 6)" % it.id)
 		if it.task_type == "drag_letter":
 			check(it.pattern.count("_") == 1, "%s has one gap" % it.id)
 		var pictures: Array = it.choices.filter(func(c): return c.has("picture")) \
@@ -1198,9 +1201,9 @@ func test_practice_pool() -> void:
 	for track in QuestionBank.TRACKS:
 		var data := PracticePool.load_data("res://content/%s/practice.json" % track)
 		check(PracticePool.unlocked("feed_buddy", data, reached_w1), "%s: Feed the Buddy opens at World 1 lesson 1" % track)
-		check(PracticePool.unlocked("sound_baskets", data, reached_w1), "%s: Sound Baskets opens at lesson 2" % track)
-		check(not PracticePool.unlocked("rhyme_pop", data, reached_w1), "%s: Rhyme Pop waits for lesson 3" % track)
-		check(not PracticePool.unlocked("echo_reading", data, reached_w1), "%s: Echo Reading waits for Mount Mayapay" % track)
+		check(PracticePool.unlocked("rhyme_pop", data, reached_w1), "%s: Rhyme Pop opens at lesson 2" % track)
+		check(not PracticePool.unlocked("sound_baskets", data, reached_w1), "%s: Sound Baskets waits for lesson 3" % track)
+		check(not PracticePool.unlocked("word_match", data, reached_w1), "%s: Word Match waits for the village" % track)
 		for g in games:
 			check(Icons.has_picture(g.icon), "%s icon is drawn" % g.id)
 			check(g.skill in PracticePool.SKILLS, "%s has a skill" % g.id)
@@ -1219,6 +1222,7 @@ func test_practice_pool() -> void:
 					_check_shape(it)
 					var pics: Array = [it.get("picture", ""), it.get("mover", "")]
 					pics.append_array(it.get("choices", []).map(func(c): return c.get("picture", "")))
+					pics.append_array(it.get("pairs", []).map(func(c): return c.get("picture", "")))
 					for p in pics:
 						if str(p) != "":
 							check(Icons.has_picture(str(p)), "%s picture %s is drawn" % [it.id, p])
@@ -1231,8 +1235,10 @@ func _check_shape(it: Dictionary) -> void:
 	match str(it.task_type):
 		"combo_lock":
 			var parts := str(it.answer).split("|")
-			check(it.rings.size() == 2 and (it.rings[0] as Array).has(parts[0])
-					and (it.rings[1] as Array).has(parts[1]), "%s rings hold the answer" % it.id)
+			var holds: bool = it.rings.size() == parts.size() and it.rings.size() >= 2
+			for r in mini(it.rings.size(), parts.size()):
+				holds = holds and (it.rings[r] as Array).has(parts[r])
+			check(holds, "%s rings hold the answer (one ring per part)" % it.id)
 		"word_search":
 			var at: Array = it.at
 			var found := ""
@@ -1255,8 +1261,13 @@ func _check_shape(it: Dictionary) -> void:
 			for k in keys:
 				uniq[k] = true
 			check(uniq.size() == keys.size(), "%s has no two tiles alike" % it.id)
-		"echo":
-			check(str(it.answer) == "read" and str(it.get("sentence", "")) != "", "%s has a sentence to read" % it.id)
+		"word_match":
+			var ids: Array = it.pairs.map(func(c): return str(c.id))
+			var words: Array = it.pairs.map(func(c): return str(c.get("label", "")))
+			check("|".join(ids) == str(it.answer), "%s answer is its pairs in order" % it.id)
+			check(ids.size() >= 2 and ids.size() <= 4 and not words.has(""), "%s has 2-4 words with pictures" % it.id)
+			check(words.map(func(w): return w[0]).reduce(func(a, c): return a if a.has(c) else a + [c], []).size() == words.size(),
+					"%s: no two words start alike" % it.id)
 		_:
 			check(it.get("choices", []).map(func(c): return str(c.id)).has(str(it.answer)), "%s answer is a choice" % it.id)
 
@@ -1271,7 +1282,7 @@ func test_game_styles() -> void:
 		for st in list:
 			uniq[st] = true
 			check(not GameStyles.info(st).is_empty(), "style %s is described" % st)
-			check(GameStyles.SCENES.has(st) or ResourceLoader.exists(GameStyles.DIR % ("echo" if st == "echo_reading" else st)),
+			check(GameStyles.TASK_SCENES.has(st) or ResourceLoader.exists(GameStyles.DIR % st),
 					"style %s has a scene" % st)
 		check(uniq.size() == list.size(), "world %d's lessons each have their own style" % w)
 	for track in QuestionBank.TRACKS:
@@ -1281,15 +1292,58 @@ func test_game_styles() -> void:
 				var liked := b.items.filter(func(it): return int(it.level) == w and not it.recovery and GameStyles.accepts(st, it))
 				check(liked.size() >= 3, "%s world %d has items for %s (%d)" % [track, w, st, liked.size()])
 	# A lesson picks the items its style can show when BKT's skill has some.
-	var s := LessonSession.new(StudentModel.new(), bank(), 1, 7)
-	s.style = "sound_boxes"
-	var shown := 0
-	for i in 8:
-		var it := s.next_item()
-		if GameStyles.accepts("sound_boxes", it):
-			shown += 1
-		s.submit(it.answer)
-	check(shown >= 2, "a Sound Boxes lesson shows Sound Boxes (%d of 8)" % shown)
+	for case in [["sound_boxes", 2], ["feed_buddy", 1], ["jumble", 2], ["word_match", 3]]:
+		var s := LessonSession.new(StudentModel.new(), bank(), case[1], 7)
+		s.style = case[0]
+		var shown := 0
+		for i in 8:
+			var it := s.next_item()
+			if GameStyles.accepts(case[0], it):
+				shown += 1
+			s.submit(it.answer)
+		check(shown >= 2, "a %s lesson (world %d) shows its style (%d of 8)" % [case[0], case[1], shown])
+	# Every World 1 question, the rescue's too, is one its lesson's game shows (worded for that game).
+	for track in QuestionBank.TRACKS:
+		for st in GameStyles.WORLD_LESSONS[1]:
+			var s := LessonSession.new(StudentModel.new(), bank(track), 1, 11)
+			s.style = st
+			var odd := []
+			for i in 8:   # three wrong answers in a row empty the hearts and start the rescue
+				var it := s.next_item()
+				if not GameStyles.lesson_takes(st, it):
+					odd.append(it.id)
+				var out := s.submit("wrong")
+				if out.next == "retry":
+					out = s.submit("wrong")
+			check(s.in_rescue() and odd.is_empty(), "%s %s: lesson and rescue questions all fit (odd: %s)" % [track, st, str(odd)])
+	# Feed the Buddy only feeds Racoon food; a non-food question keeps its plain look.
+	var not_food := {"task_type": "tap_choice", "choices": [{"id": "cat", "picture": "cat"}, {"id": "apple", "picture": "apple"}], "answer": "apple"}
+	check(not GameStyles.accepts("feed_buddy", not_food), "Feed the Buddy only takes food")
+	# Food on the grass has no paper card, and neither has its copy while it's dragged.
+	var food := SceneStyle.picture_button({"id": "apple", "picture": "apple"}, 120.0)
+	var held: Control = food.call("_copy")
+	held.call("_apply_style")   # what its _ready does when the drag shows it
+	check(held.get("bare") and held.get_theme_stylebox("normal") is StyleBoxEmpty, "a dragged food has no paper card")
+	food.free()
+	held.free()
+	check(GameStyles.scene_of("river_hop") == "riverbank" and GameStyles.scene_of("feed_buddy") == "meadow"
+			and GameStyles.scene_of("jumble") == "", "the walking scenes")
+	check(GameStyles.WORLD_LESSONS[1][4] == "river_hop" and GameStyles.WORLD_LESSONS[2][4] == "syllable_train"
+			and GameStyles.WORLD_LESSONS[2].has("sound_boxes") and not GameStyles.info("bingo")
+			and not GameStyles.info("piko") and not GameStyles.info("hidden_hunt"),
+			"story lessons stay last; Sound Boxes is in World 2; Bingo, Piko and Hidden Picture Hunt are gone")
+	# Each lesson's style gets questions of the skill the lesson is about (D-053, lessons ordered by skill).
+	var want := {1: {"rhyme_pop": SkillCatalog.PA}, 2: {"jumble": SkillCatalog.VOCAB, "sound_boxes": SkillCatalog.PA},
+			3: {"word_match": SkillCatalog.VOCAB}, 4: {"read_make": SkillCatalog.FLUENCY}, 5: {"read_make": SkillCatalog.FLUENCY}}
+	for track in QuestionBank.TRACKS:
+		var b := bank(track)
+		for w in want:
+			for st in want[w]:
+				var n := 0
+				for it in b.items:
+					if int(it.level) == w and not it.recovery and GameStyles.accepts(st, it) and str(it.sub_skill) == want[w][st]:
+						n += 1
+				check(n >= 3, "%s world %d: %s has %s questions (%d)" % [track, w, st, want[w][st], n])
 	# Every style builds its task from one of its items.
 	for track in QuestionBank.TRACKS:
 		var data := PracticePool.load_data("res://content/%s/practice.json" % track)
@@ -1299,6 +1353,102 @@ func test_game_styles() -> void:
 			check(task != null and task.has_signal("answered") and task.has_method("show_result"),
 					"%s %s makes a task" % [track, g.id])
 			task.free()
+
+
+## Word Match: a line per word; it answers once every word has one; a second try keeps the right lines.
+## Easy, medium and hard: every lesson has 8+ questions of all three, and the lesson asks the one that fits
+## the child's P(L) for the skill (low: easy, high: hard; the rescue: easy).
+func test_difficulty() -> void:
+	for track in QuestionBank.TRACKS:
+		var b := bank(track)
+		for it in b.items:
+			check(int(it.get("difficulty", 0)) in [1, 2, 3], "%s %s has a difficulty" % [track, it.id])
+		for w in GameStyles.WORLD_LESSONS:
+			for st in GameStyles.WORLD_LESSONS[w]:
+				var tiers := {}
+				var bases := {}
+				for it in b.items:
+					if int(it.level) == w and not it.recovery and GameStyles.lesson_takes(st, it):
+						bases[str(it.get("base", it.id))] = true
+						tiers[int(it.difficulty)] = true
+				check(bases.size() >= 8 and tiers.size() == 3,
+						"%s world %d %s: 8+ different questions, easy to hard (%d, %d kinds)" % [track, w, st, bases.size(), tiers.size()])
+	var b := bank()
+	for d in [1, 2, 3]:
+		var it := b.pick(PA, 1, false, [], "", null, "", Callable(), false, d)
+		check(int(it.difficulty) == d, "the bank picks a difficulty %d question" % d)
+	var s := LessonSession.new(StudentModel.new(), b, 1, 3)
+	check(s.difficulty_for(PA, 1) == 1, "a new child gets easy questions")
+	s.model.state(PA, 1).p = 0.6
+	check(s.difficulty_for(PA, 1) == 2, "halfway there: medium")
+	s.model.state(PA, 1).p = 0.9
+	check(s.difficulty_for(PA, 1) == 3, "nearly mastered: hard")
+	s.mode = LessonSession.Mode.RECOVERY
+	check(s.difficulty_for(PA, 1) == 1, "the rescue asks easy ones")
+	# A lesson never asks two versions (easy, medium, hard) of the same question.
+	for st in GameStyles.WORLD_LESSONS[1]:
+		var ls := LessonSession.new(StudentModel.new(), b, 1, 5)
+		ls.style = st
+		var seen := {}
+		var twice := []
+		for i in LessonSession.LESSON_LENGTH:
+			var it := ls.next_item()
+			var key := str(it.get("base", it.id))
+			if seen.has(key):
+				twice.append(it.id)
+			seen[key] = true
+			ls.submit(it.answer)
+		check(twice.is_empty(), "%s lesson asks each question once (%s)" % [st, str(twice)])
+
+
+## Look-alike tiles (ba-na-na) can swap places: either "na" in either slot is right.
+func test_lookalike_tiles() -> void:
+	var item := {"id": "tt-test", "task_type": "order_tiles", "variant": "syllables", "answer": "ba|na|na#2",
+		"tiles": [{"id": "ba", "text": "ba"}, {"id": "na", "text": "na"}, {"id": "na#2", "text": "na"}]}
+	var task = GameStyles.make("syllable_train", item)
+	task.set("_item", item)
+	task.set("_placed", ["ba", "na#2", "na"])
+	check("|".join(task.call("_same_text_as_answer")) == item.answer, "the two na tiles can swap")
+	task.set("_placed", ["na", "ba", "na#2"])
+	check("|".join(task.call("_same_text_as_answer")) != item.answer, "a wrong order is still wrong")
+	task.free()
+
+
+func test_word_match_task() -> void:
+	var item := {"id": "wm-test", "task_type": "word_match", "answer": "ant|bag|cup", "pairs": [
+		{"id": "ant", "picture": "ant", "label": "ant"}, {"id": "bag", "picture": "bag", "label": "bag"},
+		{"id": "cup", "picture": "cup", "label": "cup"}]}
+	var task = GameStyles.make("word_match", item)
+	var got: Array = []
+	task.answered.connect(func(a, _ms): got.append(a))
+	task.setup(item)
+	check(task._mixed().map(func(p): return p.id) != ["ant", "bag", "cup"], "pictures aren't in the words' order")
+	task._tap_word(0)
+	task._tap_pic("bag")
+	task._tap_pic("ant")   # picture first, then the word: also a line
+	task._tap_word(1)
+	check(task._links == {0: "bag", 1: "ant"}, "word then picture, or picture then word, makes a line")
+	task._tap_word(2)
+	task._tap_pic("bag")
+	check(task._links == {1: "ant", 2: "bag"}, "a picture holds one line: the new one takes its place")
+	check(got.is_empty(), "no answer while a word has no line")
+	task._tap_word(2)
+	task._tap_pic("cup")
+	task._tap_word(0)
+	task._tap_pic("bag")
+	check(got == ["bag|ant|cup"], "every word has a line: it answers with each word's picture")
+	task.try_again(got[0])
+	check(task._links == {2: "cup"} and task._kept.has(2), "second try: the right line stays, wrong ones go")
+	task._tap_word(2)
+	check(task._sel_word == -1, "a kept word can't be moved")
+	task._tap_word(0)
+	task._tap_pic("ant")
+	task._tap_word(1)
+	task._tap_pic("bag")
+	check(got.back() == "ant|bag|cup" and got.back() == item.answer, "all right on the second try")
+	task.show_result(got.back(), item.answer)
+	check(task.answer_text(item.answer) == "ant, bag, cup", "the answer sheet lists the words")
+	task.free()
 
 
 ## The way-home story: an opening, a guardian per world with finish and skip pages, the homecoming.

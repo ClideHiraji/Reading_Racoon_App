@@ -26,8 +26,10 @@ checks.
 - `backend/.env`: `LLM_BASE_URL`, `LLM_API_KEY=ollama`, `LLM_MODEL=qwen2.5:3b`, `LLM_TIMEOUT_SECONDS=180`,
   `LLM_JOB_TIMEOUT_SECONDS=600`, `DB_QUEUE_RETRY_AFTER=660` (the call, job and queue retry limits are now
   settings; Gemini keeps the old 30 s / 150 s defaults).
-- Ollama must be running for reports: it starts with the user's login (Startup shortcut). If it's off, the
-  report falls back to the template. It doesn't start at boot before login like the queue worker does.
+- Ollama must be running for reports. If it's off, the report falls back to the template. Since 2026-12-02
+  `install-tasks.ps1` registers `ReadingRacoon-Ollama`: `ollama serve` at boot as SYSTEM, like the queue
+  worker, reading the user's models. The tray app's Startup shortcut alone only started it after a login, and
+  on 2026-12-01 the server was simply off while the tray app ran.
 - The model sometimes copies raw numbers ("mastery probability of 0.96"); the prompt may need to ask for
   levels in words. Teachers' rating (accept at weighted mean >= 4.0) decides if 3B is good enough; a 4B model
   is the next step up.

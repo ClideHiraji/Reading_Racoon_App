@@ -17,6 +17,7 @@ signal word_reached(index: int)
 signal finished
 
 const VOICE_DIR := "res://assets/voice/"
+const BREATH := 0.7          # seconds after a new question shows before Racoon reads it (time to look first)
 const CLIP_GAP := 0.45        # seconds between two recorded sentences of a line (time for a 6-year-old to follow)
 
 ## Voice volume 0-100 (Settings; the tests turn it down).
@@ -28,6 +29,7 @@ var _player: AudioStreamPlayer
 var _clips: Array = []        # the sentences still to play: [{stream, from, to}]
 var _now := {}                # the sentence playing
 var _run := 0                 # goes up on every new line or cut, so a late timer can't play an old one
+var _breath_until := 0        # ticks (ms): the first line after new_question() waits until then
 var _tracked := false         # the line is a read-along (say_tracked)
 var _starts := PackedInt32Array()
 var _lit := -1
@@ -120,6 +122,7 @@ func stop() -> void:
 func new_question() -> void:
 	if speaking():
 		cut()
+	_breath_until = Time.get_ticks_msec() + int(BREATH * 1000.0)
 
 
 ## Stops the line at once. A read-along cut off this way reports `finished`.
@@ -163,7 +166,15 @@ func _begin(report_finished: bool) -> void:
 func _play(clips: Array) -> void:
 	for c in clips:
 		_clips.append({"stream": load(c.path), "from": c.from, "to": c.to})
-	_next_clip()
+	var wait := (_breath_until - Time.get_ticks_msec()) / 1000.0
+	_breath_until = 0   # only the question's own reading waits
+	if wait <= 0.0:
+		_next_clip()
+		return
+	var run := _run
+	get_tree().create_timer(wait).timeout.connect(func() -> void:
+		if run == _run:
+			_next_clip())
 
 
 func _next_clip() -> void:

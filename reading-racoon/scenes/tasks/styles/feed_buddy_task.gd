@@ -183,6 +183,7 @@ func _eat(b: Control, r: Rect2, who: Control) -> void:
 	t.tween_property(b, "position", to_field(r.position + r.size * Vector2(0.5, 0.4)) - b.size / 2.0, 0.55)
 	t.tween_property(b, "scale", Vector2(0.12, 0.12), 0.55)
 	t.tween_property(b, "modulate:a", 0.0, 0.55)
+	t.tween_callback(pop.bind("crunch")).set_delay(0.4)   # as it reaches his mouth
 	if who is Raccoon:
 		(who as Raccoon).play("happy")
 	await t.finished

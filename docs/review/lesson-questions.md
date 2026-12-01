@@ -182,16 +182,16 @@ Made from `reading-racoon/content/<track>/levels_N.json` (draft content for teac
 
 | Skill | Difficulty | Question | Choices or tiles | Answer |
 |---|---|---|---|---|
-| PA | medium | How many parts do you hear in banana? One stone for each part. · hears: banana · picture: banana | 1 / 2 / 3 / 4 | **3** |
-| PA | medium | How many parts do you hear in tomato? One stone for each part. · hears: tomato · picture: tomato | 1 / 2 / 3 / 4 | **3** |
-| PA | medium | How many parts do you hear in carabao? One stone for each part. · hears: carabao · picture: carabao | 1 / 2 / 3 / 4 | **3** |
-| PA | medium | How many parts do you hear in coconut? One stone for each part. · hears: coconut · picture: coconut | 1 / 2 / 3 / 4 | **3** |
-| PA | medium | How many parts do you hear in elephant? One stone for each part. · hears: elephant · picture: elephant | 1 / 2 / 3 / 4 | **3** |
-| PA | medium | How many parts do you hear in umbrella? One stone for each part. · hears: umbrella · picture: umbrella | 1 / 2 / 3 / 4 | **3** |
-| PA | hard | How many parts do you hear in watermelon? One stone for each part. · hears: watermelon · picture: watermelon | 1 / 2 / 3 / 4 | **4** |
-| PA | easy | How many parts do you hear in apple? One stone for each part. · hears: apple · picture: apple | 1 / 2 / 3 / 4 | **2** |
-| PA | easy | How many parts do you hear in mango? One stone for each part. · hears: mango · picture: mango | 1 / 2 / 3 / 4 | **2** |
-| PA | easy | How many parts do you hear in table? One stone for each part. · hears: table · picture: table | 1 / 2 / 3 / 4 | **2** |
+| PA | medium | How many syllables can you hear in banana? One stone for each syllable. · hears: banana · picture: banana | 1 / 2 / 3 / 4 | **3** |
+| PA | medium | How many syllables can you hear in tomato? One stone for each syllable. · hears: tomato · picture: tomato | 1 / 2 / 3 / 4 | **3** |
+| PA | medium | How many syllables can you hear in carabao? One stone for each syllable. · hears: carabao · picture: carabao | 1 / 2 / 3 / 4 | **3** |
+| PA | medium | How many syllables can you hear in coconut? One stone for each syllable. · hears: coconut · picture: coconut | 1 / 2 / 3 / 4 | **3** |
+| PA | medium | How many syllables can you hear in elephant? One stone for each syllable. · hears: elephant · picture: elephant | 1 / 2 / 3 / 4 | **3** |
+| PA | medium | How many syllables can you hear in umbrella? One stone for each syllable. · hears: umbrella · picture: umbrella | 1 / 2 / 3 / 4 | **3** |
+| PA | hard | How many syllables can you hear in watermelon? One stone for each syllable. · hears: watermelon · picture: watermelon | 1 / 2 / 3 / 4 | **4** |
+| PA | easy | How many syllables can you hear in apple? One stone for each syllable. · hears: apple · picture: apple | 1 / 2 / 3 / 4 | **2** |
+| PA | easy | How many syllables can you hear in mango? One stone for each syllable. · hears: mango · picture: mango | 1 / 2 / 3 / 4 | **2** |
+| PA | easy | How many syllables can you hear in table? One stone for each syllable. · hears: table · picture: table | 1 / 2 / 3 / 4 | **2** |
 
 #### 2-2 Magic Wand Swap: 10 questions (Phonics 10)
 
@@ -244,12 +244,12 @@ Made from `reading-racoon/content/<track>/levels_N.json` (draft content for teac
 | PA | medium | Build the word banana. · picture: banana | ba / na / na | **ba-na-na** |
 | PA | easy | Build the word rabbit. · picture: rabbit | rab / bit | **rab-bit** |
 | PA | medium | Build the word butterfly. · picture: butterfly | but / ter / fly | **but-ter-fly** |
-| PA | hard | Hook the parts to make the word. · picture: watermelon | wa / ter / mel / on | **wa-ter-mel-on** |
-| PA | medium | Hook the parts to make the word. · picture: carabao | car / a / bao | **car-a-bao** |
-| PA | medium | Hook the parts to make the word. · picture: elephant | el / e / phant | **el-e-phant** |
-| PA | medium | Hook the parts to make the word. · picture: umbrella | um / brel / la | **um-brel-la** |
-| PA | easy | Hook the parts to make the word. · picture: apple | ap / ple | **ap-ple** |
-| PA | easy | Hook the parts to make the word. · picture: mango | man / go | **man-go** |
+| PA | hard | Hook the syllables to make the word. · picture: watermelon | wa / ter / mel / on | **wa-ter-mel-on** |
+| PA | medium | Hook the syllables to make the word. · picture: carabao | car / a / bao | **car-a-bao** |
+| PA | medium | Hook the syllables to make the word. · picture: elephant | el / e / phant | **el-e-phant** |
+| PA | medium | Hook the syllables to make the word. · picture: umbrella | um / brel / la | **um-brel-la** |
+| PA | easy | Hook the syllables to make the word. · picture: apple | ap / ple | **ap-ple** |
+| PA | easy | Hook the syllables to make the word. · picture: mango | man / go | **man-go** |
 
 ### World 3 · Bahay Kubo Village
 
@@ -257,18 +257,18 @@ Made from `reading-racoon/content/<track>/levels_N.json` (draft content for teac
 
 | Skill | Difficulty | Question | Choices or tiles | Answer |
 |---|---|---|---|---|
-| Phonics | hard | Turn the rings to make the word, then open the lock. · hears: carabao · picture: carabao | flow,er,man,plane,car,corn,cat,bit / waves,a,scis,mel,box,mouse,book,air / um,waves,na,ta,bao,ma,pear,duck | **car-a-bao** |
-| Phonics | hard | Turn the rings to make the word, then open the lock. · hears: elephant · picture: elephant | duck,cil,cow,pig,hut,to,el,key / duck,pear,gift,e,to,dog,nut,cow / phant,ear,kin,waves,e,crown,but,key | **el-e-phant** |
-| Phonics | hard | Turn the rings to make the word, then open the lock. · hears: umbrella · picture: umbrella | flow,bear,tain,cake,pear,boat,um,e / tain,brel,pig,glass,go,wa,key,bread / ball,hen,heart,tain,la,bao,house,moun | **um-brel-la** |
-| Phonics | medium | Turn the rings to make the word, then open the lock. · hears: apple · picture: apple | scis,man,flow,bal,pen,mon,pump,ap / ter,plane,ble,ple,loon,kin,cil,go | **ap-ple** |
-| Phonics | medium | Turn the rings to make the word, then open the lock. · hears: mango · picture: mango | wa,flow,man,pump,rab,ap,bal,mon / er,plane,bit,tain,sors,ter,key,go | **man-go** |
-| Phonics | easy | Turn the rings to make the word, then open the lock. · hears: table · picture: table | flow,bal,air,moun,man,pump,ta,scis / ter,plane,ble,er,ple,kin,tain,loon | **ta-ble** |
-| Phonics | medium | Turn the rings to make the word, then open the lock. · hears: water · picture: water | rab,moun,ta,air,ap,pump,wa,pen / go,tain,ter,kin,key,ple,ble,plane | **wa-ter** |
-| Phonics | medium | Turn the rings to make the word, then open the lock. · hears: flower · picture: flower | rab,wa,bal,mon,ta,pen,ap,flow / tain,er,plane,ple,go,bit,loon,sors | **flow-er** |
-| Phonics | medium | Turn the rings to make the word, then open the lock. · hears: monkey · picture: monkey | air,flow,bal,pump,moun,ta,ap,mon / go,cil,loon,ble,key,ter,bit,ple | **mon-key** |
-| Phonics | medium | Turn the rings to make the word, then open the lock. · hears: pencil · picture: pencil | pump,flow,scis,ap,mon,pen,air,moun / tain,plane,key,er,go,cil,loon,bit | **pen-cil** |
-| Phonics | medium | Turn the rings to make the word, then open the lock. · hears: rabbit · picture: rabbit | mon,ta,pen,wa,ap,rab,air,flow / sors,plane,ter,key,bit,loon,er,kin | **rab-bit** |
-| Phonics | medium | Turn the rings to make the word, then open the lock. · hears: balloon · picture: balloon | ap,ta,mon,flow,bal,pen,man,pump / loon,tain,plane,er,key,bit,ple,kin | **bal-loon** |
+| Phonics | hard | Find the right combination to make the word you hear. Then open the lock. · hears: carabao · picture: carabao | flow,er,man,plane,car,corn,cat,bit / waves,a,scis,mel,box,mouse,book,air / um,waves,na,ta,bao,ma,pear,duck | **car-a-bao** |
+| Phonics | hard | Find the right combination to make the word you hear. Then open the lock. · hears: elephant · picture: elephant | duck,cil,cow,pig,hut,to,el,key / duck,pear,gift,e,to,dog,nut,cow / phant,ear,kin,waves,e,crown,but,key | **el-e-phant** |
+| Phonics | hard | Find the right combination to make the word you hear. Then open the lock. · hears: umbrella · picture: umbrella | flow,bear,tain,cake,pear,boat,um,e / tain,brel,pig,glass,go,wa,key,bread / ball,hen,heart,tain,la,bao,house,moun | **um-brel-la** |
+| Phonics | medium | Find the right combination to make the word you hear. Then open the lock. · hears: apple · picture: apple | scis,man,flow,bal,pen,mon,pump,ap / ter,plane,ble,ple,loon,kin,cil,go | **ap-ple** |
+| Phonics | medium | Find the right combination to make the word you hear. Then open the lock. · hears: mango · picture: mango | wa,flow,man,pump,rab,ap,bal,mon / er,plane,bit,tain,sors,ter,key,go | **man-go** |
+| Phonics | easy | Find the right combination to make the word you hear. Then open the lock. · hears: table · picture: table | flow,bal,air,moun,man,pump,ta,scis / ter,plane,ble,er,ple,kin,tain,loon | **ta-ble** |
+| Phonics | medium | Find the right combination to make the word you hear. Then open the lock. · hears: water · picture: water | rab,moun,ta,air,ap,pump,wa,pen / go,tain,ter,kin,key,ple,ble,plane | **wa-ter** |
+| Phonics | medium | Find the right combination to make the word you hear. Then open the lock. · hears: flower · picture: flower | rab,wa,bal,mon,ta,pen,ap,flow / tain,er,plane,ple,go,bit,loon,sors | **flow-er** |
+| Phonics | medium | Find the right combination to make the word you hear. Then open the lock. · hears: monkey · picture: monkey | air,flow,bal,pump,moun,ta,ap,mon / go,cil,loon,ble,key,ter,bit,ple | **mon-key** |
+| Phonics | medium | Find the right combination to make the word you hear. Then open the lock. · hears: pencil · picture: pencil | pump,flow,scis,ap,mon,pen,air,moun / tain,plane,key,er,go,cil,loon,bit | **pen-cil** |
+| Phonics | medium | Find the right combination to make the word you hear. Then open the lock. · hears: rabbit · picture: rabbit | mon,ta,pen,wa,ap,rab,air,flow / sors,plane,ter,key,bit,loon,er,kin | **rab-bit** |
+| Phonics | medium | Find the right combination to make the word you hear. Then open the lock. · hears: balloon · picture: balloon | ap,ta,mon,flow,bal,pen,man,pump / loon,tain,plane,er,key,bit,ple,kin | **bal-loon** |
 
 #### 3-2 Word Match: 11 questions (Vocabulary 11)
 
@@ -341,41 +341,37 @@ Made from `reading-racoon/content/<track>/levels_N.json` (draft content for teac
 | Fluency | medium | Put the words in order. | The / cat / is / on / the / bed. | **The cat is on the bed.** |
 | Fluency | medium | Put the words in order. | I / eat / a / big / banana. | **I eat a big banana.** |
 
-#### 3-5 What Happens Next?: 31 questions (Comprehension 31)
+#### 3-5 What Happens Next?: 27 questions (Comprehension 27)
 
 | Skill | Difficulty | Question | Choices or tiles | Answer |
 |---|---|---|---|---|
-| Comprehension | easy | (story: Lito's Dog) What is the dog's name? | Bantay / Lito | **Bantay** |
-| Comprehension | medium | (story: Lito's Dog) What is the dog's name? | Bantay / Lito / Bola | **Bantay** |
-| Comprehension | hard | (story: Lito's Dog) What is the dog's name? | Bantay / Lito / book / Bola | **Bantay** |
-| Comprehension | easy | (story: Lito's Dog) What did Lito lose? | ball / hat | **ball** |
-| Comprehension | medium | (story: Lito's Dog) What did Lito lose? | ball / hat / book | **ball** |
-| Comprehension | hard | (story: Lito's Dog) What did Lito lose? | hat / ball / book / Bola | **ball** |
-| Comprehension | easy | (story: Lito's Dog) Where did Bantay find the ball? | under a tree / in the house | **under a tree** |
-| Comprehension | medium | (story: Lito's Dog) Where did Bantay find the ball? | under a tree / in the house / in the river | **under a tree** |
-| Comprehension | hard | (story: Lito's Dog) Where did Bantay find the ball? | sad / under a tree / in the house / in the river | **under a tree** |
-| Comprehension | easy | (story: Lito's Dog) How did Lito feel at the end? | happy / angry | **happy** |
-| Comprehension | medium | (story: Lito's Dog) How did Lito feel at the end? | happy / sad / angry | **happy** |
-| Comprehension | hard | (story: Lito's Dog) How did Lito feel at the end? | sad / happy / angry / hat | **happy** |
-| Comprehension | easy | (story: At the River) Where do Mia and her father go? | to the river / to the mountain | **to the river** |
-| Comprehension | medium | (story: At the River) Where do Mia and her father go? | to the river / to the mountain / to school | **to the river** |
-| Comprehension | hard | (story: At the River) Where do Mia and her father go? | to the mountain / fish / to the river / to school | **to the river** |
-| Comprehension | medium | (story: At the River) How many fish do they catch? | fish / fish / fish | **fish** |
-| Comprehension | easy | (story: At the River) What does Mia see over the water? | bird / bee | **bird** |
-| Comprehension | medium | (story: At the River) What does Mia see over the water? | bird / bee / butterfly | **bird** |
-| Comprehension | hard | (story: At the River) What does Mia see over the water? | bird / fish / bee / butterfly | **bird** |
-| Comprehension | easy | (story: The Red Hen) Where does the hen live? | under the house / in a boat | **under the house** |
-| Comprehension | medium | (story: The Red Hen) Where does the hen live? | under the house / in a tree / in a boat | **under the house** |
-| Comprehension | hard | (story: The Red Hen) Where does the hen live? | in a tree / in a boat / the hen / under the house | **under the house** |
-| Comprehension | easy | (story: The Red Hen) Who picks up the egg? | Ben / Lola | **Ben** |
-| Comprehension | medium | (story: The Red Hen) Who picks up the egg? | Ben / Lola / the hen | **Ben** |
-| Comprehension | hard | (story: The Red Hen) Who picks up the egg? | dog / Lola / Ben / the hen | **Ben** |
-| Comprehension | easy | (story: The Red Hen) Why does Ben say thank you? | Lola cooks the egg for him. / He wants to play. | **Lola cooks the egg for him.** |
-| Comprehension | medium | (story: The Red Hen) Why does Ben say thank you? | Lola cooks the egg for him. / The hen is red. / He wants to play. | **Lola cooks the egg for him.** |
-| Comprehension | hard | (story: The Red Hen) Why does Ben say thank you? | He wants to play. / The hen is red. / Lola cooks the egg for him. / lay another egg | **Lola cooks the egg for him.** |
-| Comprehension | easy | (story: The Red Hen) What will the hen do tomorrow? | lay another egg / fly to the moon | **lay another egg** |
-| Comprehension | medium | (story: The Red Hen) What will the hen do tomorrow? | lay another egg / fly to the moon / swim in the river | **lay another egg** |
-| Comprehension | hard | (story: The Red Hen) What will the hen do tomorrow? | lay another egg / swim in the river / fly to the moon / Lola | **lay another egg** |
+| Comprehension | easy | (story: The Monkey and the Crocodile) Who wants to cross the river? | the monkey / the crocodile | **the monkey** |
+| Comprehension | medium | (story: The Monkey and the Crocodile) Who wants to cross the river? | the monkey / the crocodile / the turtle | **the monkey** |
+| Comprehension | hard | (story: The Monkey and the Crocodile) Who wants to cross the river? | the monkey / the turtle / the crocodile / the monkey's liver | **the monkey** |
+| Comprehension | easy | (story: The Monkey and the Crocodile) Who does the monkey ask for help? | a bird / the crocodile | **the crocodile** |
+| Comprehension | medium | (story: The Monkey and the Crocodile) Who does the monkey ask for help? | a bird / the crocodile / a carabao | **the crocodile** |
+| Comprehension | hard | (story: The Monkey and the Crocodile) Who does the monkey ask for help? | the turtle / the crocodile / a carabao / a bird | **the crocodile** |
+| Comprehension | easy | (story: The Monkey and the Crocodile) Where does the monkey sit? | on a boat / on the crocodile's back | **on the crocodile's back** |
+| Comprehension | medium | (story: The Monkey and the Crocodile) Where does the monkey sit? | on a boat / on a log / on the crocodile's back | **on the crocodile's back** |
+| Comprehension | hard | (story: The Monkey and the Crocodile) Where does the monkey sit? | on the macopa tree / on a boat / on the crocodile's back / on a log | **on the crocodile's back** |
+| Comprehension | easy | (story: The Monkey and the Crocodile) What does the crocodile want to eat? | the monkey's liver / fish | **the monkey's liver** |
+| Comprehension | medium | (story: The Monkey and the Crocodile) What does the crocodile want to eat? | the monkey's liver / macopa fruit / fish | **the monkey's liver** |
+| Comprehension | hard | (story: The Monkey and the Crocodile) What does the crocodile want to eat? | macopa fruit / the monkey's liver / the turtle / fish | **the monkey's liver** |
+| Comprehension | easy | (story: The Monkey and the Crocodile) Where does the monkey say his liver is? | on the macopa tree / in his house | **on the macopa tree** |
+| Comprehension | medium | (story: The Monkey and the Crocodile) Where does the monkey say his liver is? | in the river / on the macopa tree / in his house | **on the macopa tree** |
+| Comprehension | hard | (story: The Monkey and the Crocodile) Where does the monkey say his liver is? | in the river / on a log / on the macopa tree / in his house | **on the macopa tree** |
+| Comprehension | easy | (story: The Monkey and the Crocodile) Why do they go back? | It starts to rain. / The monkey says his liver is on the tree. | **The monkey says his liver is on the tree.** |
+| Comprehension | medium | (story: The Monkey and the Crocodile) Why do they go back? | It starts to rain. / The crocodile is tired. / The monkey says his liver is on the tree. | **The monkey says his liver is on the tree.** |
+| Comprehension | hard | (story: The Monkey and the Crocodile) Why do they go back? | It starts to rain. / the turtle / The crocodile is tired. / The monkey says his liver is on the tree. | **The monkey says his liver is on the tree.** |
+| Comprehension | easy | (story: The Monkey and the Crocodile) What does the monkey do on land? | He runs up the tree. / He goes to sleep. | **He runs up the tree.** |
+| Comprehension | medium | (story: The Monkey and the Crocodile) What does the monkey do on land? | He runs up the tree. / He jumps in the river. / He goes to sleep. | **He runs up the tree.** |
+| Comprehension | hard | (story: The Monkey and the Crocodile) What does the monkey do on land? | The monkey says his liver is on the tree. / He jumps in the river. / He goes to sleep. / He runs up the tree. | **He runs up the tree.** |
+| Comprehension | easy | (story: The Monkey and the Crocodile) Who says, "I am a fool"? | the crocodile / a bird | **the crocodile** |
+| Comprehension | medium | (story: The Monkey and the Crocodile) Who says, "I am a fool"? | the monkey / the crocodile / a bird | **the crocodile** |
+| Comprehension | hard | (story: The Monkey and the Crocodile) Who says, "I am a fool"? | the crocodile / a bird / the turtle / the monkey | **the crocodile** |
+| Comprehension | easy | (story: The Monkey and the Crocodile) What kind of animal is the monkey? | lazy / clever | **clever** |
+| Comprehension | medium | (story: The Monkey and the Crocodile) What kind of animal is the monkey? | lazy / sleepy / clever | **clever** |
+| Comprehension | hard | (story: The Monkey and the Crocodile) What kind of animal is the monkey? | in the river / lazy / clever / sleepy | **clever** |
 
 ### World 4 · Balangay Bay
 
@@ -426,72 +422,56 @@ Made from `reading-racoon/content/<track>/levels_N.json` (draft content for teac
 | Fluency | hard | Read it, then make it happen. "The rabbit is beside the bag." · picture: bag | inside / on / beside | **beside** |
 | Fluency | easy | Read it, then make it happen. "The mouse is beside the hut." · picture: hut | inside / beside | **beside** |
 
-#### 4-4 Story Detective: 45 questions (Comprehension 45)
+#### 4-4 Story Detective: 30 questions (Comprehension 30)
 
 | Skill | Difficulty | Question | Choices or tiles | Answer |
 |---|---|---|---|---|
-| Comprehension | easy | (story: The Balangay) What is a balangay? | a big wooden boat / a kind of fish | **a big wooden boat** |
-| Comprehension | medium | (story: The Balangay) What is a balangay? | a big wooden boat / a small house / a kind of fish | **a big wooden boat** |
-| Comprehension | hard | (story: The Balangay) What is a balangay? | a big wooden boat / at the sea / a kind of fish / a small house | **a big wooden boat** |
-| Comprehension | easy | (story: The Balangay) What did people carry to trade? | rice, fish and pots / books and pencils | **rice, fish and pots** |
-| Comprehension | medium | (story: The Balangay) What did people carry to trade? | rice, fish and pots / cars and buses / books and pencils | **rice, fish and pots** |
-| Comprehension | hard | (story: The Balangay) What did people carry to trade? | rice, fish and pots / books and pencils / at the sea / cars and buses | **rice, fish and pots** |
-| Comprehension | easy | (story: The Balangay) Where does Ana see the old balangay? | at the museum / at home | **at the museum** |
-| Comprehension | medium | (story: The Balangay) Where does Ana see the old balangay? | at the museum / at the sea / at home | **at the museum** |
-| Comprehension | hard | (story: The Balangay) Where does Ana see the old balangay? | a kind of fish / at the sea / at home / at the museum | **at the museum** |
-| Comprehension | easy | (story: The Balangay) How does the teacher feel about the town's story? | proud / bored | **proud** |
-| Comprehension | medium | (story: The Balangay) How does the teacher feel about the town's story? | proud / scared / bored | **proud** |
-| Comprehension | hard | (story: The Balangay) How does the teacher feel about the town's story? | bored / scared / proud / at the sea | **proud** |
-| Comprehension | easy | (story: A Rainy Day) Why did Paolo and his sister run home? | The rain began to fall. / A dog chased them. | **The rain began to fall.** |
-| Comprehension | medium | (story: A Rainy Day) Why did Paolo and his sister run home? | The rain began to fall. / A dog chased them. / They were hungry. | **The rain began to fall.** |
-| Comprehension | hard | (story: A Rainy Day) Why did Paolo and his sister run home? | the moon / The rain began to fall. / They were hungry. / A dog chased them. | **The rain began to fall.** |
-| Comprehension | easy | (story: A Rainy Day) What did Mother give them? | dry clothes and warm soup / a new ball | **dry clothes and warm soup** |
-| Comprehension | medium | (story: A Rainy Day) What did Mother give them? | dry clothes and warm soup / a big cake / a new ball | **dry clothes and warm soup** |
-| Comprehension | hard | (story: A Rainy Day) What did Mother give them? | A dog chased them. / a new ball / dry clothes and warm soup / a big cake | **dry clothes and warm soup** |
-| Comprehension | easy | (story: A Rainy Day) What did they see after the rain? | a rainbow / the moon | **a rainbow** |
-| Comprehension | medium | (story: A Rainy Day) What did they see after the rain? | a rainbow / the moon / snow | **a rainbow** |
-| Comprehension | hard | (story: A Rainy Day) What did they see after the rain? | the moon / a rainbow / A dog chased them. / snow | **a rainbow** |
-| Comprehension | easy | (story: The School Garden) What seed does the child plant? | pumpkin / corn | **pumpkin** |
-| Comprehension | medium | (story: The School Garden) What seed does the child plant? | pumpkin / corn / mango | **pumpkin** |
-| Comprehension | hard | (story: The School Garden) What seed does the child plant? | proud / mango / corn / pumpkin | **pumpkin** |
-| Comprehension | easy | (story: The School Garden) What comes out first? | leaf / flower | **leaf** |
-| Comprehension | medium | (story: The School Garden) What comes out first? | leaf / flower / pumpkin | **leaf** |
-| Comprehension | hard | (story: The School Garden) What comes out first? | toys and games / flower / leaf / pumpkin | **leaf** |
-| Comprehension | easy | (story: The School Garden) How does the child feel at the end? | proud / angry | **proud** |
-| Comprehension | medium | (story: The School Garden) How does the child feel at the end? | proud / sleepy / angry | **proud** |
-| Comprehension | hard | (story: The School Garden) How does the child feel at the end? | angry / sleepy / proud / pumpkin | **proud** |
-| Comprehension | easy | (story: The School Garden) What helps the plant grow? | water every morning / a dark box | **water every morning** |
-| Comprehension | medium | (story: The School Garden) What helps the plant grow? | water every morning / toys and games / a dark box | **water every morning** |
-| Comprehension | hard | (story: The School Garden) What helps the plant grow? | a dark box / water every morning / leaf / toys and games | **water every morning** |
-| Comprehension | easy | Read the clues. Who ate the cake? · picture: cake | bear / elephant | **bear** |
-| Comprehension | medium | Read the clues. Who ate the cake? · picture: cake | goat / bear / elephant | **bear** |
-| Comprehension | hard | Read the clues. Who ate the cake? · picture: cake | elephant / bus / bear / goat | **bear** |
-| Comprehension | easy | Read the clues. Who took the hat? · picture: hat | frog / butterfly | **frog** |
-| Comprehension | medium | Read the clues. Who took the hat? · picture: hat | dog / frog / butterfly | **frog** |
-| Comprehension | hard | Read the clues. Who took the hat? · picture: hat | dog / fish / butterfly / frog | **frog** |
-| Comprehension | easy | Read the clues. Who hid the ball? · picture: ball | bee / cat | **cat** |
-| Comprehension | medium | Read the clues. Who hid the ball? · picture: ball | bee / snake / cat | **cat** |
-| Comprehension | hard | Read the clues. Who hid the ball? · picture: ball | cat / bee / snake / cup | **cat** |
-| Comprehension | easy | Read the clues. Who ate the banana? · picture: banana | bee / mouse | **mouse** |
-| Comprehension | medium | Read the clues. Who ate the banana? · picture: banana | bee / mouse / duck | **mouse** |
-| Comprehension | hard | Read the clues. Who ate the banana? · picture: banana | bee / moon / mouse / duck | **mouse** |
+| Comprehension | easy | (story: Why the Carabao's Hoof Is Split) Who wants to be friends? | the turtle / the carabao | **the turtle** |
+| Comprehension | medium | (story: Why the Carabao's Hoof Is Split) Who wants to be friends? | the turtle / the carabao / the monkey | **the turtle** |
+| Comprehension | hard | (story: Why the Carabao's Hoof Is Split) Who wants to be friends? | the monkey / the turtle / the carabao / two | **the turtle** |
+| Comprehension | easy | (story: Why the Carabao's Hoof Is Split) What splits in two? | the carabao's hoof / the hill | **the carabao's hoof** |
+| Comprehension | medium | (story: Why the Carabao's Hoof Is Split) What splits in two? | the carabao's hoof / the turtle's shell / the hill | **the carabao's hoof** |
+| Comprehension | hard | (story: Why the Carabao's Hoof Is Split) What splits in two? | the turtle's shell / two / the hill / the carabao's hoof | **the carabao's hoof** |
+| Comprehension | easy | (story: Why the Carabao's Hoof Is Split) What does the carabao say to the turtle? | "You are too big." / "You are too slow." | **"You are too slow."** |
+| Comprehension | medium | (story: Why the Carabao's Hoof Is Split) What does the carabao say to the turtle? | "You are too big." / "You are too slow." / "You are too loud." | **"You are too slow."** |
+| Comprehension | hard | (story: Why the Carabao's Hoof Is Split) What does the carabao say to the turtle? | "Stop!" / "You are too loud." / "You are too big." / "You are too slow." | **"You are too slow."** |
+| Comprehension | easy | (story: Why the Carabao's Hoof Is Split) How does the turtle feel then? | happy / angry | **angry** |
+| Comprehension | medium | (story: Why the Carabao's Hoof Is Split) How does the turtle feel then? | happy / sleepy / angry | **angry** |
+| Comprehension | hard | (story: Why the Carabao's Hoof Is Split) How does the turtle feel then? | happy / sleepy / two / angry | **angry** |
+| Comprehension | easy | (story: Why the Carabao's Hoof Is Split) How many hills do they race over? | seven / three | **seven** |
+| Comprehension | medium | (story: Why the Carabao's Hoof Is Split) How many hills do they race over? | seven / three / two | **seven** |
+| Comprehension | hard | (story: Why the Carabao's Hoof Is Split) How many hills do they race over? | seven / three / sleepy / two | **seven** |
+| Comprehension | easy | (story: Why the Carabao's Hoof Is Split) How many days does the carabao ask for? | seven / three | **three** |
+| Comprehension | medium | (story: Why the Carabao's Hoof Is Split) How many days does the carabao ask for? | seven / three / two | **three** |
+| Comprehension | hard | (story: Why the Carabao's Hoof Is Split) How many days does the carabao ask for? | the hill / seven / two / three | **three** |
+| Comprehension | easy | (story: Why the Carabao's Hoof Is Split) How does the turtle win? | He rides on the carabao. / His friends wait on the hills. | **His friends wait on the hills.** |
+| Comprehension | medium | (story: Why the Carabao's Hoof Is Split) How does the turtle win? | He runs very fast. / He rides on the carabao. / His friends wait on the hills. | **His friends wait on the hills.** |
+| Comprehension | hard | (story: Why the Carabao's Hoof Is Split) How does the turtle win? | He runs very fast. / His friends wait on the hills. / He rides on the carabao. / happy | **His friends wait on the hills.** |
+| Comprehension | easy | (story: Why the Carabao's Hoof Is Split) What does a turtle shout at every hill? | "Here I am!" / "Run faster!" | **"Here I am!"** |
+| Comprehension | medium | (story: Why the Carabao's Hoof Is Split) What does a turtle shout at every hill? | "Here I am!" / "Run faster!" / "Stop!" | **"Here I am!"** |
+| Comprehension | hard | (story: Why the Carabao's Hoof Is Split) What does a turtle shout at every hill? | "Here I am!" / "Stop!" / "You are too big." / "Run faster!" | **"Here I am!"** |
+| Comprehension | easy | (story: Why the Carabao's Hoof Is Split) What does the carabao do at the seventh hill? | He goes to sleep. / He kicks the turtle. | **He kicks the turtle.** |
+| Comprehension | medium | (story: Why the Carabao's Hoof Is Split) What does the carabao do at the seventh hill? | He goes to sleep. / He kicks the turtle. / He says sorry. | **He kicks the turtle.** |
+| Comprehension | hard | (story: Why the Carabao's Hoof Is Split) What does the carabao do at the seventh hill? | He goes to sleep. / happy / He says sorry. / He kicks the turtle. | **He kicks the turtle.** |
+| Comprehension | easy | (story: Why the Carabao's Hoof Is Split) Why does the turtle's shell not break? | It is soft. / It is hard. | **It is hard.** |
+| Comprehension | medium | (story: Why the Carabao's Hoof Is Split) Why does the turtle's shell not break? | It is soft. / It is wet. / It is hard. | **It is hard.** |
+| Comprehension | hard | (story: Why the Carabao's Hoof Is Split) Why does the turtle's shell not break? | It is wet. / two / It is soft. / It is hard. | **It is hard.** |
 
-#### 4-5 Story Shuffle: 12 questions (Comprehension 12)
+#### 4-5 Story Shuffle: 11 questions (Comprehension 11)
 
 | Skill | Difficulty | Question | Choices or tiles | Answer |
 |---|---|---|---|---|
-| Comprehension | medium | (story: A Rainy Day) Put the story in order. | Dark clouds covered the sky. / They ran home. / They watched the rain by the window. / They saw a rainbow. | **Dark clouds covered the sky. → They ran home. → They watched the rain by the window. → They saw a rainbow.** |
-| Comprehension | hard | Put the story in order. | Ben plants a seed. / He waters it every day. / A small leaf comes out. / The plant grows tall. / A red flower opens. | **Ben plants a seed. → He waters it every day. → A small leaf comes out. → The plant grows tall. → A red flower opens.** |
-| Comprehension | hard | Put the story in order. | Ana is hungry. / She takes a banana. / She peels the banana. / She eats it all. / She throws the peel in the bin. | **Ana is hungry. → She takes a banana. → She peels the banana. → She eats it all. → She throws the peel in the bin.** |
-| Comprehension | hard | Put the story in order. | The hen lays an egg. / The egg gets warm. / The egg cracks. / A chick comes out. / The chick walks with the hen. | **The hen lays an egg. → The egg gets warm. → The egg cracks. → A chick comes out. → The chick walks with the hen.** |
-| Comprehension | medium | Put the story in order. | Lito gets a pencil. / He writes his name. / He shows it to his teacher. / The teacher smiles. | **Lito gets a pencil. → He writes his name. → He shows it to his teacher. → The teacher smiles.** |
-| Comprehension | medium | Put the story in order. | The farmer plants corn. / Rain waters the corn. / The corn grows tall. / The farmer picks the corn. | **The farmer plants corn. → Rain waters the corn. → The corn grows tall. → The farmer picks the corn.** |
-| Comprehension | medium | Put the story in order. | Mia puts on her shoes. / She walks to the park. / She plays on the swing. / She walks home. | **Mia puts on her shoes. → She walks to the park. → She plays on the swing. → She walks home.** |
-| Comprehension | medium | Put the story in order. | A bird finds a twig. / It builds a nest. / It lays three eggs. / Three chicks are born. | **A bird finds a twig. → It builds a nest. → It lays three eggs. → Three chicks are born.** |
-| Comprehension | easy | Put the story in order. | Ana wakes up. / She eats breakfast. / She goes to school. | **Ana wakes up. → She eats breakfast. → She goes to school.** |
-| Comprehension | easy | Put the story in order. | Plant a seed. / Water it every day. / A flower grows. | **Plant a seed. → Water it every day. → A flower grows.** |
-| Comprehension | easy | Put the story in order. | The hen lays an egg. / The egg cracks. / A chick comes out. | **The hen lays an egg. → The egg cracks. → A chick comes out.** |
-| Comprehension | easy | Put the story in order. | Dark clouds come. / Rain falls. / The sun comes out. | **Dark clouds come. → Rain falls. → The sun comes out.** |
+| Comprehension | easy | (story: The Greedy Crow) What happened first, next and last? Put the story in order. | A crow finds some meat. / He eats it on top of a tree. / A small bird flies by with a rat. | **A crow finds some meat. → He eats it on top of a tree. → A small bird flies by with a rat.** |
+| Comprehension | hard | (story: The Greedy Crow) What happened first, next and last? Put the story in order. | A crow finds some meat. / He eats it on top of a tree. / A small bird flies by with a rat. / The crow chases the small bird. / A hawk takes the meat. | **A crow finds some meat. → He eats it on top of a tree. → A small bird flies by with a rat. → The crow chases the small bird. → A hawk takes the meat.** |
+| Comprehension | hard | (story: The Greedy Crow) What happened first, next and last? Put the story in order. | He eats it on top of a tree. / A small bird flies by with a rat. / The crow chases the small bird. / A hawk takes the meat. / Now the crow has nothing to eat. | **He eats it on top of a tree. → A small bird flies by with a rat. → The crow chases the small bird. → A hawk takes the meat. → Now the crow has nothing to eat.** |
+| Comprehension | easy | (story: The Greedy Crow) What happened first, next and last? Put the story in order. | He eats it on top of a tree. / A small bird flies by with a rat. / The crow chases the small bird. | **He eats it on top of a tree. → A small bird flies by with a rat. → The crow chases the small bird.** |
+| Comprehension | easy | (story: The Greedy Crow) What happened first, next and last? Put the story in order. | A small bird flies by with a rat. / The crow chases the small bird. / A hawk takes the meat. | **A small bird flies by with a rat. → The crow chases the small bird. → A hawk takes the meat.** |
+| Comprehension | easy | (story: The Greedy Crow) What happened first, next and last? Put the story in order. | The crow chases the small bird. / A hawk takes the meat. / Now the crow has nothing to eat. | **The crow chases the small bird. → A hawk takes the meat. → Now the crow has nothing to eat.** |
+| Comprehension | easy | (story: The Greedy Crow) What happened first, next and last? Put the story in order. | A crow finds some meat. / A small bird flies by with a rat. / A hawk takes the meat. | **A crow finds some meat. → A small bird flies by with a rat. → A hawk takes the meat.** |
+| Comprehension | easy | (story: The Greedy Crow) What happened first, next and last? Put the story in order. | He eats it on top of a tree. / The crow chases the small bird. / Now the crow has nothing to eat. | **He eats it on top of a tree. → The crow chases the small bird. → Now the crow has nothing to eat.** |
+| Comprehension | medium | (story: The Greedy Crow) What happened first, next and last? Put the story in order. | A crow finds some meat. / He eats it on top of a tree. / A small bird flies by with a rat. / The crow chases the small bird. | **A crow finds some meat. → He eats it on top of a tree. → A small bird flies by with a rat. → The crow chases the small bird.** |
+| Comprehension | medium | (story: The Greedy Crow) What happened first, next and last? Put the story in order. | A small bird flies by with a rat. / The crow chases the small bird. / A hawk takes the meat. / Now the crow has nothing to eat. | **A small bird flies by with a rat. → The crow chases the small bird. → A hawk takes the meat. → Now the crow has nothing to eat.** |
+| Comprehension | medium | (story: The Greedy Crow) What happened first, next and last? Put the story in order. | A crow finds some meat. / A small bird flies by with a rat. / The crow chases the small bird. / Now the crow has nothing to eat. | **A crow finds some meat. → A small bird flies by with a rat. → The crow chases the small bird. → Now the crow has nothing to eat.** |
 
 ### World 5 · Mount Mayapay
 
@@ -529,82 +509,81 @@ Made from `reading-racoon/content/<track>/levels_N.json` (draft content for teac
 
 | Skill | Difficulty | Question | Choices or tiles | Answer |
 |---|---|---|---|---|
-| Comprehension | easy | (story: The Climb up Mount Mayapay) Who went with Joy? | her brother Carlo / her friend Ana | **her brother Carlo** |
-| Comprehension | medium | (story: The Climb up Mount Mayapay) Who went with Joy? | her mother / her brother Carlo / her friend Ana | **her brother Carlo** |
-| Comprehension | hard | (story: The Climb up Mount Mayapay) Who went with Joy? | happy and proud / her brother Carlo / her friend Ana / her mother | **her brother Carlo** |
-| Comprehension | easy | (story: The Climb up Mount Mayapay) What did they bring? | water, bread and a map / books and pencils | **water, bread and a map** |
-| Comprehension | medium | (story: The Climb up Mount Mayapay) What did they bring? | water, bread and a map / a ball and a kite / books and pencils | **water, bread and a map** |
-| Comprehension | hard | (story: The Climb up Mount Mayapay) What did they bring? | books and pencils / a ball and a kite / water, bread and a map / her friend Ana | **water, bread and a map** |
-| Comprehension | easy | (story: The Climb up Mount Mayapay) Why did they rest under a tree? | They were lost. / Joy felt tired. | **Joy felt tired.** |
-| Comprehension | medium | (story: The Climb up Mount Mayapay) Why did they rest under a tree? | It was raining. / They were lost. / Joy felt tired. | **Joy felt tired.** |
-| Comprehension | hard | (story: The Climb up Mount Mayapay) Why did they rest under a tree? | water, bread and a map / They were lost. / Joy felt tired. / It was raining. | **Joy felt tired.** |
-| Comprehension | easy | (story: The Climb up Mount Mayapay) How did Joy feel at the top? | happy and proud / angry | **happy and proud** |
-| Comprehension | medium | (story: The Climb up Mount Mayapay) How did Joy feel at the top? | happy and proud / scared / angry | **happy and proud** |
-| Comprehension | hard | (story: The Climb up Mount Mayapay) How did Joy feel at the top? | her friend Ana / angry / happy and proud / scared | **happy and proud** |
-| Comprehension | easy | (story: The Climb up Mount Mayapay) What will Joy probably do at home? | Tell Mama about the climb. / Climb the mountain again at night. | **Tell Mama about the climb.** |
-| Comprehension | medium | (story: The Climb up Mount Mayapay) What will Joy probably do at home? | Tell Mama about the climb. / Climb the mountain again at night. / Throw away the map. | **Tell Mama about the climb.** |
-| Comprehension | hard | (story: The Climb up Mount Mayapay) What will Joy probably do at home? | Tell Mama about the climb. / Climb the mountain again at night. / They were lost. / Throw away the map. | **Tell Mama about the climb.** |
-| Comprehension | easy | (story: Mia's Paper Boat) What did Mia make? | a paper boat / a paper hat | **a paper boat** |
-| Comprehension | medium | (story: Mia's Paper Boat) What did Mia make? | a paper boat / a paper hat / a paper star | **a paper boat** |
-| Comprehension | hard | (story: Mia's Paper Boat) What did Mia make? | a paper hat / a paper star / a paper boat / a yellow sun | **a paper boat** |
-| Comprehension | easy | (story: Mia's Paper Boat) What did she draw on the sail? | a blue fish / a red star | **a red star** |
-| Comprehension | medium | (story: Mia's Paper Boat) What did she draw on the sail? | a blue fish / a red star / a yellow sun | **a red star** |
-| Comprehension | hard | (story: Mia's Paper Boat) What did she draw on the sail? | a paper hat / a red star / a blue fish / a yellow sun | **a red star** |
-| Comprehension | easy | (story: Mia's Paper Boat) How did Mia free the boat? | with a rope / with a long stick | **with a long stick** |
-| Comprehension | medium | (story: Mia's Paper Boat) How did Mia free the boat? | with her shoe / with a rope / with a long stick | **with a long stick** |
-| Comprehension | hard | (story: Mia's Paper Boat) How did Mia free the boat? | with a rope / with her shoe / Make two more boats. / with a long stick | **with a long stick** |
-| Comprehension | easy | (story: Mia's Paper Boat) What will Mia do tomorrow? | Make two more boats. / Stay in bed all day. | **Make two more boats.** |
-| Comprehension | medium | (story: Mia's Paper Boat) What will Mia do tomorrow? | Make two more boats. / Stay in bed all day. / Throw her boat away. | **Make two more boats.** |
-| Comprehension | hard | (story: Mia's Paper Boat) What will Mia do tomorrow? | Throw her boat away. / Make two more boats. / Stay in bed all day. / a yellow sun | **Make two more boats.** |
+| Comprehension | easy | (story: The Man with the Coconuts) What did the man carry on his horse? | coconuts / mangoes | **coconuts** |
+| Comprehension | medium | (story: The Man with the Coconuts) What did the man carry on his horse? | coconuts / mangoes / rice | **coconuts** |
+| Comprehension | hard | (story: The Man with the Coconuts) What did the man carry on his horse? | rice / the coconuts / coconuts / mangoes | **coconuts** |
+| Comprehension | easy | (story: The Man with the Coconuts) Who did the man meet on the road? | a boy / a dog | **a boy** |
+| Comprehension | medium | (story: The Man with the Coconuts) Who did the man meet on the road? | a farmer / a boy / a dog | **a boy** |
+| Comprehension | hard | (story: The Man with the Coconuts) Who did the man meet on the road? | a farmer / a boy / at noon / a dog | **a boy** |
+| Comprehension | easy | (story: The Man with the Coconuts) What did the boy tell him? | Stay here tonight. / Go slowly to get home soon. | **Go slowly to get home soon.** |
+| Comprehension | medium | (story: The Man with the Coconuts) What did the boy tell him? | Go fast to get home soon. / Stay here tonight. / Go slowly to get home soon. | **Go slowly to get home soon.** |
+| Comprehension | hard | (story: The Man with the Coconuts) What did the boy tell him? | Go fast to get home soon. / Stay here tonight. / Going too fast can make things go wrong. / Go slowly to get home soon. | **Go slowly to get home soon.** |
+| Comprehension | easy | (story: The Man with the Coconuts) What did the man do? | He made his horse go fast. / He stayed with the boy. | **He made his horse go fast.** |
+| Comprehension | medium | (story: The Man with the Coconuts) What did the man do? | He made his horse go fast. / He went slowly. / He stayed with the boy. | **He made his horse go fast.** |
+| Comprehension | hard | (story: The Man with the Coconuts) What did the man do? | He went slowly. / He made his horse go fast. / He stayed with the boy. / He got lost. | **He made his horse go fast.** |
+| Comprehension | easy | (story: The Man with the Coconuts) What kept falling off the horse? | the coconuts / the boy's hat | **the coconuts** |
+| Comprehension | medium | (story: The Man with the Coconuts) What kept falling off the horse? | the man / the coconuts / the boy's hat | **the coconuts** |
+| Comprehension | hard | (story: The Man with the Coconuts) What kept falling off the horse? | the boy's hat / The horse fell asleep. / the coconuts / the man | **the coconuts** |
+| Comprehension | easy | (story: The Man with the Coconuts) What did the man do each time? | He ate them. / He stopped and picked them up. | **He stopped and picked them up.** |
+| Comprehension | medium | (story: The Man with the Coconuts) What did the man do each time? | He left them on the road. / He ate them. / He stopped and picked them up. | **He stopped and picked them up.** |
+| Comprehension | hard | (story: The Man with the Coconuts) What did the man do each time? | He got lost. / He stopped and picked them up. / He ate them. / He left them on the road. | **He stopped and picked them up.** |
+| Comprehension | easy | (story: The Man with the Coconuts) When did the man get home? | at night / in the morning | **at night** |
+| Comprehension | medium | (story: The Man with the Coconuts) When did the man get home? | at night / in the morning / at noon | **at night** |
+| Comprehension | hard | (story: The Man with the Coconuts) When did the man get home? | in the morning / at night / at noon / a dog | **at night** |
+| Comprehension | easy | (story: The Man with the Coconuts) Why did the man get home late? | The coconuts kept falling off. / He got lost. | **The coconuts kept falling off.** |
+| Comprehension | medium | (story: The Man with the Coconuts) Why did the man get home late? | The horse fell asleep. / The coconuts kept falling off. / He got lost. | **The coconuts kept falling off.** |
+| Comprehension | hard | (story: The Man with the Coconuts) Why did the man get home late? | The coconuts kept falling off. / The horse fell asleep. / the man / He got lost. | **The coconuts kept falling off.** |
+| Comprehension | easy | (story: The Man with the Coconuts) What does "Haste makes waste" mean? | Always eat fast. / Going too fast can make things go wrong. | **Going too fast can make things go wrong.** |
+| Comprehension | medium | (story: The Man with the Coconuts) What does "Haste makes waste" mean? | Always eat fast. / Run every day. / Going too fast can make things go wrong. | **Going too fast can make things go wrong.** |
+| Comprehension | hard | (story: The Man with the Coconuts) What does "Haste makes waste" mean? | Always eat fast. / Going too fast can make things go wrong. / Go fast to get home soon. / Run every day. | **Going too fast can make things go wrong.** |
 
 #### 5-4 Story Detective: 27 questions (Comprehension 27)
 
 | Skill | Difficulty | Question | Choices or tiles | Answer |
 |---|---|---|---|---|
-| Comprehension | easy | (story: The Climb up Mount Mayapay) Who went with Joy? | her brother Carlo / her friend Ana | **her brother Carlo** |
-| Comprehension | medium | (story: The Climb up Mount Mayapay) Who went with Joy? | her mother / her brother Carlo / her friend Ana | **her brother Carlo** |
-| Comprehension | hard | (story: The Climb up Mount Mayapay) Who went with Joy? | happy and proud / her brother Carlo / her friend Ana / her mother | **her brother Carlo** |
-| Comprehension | easy | (story: The Climb up Mount Mayapay) What did they bring? | water, bread and a map / books and pencils | **water, bread and a map** |
-| Comprehension | medium | (story: The Climb up Mount Mayapay) What did they bring? | water, bread and a map / a ball and a kite / books and pencils | **water, bread and a map** |
-| Comprehension | hard | (story: The Climb up Mount Mayapay) What did they bring? | books and pencils / a ball and a kite / water, bread and a map / her friend Ana | **water, bread and a map** |
-| Comprehension | easy | (story: The Climb up Mount Mayapay) Why did they rest under a tree? | They were lost. / Joy felt tired. | **Joy felt tired.** |
-| Comprehension | medium | (story: The Climb up Mount Mayapay) Why did they rest under a tree? | It was raining. / They were lost. / Joy felt tired. | **Joy felt tired.** |
-| Comprehension | hard | (story: The Climb up Mount Mayapay) Why did they rest under a tree? | water, bread and a map / They were lost. / Joy felt tired. / It was raining. | **Joy felt tired.** |
-| Comprehension | easy | (story: The Climb up Mount Mayapay) How did Joy feel at the top? | happy and proud / angry | **happy and proud** |
-| Comprehension | medium | (story: The Climb up Mount Mayapay) How did Joy feel at the top? | happy and proud / scared / angry | **happy and proud** |
-| Comprehension | hard | (story: The Climb up Mount Mayapay) How did Joy feel at the top? | her friend Ana / angry / happy and proud / scared | **happy and proud** |
-| Comprehension | easy | (story: The Climb up Mount Mayapay) What will Joy probably do at home? | Tell Mama about the climb. / Climb the mountain again at night. | **Tell Mama about the climb.** |
-| Comprehension | medium | (story: The Climb up Mount Mayapay) What will Joy probably do at home? | Tell Mama about the climb. / Climb the mountain again at night. / Throw away the map. | **Tell Mama about the climb.** |
-| Comprehension | hard | (story: The Climb up Mount Mayapay) What will Joy probably do at home? | Tell Mama about the climb. / Climb the mountain again at night. / They were lost. / Throw away the map. | **Tell Mama about the climb.** |
-| Comprehension | easy | (story: Mia's Paper Boat) What did Mia make? | a paper boat / a paper hat | **a paper boat** |
-| Comprehension | medium | (story: Mia's Paper Boat) What did Mia make? | a paper boat / a paper hat / a paper star | **a paper boat** |
-| Comprehension | hard | (story: Mia's Paper Boat) What did Mia make? | a paper hat / a paper star / a paper boat / a yellow sun | **a paper boat** |
-| Comprehension | easy | (story: Mia's Paper Boat) What did she draw on the sail? | a blue fish / a red star | **a red star** |
-| Comprehension | medium | (story: Mia's Paper Boat) What did she draw on the sail? | a blue fish / a red star / a yellow sun | **a red star** |
-| Comprehension | hard | (story: Mia's Paper Boat) What did she draw on the sail? | a paper hat / a red star / a blue fish / a yellow sun | **a red star** |
-| Comprehension | easy | (story: Mia's Paper Boat) How did Mia free the boat? | with a rope / with a long stick | **with a long stick** |
-| Comprehension | medium | (story: Mia's Paper Boat) How did Mia free the boat? | with her shoe / with a rope / with a long stick | **with a long stick** |
-| Comprehension | hard | (story: Mia's Paper Boat) How did Mia free the boat? | with a rope / with her shoe / Make two more boats. / with a long stick | **with a long stick** |
-| Comprehension | easy | (story: Mia's Paper Boat) What will Mia do tomorrow? | Make two more boats. / Stay in bed all day. | **Make two more boats.** |
-| Comprehension | medium | (story: Mia's Paper Boat) What will Mia do tomorrow? | Make two more boats. / Stay in bed all day. / Throw her boat away. | **Make two more boats.** |
-| Comprehension | hard | (story: Mia's Paper Boat) What will Mia do tomorrow? | Throw her boat away. / Make two more boats. / Stay in bed all day. / a yellow sun | **Make two more boats.** |
+| Comprehension | easy | (story: Who Broke the Pugu's Eggs?) What happened to the pugu's eggs? | They broke. / They hatched. | **They broke.** |
+| Comprehension | medium | (story: Who Broke the Pugu's Eggs?) What happened to the pugu's eggs? | They broke. / They hatched. / They were lost. | **They broke.** |
+| Comprehension | hard | (story: Who Broke the Pugu's Eggs?) What happened to the pugu's eggs? | They hatched. / They broke. / They were lost. / the horse | **They broke.** |
+| Comprehension | easy | (story: Who Broke the Pugu's Eggs?) Who did the pugu ask first? | the horse / Juan | **the horse** |
+| Comprehension | medium | (story: Who Broke the Pugu's Eggs?) Who did the pugu ask first? | the rooster / the horse / Juan | **the horse** |
+| Comprehension | hard | (story: Who Broke the Pugu's Eggs?) Who did the pugu ask first? | Juan / the horse / the rooster / They broke. | **the horse** |
+| Comprehension | easy | (story: Who Broke the Pugu's Eggs?) Why was the horse startled? | It started to rain. / The rooster crowed. | **The rooster crowed.** |
+| Comprehension | medium | (story: Who Broke the Pugu's Eggs?) Why was the horse startled? | A dog barked. / It started to rain. / The rooster crowed. | **The rooster crowed.** |
+| Comprehension | hard | (story: Who Broke the Pugu's Eggs?) Why was the horse startled? | the horse / It started to rain. / A dog barked. / The rooster crowed. | **The rooster crowed.** |
+| Comprehension | easy | (story: Who Broke the Pugu's Eggs?) What was the turtle carrying? | his house / eggs | **his house** |
+| Comprehension | medium | (story: Who Broke the Pugu's Eggs?) What was the turtle carrying? | his house / fire / eggs | **his house** |
+| Comprehension | hard | (story: Who Broke the Pugu's Eggs?) What was the turtle carrying? | eggs / fire / his house / He wanted to catch fish. | **his house** |
+| Comprehension | easy | (story: Who Broke the Pugu's Eggs?) Who was carrying fire? | the firefly / the mosquito | **the firefly** |
+| Comprehension | medium | (story: Who Broke the Pugu's Eggs?) Who was carrying fire? | the turtle / the firefly / the mosquito | **the firefly** |
+| Comprehension | hard | (story: Who Broke the Pugu's Eggs?) Who was carrying fire? | the turtle / the mosquito / the firefly / the horse | **the firefly** |
+| Comprehension | easy | (story: Who Broke the Pugu's Eggs?) Why did the firefly carry a light? | to cook his food / so the mosquito would not sting him | **so the mosquito would not sting him** |
+| Comprehension | medium | (story: Who Broke the Pugu's Eggs?) Why did the firefly carry a light? | to see the road / to cook his food / so the mosquito would not sting him | **so the mosquito would not sting him** |
+| Comprehension | hard | (story: Who Broke the Pugu's Eggs?) Why did the firefly carry a light? | to cook his food / so the mosquito would not sting him / to see the road / Juan | **so the mosquito would not sting him** |
+| Comprehension | easy | (story: Who Broke the Pugu's Eggs?) Why could the mosquito not sting Juan? | Juan put up his mosquito net. / It was raining. | **Juan put up his mosquito net.** |
+| Comprehension | medium | (story: Who Broke the Pugu's Eggs?) Why could the mosquito not sting Juan? | Juan put up his mosquito net. / Juan ran away. / It was raining. | **Juan put up his mosquito net.** |
+| Comprehension | hard | (story: Who Broke the Pugu's Eggs?) Why could the mosquito not sting Juan? | Juan / Juan put up his mosquito net. / It was raining. / Juan ran away. | **Juan put up his mosquito net.** |
+| Comprehension | easy | (story: Who Broke the Pugu's Eggs?) Who was the last one the pugu asked? | the horse / Juan | **Juan** |
+| Comprehension | medium | (story: Who Broke the Pugu's Eggs?) Who was the last one the pugu asked? | the horse / Juan / the mosquito | **Juan** |
+| Comprehension | hard | (story: Who Broke the Pugu's Eggs?) Who was the last one the pugu asked? | the horse / Juan ran away. / Juan / the mosquito | **Juan** |
+| Comprehension | easy | (story: Who Broke the Pugu's Eggs?) Why did Juan put up his mosquito net? | It was cold. / He did not want to lose blood. | **He did not want to lose blood.** |
+| Comprehension | medium | (story: Who Broke the Pugu's Eggs?) Why did Juan put up his mosquito net? | It was cold. / He wanted to catch fish. / He did not want to lose blood. | **He did not want to lose blood.** |
+| Comprehension | hard | (story: Who Broke the Pugu's Eggs?) Why did Juan put up his mosquito net? | He wanted to catch fish. / his house / He did not want to lose blood. / It was cold. | **He did not want to lose blood.** |
 
-#### 5-5 Story Shuffle: 12 questions (Comprehension 12)
+#### 5-5 Story Shuffle: 11 questions (Comprehension 11)
 
 | Skill | Difficulty | Question | Choices or tiles | Answer |
 |---|---|---|---|---|
-| Comprehension | easy | (story: The Climb up Mount Mayapay) Put the story in order. | They walked up the rocky trail. / They rested under a tall tree. / They saw the river from the top. | **They walked up the rocky trail. → They rested under a tall tree. → They saw the river from the top.** |
-| Comprehension | easy | (story: Mia's Paper Boat) Put the story in order. | Mia made a paper boat. / The boat got stuck between stones. / Mia freed the boat with a stick. | **Mia made a paper boat. → The boat got stuck between stones. → Mia freed the boat with a stick.** |
-| Comprehension | hard | Put the story in order. | Ben plants a seed. / He waters it every day. / A small leaf comes out. / The plant grows tall. / A red flower opens. | **Ben plants a seed. → He waters it every day. → A small leaf comes out. → The plant grows tall. → A red flower opens.** |
-| Comprehension | hard | Put the story in order. | Ana is hungry. / She takes a banana. / She peels the banana. / She eats it all. / She throws the peel in the bin. | **Ana is hungry. → She takes a banana. → She peels the banana. → She eats it all. → She throws the peel in the bin.** |
-| Comprehension | hard | Put the story in order. | The hen lays an egg. / The egg gets warm. / The egg cracks. / A chick comes out. / The chick walks with the hen. | **The hen lays an egg. → The egg gets warm. → The egg cracks. → A chick comes out. → The chick walks with the hen.** |
-| Comprehension | medium | Put the story in order. | Dad buys a cake. / We sing a song. / Ana blows the candle. / We eat the cake. | **Dad buys a cake. → We sing a song. → Ana blows the candle. → We eat the cake.** |
-| Comprehension | medium | Put the story in order. | The monkey sees a banana. / It climbs the tree. / It picks the banana. / It eats the banana. | **The monkey sees a banana. → It climbs the tree. → It picks the banana. → It eats the banana.** |
-| Comprehension | medium | Put the story in order. | We get our umbrella. / We walk in the rain. / We get home. / We dry our feet. | **We get our umbrella. → We walk in the rain. → We get home. → We dry our feet.** |
-| Comprehension | easy | Put the story in order. | Ben gets a ball. / He kicks it. / It goes far away. | **Ben gets a ball. → He kicks it. → It goes far away.** |
-| Comprehension | easy | Put the story in order. | Mom buys a mango. / She cuts it. / We eat it. | **Mom buys a mango. → She cuts it. → We eat it.** |
-| Comprehension | easy | Put the story in order. | Lolo gets in the boat. / He casts his net. / He catches a fish. | **Lolo gets in the boat. → He casts his net. → He catches a fish.** |
-| Comprehension | easy | Put the story in order. | The cat sees a mouse. / The mouse runs. / The mouse hides in a box. | **The cat sees a mouse. → The mouse runs. → The mouse hides in a box.** |
+| Comprehension | easy | (story: The Hawk and the Coling) What happened first, next and last? Put the story in order. | The hawk asked the coling to race. / The coling took salt from the sea. / It began to rain. | **The hawk asked the coling to race. → The coling took salt from the sea. → It began to rain.** |
+| Comprehension | hard | (story: The Hawk and the Coling) What happened first, next and last? Put the story in order. | The hawk asked the coling to race. / The coling took salt from the sea. / It began to rain. / The wet cotton became very heavy. / The crow said the coling won. | **The hawk asked the coling to race. → The coling took salt from the sea. → It began to rain. → The wet cotton became very heavy. → The crow said the coling won.** |
+| Comprehension | hard | (story: The Hawk and the Coling) What happened first, next and last? Put the story in order. | The hawk asked the coling to race. / The hawk took cotton. / It began to rain. / The coling flew up to the sun. / The crow said the coling won. | **The hawk asked the coling to race. → The hawk took cotton. → It began to rain. → The coling flew up to the sun. → The crow said the coling won.** |
+| Comprehension | easy | (story: The Hawk and the Coling) What happened first, next and last? Put the story in order. | The hawk asked the coling to race. / The hawk took cotton. / The wet cotton became very heavy. | **The hawk asked the coling to race. → The hawk took cotton. → The wet cotton became very heavy.** |
+| Comprehension | easy | (story: The Hawk and the Coling) What happened first, next and last? Put the story in order. | The hawk took cotton. / It began to rain. / The wet cotton became very heavy. | **The hawk took cotton. → It began to rain. → The wet cotton became very heavy.** |
+| Comprehension | easy | (story: The Hawk and the Coling) What happened first, next and last? Put the story in order. | It began to rain. / The wet cotton became very heavy. / The crow said the coling won. | **It began to rain. → The wet cotton became very heavy. → The crow said the coling won.** |
+| Comprehension | easy | (story: The Hawk and the Coling) What happened first, next and last? Put the story in order. | The coling took salt from the sea. / The coling flew up to the sun. / The crow said the coling won. | **The coling took salt from the sea. → The coling flew up to the sun. → The crow said the coling won.** |
+| Comprehension | easy | (story: The Hawk and the Coling) What happened first, next and last? Put the story in order. | The hawk asked the coling to race. / It began to rain. / The crow said the coling won. | **The hawk asked the coling to race. → It began to rain. → The crow said the coling won.** |
+| Comprehension | medium | (story: The Hawk and the Coling) What happened first, next and last? Put the story in order. | The hawk asked the coling to race. / The coling took salt from the sea. / It began to rain. / The coling flew up to the sun. | **The hawk asked the coling to race. → The coling took salt from the sea. → It began to rain. → The coling flew up to the sun.** |
+| Comprehension | medium | (story: The Hawk and the Coling) What happened first, next and last? Put the story in order. | The hawk asked the coling to race. / The hawk took cotton. / The wet cotton became very heavy. / The crow said the coling won. | **The hawk asked the coling to race. → The hawk took cotton. → The wet cotton became very heavy. → The crow said the coling won.** |
+| Comprehension | medium | (story: The Hawk and the Coling) What happened first, next and last? Put the story in order. | The hawk took cotton. / It began to rain. / The coling flew up to the sun. / The crow said the coling won. | **The hawk took cotton. → It began to rain. → The coling flew up to the sun. → The crow said the coling won.** |
 
 ## Bridge track (Bisaya in Worlds 1-2, Filipino in 3-4, English in 5)
 
@@ -873,21 +852,21 @@ Made from `reading-racoon/content/<track>/levels_N.json` (draft content for teac
 
 | Skill | Difficulty | Question | Choices or tiles | Answer |
 |---|---|---|---|---|
-| Phonics | easy | Buksan ang kandado: buuin ang salitang narinig mo. · hears: oso · picture: bear | o,a,i,u,ba,ka,ma,la / so,sa,si,su,to,lo,ko,no | **o-so** |
-| Phonics | easy | Buksan ang kandado: buuin ang salitang narinig mo. · hears: pato · picture: duck | pa,pi,po,pu,ba,ma,ta,ka / to,ta,ti,tu,so,lo,ko,bo | **pa-to** |
-| Phonics | easy | Buksan ang kandado: buuin ang salitang narinig mo. · hears: lobo · picture: balloon | lo,la,li,lu,bo,ko,mo,so / bo,ba,bi,bu,lo,so,to,ko | **lo-bo** |
-| Phonics | hard | Paikutin ang mga gulong para mabuo ang salita, saka buksan ang kandado. · hears: upuan · picture: chair | hay,tis,ho,tu,yong,u,a,ging / la,boy,may,pu,bu,bon,tos,yong / wan,ta,yong,hon,sa,ga,an,big | **u-pu-an** |
-| Phonics | hard | Paikutin ang mga gulong para mabuo ang salita, saka buksan ang kandado. · hears: korona · picture: crown | ko,in,nga,raw,ting,kot,bo,u / keyk,lak,i,le,lon,ho,ro,ga / na,mang,boy,ta,i,nok,bag,baw | **ko-ro-na** |
-| Phonics | hard | Paikutin ang mga gulong para mabuo ang salita, saka buksan ang kandado. · hears: tainga · picture: ear | an,mang,yong,ta,lib,ho,lap,bre / in,ging,pe,ti,big,lak,hon,i / bus,nas,a,ga,tis,nga,e,ting | **ta-i-nga** |
-| Phonics | easy | Paikutin ang mga gulong para mabuo ang salita, saka buksan ang kandado. · hears: oso · picture: bear | kam,a,mang,pak,tu,ta,pu,o / ro,so,hon,lon,raw,ka,ras,may | **o-so** |
-| Phonics | easy | Paikutin ang mga gulong para mabuo ang salita, saka buksan ang kandado. · hears: aso · picture: dog | ni,ka,a,ung,da,o,mang,ta / boy,ting,se,big,dok,so,sa,pis | **a-so** |
-| Phonics | easy | Paikutin ang mga gulong para mabuo ang salita, saka buksan ang kandado. · hears: bola · picture: ball | bo,la,ta,gun,tu,o,ba,mang / raw,may,lon,bas,yong,has,bon,la | **bo-la** |
-| Phonics | easy | Paikutin ang mga gulong para mabuo ang salita, saka buksan ang kandado. · hears: lobo · picture: balloon | bu,lib,lo,bang,is,pe,ku,ni / bo,goy,yong,to,sa,raw,da,bas | **lo-bo** |
-| Phonics | medium | Paikutin ang mga gulong para mabuo ang salita, saka buksan ang kandado. · hears: ibon · picture: bird | ni,i,kot,mang,lib,ka,pe,kam / wan,dok,bon,yong,big,mit,da,ging | **i-bon** |
-| Phonics | easy | Paikutin ang mga gulong para mabuo ang salita, saka buksan ang kandado. · hears: pusa · picture: cat | pu,me,is,ku,lib,pa,bo,lo / bas,ka,nok,hon,boy,pis,sa,ras | **pu-sa** |
-| Phonics | medium | Paikutin ang mga gulong para mabuo ang salita, saka buksan ang kandado. · hears: ulap · picture: cloud | kam,lo,ni,me,lib,pe,bo,u / lap,lon,is,ga,no,wan,ro,ras | **u-lap** |
-| Phonics | medium | Paikutin ang mga gulong para mabuo ang salita, saka buksan ang kandado. · hears: mais · picture: corn | lang,la,ma,bang,ta,i,ung,me / raw,yong,big,lap,may,goy,lon,is | **ma-is** |
-| Phonics | easy | Paikutin ang mga gulong para mabuo ang salita, saka buksan ang kandado. · hears: baka · picture: cow | ku,da,ta,lib,ka,gun,pa,ba / ging,nok,has,ka,da,hay,la,se | **ba-ka** |
+| Phonics | easy | Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado. · hears: oso · picture: bear | o,a,i,u,ba,ka,ma,la / so,sa,si,su,to,lo,ko,no | **o-so** |
+| Phonics | easy | Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado. · hears: pato · picture: duck | pa,pi,po,pu,ba,ma,ta,ka / to,ta,ti,tu,so,lo,ko,bo | **pa-to** |
+| Phonics | easy | Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado. · hears: lobo · picture: balloon | lo,la,li,lu,bo,ko,mo,so / bo,ba,bi,bu,lo,so,to,ko | **lo-bo** |
+| Phonics | hard | Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado. · hears: upuan · picture: chair | hay,tis,ho,tu,yong,u,a,ging / la,boy,may,pu,bu,bon,tos,yong / wan,ta,yong,hon,sa,ga,an,big | **u-pu-an** |
+| Phonics | hard | Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado. · hears: korona · picture: crown | ko,in,nga,raw,ting,kot,bo,u / keyk,lak,i,le,lon,ho,ro,ga / na,mang,boy,ta,i,nok,bag,baw | **ko-ro-na** |
+| Phonics | hard | Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado. · hears: tainga · picture: ear | an,mang,yong,ta,lib,ho,lap,bre / in,ging,pe,ti,big,lak,hon,i / bus,nas,a,ga,tis,nga,e,ting | **ta-i-nga** |
+| Phonics | easy | Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado. · hears: oso · picture: bear | kam,a,mang,pak,tu,ta,pu,o / ro,so,hon,lon,raw,ka,ras,may | **o-so** |
+| Phonics | easy | Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado. · hears: aso · picture: dog | ni,ka,a,ung,da,o,mang,ta / boy,ting,se,big,dok,so,sa,pis | **a-so** |
+| Phonics | easy | Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado. · hears: bola · picture: ball | bo,la,ta,gun,tu,o,ba,mang / raw,may,lon,bas,yong,has,bon,la | **bo-la** |
+| Phonics | easy | Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado. · hears: lobo · picture: balloon | bu,lib,lo,bang,is,pe,ku,ni / bo,goy,yong,to,sa,raw,da,bas | **lo-bo** |
+| Phonics | medium | Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado. · hears: ibon · picture: bird | ni,i,kot,mang,lib,ka,pe,kam / wan,dok,bon,yong,big,mit,da,ging | **i-bon** |
+| Phonics | easy | Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado. · hears: pusa · picture: cat | pu,me,is,ku,lib,pa,bo,lo / bas,ka,nok,hon,boy,pis,sa,ras | **pu-sa** |
+| Phonics | medium | Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado. · hears: ulap · picture: cloud | kam,lo,ni,me,lib,pe,bo,u / lap,lon,is,ga,no,wan,ro,ras | **u-lap** |
+| Phonics | medium | Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado. · hears: mais · picture: corn | lang,la,ma,bang,ta,i,ung,me / raw,yong,big,lap,may,goy,lon,is | **ma-is** |
+| Phonics | easy | Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado. · hears: baka · picture: cow | ku,da,ta,lib,ka,gun,pa,ba / ging,nok,has,ka,da,hay,la,se | **ba-ka** |
 
 #### 3-2 Word Match: 11 questions (Vocabulary 11)
 
@@ -982,59 +961,37 @@ Made from `reading-racoon/content/<track>/levels_N.json` (draft content for teac
 | Fluency | medium | Ayusin ang mga salita. | Kumakain / ng / saging / ang / unggoy. | **Kumakain ng saging ang unggoy.** |
 | Fluency | medium | Ayusin ang mga salita. | Naglalaro / ng / bola / si / Ana. | **Naglalaro ng bola si Ana.** |
 
-#### 3-5 What Happens Next?: 49 questions (Comprehension 49)
+#### 3-5 What Happens Next?: 27 questions (Comprehension 27)
 
 | Skill | Difficulty | Question | Choices or tiles | Answer |
 |---|---|---|---|---|
-| Comprehension | easy | (story: Ang Aso ni Lito) Sino ang may aso? | Si Lito / Si Ana | **Si Lito** |
-| Comprehension | medium | (story: Ang Aso ni Lito) Sino ang may aso? | Si Lito / Si Bantay / Si Ana | **Si Lito** |
-| Comprehension | hard | (story: Ang Aso ni Lito) Sino ang may aso? | Si Bantay / Si Ana / Si Lito / sa ilalim ng puno | **Si Lito** |
-| Comprehension | easy | (story: Ang Aso ni Lito) Ano ang nawala? | bola / libro | **bola** |
-| Comprehension | medium | (story: Ang Aso ni Lito) Ano ang nawala? | bola / sumbrero / libro | **bola** |
-| Comprehension | hard | (story: Ang Aso ni Lito) Ano ang nawala? | bola / Si Ana / sumbrero / libro | **bola** |
-| Comprehension | easy | (story: Ang Aso ni Lito) Saan nakita ang bola? | sa ilalim ng puno / sa loob ng bahay | **sa ilalim ng puno** |
-| Comprehension | medium | (story: Ang Aso ni Lito) Saan nakita ang bola? | sa ilalim ng puno / sa loob ng bahay / sa tabi ng ilog | **sa ilalim ng puno** |
-| Comprehension | hard | (story: Ang Aso ni Lito) Saan nakita ang bola? | Si Ana / sa ilalim ng puno / sa loob ng bahay / sa tabi ng ilog | **sa ilalim ng puno** |
-| Comprehension | easy | (story: Sa Ilog Agusan) Sino ang kasama ni Ana? | Si Tatay / Si Lito | **Si Tatay** |
-| Comprehension | medium | (story: Sa Ilog Agusan) Sino ang kasama ni Ana? | Si Nanay / Si Tatay / Si Lito | **Si Tatay** |
-| Comprehension | hard | (story: Sa Ilog Agusan) Sino ang kasama ni Ana? | Si Lito / Si Nanay / sa ilog / Si Tatay | **Si Tatay** |
-| Comprehension | easy | (story: Sa Ilog Agusan) Saan sila pumunta? | sa ilog / sa bahay | **sa ilog** |
-| Comprehension | medium | (story: Sa Ilog Agusan) Saan sila pumunta? | sa ilog / sa bundok / sa bahay | **sa ilog** |
-| Comprehension | hard | (story: Sa Ilog Agusan) Saan sila pumunta? | sa bundok / sa ilog / Si Lito / sa bahay | **sa ilog** |
-| Comprehension | medium | (story: Sa Ilog Agusan) Ilang isda ang nahuli nila? | isa / tatlo / dalawa | **tatlo** |
-| Comprehension | easy | (story: Sa Ilog Agusan) Kailan sila umuwi? | bago gumabi / sa hatinggabi | **bago gumabi** |
-| Comprehension | medium | (story: Sa Ilog Agusan) Kailan sila umuwi? | bago gumabi / sa hatinggabi / bukas ng umaga | **bago gumabi** |
-| Comprehension | hard | (story: Sa Ilog Agusan) Kailan sila umuwi? | bus / bago gumabi / sa hatinggabi / bukas ng umaga | **bago gumabi** |
-| Comprehension | easy | (story: Ang Manok ni Lola) Ano ang kulay ng manok? | pula / itim | **pula** |
-| Comprehension | medium | (story: Ang Manok ni Lola) Ano ang kulay ng manok? | pula / puti / itim | **pula** |
-| Comprehension | hard | (story: Ang Manok ni Lola) Ano ang kulay ng manok? | pula / kay Lola / itim / puti | **pula** |
-| Comprehension | easy | (story: Ang Manok ni Lola) Ano ang kinakain ng manok? | isda / mais | **mais** |
-| Comprehension | medium | (story: Ang Manok ni Lola) Ano ang kinakain ng manok? | isda / mais / saging | **mais** |
-| Comprehension | hard | (story: Ang Manok ni Lola) Ano ang kinakain ng manok? | saging / isda / kay Ana / mais | **mais** |
-| Comprehension | easy | (story: Ang Manok ni Lola) Kanino ibinigay ni Ben ang itlog? | kay Ana / kay Lola | **kay Lola** |
-| Comprehension | medium | (story: Ang Manok ni Lola) Kanino ibinigay ni Ben ang itlog? | kay Nanay / kay Ana / kay Lola | **kay Lola** |
-| Comprehension | hard | (story: Ang Manok ni Lola) Kanino ibinigay ni Ben ang itlog? | pula / kay Nanay / kay Lola / kay Ana | **kay Lola** |
-| Comprehension | easy | (story: Unang Araw sa Paaralan) Sino ang guro? | Si Lea / Si Titser Ana | **Si Titser Ana** |
-| Comprehension | medium | (story: Unang Araw sa Paaralan) Sino ang guro? | Si Lea / Si Titser Ana / Si Rey | **Si Titser Ana** |
-| Comprehension | hard | (story: Unang Araw sa Paaralan) Sino ang guro? | Si Lea / Si Titser Ana / Si Rey / lobo at bola | **Si Titser Ana** |
-| Comprehension | easy | (story: Unang Araw sa Paaralan) Ano ang dala ni Lea? | bagong lapis at kuwaderno / lobo at bola | **bagong lapis at kuwaderno** |
-| Comprehension | medium | (story: Unang Araw sa Paaralan) Ano ang dala ni Lea? | bagong lapis at kuwaderno / lobo at bola / payong at bag | **bagong lapis at kuwaderno** |
-| Comprehension | hard | (story: Unang Araw sa Paaralan) Ano ang dala ni Lea? | bagong lapis at kuwaderno / payong at bag / lobo at bola / kuwaderno | **bagong lapis at kuwaderno** |
-| Comprehension | easy | (story: Unang Araw sa Paaralan) Ano ang ibinigay ni Lea kay Rey? | lapis / krayola | **krayola** |
-| Comprehension | medium | (story: Unang Araw sa Paaralan) Ano ang ibinigay ni Lea kay Rey? | lapis / kuwaderno / krayola | **krayola** |
-| Comprehension | hard | (story: Unang Araw sa Paaralan) Ano ang ibinigay ni Lea kay Rey? | lapis / krayola / kuwaderno / lobo at bola | **krayola** |
-| Comprehension | easy | (story: Ang Kalabaw ni Tatay) Ano ang pangalan ng kalabaw? | Kalog / Bantay | **Kalog** |
-| Comprehension | medium | (story: Ang Kalabaw ni Tatay) Ano ang pangalan ng kalabaw? | Kalog / Nilo / Bantay | **Kalog** |
-| Comprehension | hard | (story: Ang Kalabaw ni Tatay) Ano ang pangalan ng kalabaw? | Kalog / Nilo / Bantay / sa ilog | **Kalog** |
-| Comprehension | easy | (story: Ang Kalabaw ni Tatay) Saan tumutulong si Kalog? | sa bukid / sa ilog | **sa bukid** |
-| Comprehension | medium | (story: Ang Kalabaw ni Tatay) Saan tumutulong si Kalog? | sa paaralan / sa bukid / sa ilog | **sa bukid** |
-| Comprehension | hard | (story: Ang Kalabaw ni Tatay) Saan tumutulong si Kalog? | sa ilog / sa paaralan / sa gabi / sa bukid | **sa bukid** |
-| Comprehension | easy | (story: Ang Kalabaw ni Tatay) Kailan naliligo si Kalog? | sa gabi / sa tanghali | **sa tanghali** |
-| Comprehension | medium | (story: Ang Kalabaw ni Tatay) Kailan naliligo si Kalog? | sa umaga / sa gabi / sa tanghali | **sa tanghali** |
-| Comprehension | hard | (story: Ang Kalabaw ni Tatay) Kailan naliligo si Kalog? | sa gabi / sa tanghali / sa umaga / sa ilog | **sa tanghali** |
-| Comprehension | easy | (story: Ang Kalabaw ni Tatay) Ano ang nararamdaman ni Nilo kay Kalog? | Mahal niya si Kalog. / Galit siya kay Kalog. | **Mahal niya si Kalog.** |
-| Comprehension | medium | (story: Ang Kalabaw ni Tatay) Ano ang nararamdaman ni Nilo kay Kalog? | Takot siya kay Kalog. / Mahal niya si Kalog. / Galit siya kay Kalog. | **Mahal niya si Kalog.** |
-| Comprehension | hard | (story: Ang Kalabaw ni Tatay) Ano ang nararamdaman ni Nilo kay Kalog? | Takot siya kay Kalog. / Nilo / Galit siya kay Kalog. / Mahal niya si Kalog. | **Mahal niya si Kalog.** |
+| Comprehension | easy | (story: Ang Matsing at ang Buwaya) Sino ang gustong tumawid sa ilog? | ang matsing / ang buwaya | **ang matsing** |
+| Comprehension | medium | (story: Ang Matsing at ang Buwaya) Sino ang gustong tumawid sa ilog? | ang matsing / ang buwaya / ang pagong | **ang matsing** |
+| Comprehension | hard | (story: Ang Matsing at ang Buwaya) Sino ang gustong tumawid sa ilog? | ang matsing / ang pagong / ang buwaya / antukin | **ang matsing** |
+| Comprehension | easy | (story: Ang Matsing at ang Buwaya) Kanino humingi ng tulong ang matsing? | sa ibon / sa buwaya | **sa buwaya** |
+| Comprehension | medium | (story: Ang Matsing at ang Buwaya) Kanino humingi ng tulong ang matsing? | sa ibon / sa buwaya / sa kalabaw | **sa buwaya** |
+| Comprehension | hard | (story: Ang Matsing at ang Buwaya) Kanino humingi ng tulong ang matsing? | sa ilog / sa buwaya / sa kalabaw / sa ibon | **sa buwaya** |
+| Comprehension | easy | (story: Ang Matsing at ang Buwaya) Saan sumakay ang matsing? | sa bangka / sa likod ng buwaya | **sa likod ng buwaya** |
+| Comprehension | medium | (story: Ang Matsing at ang Buwaya) Saan sumakay ang matsing? | sa bangka / sa troso / sa likod ng buwaya | **sa likod ng buwaya** |
+| Comprehension | hard | (story: Ang Matsing at ang Buwaya) Saan sumakay ang matsing? | sa ilog / sa bangka / sa likod ng buwaya / sa troso | **sa likod ng buwaya** |
+| Comprehension | easy | (story: Ang Matsing at ang Buwaya) Ano ang gustong kainin ng buwaya? | ang atay ng matsing / ang isda | **ang atay ng matsing** |
+| Comprehension | medium | (story: Ang Matsing at ang Buwaya) Ano ang gustong kainin ng buwaya? | ang atay ng matsing / ang makopa / ang isda | **ang atay ng matsing** |
+| Comprehension | hard | (story: Ang Matsing at ang Buwaya) Ano ang gustong kainin ng buwaya? | ang makopa / ang atay ng matsing / antukin / ang isda | **ang atay ng matsing** |
+| Comprehension | easy | (story: Ang Matsing at ang Buwaya) Saan daw naiwan ng matsing ang atay niya? | sa puno ng makopa / sa bahay niya | **sa puno ng makopa** |
+| Comprehension | medium | (story: Ang Matsing at ang Buwaya) Saan daw naiwan ng matsing ang atay niya? | sa ilog / sa puno ng makopa / sa bahay niya | **sa puno ng makopa** |
+| Comprehension | hard | (story: Ang Matsing at ang Buwaya) Saan daw naiwan ng matsing ang atay niya? | sa ilog / sa ibon / sa puno ng makopa / sa bahay niya | **sa puno ng makopa** |
+| Comprehension | easy | (story: Ang Matsing at ang Buwaya) Bakit sila bumalik? | Umulan nang malakas. / Sabi ng matsing, naiwan sa puno ang atay niya. | **Sabi ng matsing, naiwan sa puno ang atay niya.** |
+| Comprehension | medium | (story: Ang Matsing at ang Buwaya) Bakit sila bumalik? | Umulan nang malakas. / Pagod na ang buwaya. / Sabi ng matsing, naiwan sa puno ang atay niya. | **Sabi ng matsing, naiwan sa puno ang atay niya.** |
+| Comprehension | hard | (story: Ang Matsing at ang Buwaya) Bakit sila bumalik? | Umulan nang malakas. / sa ilog / Pagod na ang buwaya. / Sabi ng matsing, naiwan sa puno ang atay niya. | **Sabi ng matsing, naiwan sa puno ang atay niya.** |
+| Comprehension | easy | (story: Ang Matsing at ang Buwaya) Ano ang ginawa ng matsing pagdating sa pampang? | Umakyat siya sa puno. / Tumalon siya sa ilog. | **Umakyat siya sa puno.** |
+| Comprehension | medium | (story: Ang Matsing at ang Buwaya) Ano ang ginawa ng matsing pagdating sa pampang? | Umakyat siya sa puno. / Tumalon siya sa ilog. / Natulog siya. | **Umakyat siya sa puno.** |
+| Comprehension | hard | (story: Ang Matsing at ang Buwaya) Ano ang ginawa ng matsing pagdating sa pampang? | Umulan nang malakas. / Tumalon siya sa ilog. / Natulog siya. / Umakyat siya sa puno. | **Umakyat siya sa puno.** |
+| Comprehension | easy | (story: Ang Matsing at ang Buwaya) Sino ang nagsabing "Naloko ako!"? | ang buwaya / ang ibon | **ang buwaya** |
+| Comprehension | medium | (story: Ang Matsing at ang Buwaya) Sino ang nagsabing "Naloko ako!"? | ang matsing / ang buwaya / ang ibon | **ang buwaya** |
+| Comprehension | hard | (story: Ang Matsing at ang Buwaya) Sino ang nagsabing "Naloko ako!"? | ang buwaya / ang ibon / antukin / ang matsing | **ang buwaya** |
+| Comprehension | easy | (story: Ang Matsing at ang Buwaya) Anong klaseng hayop ang matsing? | antukin / matalino | **matalino** |
+| Comprehension | medium | (story: Ang Matsing at ang Buwaya) Anong klaseng hayop ang matsing? | tamad / antukin / matalino | **matalino** |
+| Comprehension | hard | (story: Ang Matsing at ang Buwaya) Anong klaseng hayop ang matsing? | Natulog siya. / tamad / matalino / antukin | **matalino** |
 
 ### World 4 · Balangay Bay
 
@@ -1081,96 +1038,56 @@ Made from `reading-racoon/content/<track>/levels_N.json` (draft content for teac
 | Fluency | medium | Basahin, saka gawin ito. "Ang kuneho ay nasa ibabaw ng bag." · picture: bag | loob / tabi / ibabaw | **ibabaw** |
 | Fluency | easy | Basahin, saka gawin ito. "Ang daga ay nasa loob ng kubo." · picture: hut | tabi / loob | **loob** |
 
-#### 4-4 Story Detective: 69 questions (Comprehension 69)
+#### 4-4 Story Detective: 30 questions (Comprehension 30)
 
 | Skill | Difficulty | Question | Choices or tiles | Answer |
 |---|---|---|---|---|
-| Comprehension | easy | (story: Ang Balangay) Ano ang balangay? | isang mahabang bangka / isang malaking bahay | **isang mahabang bangka** |
-| Comprehension | medium | (story: Ang Balangay) Ano ang balangay? | isang mahabang bangka / isang malaking bahay / isang matandang puno | **isang mahabang bangka** |
-| Comprehension | hard | (story: Ang Balangay) Ano ang balangay? | Ipinagmamalaki nila ito. / isang mahabang bangka / isang malaking bahay / isang matandang puno | **isang mahabang bangka** |
-| Comprehension | easy | (story: Ang Balangay) Saan gawa ang balangay? | bato / kahoy | **kahoy** |
-| Comprehension | medium | (story: Ang Balangay) Saan gawa ang balangay? | bato / kahoy / papel | **kahoy** |
-| Comprehension | hard | (story: Ang Balangay) Saan gawa ang balangay? | kahoy / papel / bato / isang matandang puno | **kahoy** |
-| Comprehension | easy | (story: Ang Balangay) Saan makikita ngayon ang balangay? | sa paaralan / sa museo ng Butuan | **sa museo ng Butuan** |
-| Comprehension | medium | (story: Ang Balangay) Saan makikita ngayon ang balangay? | sa paaralan / sa palengke / sa museo ng Butuan | **sa museo ng Butuan** |
-| Comprehension | hard | (story: Ang Balangay) Saan makikita ngayon ang balangay? | isang matandang puno / sa paaralan / sa museo ng Butuan / sa palengke | **sa museo ng Butuan** |
-| Comprehension | easy | (story: Ang Balangay) Ano ang nararamdaman ng mga taga-Butuan sa balangay? | Ipinagmamalaki nila ito. / Galit sila rito. | **Ipinagmamalaki nila ito.** |
-| Comprehension | medium | (story: Ang Balangay) Ano ang nararamdaman ng mga taga-Butuan sa balangay? | Ipinagmamalaki nila ito. / Takot sila rito. / Galit sila rito. | **Ipinagmamalaki nila ito.** |
-| Comprehension | hard | (story: Ang Balangay) Ano ang nararamdaman ng mga taga-Butuan sa balangay? | Galit sila rito. / isang matandang puno / Ipinagmamalaki nila ito. / Takot sila rito. | **Ipinagmamalaki nila ito.** |
-| Comprehension | easy | (story: Ang Malakas na Ulan) Kailan nangyari ang kuwento? | isang hapon / isang gabi | **isang hapon** |
-| Comprehension | medium | (story: Ang Malakas na Ulan) Kailan nangyari ang kuwento? | isang umaga / isang hapon / isang gabi | **isang hapon** |
-| Comprehension | hard | (story: Ang Malakas na Ulan) Kailan nangyari ang kuwento? | Nakauwi siya bago umulan. / isang gabi / isang hapon / isang umaga | **isang hapon** |
-| Comprehension | easy | (story: Ang Malakas na Ulan) Bakit tumakbo pauwi si Mila? | Uulan na. / May humahabol na aso. | **Uulan na.** |
-| Comprehension | medium | (story: Ang Malakas na Ulan) Bakit tumakbo pauwi si Mila? | Uulan na. / Gutom na siya. / May humahabol na aso. | **Uulan na.** |
-| Comprehension | hard | (story: Ang Malakas na Ulan) Bakit tumakbo pauwi si Mila? | Uulan na. / May humahabol na aso. / Nakauwi siya bago umulan. / Gutom na siya. | **Uulan na.** |
-| Comprehension | easy | (story: Ang Malakas na Ulan) Bakit hindi nabasa si Mila? | Nakauwi siya bago umulan. / Hindi umulan. | **Nakauwi siya bago umulan.** |
-| Comprehension | medium | (story: Ang Malakas na Ulan) Bakit hindi nabasa si Mila? | May payong siya. / Nakauwi siya bago umulan. / Hindi umulan. | **Nakauwi siya bago umulan.** |
-| Comprehension | hard | (story: Ang Malakas na Ulan) Bakit hindi nabasa si Mila? | Hindi umulan. / Nakauwi siya bago umulan. / May humahabol na aso. / May payong siya. | **Nakauwi siya bago umulan.** |
-| Comprehension | easy | (story: Ang Hardin ni Lolo) Sino ang tumutulong kay Lolo Pedro? | Si Rico / Si Ben | **Si Rico** |
-| Comprehension | medium | (story: Ang Hardin ni Lolo) Sino ang tumutulong kay Lolo Pedro? | Si Mila / Si Rico / Si Ben | **Si Rico** |
-| Comprehension | hard | (story: Ang Hardin ni Lolo) Sino ang tumutulong kay Lolo Pedro? | sampu / Si Ben / Si Mila / Si Rico | **Si Rico** |
-| Comprehension | easy | (story: Ang Hardin ni Lolo) Kailan tumutulong si Rico? | tuwing Sabado / tuwing gabi | **tuwing Sabado** |
-| Comprehension | medium | (story: Ang Hardin ni Lolo) Kailan tumutulong si Rico? | tuwing Sabado / tuwing Lunes / tuwing gabi | **tuwing Sabado** |
-| Comprehension | hard | (story: Ang Hardin ni Lolo) Kailan tumutulong si Rico? | tuwing Lunes / tuwing Sabado / lima / tuwing gabi | **tuwing Sabado** |
-| Comprehension | easy | (story: Ang Hardin ni Lolo) Ilang mangga ang pinitas nila? | sampu / dalawa | **sampu** |
-| Comprehension | medium | (story: Ang Hardin ni Lolo) Ilang mangga ang pinitas nila? | lima / sampu / dalawa | **sampu** |
-| Comprehension | hard | (story: Ang Hardin ni Lolo) Ilang mangga ang pinitas nila? | sampu / Si Ben / dalawa / lima | **sampu** |
-| Comprehension | easy | (story: Ang Hardin ni Lolo) Ano ang ginawa nila sa mga mangga? | Ibinahagi sa mga kapitbahay. / Itinago nilang lahat. | **Ibinahagi sa mga kapitbahay.** |
-| Comprehension | medium | (story: Ang Hardin ni Lolo) Ano ang ginawa nila sa mga mangga? | Ibinahagi sa mga kapitbahay. / Itinapon nila. / Itinago nilang lahat. | **Ibinahagi sa mga kapitbahay.** |
-| Comprehension | hard | (story: Ang Hardin ni Lolo) Ano ang ginawa nila sa mga mangga? | Ibinahagi sa mga kapitbahay. / Itinago nilang lahat. / Itinapon nila. / lima | **Ibinahagi sa mga kapitbahay.** |
-| Comprehension | easy | (story: Ang Nawawalang Lapis) Ano ang nawawala kay Rosa? | ang lapis niya / ang bag niya | **ang lapis niya** |
-| Comprehension | medium | (story: Ang Nawawalang Lapis) Ano ang nawawala kay Rosa? | ang lapis niya / ang bag niya / ang kuwaderno niya | **ang lapis niya** |
-| Comprehension | hard | (story: Ang Nawawalang Lapis) Ano ang nawawala kay Rosa? | ang lapis niya / Si Ben / ang kuwaderno niya / ang bag niya | **ang lapis niya** |
-| Comprehension | easy | (story: Ang Nawawalang Lapis) Sino ang nagpahiram ng lapis? | Si Ben / Si Nanay | **Si Ben** |
-| Comprehension | medium | (story: Ang Nawawalang Lapis) Sino ang nagpahiram ng lapis? | Si Titser / Si Ben / Si Nanay | **Si Ben** |
-| Comprehension | hard | (story: Ang Nawawalang Lapis) Sino ang nagpahiram ng lapis? | sa loob ng bag / Si Ben / Si Titser / Si Nanay | **Si Ben** |
-| Comprehension | easy | (story: Ang Nawawalang Lapis) Saan nakita ni Rosa ang lapis niya? | sa loob ng bag / sa loob ng kuwaderno | **sa loob ng kuwaderno** |
-| Comprehension | medium | (story: Ang Nawawalang Lapis) Saan nakita ni Rosa ang lapis niya? | sa ilalim ng upuan / sa loob ng bag / sa loob ng kuwaderno | **sa loob ng kuwaderno** |
-| Comprehension | hard | (story: Ang Nawawalang Lapis) Saan nakita ni Rosa ang lapis niya? | sa loob ng bag / Si Ben / sa ilalim ng upuan / sa loob ng kuwaderno | **sa loob ng kuwaderno** |
-| Comprehension | easy | (story: Ang Nawawalang Lapis) Bakit malungkot si Rosa? | May pagsusulit at wala siyang lapis. / Wala siyang baon. | **May pagsusulit at wala siyang lapis.** |
-| Comprehension | medium | (story: Ang Nawawalang Lapis) Bakit malungkot si Rosa? | May pagsusulit at wala siyang lapis. / Umuulan sa labas. / Wala siyang baon. | **May pagsusulit at wala siyang lapis.** |
-| Comprehension | hard | (story: Ang Nawawalang Lapis) Bakit malungkot si Rosa? | May pagsusulit at wala siyang lapis. / Wala siyang baon. / Umuulan sa labas. / Si Ben | **May pagsusulit at wala siyang lapis.** |
-| Comprehension | easy | (story: Ang Paghuhugas ng Kamay) Kailan dapat maghugas ng kamay? | bago kumain / habang naglalaro | **bago kumain** |
-| Comprehension | medium | (story: Ang Paghuhugas ng Kamay) Kailan dapat maghugas ng kamay? | habang natutulog / bago kumain / habang naglalaro | **bago kumain** |
-| Comprehension | hard | (story: Ang Paghuhugas ng Kamay) Kailan dapat maghugas ng kamay? | habang naglalaro / habang natutulog / bago kumain / buhangin | **bago kumain** |
-| Comprehension | easy | (story: Ang Paghuhugas ng Kamay) Ano ang ginagamit sa paghuhugas ng kamay? | sabon at malinis na tubig / buhangin | **sabon at malinis na tubig** |
-| Comprehension | medium | (story: Ang Paghuhugas ng Kamay) Ano ang ginagamit sa paghuhugas ng kamay? | sabon at malinis na tubig / papel at lapis / buhangin | **sabon at malinis na tubig** |
-| Comprehension | hard | (story: Ang Paghuhugas ng Kamay) Ano ang ginagamit sa paghuhugas ng kamay? | papel at lapis / sabon at malinis na tubig / buhangin / habang naglalaro | **sabon at malinis na tubig** |
-| Comprehension | easy | (story: Ang Paghuhugas ng Kamay) Ano ang pampatuyo ng kamay? | damit / malinis na tuwalya | **malinis na tuwalya** |
-| Comprehension | medium | (story: Ang Paghuhugas ng Kamay) Ano ang pampatuyo ng kamay? | damit / malinis na tuwalya / kurtina | **malinis na tuwalya** |
-| Comprehension | hard | (story: Ang Paghuhugas ng Kamay) Ano ang pampatuyo ng kamay? | damit / kurtina / malinis na tuwalya / habang naglalaro | **malinis na tuwalya** |
-| Comprehension | easy | (story: Ang Paghuhugas ng Kamay) Bakit mahalaga ang paghuhugas ng kamay? | Para hindi magkasakit. / Para gumanda ang buhok. | **Para hindi magkasakit.** |
-| Comprehension | medium | (story: Ang Paghuhugas ng Kamay) Bakit mahalaga ang paghuhugas ng kamay? | Para bumango ang damit. / Para hindi magkasakit. / Para gumanda ang buhok. | **Para hindi magkasakit.** |
-| Comprehension | hard | (story: Ang Paghuhugas ng Kamay) Bakit mahalaga ang paghuhugas ng kamay? | Para hindi magkasakit. / papel at lapis / Para bumango ang damit. / Para gumanda ang buhok. | **Para hindi magkasakit.** |
-| Comprehension | easy | Basahin ang mga palatandaan. Sino ang kumain ng keyk? · picture: cake | palaka / daga | **daga** |
-| Comprehension | medium | Basahin ang mga palatandaan. Sino ang kumain ng keyk? · picture: cake | palaka / daga / manok | **daga** |
-| Comprehension | hard | Basahin ang mga palatandaan. Sino ang kumain ng keyk? · picture: cake | palaka / daga / manok / dahon | **daga** |
-| Comprehension | easy | Basahin ang mga palatandaan. Sino ang kumuha ng sumbrero? · picture: hat | pusa / isda | **pusa** |
-| Comprehension | medium | Basahin ang mga palatandaan. Sino ang kumuha ng sumbrero? · picture: hat | pusa / isda / ahas | **pusa** |
-| Comprehension | hard | Basahin ang mga palatandaan. Sino ang kumuha ng sumbrero? · picture: hat | puno / isda / pusa / ahas | **pusa** |
-| Comprehension | easy | Basahin ang mga palatandaan. Sino ang nagtago ng bola? · picture: ball | kuneho / ibon | **kuneho** |
-| Comprehension | medium | Basahin ang mga palatandaan. Sino ang nagtago ng bola? · picture: ball | kuneho / elepante / ibon | **kuneho** |
-| Comprehension | hard | Basahin ang mga palatandaan. Sino ang nagtago ng bola? · picture: ball | kuneho / ibon / elepante / kubo | **kuneho** |
-| Comprehension | easy | Basahin ang mga palatandaan. Sino ang kumain ng saging? · picture: banana | elepante / daga | **daga** |
-| Comprehension | medium | Basahin ang mga palatandaan. Sino ang kumain ng saging? · picture: banana | palaka / elepante / daga | **daga** |
-| Comprehension | hard | Basahin ang mga palatandaan. Sino ang kumain ng saging? · picture: banana | palaka / daga / elepante / dahon | **daga** |
+| Comprehension | easy | (story: Bakit Hati ang Kuko ng Kalabaw) Sino ang gustong makipagkaibigan? | si Pagong / si Kalabaw | **si Pagong** |
+| Comprehension | medium | (story: Bakit Hati ang Kuko ng Kalabaw) Sino ang gustong makipagkaibigan? | si Pagong / si Kalabaw / si Matsing | **si Pagong** |
+| Comprehension | hard | (story: Bakit Hati ang Kuko ng Kalabaw) Sino ang gustong makipagkaibigan? | si Matsing / si Pagong / si Kalabaw / Sinipa niya ang pagong. | **si Pagong** |
+| Comprehension | easy | (story: Bakit Hati ang Kuko ng Kalabaw) Ano ang nahati sa dalawa? | ang kuko ni Kalabaw / ang burol | **ang kuko ni Kalabaw** |
+| Comprehension | medium | (story: Bakit Hati ang Kuko ng Kalabaw) Ano ang nahati sa dalawa? | ang kuko ni Kalabaw / ang talukab ni Pagong / ang burol | **ang kuko ni Kalabaw** |
+| Comprehension | hard | (story: Bakit Hati ang Kuko ng Kalabaw) Ano ang nahati sa dalawa? | ang talukab ni Pagong / antok / ang burol / ang kuko ni Kalabaw | **ang kuko ni Kalabaw** |
+| Comprehension | easy | (story: Bakit Hati ang Kuko ng Kalabaw) Ano ang sabi ni Kalabaw kay Pagong? | "Napakabagal mo." / "Napakaingay mo." | **"Napakabagal mo."** |
+| Comprehension | medium | (story: Bakit Hati ang Kuko ng Kalabaw) Ano ang sabi ni Kalabaw kay Pagong? | "Napakalaki mo." / "Napakabagal mo." / "Napakaingay mo." | **"Napakabagal mo."** |
+| Comprehension | hard | (story: Bakit Hati ang Kuko ng Kalabaw) Ano ang sabi ni Kalabaw kay Pagong? | "Tumigil ka!" / "Napakaingay mo." / "Napakalaki mo." / "Napakabagal mo." | **"Napakabagal mo."** |
+| Comprehension | easy | (story: Bakit Hati ang Kuko ng Kalabaw) Ano ang naramdaman ni Pagong? | antok / galit | **galit** |
+| Comprehension | medium | (story: Bakit Hati ang Kuko ng Kalabaw) Ano ang naramdaman ni Pagong? | masaya / antok / galit | **galit** |
+| Comprehension | hard | (story: Bakit Hati ang Kuko ng Kalabaw) Ano ang naramdaman ni Pagong? | masaya / antok / pito / galit | **galit** |
+| Comprehension | easy | (story: Bakit Hati ang Kuko ng Kalabaw) Ilang burol ang tatakbuhin nila? | pito / dalawa | **pito** |
+| Comprehension | medium | (story: Bakit Hati ang Kuko ng Kalabaw) Ilang burol ang tatakbuhin nila? | pito / tatlo / dalawa | **pito** |
+| Comprehension | hard | (story: Bakit Hati ang Kuko ng Kalabaw) Ilang burol ang tatakbuhin nila? | pito / tatlo / galit / dalawa | **pito** |
+| Comprehension | easy | (story: Bakit Hati ang Kuko ng Kalabaw) Ilang araw ang hiningi ni Kalabaw para maghanda? | tatlo / dalawa | **tatlo** |
+| Comprehension | medium | (story: Bakit Hati ang Kuko ng Kalabaw) Ilang araw ang hiningi ni Kalabaw para maghanda? | pito / tatlo / dalawa | **tatlo** |
+| Comprehension | hard | (story: Bakit Hati ang Kuko ng Kalabaw) Ilang araw ang hiningi ni Kalabaw para maghanda? | Tumakbo siya nang napakabilis. / pito / dalawa / tatlo | **tatlo** |
+| Comprehension | easy | (story: Bakit Hati ang Kuko ng Kalabaw) Paano nanalo si Pagong? | Sumakay siya kay Kalabaw. / Naghintay ang mga kaibigan niya sa mga burol. | **Naghintay ang mga kaibigan niya sa mga burol.** |
+| Comprehension | medium | (story: Bakit Hati ang Kuko ng Kalabaw) Paano nanalo si Pagong? | Tumakbo siya nang napakabilis. / Sumakay siya kay Kalabaw. / Naghintay ang mga kaibigan niya sa mga burol. | **Naghintay ang mga kaibigan niya sa mga burol.** |
+| Comprehension | hard | (story: Bakit Hati ang Kuko ng Kalabaw) Paano nanalo si Pagong? | Tumakbo siya nang napakabilis. / Naghintay ang mga kaibigan niya sa mga burol. / Sumakay siya kay Kalabaw. / Natulog siya. | **Naghintay ang mga kaibigan niya sa mga burol.** |
+| Comprehension | easy | (story: Bakit Hati ang Kuko ng Kalabaw) Ano ang sinisigaw ng pagong sa bawat burol? | "Narito ako!" / "Bilisan mo!" | **"Narito ako!"** |
+| Comprehension | medium | (story: Bakit Hati ang Kuko ng Kalabaw) Ano ang sinisigaw ng pagong sa bawat burol? | "Narito ako!" / "Bilisan mo!" / "Tumigil ka!" | **"Narito ako!"** |
+| Comprehension | hard | (story: Bakit Hati ang Kuko ng Kalabaw) Ano ang sinisigaw ng pagong sa bawat burol? | "Narito ako!" / "Tumigil ka!" / "Napakalaki mo." / "Bilisan mo!" | **"Narito ako!"** |
+| Comprehension | easy | (story: Bakit Hati ang Kuko ng Kalabaw) Ano ang ginawa ni Kalabaw sa ikapitong burol? | Sinipa niya ang pagong. / Humingi siya ng tawad. | **Sinipa niya ang pagong.** |
+| Comprehension | medium | (story: Bakit Hati ang Kuko ng Kalabaw) Ano ang ginawa ni Kalabaw sa ikapitong burol? | Natulog siya. / Sinipa niya ang pagong. / Humingi siya ng tawad. | **Sinipa niya ang pagong.** |
+| Comprehension | hard | (story: Bakit Hati ang Kuko ng Kalabaw) Ano ang ginawa ni Kalabaw sa ikapitong burol? | Natulog siya. / si Pagong / Humingi siya ng tawad. / Sinipa niya ang pagong. | **Sinipa niya ang pagong.** |
+| Comprehension | easy | (story: Bakit Hati ang Kuko ng Kalabaw) Bakit hindi nabasag ang talukab ni Pagong? | Basa ito. / Matigas ito. | **Matigas ito.** |
+| Comprehension | medium | (story: Bakit Hati ang Kuko ng Kalabaw) Bakit hindi nabasag ang talukab ni Pagong? | Malambot ito. / Basa ito. / Matigas ito. | **Matigas ito.** |
+| Comprehension | hard | (story: Bakit Hati ang Kuko ng Kalabaw) Bakit hindi nabasag ang talukab ni Pagong? | Basa ito. / masaya / Malambot ito. / Matigas ito. | **Matigas ito.** |
 
-#### 4-5 Story Shuffle: 12 questions (Comprehension 12)
+#### 4-5 Story Shuffle: 11 questions (Comprehension 11)
 
 | Skill | Difficulty | Question | Choices or tiles | Answer |
 |---|---|---|---|---|
-| Comprehension | easy | (story: Ang Malakas na Ulan) Ayusin ang kuwento. | Dumilim ang langit. / Tumakbo si Mila pauwi. / Bumuhos ang malakas na ulan. | **Dumilim ang langit. → Tumakbo si Mila pauwi. → Bumuhos ang malakas na ulan.** |
-| Comprehension | hard | Ayusin ang kuwento. | Nagtanim si Ben ng buto. / Dinilig niya ito araw-araw. / May lumabas na maliit na dahon. / Tumaas ang halaman. / Namukadkad ang pulang bulaklak. | **Nagtanim si Ben ng buto. → Dinilig niya ito araw-araw. → May lumabas na maliit na dahon. → Tumaas ang halaman. → Namukadkad ang pulang bulaklak.** |
-| Comprehension | hard | Ayusin ang kuwento. | Gutom si Ana. / Kumuha siya ng saging. / Binalatan niya ang saging. / Kinain niya ito lahat. / Itinapon niya ang balat sa basurahan. | **Gutom si Ana. → Kumuha siya ng saging. → Binalatan niya ang saging. → Kinain niya ito lahat. → Itinapon niya ang balat sa basurahan.** |
-| Comprehension | hard | Ayusin ang kuwento. | Nangitlog ang inahin. / Uminit ang itlog. / Nabasag ang itlog. / Lumabas ang sisiw. / Naglakad ang sisiw kasama ang inahin. | **Nangitlog ang inahin. → Uminit ang itlog. → Nabasag ang itlog. → Lumabas ang sisiw. → Naglakad ang sisiw kasama ang inahin.** |
-| Comprehension | medium | Ayusin ang kuwento. | Kumuha si Lito ng lapis. / Isinulat niya ang pangalan niya. / Ipinakita niya ito sa guro. / Ngumiti ang guro. | **Kumuha si Lito ng lapis. → Isinulat niya ang pangalan niya. → Ipinakita niya ito sa guro. → Ngumiti ang guro.** |
-| Comprehension | medium | Ayusin ang kuwento. | Nagtanim ng mais ang magsasaka. / Dinilig ng ulan ang mais. / Tumaas ang mais. / Inani ng magsasaka ang mais. | **Nagtanim ng mais ang magsasaka. → Dinilig ng ulan ang mais. → Tumaas ang mais. → Inani ng magsasaka ang mais.** |
-| Comprehension | medium | Ayusin ang kuwento. | Isinuot ni Mia ang sapatos. / Naglakad siya papunta sa parke. / Naglaro siya sa duyan. / Umuwi siya sa bahay. | **Isinuot ni Mia ang sapatos. → Naglakad siya papunta sa parke. → Naglaro siya sa duyan. → Umuwi siya sa bahay.** |
-| Comprehension | medium | Ayusin ang kuwento. | Nakakita ang ibon ng sanga. / Gumawa ito ng pugad. / Nangitlog ito ng tatlo. / Napisa ang tatlong sisiw. | **Nakakita ang ibon ng sanga. → Gumawa ito ng pugad. → Nangitlog ito ng tatlo. → Napisa ang tatlong sisiw.** |
-| Comprehension | easy | Ayusin ang kuwento. | Nagising si Ana. / Kumain siya ng almusal. / Pumasok siya sa paaralan. | **Nagising si Ana. → Kumain siya ng almusal. → Pumasok siya sa paaralan.** |
-| Comprehension | easy | Ayusin ang kuwento. | Itinanim ang buto. / Dinilig ito araw-araw. / Namulaklak ito. | **Itinanim ang buto. → Dinilig ito araw-araw. → Namulaklak ito.** |
-| Comprehension | easy | Ayusin ang kuwento. | Nangitlog ang manok. / Nabasag ang itlog. / Lumabas ang sisiw. | **Nangitlog ang manok. → Nabasag ang itlog. → Lumabas ang sisiw.** |
-| Comprehension | easy | Ayusin ang kuwento. | Dumating ang maitim na ulap. / Umulan nang malakas. / Sumikat ang araw. | **Dumating ang maitim na ulap. → Umulan nang malakas. → Sumikat ang araw.** |
+| Comprehension | easy | (story: Ang Sakim na Uwak) Ano ang nangyari una, sunod at huli? Ayusin ang kuwento. | May nakitang karne ang uwak. / Kinain niya ito sa itaas ng puno. / Dumaan ang maliit na ibon na may dalang daga. | **May nakitang karne ang uwak. → Kinain niya ito sa itaas ng puno. → Dumaan ang maliit na ibon na may dalang daga.** |
+| Comprehension | hard | (story: Ang Sakim na Uwak) Ano ang nangyari una, sunod at huli? Ayusin ang kuwento. | May nakitang karne ang uwak. / Kinain niya ito sa itaas ng puno. / Dumaan ang maliit na ibon na may dalang daga. / Hinabol ng uwak ang maliit na ibon. / Kinuha ng lawin ang karne. | **May nakitang karne ang uwak. → Kinain niya ito sa itaas ng puno. → Dumaan ang maliit na ibon na may dalang daga. → Hinabol ng uwak ang maliit na ibon. → Kinuha ng lawin ang karne.** |
+| Comprehension | hard | (story: Ang Sakim na Uwak) Ano ang nangyari una, sunod at huli? Ayusin ang kuwento. | Kinain niya ito sa itaas ng puno. / Dumaan ang maliit na ibon na may dalang daga. / Hinabol ng uwak ang maliit na ibon. / Kinuha ng lawin ang karne. / Wala nang pagkain ang uwak. | **Kinain niya ito sa itaas ng puno. → Dumaan ang maliit na ibon na may dalang daga. → Hinabol ng uwak ang maliit na ibon. → Kinuha ng lawin ang karne. → Wala nang pagkain ang uwak.** |
+| Comprehension | easy | (story: Ang Sakim na Uwak) Ano ang nangyari una, sunod at huli? Ayusin ang kuwento. | Kinain niya ito sa itaas ng puno. / Dumaan ang maliit na ibon na may dalang daga. / Hinabol ng uwak ang maliit na ibon. | **Kinain niya ito sa itaas ng puno. → Dumaan ang maliit na ibon na may dalang daga. → Hinabol ng uwak ang maliit na ibon.** |
+| Comprehension | easy | (story: Ang Sakim na Uwak) Ano ang nangyari una, sunod at huli? Ayusin ang kuwento. | Dumaan ang maliit na ibon na may dalang daga. / Hinabol ng uwak ang maliit na ibon. / Kinuha ng lawin ang karne. | **Dumaan ang maliit na ibon na may dalang daga. → Hinabol ng uwak ang maliit na ibon. → Kinuha ng lawin ang karne.** |
+| Comprehension | easy | (story: Ang Sakim na Uwak) Ano ang nangyari una, sunod at huli? Ayusin ang kuwento. | Hinabol ng uwak ang maliit na ibon. / Kinuha ng lawin ang karne. / Wala nang pagkain ang uwak. | **Hinabol ng uwak ang maliit na ibon. → Kinuha ng lawin ang karne. → Wala nang pagkain ang uwak.** |
+| Comprehension | easy | (story: Ang Sakim na Uwak) Ano ang nangyari una, sunod at huli? Ayusin ang kuwento. | May nakitang karne ang uwak. / Dumaan ang maliit na ibon na may dalang daga. / Kinuha ng lawin ang karne. | **May nakitang karne ang uwak. → Dumaan ang maliit na ibon na may dalang daga. → Kinuha ng lawin ang karne.** |
+| Comprehension | easy | (story: Ang Sakim na Uwak) Ano ang nangyari una, sunod at huli? Ayusin ang kuwento. | Kinain niya ito sa itaas ng puno. / Hinabol ng uwak ang maliit na ibon. / Wala nang pagkain ang uwak. | **Kinain niya ito sa itaas ng puno. → Hinabol ng uwak ang maliit na ibon. → Wala nang pagkain ang uwak.** |
+| Comprehension | medium | (story: Ang Sakim na Uwak) Ano ang nangyari una, sunod at huli? Ayusin ang kuwento. | May nakitang karne ang uwak. / Kinain niya ito sa itaas ng puno. / Dumaan ang maliit na ibon na may dalang daga. / Hinabol ng uwak ang maliit na ibon. | **May nakitang karne ang uwak. → Kinain niya ito sa itaas ng puno. → Dumaan ang maliit na ibon na may dalang daga. → Hinabol ng uwak ang maliit na ibon.** |
+| Comprehension | medium | (story: Ang Sakim na Uwak) Ano ang nangyari una, sunod at huli? Ayusin ang kuwento. | Dumaan ang maliit na ibon na may dalang daga. / Hinabol ng uwak ang maliit na ibon. / Kinuha ng lawin ang karne. / Wala nang pagkain ang uwak. | **Dumaan ang maliit na ibon na may dalang daga. → Hinabol ng uwak ang maliit na ibon. → Kinuha ng lawin ang karne. → Wala nang pagkain ang uwak.** |
+| Comprehension | medium | (story: Ang Sakim na Uwak) Ano ang nangyari una, sunod at huli? Ayusin ang kuwento. | May nakitang karne ang uwak. / Dumaan ang maliit na ibon na may dalang daga. / Hinabol ng uwak ang maliit na ibon. / Wala nang pagkain ang uwak. | **May nakitang karne ang uwak. → Dumaan ang maliit na ibon na may dalang daga. → Hinabol ng uwak ang maliit na ibon. → Wala nang pagkain ang uwak.** |
 
 ### World 5 · Mount Mayapay
 
@@ -1210,132 +1127,82 @@ Made from `reading-racoon/content/<track>/levels_N.json` (draft content for teac
 | Fluency | hard | Put the words in order. | Lola / tells / us / stories / before / we / sleep. | **Lola tells us stories before we sleep.** |
 | Fluency | hard | Put the words in order. | The / school / bell / rings / at / seven / o'clock. | **The school bell rings at seven o'clock.** |
 
-#### 5-3 What Happens Next?: 51 questions (Comprehension 51)
+#### 5-3 What Happens Next?: 27 questions (Comprehension 27)
 
 | Skill | Difficulty | Question | Choices or tiles | Answer |
 |---|---|---|---|---|
-| Comprehension | easy | (story: The Climb up Mount Mayapay) Who went with Joy? | her brother Carlo / her friend Ana | **her brother Carlo** |
-| Comprehension | medium | (story: The Climb up Mount Mayapay) Who went with Joy? | her mother / her brother Carlo / her friend Ana | **her brother Carlo** |
-| Comprehension | hard | (story: The Climb up Mount Mayapay) Who went with Joy? | happy and proud / her brother Carlo / her friend Ana / her mother | **her brother Carlo** |
-| Comprehension | easy | (story: The Climb up Mount Mayapay) What did they bring? | water, bread and a map / books and pencils | **water, bread and a map** |
-| Comprehension | medium | (story: The Climb up Mount Mayapay) What did they bring? | water, bread and a map / a ball and a kite / books and pencils | **water, bread and a map** |
-| Comprehension | hard | (story: The Climb up Mount Mayapay) What did they bring? | books and pencils / a ball and a kite / water, bread and a map / her friend Ana | **water, bread and a map** |
-| Comprehension | easy | (story: The Climb up Mount Mayapay) Why did they rest under a tree? | They were lost. / Joy felt tired. | **Joy felt tired.** |
-| Comprehension | medium | (story: The Climb up Mount Mayapay) Why did they rest under a tree? | It was raining. / They were lost. / Joy felt tired. | **Joy felt tired.** |
-| Comprehension | hard | (story: The Climb up Mount Mayapay) Why did they rest under a tree? | water, bread and a map / They were lost. / Joy felt tired. / It was raining. | **Joy felt tired.** |
-| Comprehension | easy | (story: The Climb up Mount Mayapay) How did Joy feel at the top? | happy and proud / angry | **happy and proud** |
-| Comprehension | medium | (story: The Climb up Mount Mayapay) How did Joy feel at the top? | happy and proud / scared / angry | **happy and proud** |
-| Comprehension | hard | (story: The Climb up Mount Mayapay) How did Joy feel at the top? | her friend Ana / angry / happy and proud / scared | **happy and proud** |
-| Comprehension | easy | (story: The Climb up Mount Mayapay) What will Joy probably do at home? | Tell Mama about the climb. / Climb the mountain again at night. | **Tell Mama about the climb.** |
-| Comprehension | medium | (story: The Climb up Mount Mayapay) What will Joy probably do at home? | Tell Mama about the climb. / Climb the mountain again at night. / Throw away the map. | **Tell Mama about the climb.** |
-| Comprehension | hard | (story: The Climb up Mount Mayapay) What will Joy probably do at home? | Tell Mama about the climb. / Climb the mountain again at night. / They were lost. / Throw away the map. | **Tell Mama about the climb.** |
-| Comprehension | easy | (story: Mia's Paper Boat) What did Mia make? | a paper boat / a paper hat | **a paper boat** |
-| Comprehension | medium | (story: Mia's Paper Boat) What did Mia make? | a paper boat / a paper hat / a paper star | **a paper boat** |
-| Comprehension | hard | (story: Mia's Paper Boat) What did Mia make? | a paper hat / a paper star / a paper boat / a yellow sun | **a paper boat** |
-| Comprehension | easy | (story: Mia's Paper Boat) What did she draw on the sail? | a blue fish / a red star | **a red star** |
-| Comprehension | medium | (story: Mia's Paper Boat) What did she draw on the sail? | a blue fish / a red star / a yellow sun | **a red star** |
-| Comprehension | hard | (story: Mia's Paper Boat) What did she draw on the sail? | a paper hat / a red star / a blue fish / a yellow sun | **a red star** |
-| Comprehension | easy | (story: Mia's Paper Boat) How did Mia free the boat? | with a rope / with a long stick | **with a long stick** |
-| Comprehension | medium | (story: Mia's Paper Boat) How did Mia free the boat? | with her shoe / with a rope / with a long stick | **with a long stick** |
-| Comprehension | hard | (story: Mia's Paper Boat) How did Mia free the boat? | with a rope / with her shoe / Make two more boats. / with a long stick | **with a long stick** |
-| Comprehension | easy | (story: Mia's Paper Boat) What will Mia do tomorrow? | Make two more boats. / Stay in bed all day. | **Make two more boats.** |
-| Comprehension | medium | (story: Mia's Paper Boat) What will Mia do tomorrow? | Make two more boats. / Stay in bed all day. / Throw her boat away. | **Make two more boats.** |
-| Comprehension | hard | (story: Mia's Paper Boat) What will Mia do tomorrow? | Throw her boat away. / Make two more boats. / Stay in bed all day. / a yellow sun | **Make two more boats.** |
-| Comprehension | easy | (story: Mia's Paper Boat) What did Mia make the boat from? | an old notebook page / a banana leaf | **an old notebook page** |
-| Comprehension | medium | (story: Mia's Paper Boat) What did Mia make the boat from? | an old notebook page / a banana leaf / a piece of wood | **an old notebook page** |
-| Comprehension | hard | (story: Mia's Paper Boat) What did Mia make the boat from? | an old notebook page / a piece of wood / a banana leaf / a yellow sun | **an old notebook page** |
-| Comprehension | easy | (story: Saturday at the Market) Who went with Ana to the market? | her father / her mother | **her father** |
-| Comprehension | medium | (story: Saturday at the Market) Who went with Ana to the market? | her father / her mother / her teacher | **her father** |
-| Comprehension | hard | (story: Saturday at the Market) Who went with Ana to the market? | her teacher / her father / her mother / Stay in bed all day. | **her father** |
-| Comprehension | easy | (story: Saturday at the Market) What did Father buy a kilo of? | tomatoes / mangoes | **tomatoes** |
-| Comprehension | medium | (story: Saturday at the Market) What did Father buy a kilo of? | oranges / tomatoes / mangoes | **tomatoes** |
-| Comprehension | hard | (story: Saturday at the Market) What did Father buy a kilo of? | tomatoes / mangoes / Stay in bed all day. / oranges | **tomatoes** |
-| Comprehension | easy | (story: Saturday at the Market) Why did the woman give Ana an orange? | Ana was hungry. / Ana helped her pick up the oranges. | **Ana helped her pick up the oranges.** |
-| Comprehension | medium | (story: Saturday at the Market) Why did the woman give Ana an orange? | Ana was hungry. / Ana paid for it. / Ana helped her pick up the oranges. | **Ana helped her pick up the oranges.** |
-| Comprehension | hard | (story: Saturday at the Market) Why did the woman give Ana an orange? | Ana paid for it. / oranges / Ana helped her pick up the oranges. / Ana was hungry. | **Ana helped her pick up the oranges.** |
-| Comprehension | easy | (story: Saturday at the Market) What will Ana probably do next Saturday? | Go to the market again. / Stay in bed all day. | **Go to the market again.** |
-| Comprehension | medium | (story: Saturday at the Market) What will Ana probably do next Saturday? | Go to the market again. / Stay in bed all day. / Go to the beach. | **Go to the market again.** |
-| Comprehension | hard | (story: Saturday at the Market) What will Ana probably do next Saturday? | Ana paid for it. / Go to the market again. / Stay in bed all day. / Go to the beach. | **Go to the market again.** |
-| Comprehension | easy | (story: The School Program) Who played the music? | Mara / Teacher Joy | **Teacher Joy** |
-| Comprehension | medium | (story: The School Program) Who played the music? | Mara / Teacher Joy / Leo | **Teacher Joy** |
-| Comprehension | hard | (story: The School Program) Who played the music? | Leo / red and yellow / Teacher Joy / Mara | **Teacher Joy** |
-| Comprehension | easy | (story: The School Program) What colors were the costumes? | red and yellow / blue and white | **red and yellow** |
-| Comprehension | medium | (story: The School Program) What colors were the costumes? | red and yellow / blue and white / green and pink | **red and yellow** |
-| Comprehension | hard | (story: The School Program) What colors were the costumes? | Leo / blue and white / red and yellow / green and pink | **red and yellow** |
-| Comprehension | easy | (story: The School Program) How did Leo feel when he forgot the step? | proud / worried | **worried** |
-| Comprehension | medium | (story: The School Program) How did Leo feel when he forgot the step? | proud / sleepy / worried | **worried** |
-| Comprehension | hard | (story: The School Program) How did Leo feel when he forgot the step? | proud / red and yellow / sleepy / worried | **worried** |
+| Comprehension | easy | (story: The Man with the Coconuts) What did the man carry on his horse? | coconuts / mangoes | **coconuts** |
+| Comprehension | medium | (story: The Man with the Coconuts) What did the man carry on his horse? | coconuts / mangoes / rice | **coconuts** |
+| Comprehension | hard | (story: The Man with the Coconuts) What did the man carry on his horse? | rice / the coconuts / coconuts / mangoes | **coconuts** |
+| Comprehension | easy | (story: The Man with the Coconuts) Who did the man meet on the road? | a boy / a dog | **a boy** |
+| Comprehension | medium | (story: The Man with the Coconuts) Who did the man meet on the road? | a farmer / a boy / a dog | **a boy** |
+| Comprehension | hard | (story: The Man with the Coconuts) Who did the man meet on the road? | a farmer / a boy / at noon / a dog | **a boy** |
+| Comprehension | easy | (story: The Man with the Coconuts) What did the boy tell him? | Stay here tonight. / Go slowly to get home soon. | **Go slowly to get home soon.** |
+| Comprehension | medium | (story: The Man with the Coconuts) What did the boy tell him? | Go fast to get home soon. / Stay here tonight. / Go slowly to get home soon. | **Go slowly to get home soon.** |
+| Comprehension | hard | (story: The Man with the Coconuts) What did the boy tell him? | Go fast to get home soon. / Stay here tonight. / Going too fast can make things go wrong. / Go slowly to get home soon. | **Go slowly to get home soon.** |
+| Comprehension | easy | (story: The Man with the Coconuts) What did the man do? | He made his horse go fast. / He stayed with the boy. | **He made his horse go fast.** |
+| Comprehension | medium | (story: The Man with the Coconuts) What did the man do? | He made his horse go fast. / He went slowly. / He stayed with the boy. | **He made his horse go fast.** |
+| Comprehension | hard | (story: The Man with the Coconuts) What did the man do? | He went slowly. / He made his horse go fast. / He stayed with the boy. / He got lost. | **He made his horse go fast.** |
+| Comprehension | easy | (story: The Man with the Coconuts) What kept falling off the horse? | the coconuts / the boy's hat | **the coconuts** |
+| Comprehension | medium | (story: The Man with the Coconuts) What kept falling off the horse? | the man / the coconuts / the boy's hat | **the coconuts** |
+| Comprehension | hard | (story: The Man with the Coconuts) What kept falling off the horse? | the boy's hat / The horse fell asleep. / the coconuts / the man | **the coconuts** |
+| Comprehension | easy | (story: The Man with the Coconuts) What did the man do each time? | He ate them. / He stopped and picked them up. | **He stopped and picked them up.** |
+| Comprehension | medium | (story: The Man with the Coconuts) What did the man do each time? | He left them on the road. / He ate them. / He stopped and picked them up. | **He stopped and picked them up.** |
+| Comprehension | hard | (story: The Man with the Coconuts) What did the man do each time? | He got lost. / He stopped and picked them up. / He ate them. / He left them on the road. | **He stopped and picked them up.** |
+| Comprehension | easy | (story: The Man with the Coconuts) When did the man get home? | at night / in the morning | **at night** |
+| Comprehension | medium | (story: The Man with the Coconuts) When did the man get home? | at night / in the morning / at noon | **at night** |
+| Comprehension | hard | (story: The Man with the Coconuts) When did the man get home? | in the morning / at night / at noon / a dog | **at night** |
+| Comprehension | easy | (story: The Man with the Coconuts) Why did the man get home late? | The coconuts kept falling off. / He got lost. | **The coconuts kept falling off.** |
+| Comprehension | medium | (story: The Man with the Coconuts) Why did the man get home late? | The horse fell asleep. / The coconuts kept falling off. / He got lost. | **The coconuts kept falling off.** |
+| Comprehension | hard | (story: The Man with the Coconuts) Why did the man get home late? | The coconuts kept falling off. / The horse fell asleep. / the man / He got lost. | **The coconuts kept falling off.** |
+| Comprehension | easy | (story: The Man with the Coconuts) What does "Haste makes waste" mean? | Always eat fast. / Going too fast can make things go wrong. | **Going too fast can make things go wrong.** |
+| Comprehension | medium | (story: The Man with the Coconuts) What does "Haste makes waste" mean? | Always eat fast. / Run every day. / Going too fast can make things go wrong. | **Going too fast can make things go wrong.** |
+| Comprehension | hard | (story: The Man with the Coconuts) What does "Haste makes waste" mean? | Always eat fast. / Going too fast can make things go wrong. / Go fast to get home soon. / Run every day. | **Going too fast can make things go wrong.** |
 
-#### 5-4 Story Detective: 51 questions (Comprehension 51)
+#### 5-4 Story Detective: 27 questions (Comprehension 27)
 
 | Skill | Difficulty | Question | Choices or tiles | Answer |
 |---|---|---|---|---|
-| Comprehension | easy | (story: The Climb up Mount Mayapay) Who went with Joy? | her brother Carlo / her friend Ana | **her brother Carlo** |
-| Comprehension | medium | (story: The Climb up Mount Mayapay) Who went with Joy? | her mother / her brother Carlo / her friend Ana | **her brother Carlo** |
-| Comprehension | hard | (story: The Climb up Mount Mayapay) Who went with Joy? | happy and proud / her brother Carlo / her friend Ana / her mother | **her brother Carlo** |
-| Comprehension | easy | (story: The Climb up Mount Mayapay) What did they bring? | water, bread and a map / books and pencils | **water, bread and a map** |
-| Comprehension | medium | (story: The Climb up Mount Mayapay) What did they bring? | water, bread and a map / a ball and a kite / books and pencils | **water, bread and a map** |
-| Comprehension | hard | (story: The Climb up Mount Mayapay) What did they bring? | books and pencils / a ball and a kite / water, bread and a map / her friend Ana | **water, bread and a map** |
-| Comprehension | easy | (story: The Climb up Mount Mayapay) Why did they rest under a tree? | They were lost. / Joy felt tired. | **Joy felt tired.** |
-| Comprehension | medium | (story: The Climb up Mount Mayapay) Why did they rest under a tree? | It was raining. / They were lost. / Joy felt tired. | **Joy felt tired.** |
-| Comprehension | hard | (story: The Climb up Mount Mayapay) Why did they rest under a tree? | water, bread and a map / They were lost. / Joy felt tired. / It was raining. | **Joy felt tired.** |
-| Comprehension | easy | (story: The Climb up Mount Mayapay) How did Joy feel at the top? | happy and proud / angry | **happy and proud** |
-| Comprehension | medium | (story: The Climb up Mount Mayapay) How did Joy feel at the top? | happy and proud / scared / angry | **happy and proud** |
-| Comprehension | hard | (story: The Climb up Mount Mayapay) How did Joy feel at the top? | her friend Ana / angry / happy and proud / scared | **happy and proud** |
-| Comprehension | easy | (story: The Climb up Mount Mayapay) What will Joy probably do at home? | Tell Mama about the climb. / Climb the mountain again at night. | **Tell Mama about the climb.** |
-| Comprehension | medium | (story: The Climb up Mount Mayapay) What will Joy probably do at home? | Tell Mama about the climb. / Climb the mountain again at night. / Throw away the map. | **Tell Mama about the climb.** |
-| Comprehension | hard | (story: The Climb up Mount Mayapay) What will Joy probably do at home? | Tell Mama about the climb. / Climb the mountain again at night. / They were lost. / Throw away the map. | **Tell Mama about the climb.** |
-| Comprehension | easy | (story: Mia's Paper Boat) What did Mia make? | a paper boat / a paper hat | **a paper boat** |
-| Comprehension | medium | (story: Mia's Paper Boat) What did Mia make? | a paper boat / a paper hat / a paper star | **a paper boat** |
-| Comprehension | hard | (story: Mia's Paper Boat) What did Mia make? | a paper hat / a paper star / a paper boat / a yellow sun | **a paper boat** |
-| Comprehension | easy | (story: Mia's Paper Boat) What did she draw on the sail? | a blue fish / a red star | **a red star** |
-| Comprehension | medium | (story: Mia's Paper Boat) What did she draw on the sail? | a blue fish / a red star / a yellow sun | **a red star** |
-| Comprehension | hard | (story: Mia's Paper Boat) What did she draw on the sail? | a paper hat / a red star / a blue fish / a yellow sun | **a red star** |
-| Comprehension | easy | (story: Mia's Paper Boat) How did Mia free the boat? | with a rope / with a long stick | **with a long stick** |
-| Comprehension | medium | (story: Mia's Paper Boat) How did Mia free the boat? | with her shoe / with a rope / with a long stick | **with a long stick** |
-| Comprehension | hard | (story: Mia's Paper Boat) How did Mia free the boat? | with a rope / with her shoe / Make two more boats. / with a long stick | **with a long stick** |
-| Comprehension | easy | (story: Mia's Paper Boat) What will Mia do tomorrow? | Make two more boats. / Stay in bed all day. | **Make two more boats.** |
-| Comprehension | medium | (story: Mia's Paper Boat) What will Mia do tomorrow? | Make two more boats. / Stay in bed all day. / Throw her boat away. | **Make two more boats.** |
-| Comprehension | hard | (story: Mia's Paper Boat) What will Mia do tomorrow? | Throw her boat away. / Make two more boats. / Stay in bed all day. / a yellow sun | **Make two more boats.** |
-| Comprehension | easy | (story: Mia's Paper Boat) What did Mia make the boat from? | an old notebook page / a banana leaf | **an old notebook page** |
-| Comprehension | medium | (story: Mia's Paper Boat) What did Mia make the boat from? | an old notebook page / a banana leaf / a piece of wood | **an old notebook page** |
-| Comprehension | hard | (story: Mia's Paper Boat) What did Mia make the boat from? | an old notebook page / a piece of wood / a banana leaf / a yellow sun | **an old notebook page** |
-| Comprehension | easy | (story: Saturday at the Market) Who went with Ana to the market? | her father / her mother | **her father** |
-| Comprehension | medium | (story: Saturday at the Market) Who went with Ana to the market? | her father / her mother / her teacher | **her father** |
-| Comprehension | hard | (story: Saturday at the Market) Who went with Ana to the market? | her teacher / her father / her mother / Stay in bed all day. | **her father** |
-| Comprehension | easy | (story: Saturday at the Market) What did Father buy a kilo of? | tomatoes / mangoes | **tomatoes** |
-| Comprehension | medium | (story: Saturday at the Market) What did Father buy a kilo of? | oranges / tomatoes / mangoes | **tomatoes** |
-| Comprehension | hard | (story: Saturday at the Market) What did Father buy a kilo of? | tomatoes / mangoes / Stay in bed all day. / oranges | **tomatoes** |
-| Comprehension | easy | (story: Saturday at the Market) Why did the woman give Ana an orange? | Ana was hungry. / Ana helped her pick up the oranges. | **Ana helped her pick up the oranges.** |
-| Comprehension | medium | (story: Saturday at the Market) Why did the woman give Ana an orange? | Ana was hungry. / Ana paid for it. / Ana helped her pick up the oranges. | **Ana helped her pick up the oranges.** |
-| Comprehension | hard | (story: Saturday at the Market) Why did the woman give Ana an orange? | Ana paid for it. / oranges / Ana helped her pick up the oranges. / Ana was hungry. | **Ana helped her pick up the oranges.** |
-| Comprehension | easy | (story: Saturday at the Market) What will Ana probably do next Saturday? | Go to the market again. / Stay in bed all day. | **Go to the market again.** |
-| Comprehension | medium | (story: Saturday at the Market) What will Ana probably do next Saturday? | Go to the market again. / Stay in bed all day. / Go to the beach. | **Go to the market again.** |
-| Comprehension | hard | (story: Saturday at the Market) What will Ana probably do next Saturday? | Ana paid for it. / Go to the market again. / Stay in bed all day. / Go to the beach. | **Go to the market again.** |
-| Comprehension | easy | (story: The School Program) Who played the music? | Mara / Teacher Joy | **Teacher Joy** |
-| Comprehension | medium | (story: The School Program) Who played the music? | Mara / Teacher Joy / Leo | **Teacher Joy** |
-| Comprehension | hard | (story: The School Program) Who played the music? | Leo / red and yellow / Teacher Joy / Mara | **Teacher Joy** |
-| Comprehension | easy | (story: The School Program) What colors were the costumes? | red and yellow / blue and white | **red and yellow** |
-| Comprehension | medium | (story: The School Program) What colors were the costumes? | red and yellow / blue and white / green and pink | **red and yellow** |
-| Comprehension | hard | (story: The School Program) What colors were the costumes? | Leo / blue and white / red and yellow / green and pink | **red and yellow** |
-| Comprehension | easy | (story: The School Program) How did Leo feel when he forgot the step? | proud / worried | **worried** |
-| Comprehension | medium | (story: The School Program) How did Leo feel when he forgot the step? | proud / sleepy / worried | **worried** |
-| Comprehension | hard | (story: The School Program) How did Leo feel when he forgot the step? | proud / red and yellow / sleepy / worried | **worried** |
+| Comprehension | easy | (story: Who Broke the Pugu's Eggs?) What happened to the pugu's eggs? | They broke. / They hatched. | **They broke.** |
+| Comprehension | medium | (story: Who Broke the Pugu's Eggs?) What happened to the pugu's eggs? | They broke. / They hatched. / They were lost. | **They broke.** |
+| Comprehension | hard | (story: Who Broke the Pugu's Eggs?) What happened to the pugu's eggs? | They hatched. / They broke. / They were lost. / the horse | **They broke.** |
+| Comprehension | easy | (story: Who Broke the Pugu's Eggs?) Who did the pugu ask first? | the horse / Juan | **the horse** |
+| Comprehension | medium | (story: Who Broke the Pugu's Eggs?) Who did the pugu ask first? | the rooster / the horse / Juan | **the horse** |
+| Comprehension | hard | (story: Who Broke the Pugu's Eggs?) Who did the pugu ask first? | Juan / the horse / the rooster / They broke. | **the horse** |
+| Comprehension | easy | (story: Who Broke the Pugu's Eggs?) Why was the horse startled? | It started to rain. / The rooster crowed. | **The rooster crowed.** |
+| Comprehension | medium | (story: Who Broke the Pugu's Eggs?) Why was the horse startled? | A dog barked. / It started to rain. / The rooster crowed. | **The rooster crowed.** |
+| Comprehension | hard | (story: Who Broke the Pugu's Eggs?) Why was the horse startled? | the horse / It started to rain. / A dog barked. / The rooster crowed. | **The rooster crowed.** |
+| Comprehension | easy | (story: Who Broke the Pugu's Eggs?) What was the turtle carrying? | his house / eggs | **his house** |
+| Comprehension | medium | (story: Who Broke the Pugu's Eggs?) What was the turtle carrying? | his house / fire / eggs | **his house** |
+| Comprehension | hard | (story: Who Broke the Pugu's Eggs?) What was the turtle carrying? | eggs / fire / his house / He wanted to catch fish. | **his house** |
+| Comprehension | easy | (story: Who Broke the Pugu's Eggs?) Who was carrying fire? | the firefly / the mosquito | **the firefly** |
+| Comprehension | medium | (story: Who Broke the Pugu's Eggs?) Who was carrying fire? | the turtle / the firefly / the mosquito | **the firefly** |
+| Comprehension | hard | (story: Who Broke the Pugu's Eggs?) Who was carrying fire? | the turtle / the mosquito / the firefly / the horse | **the firefly** |
+| Comprehension | easy | (story: Who Broke the Pugu's Eggs?) Why did the firefly carry a light? | to cook his food / so the mosquito would not sting him | **so the mosquito would not sting him** |
+| Comprehension | medium | (story: Who Broke the Pugu's Eggs?) Why did the firefly carry a light? | to see the road / to cook his food / so the mosquito would not sting him | **so the mosquito would not sting him** |
+| Comprehension | hard | (story: Who Broke the Pugu's Eggs?) Why did the firefly carry a light? | to cook his food / so the mosquito would not sting him / to see the road / Juan | **so the mosquito would not sting him** |
+| Comprehension | easy | (story: Who Broke the Pugu's Eggs?) Why could the mosquito not sting Juan? | Juan put up his mosquito net. / It was raining. | **Juan put up his mosquito net.** |
+| Comprehension | medium | (story: Who Broke the Pugu's Eggs?) Why could the mosquito not sting Juan? | Juan put up his mosquito net. / Juan ran away. / It was raining. | **Juan put up his mosquito net.** |
+| Comprehension | hard | (story: Who Broke the Pugu's Eggs?) Why could the mosquito not sting Juan? | Juan / Juan put up his mosquito net. / It was raining. / Juan ran away. | **Juan put up his mosquito net.** |
+| Comprehension | easy | (story: Who Broke the Pugu's Eggs?) Who was the last one the pugu asked? | the horse / Juan | **Juan** |
+| Comprehension | medium | (story: Who Broke the Pugu's Eggs?) Who was the last one the pugu asked? | the horse / Juan / the mosquito | **Juan** |
+| Comprehension | hard | (story: Who Broke the Pugu's Eggs?) Who was the last one the pugu asked? | the horse / Juan ran away. / Juan / the mosquito | **Juan** |
+| Comprehension | easy | (story: Who Broke the Pugu's Eggs?) Why did Juan put up his mosquito net? | It was cold. / He did not want to lose blood. | **He did not want to lose blood.** |
+| Comprehension | medium | (story: Who Broke the Pugu's Eggs?) Why did Juan put up his mosquito net? | It was cold. / He wanted to catch fish. / He did not want to lose blood. | **He did not want to lose blood.** |
+| Comprehension | hard | (story: Who Broke the Pugu's Eggs?) Why did Juan put up his mosquito net? | He wanted to catch fish. / his house / He did not want to lose blood. / It was cold. | **He did not want to lose blood.** |
 
-#### 5-5 Story Shuffle: 13 questions (Comprehension 13)
+#### 5-5 Story Shuffle: 11 questions (Comprehension 11)
 
 | Skill | Difficulty | Question | Choices or tiles | Answer |
 |---|---|---|---|---|
-| Comprehension | easy | (story: The Climb up Mount Mayapay) Put the story in order. | They walked up the rocky trail. / They rested under a tall tree. / They saw the river from the top. | **They walked up the rocky trail. → They rested under a tall tree. → They saw the river from the top.** |
-| Comprehension | easy | (story: Mia's Paper Boat) Put the story in order. | Mia made a paper boat. / The boat got stuck between stones. / Mia freed the boat with a stick. | **Mia made a paper boat. → The boat got stuck between stones. → Mia freed the boat with a stick.** |
-| Comprehension | easy | (story: The School Program) Put the story in order. | Leo forgot the third step. / Mara helped Leo practice. / The audience clapped loudly. | **Leo forgot the third step. → Mara helped Leo practice. → The audience clapped loudly.** |
-| Comprehension | hard | Put the story in order. | Ben plants a seed. / He waters it every day. / A small leaf comes out. / The plant grows tall. / A red flower opens. | **Ben plants a seed. → He waters it every day. → A small leaf comes out. → The plant grows tall. → A red flower opens.** |
-| Comprehension | hard | Put the story in order. | Ana is hungry. / She takes a banana. / She peels the banana. / She eats it all. / She throws the peel in the bin. | **Ana is hungry. → She takes a banana. → She peels the banana. → She eats it all. → She throws the peel in the bin.** |
-| Comprehension | hard | Put the story in order. | The hen lays an egg. / The egg gets warm. / The egg cracks. / A chick comes out. / The chick walks with the hen. | **The hen lays an egg. → The egg gets warm. → The egg cracks. → A chick comes out. → The chick walks with the hen.** |
-| Comprehension | medium | Put the story in order. | Dad buys a cake. / We sing a song. / Ana blows the candle. / We eat the cake. | **Dad buys a cake. → We sing a song. → Ana blows the candle. → We eat the cake.** |
-| Comprehension | medium | Put the story in order. | The monkey sees a banana. / It climbs the tree. / It picks the banana. / It eats the banana. | **The monkey sees a banana. → It climbs the tree. → It picks the banana. → It eats the banana.** |
-| Comprehension | medium | Put the story in order. | We get our umbrella. / We walk in the rain. / We get home. / We dry our feet. | **We get our umbrella. → We walk in the rain. → We get home. → We dry our feet.** |
-| Comprehension | easy | Put the story in order. | Ben gets a ball. / He kicks it. / It goes far away. | **Ben gets a ball. → He kicks it. → It goes far away.** |
-| Comprehension | easy | Put the story in order. | Mom buys a mango. / She cuts it. / We eat it. | **Mom buys a mango. → She cuts it. → We eat it.** |
-| Comprehension | easy | Put the story in order. | Lolo gets in the boat. / He casts his net. / He catches a fish. | **Lolo gets in the boat. → He casts his net. → He catches a fish.** |
-| Comprehension | easy | Put the story in order. | The cat sees a mouse. / The mouse runs. / The mouse hides in a box. | **The cat sees a mouse. → The mouse runs. → The mouse hides in a box.** |
+| Comprehension | easy | (story: The Hawk and the Coling) What happened first, next and last? Put the story in order. | The hawk asked the coling to race. / The coling took salt from the sea. / It began to rain. | **The hawk asked the coling to race. → The coling took salt from the sea. → It began to rain.** |
+| Comprehension | hard | (story: The Hawk and the Coling) What happened first, next and last? Put the story in order. | The hawk asked the coling to race. / The coling took salt from the sea. / It began to rain. / The wet cotton became very heavy. / The crow said the coling won. | **The hawk asked the coling to race. → The coling took salt from the sea. → It began to rain. → The wet cotton became very heavy. → The crow said the coling won.** |
+| Comprehension | hard | (story: The Hawk and the Coling) What happened first, next and last? Put the story in order. | The hawk asked the coling to race. / The hawk took cotton. / It began to rain. / The coling flew up to the sun. / The crow said the coling won. | **The hawk asked the coling to race. → The hawk took cotton. → It began to rain. → The coling flew up to the sun. → The crow said the coling won.** |
+| Comprehension | easy | (story: The Hawk and the Coling) What happened first, next and last? Put the story in order. | The hawk asked the coling to race. / The hawk took cotton. / The wet cotton became very heavy. | **The hawk asked the coling to race. → The hawk took cotton. → The wet cotton became very heavy.** |
+| Comprehension | easy | (story: The Hawk and the Coling) What happened first, next and last? Put the story in order. | The hawk took cotton. / It began to rain. / The wet cotton became very heavy. | **The hawk took cotton. → It began to rain. → The wet cotton became very heavy.** |
+| Comprehension | easy | (story: The Hawk and the Coling) What happened first, next and last? Put the story in order. | It began to rain. / The wet cotton became very heavy. / The crow said the coling won. | **It began to rain. → The wet cotton became very heavy. → The crow said the coling won.** |
+| Comprehension | easy | (story: The Hawk and the Coling) What happened first, next and last? Put the story in order. | The coling took salt from the sea. / The coling flew up to the sun. / The crow said the coling won. | **The coling took salt from the sea. → The coling flew up to the sun. → The crow said the coling won.** |
+| Comprehension | easy | (story: The Hawk and the Coling) What happened first, next and last? Put the story in order. | The hawk asked the coling to race. / It began to rain. / The crow said the coling won. | **The hawk asked the coling to race. → It began to rain. → The crow said the coling won.** |
+| Comprehension | medium | (story: The Hawk and the Coling) What happened first, next and last? Put the story in order. | The hawk asked the coling to race. / The coling took salt from the sea. / It began to rain. / The coling flew up to the sun. | **The hawk asked the coling to race. → The coling took salt from the sea. → It began to rain. → The coling flew up to the sun.** |
+| Comprehension | medium | (story: The Hawk and the Coling) What happened first, next and last? Put the story in order. | The hawk asked the coling to race. / The hawk took cotton. / The wet cotton became very heavy. / The crow said the coling won. | **The hawk asked the coling to race. → The hawk took cotton. → The wet cotton became very heavy. → The crow said the coling won.** |
+| Comprehension | medium | (story: The Hawk and the Coling) What happened first, next and last? Put the story in order. | The hawk took cotton. / It began to rain. / The coling flew up to the sun. / The crow said the coling won. | **The hawk took cotton. → It began to rain. → The coling flew up to the sun. → The crow said the coling won.** |

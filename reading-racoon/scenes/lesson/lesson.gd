@@ -300,6 +300,7 @@ func _next() -> void:
 	if not _testing and not session.in_rescue():
 		_update_hearts(session.hearts.hearts)
 	_update_progress()
+	_drop_hear_button()   # the last question's ear; the new one comes with the task (after a story, if any)
 	%SpeakButton.visible = Speech.has_line(_item.get("tts_text", _item.get("prompt", "")), _lang())
 	var hear := str(session.get("style")) in ["sound_boxes", "magic_wand", "jumble"]
 	if (stage and not stage.on_path()) or hear:   # the thing to hear is the speaker in the question
@@ -330,6 +331,7 @@ func _start_task() -> void:
 			stage.stand(_home_x())
 		%TaskHolder.left = 0.0 if own or stage.on_path() else maxf(0.0, raccoon.get_global_rect().end.x - %TaskHolder.get_global_rect().position.x + 12.0)
 	_task.setup(_item)
+	_add_hear_button()
 	if stage and stage.on_path():
 		_fit_path.call_deferred()
 	_task.answered.connect(_on_answered)
@@ -360,14 +362,61 @@ func _after_story() -> void:
 	_start_task()
 
 
+## The book button: the story again over the question, quiet until the child taps PLAY.
+## CLOSE (or Back) stops the reading at once, so it never talks over the choices.
+## The words scroll inside the card, so CLOSE stays on screen for long stories.
+var _peek: Control
+
+
 func _peek_story() -> void:
-	var p: Dictionary = session.bank.passage(_item.get("passage", ""))
-	Speech.say(p.get("text", ""), p.get("language", "en"))
-	_open_overlay("stories", Palette.BLUE, p.get("title", ""), p.get("text", ""), "OK", func(): pass)
+	if _peek:
+		return
+	Speech.cut()   # the question's own reading stops while the story is open
+	_peek = Control.new()
+	_peek.name = "StoryPeek"
+	_peek.z_index = 2
+	_peek.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	add_child(_peek)
+	var dim := ColorRect.new()
+	dim.color = Color(Palette.INK, 0.55)
+	dim.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	_peek.add_child(dim)   # also catches taps, so the choices under it can't be pressed
+	var m := MarginContainer.new()
+	m.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	for side in ["left", "right", "top", "bottom"]:
+		m.add_theme_constant_override("margin_" + side, 40)
+	_peek.add_child(m)
+	Kit.fit_safe(m)
+	var page := StoryPage.new()
+	page.setup(session.bank.passage(_item.get("passage", "")), "CLOSE", false)
+	page.done.connect(_close_peek)
+	m.add_child(page)
+
+
+func _close_peek() -> void:
+	if _peek == null:
+		return
+	Speech.cut()
+	_peek.queue_free()
+	_peek = null
 
 
 func _speak() -> void:
 	Speech.say(_item.get("tts_text", _item.get("prompt", "")), _lang())
+
+
+## The ear beside the speaker replays just the word or sound to listen to (ChoiceStyle.hear_button).
+func _add_hear_button() -> void:
+	_drop_hear_button()
+	var ear := ChoiceStyle.hear_button(_item, _task)
+	if ear:
+		%SpeakButton.add_sibling(ear)
+
+
+func _drop_hear_button() -> void:
+	var old: Node = %SpeakButton.get_parent().get_node_or_null("HearButton")
+	if old:
+		old.free()   # now, not at frame end: the next question's ear takes the same name
 
 
 func _lang() -> String:
@@ -647,6 +696,7 @@ func _on_close() -> void:
 
 
 func _leave() -> void:
+	_close_peek()
 	Speech.stop()
 	_waiting = false
 	_wait_id += 1
@@ -734,7 +784,9 @@ func _open_overlay(icon: String, icon_bg: Color, title: String, text: String, pr
 ## Android Back or Escape: an open card takes its main answer (OK, or KEEP PLAYING
 ## on "Stop now?"); otherwise Back asks before stopping, like ✕.
 func go_back() -> void:
-	if %Overlay.visible:
+	if _peek:
+		_close_peek()
+	elif %Overlay.visible:
 		_close_overlay(_overlay_primary)
 	else:
 		_on_close()

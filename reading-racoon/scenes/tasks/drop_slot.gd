@@ -13,6 +13,8 @@ const GROUP := &"drop_slot"
 var accepting := true
 ## A filled slot's own colour (the train's wooden parts); none: a pale tint of its colour. A result colour wins.
 var fill := Color(0, 0, 0, 0)
+## The sound of a tile landing here ("" = the game plays its own, as drop zones do).
+var drop_sound := "snap"
 
 var _label: Label
 var _color := Palette.MANGO_DEEP
@@ -93,6 +95,9 @@ func _can_drop_data(_at: Vector2, data: Variant) -> bool:
 
 
 func _drop_data(_at: Vector2, data: Variant) -> void:
+	var sfx := get_node_or_null("/root/Sfx")   # looked up: tests load this class without the autoloads
+	if sfx and drop_sound != "":
+		sfx.play(drop_sound)
 	dropped.emit(data.letter)
 
 

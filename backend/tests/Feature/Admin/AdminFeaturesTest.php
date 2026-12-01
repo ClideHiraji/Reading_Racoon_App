@@ -152,7 +152,7 @@ class AdminFeaturesTest extends AdminTestCase
         foreach ([$ana, $ben] as $student) {
             $this->play($student, [
                 ['response', ['skill' => 'phonics', 'level' => 1, 'correct' => true, 'assessment' => 'pre']],
-                ['assessment', ['kind' => 'pre', 'scores' => ['phonics' => ['correct' => 1, 'total' => 1]], 'correct' => 1, 'total' => 1]],
+                ['assessment', ['kind' => 'pre', 'scores' => ['phonics' => ['correct' => 1, 'total' => 1]], 'correct' => 1, 'total' => 1, 'track' => 'english']],
                 ['response', ['skill' => 'phonics', 'level' => 1, 'correct' => true, 'num_choices' => 3]],
                 ['response', ['skill' => 'phonics', 'level' => 1, 'correct' => false, 'num_choices' => 3]],
             ]);
@@ -167,6 +167,7 @@ class AdminFeaturesTest extends AdminTestCase
         $this->assertSame($ana->code, $row['student_code']);
         $this->assertSame(['1', '1', '2', '50'], [$row['pre_correct'], $row['pre_total'], $row['responses'], $row['accuracy_pct']]);
         $this->assertSame('1', $row['pre_phonics_correct']);
+        $this->assertSame('english', $row['language_track'], 'the track the tests were taken in');
         $this->assertStringNotContainsString('Ana', $csv->streamedContent());
         $this->assertStringNotContainsString($ben->code, $csv->streamedContent());
 

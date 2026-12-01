@@ -2,6 +2,7 @@ class_name StoryPage
 extends VBoxContainer
 ## A story page (levels 3-5): a paper card with the story's setting as a Butuan landscape,
 ## the title and the passage in Andika. The child reads (or listens), then taps "I read it!".
+## PLAY / STOP lets the child hear it or read alone. The words scroll, so the buttons stay on screen.
 ## Passages are at most 60 / 100 / 130 words for levels 3 / 4 / 5.
 
 signal done
@@ -9,9 +10,11 @@ signal done
 const ANDIKA_BOLD := preload("res://assets/fonts/Andika-Bold.ttf")
 
 var _text: ReadAlong
+var _play: ChunkyButton
 
 
-func setup(passage: Dictionary, button_text: String = "I READ IT!") -> void:
+## `autoplay` false: the page waits for PLAY (the story peeked at again from the book button).
+func setup(passage: Dictionary, button_text: String = "I READ IT!", autoplay := true) -> void:
 	add_theme_constant_override("separation", 18)
 	size_flags_vertical = Control.SIZE_EXPAND_FILL
 	var card := PanelContainer.new()
@@ -68,24 +71,26 @@ func setup(passage: Dictionary, button_text: String = "I READ IT!") -> void:
 	_text.ready.connect(func():
 		_text.alignment = FlowContainer.ALIGNMENT_BEGIN
 		_text.set_text(str(passage.get("text", "")))
-		_text.play())
+		if autoplay:
+			_text.play()
+		_show_playing())
+	_text.done.connect(_show_playing)
 	var row := HBoxContainer.new()
 	row.add_theme_constant_override("separation", 16)
 	add_child(row)
-	var again := ChunkyButton.new()
-	again.icon_name = "speaker"
-	again.icon_px = 52
-	again.face_color = Palette.BLUE
-	again.radius = 28
-	again.tooltip_text = "Read to me"
-	again.icon_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	again.custom_minimum_size = Vector2(160, 120)
-	again.pressed.connect(func():
+	_play = ChunkyButton.new()
+	_play.name = "PlayButton"
+	_play.icon_px = 44
+	_play.face_color = Palette.BLUE
+	_play.radius = 28
+	_play.custom_minimum_size = Vector2(220, 120)
+	_play.pressed.connect(func():
 		if _text.playing():
 			_text.stop()
 		else:
-			_text.play())
-	row.add_child(again)
+			_text.play()
+		_show_playing())
+	row.add_child(_play)
 	var go := ChunkyButton.new()
 	go.text = button_text
 	go.icon_name = "check"
@@ -97,3 +102,16 @@ func setup(passage: Dictionary, button_text: String = "I READ IT!") -> void:
 		_text.stop()
 		done.emit())
 	row.add_child(go)
+
+
+## PLAY while quiet, STOP while Racoon reads.
+func _show_playing() -> void:
+	var on := _text.playing()
+	_play.text = "STOP" if on else "PLAY"
+	_play.icon_name = "pause" if on else "play"
+	_play.tooltip_text = "Stop reading" if on else "Read to me"
+
+
+## Stops the reading (the page is closing).
+func stop() -> void:
+	_text.stop()

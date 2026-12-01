@@ -128,7 +128,7 @@ func picked(id: String) -> void:
 	await t.finished
 	_pebble.modulate.a = 0.0
 	b.burst()
-	pop()
+	pop("balloon")
 	await get_tree().create_timer(0.35).timeout
 	if not is_inside_tree():
 		return

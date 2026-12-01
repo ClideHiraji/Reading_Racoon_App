@@ -89,8 +89,10 @@ func picked(id: String) -> void:
 	r.hide_card()
 	if who:
 		var peak := Vector2((start.x + land.x) / 2.0, minf(start.y, land.y) - 150.0 * k())
+		pop("hop")
 		await _hop(who, peak, 0.26, Tween.EASE_OUT)
 		await _hop(who, land, 0.3, Tween.EASE_IN)
+		pop("step_soil")   # feet on the rock
 	if not is_inside_tree():
 		return
 	if ok:
@@ -104,6 +106,7 @@ func picked(id: String) -> void:
 			fall.tween_property(who, "modulate:a", 0.45, 0.35)
 			r.create_tween().tween_property(r, "modulate:a", 0.0, 0.35)
 			await fall.finished
+			pop("splash")
 			await get_tree().create_timer(0.3).timeout
 			who.modulate.a = 1.0
 			await _hop(who, start, 0.35, Tween.EASE_IN_OUT)

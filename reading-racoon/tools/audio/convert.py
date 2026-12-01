@@ -1,5 +1,5 @@
 # Evens out loudness and writes small Ogg Vorbis files for the game.
-# usage: python convert.py music|sfx <out_dir> name=src ...
+# usage: python convert.py music|sfx <out_dir> name=src ...  (name@-28=src: that loudness instead of -20)
 # Credits for every source file go in assets/audio/CREDITS.md.
 import sys, os, numpy as np, soundfile as sf
 kind, out = sys.argv[1], sys.argv[2]
@@ -7,6 +7,8 @@ os.makedirs(out, exist_ok=True)
 TARGET = -20.0          # dBFS RMS for every file
 for arg in sys.argv[3:]:
     name, src = arg.split("=", 1)
+    name, _, target = name.partition("@")
+    target = float(target) if target else TARGET
     x, sr = sf.read(src, always_2d=True, dtype="float64")
     if kind == "sfx":
         x = x.mean(axis=1, keepdims=True)                 # mono is enough for a blip
@@ -17,7 +19,7 @@ for arg in sys.argv[3:]:
     ramp = np.linspace(0, 1, f)[:, None]
     x[:f] *= ramp; x[-f:] *= ramp[::-1]
     rms = 20*np.log10(np.sqrt((x**2).mean()) + 1e-12); peak = 20*np.log10(np.abs(x).max() + 1e-12)
-    gain = min(TARGET - rms, -1.0 - peak)
+    gain = min(target - rms, -1.0 - peak)
     x *= 10**(gain/20)
     dst = os.path.join(out, name + ".ogg")
     # small blocks: one big write overflows the stack in libsndfile's Vorbis encoder

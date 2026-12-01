@@ -10,6 +10,14 @@ extends VBoxContainer
 signal answered(answer: String, ms: int)
 
 const ANDIKA := preload("res://assets/fonts/Andika-Bold.ttf")
+const SPEECH := preload("res://scripts/autoload/speech.gd")
+## Story Shuffle's cue words beside the slots, like Grade 1 sequencing boards: 3 events read
+## FIRST, NEXT, LAST; 4 add THEN; 5 add AFTER THAT. Filipino and Bisaya use the DepEd Una / Sunod / Huli words.
+const CUES := {
+	"en": ["FIRST", "NEXT", "THEN", "AFTER THAT", "LAST"],
+	"fil": ["UNA", "SUNOD", "PAGKATAPOS", "SAKA", "HULI"],
+	"bis": ["UNA", "SUNOD", "DAYON", "HUMAN", "KATAPUSAN"],
+}
 
 var _item := {}
 var _variant := "sentence"         # syllables | letters | sentence | sequence
@@ -56,6 +64,8 @@ func setup(item: Dictionary) -> void:
 		if station:
 			slot.fill = PART   # a placed part rides in its car in the same light wood
 			_train.add_child(_Car.new(slot))
+		elif _variant == "sequence":
+			slot_box.add_child(_cue_row(cue(i, tiles.size(), str(item.get("language", "en"))), i, slot))
 		else:
 			slot_box.add_child(slot)
 		_slots.append(slot)
@@ -169,7 +179,32 @@ func _tile_button(t) -> ChunkyButton:
 	return b
 
 
-## An empty slot: a dashed paper outline, numbered for story events.
+## The cue word for event `i` of `n` in the item's language: the last slot always says LAST.
+static func cue(i: int, n: int, language: String) -> String:
+	var words: Array = CUES[SPEECH.base_lang(language)]
+	return words[-1] if i == n - 1 else words[mini(i, words.size() - 2)]
+
+
+## A story event's slot with its cue on the left: the number and FIRST / NEXT / LAST on a mango tag.
+func _cue_row(word: String, i: int, slot: Control) -> Control:
+	var row := HBoxContainer.new()
+	row.add_theme_constant_override("separation", 12)
+	var tag := PanelContainer.new()
+	tag.name = "Cue"
+	tag.add_theme_stylebox_override("panel", Kit.box(Palette.MANGO, 20, 4, Vector4(10, 6, 10, 6)))
+	tag.custom_minimum_size = Vector2(150, 0)
+	var l := Kit.word_label("%d
+%s" % [i + 1, word], 30 if word.length() <= 6 else 22)
+	l.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	l.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	tag.add_child(l)
+	row.add_child(tag)
+	slot.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	row.add_child(slot)
+	return row
+
+
+## An empty slot: a dashed paper outline.
 func _slot(i: int) -> Control:
 	var s := DropSlot.new()
 	s.mouse_filter = Control.MOUSE_FILTER_STOP
@@ -184,8 +219,8 @@ func _slot(i: int) -> Control:
 		"sentence":
 			s.custom_minimum_size = Vector2(110, 96)
 		_:
-			s.custom_minimum_size = Vector2(620, 96)
-	s.set_hint(str(i + 1) if _variant == "sequence" else "")
+			s.custom_minimum_size = Vector2(480, 96)   # its cue tag stands beside it
+	s.set_hint("")
 	return s
 
 
@@ -195,6 +230,7 @@ func _on_tile(key: String) -> void:
 	var i := _placed.find("")
 	if i >= 0:
 		_place(i, key)
+		_sound("snap")   # a drag sounds in its slot (DropSlot); a tap sounds here
 
 
 ## A tile dragged to slot `i`; a tile already there goes back to the tray.
@@ -241,6 +277,7 @@ func _on_slot_input(event: InputEvent, i: int) -> void:
 		_tiles[_placed[i]].visible = true
 		_placed[i] = ""
 		_slots[i].clear()
+		_sound("tap")
 
 
 ## Second try: every tile goes back so the child can build it again (at the station, back in its box).
@@ -276,9 +313,17 @@ func show_result(chosen: String, answer: String) -> void:
 		_pick_up(%Stage)
 	if look == "train" and chosen == answer and _field == null:
 		# Right: the train toots off down the rails.
+		_sound("train")
 		var t := create_tween().set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_IN)
 		t.tween_interval(0.5)
 		t.tween_property(_slot_box, "position:x", _slot_box.position.x + 900.0, 0.9)
+
+
+## Plays a sound (looked up: tests load this task without the autoloads).
+func _sound(sound: String) -> void:
+	var sfx := get_node_or_null("/root/Sfx") if is_inside_tree() else null
+	if sfx:
+		sfx.play(sound)
 
 
 ## Syllable Train's engine, at the front of the cars.
@@ -487,6 +532,8 @@ func _arrive() -> void:
 
 ## Drives the train in to its place (dir 1), or off out of the frame to the left (dir -1).
 func _drive(dir: float) -> void:
+	if dir < 0.0:
+		_sound("train")   # only leaving: it arrives while Racoon reads the question
 	_driving = true
 	_smoke.emitting = true
 	var left := (_field.get_global_transform().affine_inverse() * Vector2.ZERO).x

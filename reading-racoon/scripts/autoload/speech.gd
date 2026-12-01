@@ -17,7 +17,7 @@ signal word_reached(index: int)
 signal finished
 
 const VOICE_DIR := "res://assets/voice/"
-const CLIP_GAP := 0.15        # seconds between two recorded sentences of a line
+const CLIP_GAP := 0.45        # seconds between two recorded sentences of a line (time for a 6-year-old to follow)
 
 ## Voice volume 0-100 (Settings; the tests turn it down).
 var volume := 80

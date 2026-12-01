@@ -119,6 +119,10 @@ func _run() -> void:
 			await _frames(20)
 		await _audit(g.id)
 
+	# The app ships no books or songs; sample ones stand in for teacher uploads.
+	var sample: Dictionary = JSON.parse_string(FileAccess.get_file_as_string("res://tests/fixtures/media.json"))
+	_gs.media.books = sample.books
+	_gs.media.watch = sample.items
 	await _open("res://scenes/library/library.tscn")
 	await _audit("library")
 	for book in ["racoon-boat", "bangka-ni-lolo", "pagong-matsing"]:

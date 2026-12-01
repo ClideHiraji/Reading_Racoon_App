@@ -3,6 +3,7 @@
 Levels 1-2 and 5 come from the English items the game already had (content/levels.json,
 content/levels_5.json at the pilot tag). Levels 3-4 are written here, and the tests' Filipino
 items are given English versions (written for English readers, not word for word).
+Lesson stories and their questions come from folk_stories.py (build.py adds them).
 """
 import copy
 import json
@@ -40,120 +41,6 @@ def words(*ws):
 
 def rows(*pairs):
     return [{"id": i, "label": t} for i, t in pairs]
-
-
-# Level 3 and 4 stories (60 / 100 words at most), with their questions.
-PASSAGES = {
-    "e3-dog": {"level": 3, "scene": "village", "title": "Lito's Dog",
-               "text": "Lito has a dog. Its name is Bantay. Bantay is small and white. Every morning, they play in "
-                       "the yard of their bahay kubo. One day, Lito's ball is lost. Bantay looks for it. He finds the "
-                       "ball under a tree. Lito is happy!"},
-    "e3-river": {"level": 3, "scene": "river", "title": "At the River",
-                 "text": "Mia and her father go to the Agusan River. They ride a small boat. Father throws his net. "
-                         "Mia sees birds flying over the water. After a while, they pull up the net. They catch "
-                         "three fish. Mia claps her hands."},
-    "e3-hen": {"level": 3, "scene": "village", "title": "The Red Hen",
-               "text": "Lola has a red hen. The hen lives under the house. Every day, the hen lays one egg. Ben "
-                       "picks up the egg and gives it to Lola. Lola cooks the egg for breakfast. Ben says, "
-                       "\"Thank you, Lola!\""},
-    "e4-boat": {"level": 4, "scene": "bay", "title": "The Balangay",
-                "text": "Long ago, people in Butuan sailed in big wooden boats called balangay. A balangay was long "
-                       "and strong. Many people could ride in one boat. They used paddles and sails to cross the sea. "
-                       "They carried rice, fish and pots to trade with other islands. Today, Ana visits the museum "
-                       "with her class. She sees an old balangay. \"It is so big!\" she says. Her teacher smiles and "
-                       "says, \"Our town has a proud story.\""},
-    "e4-rain": {"level": 4, "scene": "village", "title": "A Rainy Day",
-                "text": "One afternoon, dark clouds covered the sky. Soon, the rain began to fall. Paolo and his "
-                        "little sister were still playing outside. Paolo took his sister's hand, and they ran home. "
-                        "Mother gave them dry clothes and warm soup. They sat by the window and watched the rain. "
-                        "When the rain stopped, they saw a rainbow over the trees. Paolo's sister laughed and "
-                        "pointed at the colors."},
-    "e4-garden": {"level": 4, "scene": "grove", "title": "The School Garden",
-                  "text": "Our class has a garden behind the school. Each child plants one seed. I plant a pumpkin "
-                          "seed. Every morning, I water it. After one week, a small green leaf comes out. After "
-                          "two months, my plant has a big yellow flower. Then a little pumpkin grows. My teacher "
-                          "says, \"You took good care of your plant.\" I feel proud."},
-}
-for p in PASSAGES.values():
-    p["language"] = "en-placeholder"
-
-
-def stories():
-    S = "literal_comprehension"
-    out = [
-        item("e3-lc01", S, 3, "RL1CAT-I-2a", "tap_choice", "What is the dog's name?", "bantay", passage="e3-dog",
-             choices=rows(("bantay", "Bantay"), ("lito", "Lito"), ("bola", "Bola"))),
-        item("e3-lc02", S, 3, "RL1CAT-I-2a", "tap_choice", "What did Lito lose?", "ball", passage="e3-dog",
-             choices=pics("ball", "hat", "book")),
-        item("e3-lc03", S, 3, "RL1CAT-I-2a", "tap_choice", "Where did Bantay find the ball?", "tree", passage="e3-dog",
-             choices=[{"id": "tree", "label": "under a tree", "picture": "tree"},
-                      {"id": "house", "label": "in the house", "picture": "house"},
-                      {"id": "river", "label": "in the river", "picture": "waves"}]),
-        item("e3-lc04", S, 3, "RL1CAT-I-2c", "tap_choice", "How did Lito feel at the end?", "happy", passage="e3-dog",
-             choices=rows(("happy", "happy"), ("sad", "sad"), ("angry", "angry"))),
-        item("e3-lc05", S, 3, "RL1CAT-I-2a", "tap_choice", "Where do Mia and her father go?", "river", passage="e3-river",
-             choices=[{"id": "river", "label": "to the river", "picture": "waves"},
-                      {"id": "mountain", "label": "to the mountain", "picture": "mountain"},
-                      {"id": "school", "label": "to school", "picture": "book"}]),
-        item("e3-lc06", S, 3, "RL1CAT-I-2a", "tap_choice", "How many fish do they catch?", "3", passage="e3-river",
-             choices=[{"id": "1", "picture": "fish", "repeat": 1}, {"id": "2", "picture": "fish", "repeat": 2},
-                      {"id": "3", "picture": "fish", "repeat": 3}]),
-        item("e3-lc07", S, 3, "RL1CAT-I-2a", "tap_choice", "What does Mia see over the water?", "bird", passage="e3-river",
-             choices=pics("bird", "bee", "butterfly")),
-        item("e3-lc08", S, 3, "RL1CAT-I-2b", "order_tiles", "Put the story in order.", "a|b|c", passage="e3-river",
-             variant="sequence", tiles=[{"id": "a", "text": "They ride a small boat.", "picture": "boat"},
-                                        {"id": "b", "text": "Father throws his net.", "picture": "waves"},
-                                        {"id": "c", "text": "They catch three fish.", "picture": "fish"}]),
-        item("e3-lc09", S, 3, "RL1CAT-I-2a", "tap_choice", "Where does the hen live?", "house", passage="e3-hen",
-             choices=[{"id": "house", "label": "under the house", "picture": "house"},
-                      {"id": "tree", "label": "in a tree", "picture": "tree"},
-                      {"id": "boat", "label": "in a boat", "picture": "boat"}]),
-        item("e3-lc10", S, 3, "RL1CAT-I-2a", "tap_choice", "Who picks up the egg?", "ben", passage="e3-hen",
-             choices=rows(("ben", "Ben"), ("lola", "Lola"), ("hen", "the hen"))),
-        item("e3-lc11", S, 3, "RL1CAT-I-2f", "tap_choice", "Why does Ben say thank you?", "cook", passage="e3-hen",
-             choices=rows(("cook", "Lola cooks the egg for him."), ("hen", "The hen is red."), ("play", "He wants to play."))),
-        item("e3-lc12", S, 3, "RL1CAT-I-2d", "tap_choice", "What will the hen do tomorrow?", "egg", passage="e3-hen",
-             choices=rows(("egg", "lay another egg"), ("fly", "fly to the moon"), ("swim", "swim in the river"))),
-        item("e4-lc01", S, 4, "RL1CAT-I-3a", "tap_choice", "What is a balangay?", "boat", passage="e4-boat",
-             choices=[{"id": "boat", "label": "a big wooden boat", "picture": "boat"},
-                      {"id": "house", "label": "a small house", "picture": "house"},
-                      {"id": "fish", "label": "a kind of fish", "picture": "fish"}]),
-        item("e4-lc02", S, 4, "RL1CAT-I-3a", "tap_choice", "What did people carry to trade?", "rice",
-             passage="e4-boat", choices=rows(("rice", "rice, fish and pots"), ("cars", "cars and buses"),
-                                             ("books", "books and pencils"))),
-        item("e4-lc03", S, 4, "RL1CAT-I-2a", "tap_choice", "Where does Ana see the old balangay?", "museum",
-             passage="e4-boat", choices=rows(("museum", "at the museum"), ("sea", "at the sea"), ("home", "at home"))),
-        item("e4-lc04", S, 4, "RL1CAT-I-2c", "tap_choice", "How does the teacher feel about the town's story?", "proud",
-             passage="e4-boat", choices=rows(("proud", "proud"), ("scared", "scared"), ("bored", "bored"))),
-        item("e4-lc05", S, 4, "RL1CAT-I-2f", "tap_choice", "Why did Paolo and his sister run home?", "rain",
-             passage="e4-rain", choices=rows(("rain", "The rain began to fall."), ("dog", "A dog chased them."),
-                                             ("food", "They were hungry."))),
-        item("e4-lc06", S, 4, "RL1CAT-I-2a", "tap_choice", "What did Mother give them?", "soup", passage="e4-rain",
-             choices=rows(("soup", "dry clothes and warm soup"), ("cake", "a big cake"), ("ball", "a new ball"))),
-        item("e4-lc07", S, 4, "RL1CAT-I-2a", "tap_choice", "What did they see after the rain?", "rainbow",
-             passage="e4-rain", choices=rows(("rainbow", "a rainbow"), ("moon", "the moon"), ("snow", "snow"))),
-        item("e4-lc08", S, 4, "RL1CAT-I-2b", "order_tiles", "Put the story in order.", "a|b|c|d", passage="e4-rain",
-             variant="sequence", tiles=[{"id": "a", "text": "Dark clouds covered the sky.", "picture": "cloud"},
-                                        {"id": "b", "text": "They ran home.", "picture": "house"},
-                                        {"id": "c", "text": "They watched the rain by the window."},
-                                        {"id": "d", "text": "They saw a rainbow."}]),
-        item("e4-lc09", S, 4, "RL1CAT-I-2a", "tap_choice", "What seed does the child plant?", "pumpkin",
-             passage="e4-garden", choices=pics("pumpkin", "corn", "mango")),
-        item("e4-lc10", S, 4, "RL1CAT-I-2b", "tap_choice", "What comes out first?", "leaf", passage="e4-garden",
-             choices=pics("leaf", "flower", "pumpkin")),
-        item("e4-lc11", S, 4, "RL1CAT-I-2c", "tap_choice", "How does the child feel at the end?", "proud",
-             passage="e4-garden", choices=rows(("proud", "proud"), ("sleepy", "sleepy"), ("angry", "angry"))),
-        item("e4-lc12", S, 4, "RL1CAT-I-3b", "tap_choice", "What helps the plant grow?", "water", passage="e4-garden",
-             choices=rows(("water", "water every morning"), ("toys", "toys and games"), ("dark", "a dark box"))),
-        # Easier rescue questions: two answers with pictures.
-        item("e3-lr01", S, 3, "RL1CAT-I-2a", "tap_choice", "What did Bantay find?", "ball", passage="e3-dog",
-             recovery=True, choices=pics("ball", "hat")),
-        item("e3-lr02", S, 3, "RL1CAT-I-2a", "tap_choice", "Where do Mia and her father go?", "waves",
-             passage="e3-river", recovery=True, choices=pics("waves", "mountain")),
-        item("e3-lr03", S, 3, "RL1CAT-I-2a", "tap_choice", "Who lives under the house?", "hen", passage="e3-hen",
-             recovery=True, choices=pics("hen", "dog")),
-    ]
-    return out
 
 
 def mid_levels():
@@ -319,6 +206,9 @@ def track():
         d = _old(path)
         items += d["items"]
         passages.update(d.get("passages", {}))
-    items += mid_levels() + stories()
-    passages.update(copy.deepcopy(PASSAGES))
+    items += mid_levels()
+    for it in items:   # the pilot said "parts" of a word; the lessons say syllables now
+        for k in ("prompt", "tts_text", "hint", "explain"):
+            if k in it:
+                it[k] = it[k].replace("for each part", "for each syllable").replace("Tap the parts", "Tap the syllables")
     return items, passages, tests()

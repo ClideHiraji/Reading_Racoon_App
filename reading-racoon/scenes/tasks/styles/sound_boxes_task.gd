@@ -86,7 +86,7 @@ func _on_box(i: int) -> void:
 		return
 	_filled = mini(_filled + 1, BOXES)
 	_go.disabled = false
-	pop()
+	pop("drop")   # the stone lands in its box
 	for b in _boxes:
 		b.queue_redraw()
 	Kit.pop(box, 1.06)

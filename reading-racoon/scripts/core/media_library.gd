@@ -1,23 +1,23 @@
 class_name MediaLibrary
 extends RefCounted
-## Books for the Library, and songs, read-alongs and videos for Watch & Listen.
-## Kids never browse the internet: everything ships with the app or is picked by the teacher.
-## Teacher items come as the same JSON in user://content/ (videos as Ogg Theora)
-## and show as "From your teacher".
+## Books for the Library and videos for Watch & Listen.
+## The app ships none: they're what the teacher uploaded on the teacher site, downloaded by
+## Sync into user://content/ (videos as Ogg Theora), and show as "From your teacher".
+## Empty Library or Watch & Listen? Check user://content/library.json and watch.json.
 
-const BOOKS_FILE := "res://content/library.json"
-const WATCH_FILE := "res://content/watch.json"
 const DOWNLOADED := "user://content/"
 const LANGUAGES := {"en": "English", "fil": "Filipino", "bis": "Bisaya"}
-const KINDS := {"song": "Songs & chants", "read_along": "Read-alongs", "video": "Videos"}
+## The Watch & Listen tabs. Teachers upload only videos, so songs and read-alongs have no tab
+## (the player still plays them).
+const KINDS := {"video": "Videos"}
 
 var books: Array = []
 var watch: Array = []
 
 
 func load_all() -> void:
-	books = _read(BOOKS_FILE, "books")
-	watch = _read(WATCH_FILE, "items")
+	books = []
+	watch = []
 	for b in _read(DOWNLOADED + "library.json", "books"):
 		b["teacher"] = true
 		books.append(b)

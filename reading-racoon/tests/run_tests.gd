@@ -964,12 +964,14 @@ func test_assessment_session() -> void:
 			"responses, placement and scores queued for sync")
 	check(sum.passed.size() == 5 and sum.passed.values().all(func(v): return v),
 			"every skill passed on a perfect test (D-021)")
-	var post := AssessmentSession.new(StudentModel.new(), "post")
+	var post := AssessmentSession.new(StudentModel.new(), "post", null, "english")
 	for i in 20:
 		post.next_item()
 		post.submit("__wrong__")
 	check(post.summary().placed_level == 0, "the post-test never re-places the child")
 	check(post.summary().passed.values().count(true) == 0, "nothing passed on an all-wrong test")
+	var result: Array = post.drain_events().filter(func(e): return e.type == "assessment")
+	check(result.size() == 1 and result[0].payload.track == "english", "the test's result says its track, for the dashboard")
 
 
 ## Stories follow the word caps in 07-curriculum-content.md and have questions.
@@ -979,7 +981,7 @@ func test_passages_follow_word_caps() -> void:
 
 
 func _test_word_caps(b: QuestionBank) -> void:
-	check(b.passages.size() >= 8, "at least 8 stories")
+	check(b.passages.size() >= 6, "a story for each of the 6 story lessons")
 	for id in b.passages:
 		var p: Dictionary = b.passages[id]
 		var words := str(p.text).split(" ", false).size()
@@ -989,6 +991,66 @@ func _test_word_caps(b: QuestionBank) -> void:
 		var qs := b.items.filter(func(it): return it.get("passage", "") == id and not it.recovery)
 		check(qs.size() >= 3, "%s has >= 3 questions" % id)
 		check(not _has_emoji(str(p.text)), "%s has no emoji" % id)
+
+
+## Each story lesson reads one tale, medium length, and every question in it is about that tale.
+func test_one_story_per_story_lesson() -> void:
+	for track in QuestionBank.TRACKS:
+		var b := bank(track)
+		for w in [3, 4, 5]:
+			for style in GameStyles.WORLD_LESSONS[w]:
+				if not style in ["what_next", "story_detective", "story_shuffle"]:
+					continue
+				var qs := b.items.filter(func(it): return (int(it.level) == w and not it.recovery
+						and GameStyles.lesson_takes(style, it)))
+				var tales := {}
+				for it in qs:
+					tales[str(it.get("passage", ""))] = true
+				check(qs.size() >= 8 and tales.size() == 1 and not tales.has(""),
+						"%s W%d %s: %d questions on one tale (%s)" % [track, w, style, qs.size(), str(tales.keys())])
+				for id in tales:
+					var words := str(b.passage(id).get("text", "")).split(" ", false).size()
+					check(words >= 50, "%s is not too short (%d words)" % [id, words])
+				if style == "story_shuffle":
+					check(qs.all(func(it): return it.tiles.size() in [3, 4, 5]), "%s W%d Story Shuffle orders 3 to 5 events" % [track, w])
+
+
+## Story Shuffle's slots say FIRST / NEXT / THEN / LAST in the item's language.
+func test_sequence_cue_words() -> void:
+	var task = load("res://scenes/tasks/order_tiles_task.gd")
+	check([0, 1, 2].map(func(i): return task.cue(i, 3, "en-placeholder")) == ["FIRST", "NEXT", "LAST"], "3 events: first, next, last")
+	check([0, 1, 2, 3].map(func(i): return task.cue(i, 4, "en")) == ["FIRST", "NEXT", "THEN", "LAST"], "4 events add then")
+	check(task.cue(0, 3, "fil-placeholder") == "UNA" and task.cue(2, 3, "fil") == "HULI", "Filipino: una ... huli")
+	check(task.cue(1, 3, "bis-placeholder") == "SUNOD" and task.cue(2, 3, "bis") == "KATAPUSAN", "Bisaya: una, sunod, katapusan")
+
+
+## Words: syllables, not "parts"; the lock asks for the right combination, not to spin.
+func test_syllable_and_lock_wording() -> void:
+	var part := RegEx.create_from_string("\\bparts?\\b")
+	var spin := RegEx.create_from_string("(?i)spin|paikutin|tuyoka")
+	for track in QuestionBank.TRACKS:
+		for it in bank(track).items:
+			var said := "%s %s %s" % [it.get("prompt", ""), it.get("tts_text", ""), it.get("hint", "")]
+			if str(it.language).begins_with("en") and it.sub_skill != SkillCatalog.LIT_COMP:
+				check(part.search(said) == null, "%s says syllables, not parts: %s" % [it.id, said])
+			if it.task_type == "combo_lock":
+				check(spin.search(said) == null and said.to_lower().contains("kombinasyon") or said.contains("combination"),
+						"%s asks for the right combination: %s" % [it.id, it.prompt])
+
+
+## Only recorded clips speak: no script calls the device's text-to-speech, and it is off.
+func test_no_device_voice() -> void:
+	check(not ProjectSettings.get_setting("audio/general/text_to_speech", false), "the device voice setting is off")
+	var calls := []
+	var dirs := ["res://scenes", "res://scripts", "res://ui"]
+	while not dirs.is_empty():
+		var d: String = dirs.pop_back()
+		for sub in DirAccess.get_directories_at(d):
+			dirs.append(d + "/" + sub)
+		for f in DirAccess.get_files_at(d):
+			if f.ends_with(".gd") and FileAccess.get_file_as_string(d + "/" + f).contains("DisplayServer.tts"):
+				calls.append(f)
+	check(calls.is_empty(), "no script calls the device voice, DisplayServer.tts_* (%s)" % str(calls))
 
 
 func test_story_questions_stay_together() -> void:
@@ -1486,9 +1548,16 @@ func test_story() -> void:
 
 
 func test_media_library_content() -> void:
+	# The app ships no books or songs: the Library and Watch & Listen show only teacher uploads.
+	check(not FileAccess.file_exists("res://content/library.json") and not FileAccess.file_exists("res://content/watch.json"),
+			"no built-in books or songs")
+	check(MediaLibrary.KINDS.keys() == ["video"], "Watch & Listen has only the Videos tab")
+	# The sample the UI tests use (tests/fixtures/media.json) keeps the uploaded books' shape.
+	var sample: Dictionary = JSON.parse_string(FileAccess.get_file_as_string("res://tests/fixtures/media.json"))
 	var m := MediaLibrary.new()
-	m.load_all()
-	check(m.books.size() >= 8, "8 Library books (%d)" % m.books.size())
+	m.books = sample.books
+	m.watch = sample.items
+	check(m.books.size() == 3, "3 sample books (%d)" % m.books.size())
 	var langs := {}
 	var ids := {}
 	for b in m.books:
@@ -1507,11 +1576,11 @@ func test_media_library_content() -> void:
 		for w in b.words:
 			check(Collection.clean_word(w.word) != "" and Icons.exists(w.picture), "%s word %s" % [b.id, w.word])
 	check(langs.has("en") and langs.has("fil") and langs.has("bis"), "books in English, Filipino, Bisaya")
-	check(m.books_in("bis").size() >= 2, "Bisaya filter finds the Bisaya books")
+	check(m.books_in("bis").size() == 1, "Bisaya filter finds the Bisaya book")
 	check(m.books_in("").front().level == "easy", "easiest books first")
-	check(m.watch.size() >= 6, "Watch & Listen items (%d)" % m.watch.size())
+	check(m.watch.size() == 2, "a sample song and read-along (%d)" % m.watch.size())
 	for w in m.watch:
-		check(MediaLibrary.KINDS.has(w.kind), "%s has a known kind" % w.id)
+		check(w.kind in ["song", "read_along", "video"], "%s has a known kind" % w.id)
 		var lines := m.lines_of(w)
 		check(not lines.is_empty(), "%s has lines to play" % w.id)
 		for l in lines:
@@ -1522,8 +1591,6 @@ func test_media_library_content() -> void:
 	check(MediaLibrary.video_ready({"kind": "song"}), "songs need no download")
 	check(not MediaLibrary.video_ready({"kind": "video", "file": "user://content/none.ogv"}),
 			"videos wait for their download")
-	for f in ["res://content/library.json", "res://content/watch.json"]:
-		check(not _has_emoji(FileAccess.get_file_as_string(f)), "%s has no emoji (D-009)" % f)
 
 
 func test_read_along_word_starts() -> void:

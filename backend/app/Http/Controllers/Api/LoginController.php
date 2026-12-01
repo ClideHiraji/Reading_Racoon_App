@@ -58,7 +58,6 @@ class LoginController extends Controller
             'student' => [
                 'id' => $user->student->id,
                 'section_id' => $user->student->section_id,
-                'language_track' => $user->student->languageTrack(),
             ],
         ]);
     }

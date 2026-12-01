@@ -1,6 +1,6 @@
 extends Control
 ## The Library: picture books in English, Filipino and Bisaya, easiest first.
-## Only books that ship with the app or come from the teacher (no internet);
+## Only books the teacher uploaded (the app ships none, and there's no internet browsing);
 ## teacher books say so on the cover.
 ## Each language has one colour (dot on its chip, tag on the cover). Green is kept for right answers.
 
@@ -21,7 +21,6 @@ func _ready() -> void:
 	scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
 	_grid = GridContainer.new()
-	_grid.columns = 3 if Kit.landscape() else 2
 	_grid.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	_grid.add_theme_constant_override("h_separation", 18)
 	_grid.add_theme_constant_override("v_separation", 18)
@@ -42,7 +41,15 @@ func _build() -> void:
 	_column.move_child(_chips, 1)
 	for c in _grid.get_children():
 		c.queue_free()
-	for b in GameState.media.books_in(_lang):
+	var books := GameState.media.books_in(_lang)
+	# The message alone gets the whole width (a wrapping label in a narrow column shows a letter per line).
+	_grid.columns = 1 if books.is_empty() else (3 if Kit.landscape() else 2)
+	if books.is_empty():
+		var empty := Kit.label("No books yet. Your teacher can add some.", 28, Palette.INK_SOFT)
+		empty.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+		empty.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		_grid.add_child(empty)
+	for b in books:
 		_grid.add_child(_cover(b))
 
 

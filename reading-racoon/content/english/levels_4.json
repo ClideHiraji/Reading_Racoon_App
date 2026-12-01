@@ -4,26 +4,23 @@
  "level": 4,
  "note": "Lesson items for level 4, english track (D-048). Draft for teacher review.",
  "passages": {
-  "e4-boat": {
+  "fs-hoof": {
    "level": 4,
-   "scene": "bay",
-   "title": "The Balangay",
-   "text": "Long ago, people in Butuan sailed in big wooden boats called balangay. A balangay was long and strong. Many people could ride in one boat. They used paddles and sails to cross the sea. They carried rice, fish and pots to trade with other islands. Today, Ana visits the museum with her class. She sees an old balangay. \"It is so big!\" she says. Her teacher smiles and says, \"Our town has a proud story.\"",
-   "language": "en-placeholder"
+   "language": "en-placeholder",
+   "scene": "mountain",
+   "title": "Why the Carabao's Hoof Is Split",
+   "text": "A turtle wants to be friends with a carabao. \"You are too slow,\" says the carabao. The turtle gets angry. \"Let us race over seven hills!\" The carabao asks for three days to get ready. The turtle puts a turtle friend on top of each hill. On race day, the carabao runs fast. But at every hill, a turtle shouts, \"Here I am!\" At the seventh hill, the carabao gets angry and kicks the turtle. The hard shell does not break. But the carabao's hoof splits in two.",
+   "source_url": "https://www.gutenberg.org/ebooks/8299",
+   "credit": "Retold from \"An Unequal Match; or, Why the Carabao's Hoof is Split\" (told by Godofredo Rivera, a Tagalog from Pagsanjan, La Laguna) in Dean S. Fansler, Filipino Popular Tales (1921)."
   },
-  "e4-rain": {
+  "fs-crow": {
    "level": 4,
-   "scene": "village",
-   "title": "A Rainy Day",
-   "text": "One afternoon, dark clouds covered the sky. Soon, the rain began to fall. Paolo and his little sister were still playing outside. Paolo took his sister's hand, and they ran home. Mother gave them dry clothes and warm soup. They sat by the window and watched the rain. When the rain stopped, they saw a rainbow over the trees. Paolo's sister laughed and pointed at the colors.",
-   "language": "en-placeholder"
-  },
-  "e4-garden": {
-   "level": 4,
+   "language": "en-placeholder",
    "scene": "grove",
-   "title": "The School Garden",
-   "text": "Our class has a garden behind the school. Each child plants one seed. I plant a pumpkin seed. Every morning, I water it. After one week, a small green leaf comes out. After two months, my plant has a big yellow flower. Then a little pumpkin grows. My teacher says, \"You took good care of your plant.\" I feel proud.",
-   "language": "en-placeholder"
+   "title": "The Greedy Crow",
+   "text": "A crow finds some meat. He eats it on top of a tree. A small bird flies by with a dead rat. \"Give me some!\" says the crow. The small bird does not stop. The crow leaves his meat and chases the small bird. But she is too fast. A hawk sees the meat and takes it. Now the crow has nothing to eat.",
+   "source_url": "https://www.gutenberg.org/ebooks/8299",
+   "credit": "Retold from \"The Greedy Crow\" (told by Agapito O. Gaa, from Taal, Batangas) in Dean S. Fansler, Filipino Popular Tales (1921)."
   }
  },
  "items": [
@@ -636,405 +633,6 @@
    "difficulty": 2
   },
   {
-   "id": "e4-lc01",
-   "sub_skill": "literal_comprehension",
-   "level": 4,
-   "competency": "RL1CAT-I-3a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "What is a balangay?",
-   "tts_text": "What is a balangay?",
-   "answer": "boat",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e4-boat",
-   "choices": [
-    {
-     "id": "boat",
-     "label": "a big wooden boat",
-     "picture": "boat"
-    },
-    {
-     "id": "house",
-     "label": "a small house",
-     "picture": "house"
-    },
-    {
-     "id": "fish",
-     "label": "a kind of fish",
-     "picture": "fish"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: a big wooden boat.",
-   "base": "e4-lc01",
-   "difficulty": 2
-  },
-  {
-   "id": "e4-lc02",
-   "sub_skill": "literal_comprehension",
-   "level": 4,
-   "competency": "RL1CAT-I-3a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "What did people carry to trade?",
-   "tts_text": "What did people carry to trade?",
-   "answer": "rice",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e4-boat",
-   "choices": [
-    {
-     "id": "rice",
-     "label": "rice, fish and pots"
-    },
-    {
-     "id": "cars",
-     "label": "cars and buses"
-    },
-    {
-     "id": "books",
-     "label": "books and pencils"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: rice, fish and pots.",
-   "base": "e4-lc02",
-   "difficulty": 2
-  },
-  {
-   "id": "e4-lc03",
-   "sub_skill": "literal_comprehension",
-   "level": 4,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Where does Ana see the old balangay?",
-   "tts_text": "Where does Ana see the old balangay?",
-   "answer": "museum",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e4-boat",
-   "choices": [
-    {
-     "id": "museum",
-     "label": "at the museum"
-    },
-    {
-     "id": "sea",
-     "label": "at the sea"
-    },
-    {
-     "id": "home",
-     "label": "at home"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: at the museum.",
-   "base": "e4-lc03",
-   "difficulty": 2
-  },
-  {
-   "id": "e4-lc04",
-   "sub_skill": "literal_comprehension",
-   "level": 4,
-   "competency": "RL1CAT-I-2c",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "How does the teacher feel about the town's story?",
-   "tts_text": "How does the teacher feel about the town's story?",
-   "answer": "proud",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e4-boat",
-   "choices": [
-    {
-     "id": "proud",
-     "label": "proud"
-    },
-    {
-     "id": "scared",
-     "label": "scared"
-    },
-    {
-     "id": "bored",
-     "label": "bored"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: proud.",
-   "base": "e4-lc04",
-   "difficulty": 2
-  },
-  {
-   "id": "e4-lc05",
-   "sub_skill": "literal_comprehension",
-   "level": 4,
-   "competency": "RL1CAT-I-2f",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Why did Paolo and his sister run home?",
-   "tts_text": "Why did Paolo and his sister run home?",
-   "answer": "rain",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e4-rain",
-   "choices": [
-    {
-     "id": "rain",
-     "label": "The rain began to fall."
-    },
-    {
-     "id": "dog",
-     "label": "A dog chased them."
-    },
-    {
-     "id": "food",
-     "label": "They were hungry."
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: The rain began to fall..",
-   "base": "e4-lc05",
-   "difficulty": 2
-  },
-  {
-   "id": "e4-lc06",
-   "sub_skill": "literal_comprehension",
-   "level": 4,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "What did Mother give them?",
-   "tts_text": "What did Mother give them?",
-   "answer": "soup",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e4-rain",
-   "choices": [
-    {
-     "id": "soup",
-     "label": "dry clothes and warm soup"
-    },
-    {
-     "id": "cake",
-     "label": "a big cake"
-    },
-    {
-     "id": "ball",
-     "label": "a new ball"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: dry clothes and warm soup.",
-   "base": "e4-lc06",
-   "difficulty": 2
-  },
-  {
-   "id": "e4-lc07",
-   "sub_skill": "literal_comprehension",
-   "level": 4,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "What did they see after the rain?",
-   "tts_text": "What did they see after the rain?",
-   "answer": "rainbow",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e4-rain",
-   "choices": [
-    {
-     "id": "rainbow",
-     "label": "a rainbow"
-    },
-    {
-     "id": "moon",
-     "label": "the moon"
-    },
-    {
-     "id": "snow",
-     "label": "snow"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: a rainbow.",
-   "base": "e4-lc07",
-   "difficulty": 2
-  },
-  {
-   "id": "e4-lc08",
-   "sub_skill": "literal_comprehension",
-   "level": 4,
-   "competency": "RL1CAT-I-2b",
-   "language": "en-placeholder",
-   "task_type": "order_tiles",
-   "prompt": "Put the story in order.",
-   "tts_text": "Put the story in order.",
-   "answer": "a|b|c|d",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e4-rain",
-   "variant": "sequence",
-   "tiles": [
-    {
-     "id": "a",
-     "text": "Dark clouds covered the sky.",
-     "picture": "cloud"
-    },
-    {
-     "id": "b",
-     "text": "They ran home.",
-     "picture": "house"
-    },
-    {
-     "id": "c",
-     "text": "They watched the rain by the window."
-    },
-    {
-     "id": "d",
-     "text": "They saw a rainbow."
-    }
-   ],
-   "hint": "What happened first? Start there.",
-   "explain": "First: Dark clouds covered the sky.",
-   "difficulty": 2
-  },
-  {
-   "id": "e4-lc09",
-   "sub_skill": "literal_comprehension",
-   "level": 4,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "What seed does the child plant?",
-   "tts_text": "What seed does the child plant?",
-   "answer": "pumpkin",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e4-garden",
-   "choices": [
-    {
-     "id": "pumpkin",
-     "picture": "pumpkin",
-     "say": "pumpkin"
-    },
-    {
-     "id": "corn",
-     "picture": "corn",
-     "say": "corn"
-    },
-    {
-     "id": "mango",
-     "picture": "mango",
-     "say": "mango"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: pumpkin.",
-   "base": "e4-lc09",
-   "difficulty": 2
-  },
-  {
-   "id": "e4-lc10",
-   "sub_skill": "literal_comprehension",
-   "level": 4,
-   "competency": "RL1CAT-I-2b",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "What comes out first?",
-   "tts_text": "What comes out first?",
-   "answer": "leaf",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e4-garden",
-   "choices": [
-    {
-     "id": "leaf",
-     "picture": "leaf",
-     "say": "leaf"
-    },
-    {
-     "id": "flower",
-     "picture": "flower",
-     "say": "flower"
-    },
-    {
-     "id": "pumpkin",
-     "picture": "pumpkin",
-     "say": "pumpkin"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: leaf.",
-   "base": "e4-lc10",
-   "difficulty": 2
-  },
-  {
-   "id": "e4-lc11",
-   "sub_skill": "literal_comprehension",
-   "level": 4,
-   "competency": "RL1CAT-I-2c",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "How does the child feel at the end?",
-   "tts_text": "How does the child feel at the end?",
-   "answer": "proud",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e4-garden",
-   "choices": [
-    {
-     "id": "proud",
-     "label": "proud"
-    },
-    {
-     "id": "sleepy",
-     "label": "sleepy"
-    },
-    {
-     "id": "angry",
-     "label": "angry"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: proud.",
-   "base": "e4-lc11",
-   "difficulty": 2
-  },
-  {
-   "id": "e4-lc12",
-   "sub_skill": "literal_comprehension",
-   "level": 4,
-   "competency": "RL1CAT-I-3b",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "What helps the plant grow?",
-   "tts_text": "What helps the plant grow?",
-   "answer": "water",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e4-garden",
-   "choices": [
-    {
-     "id": "water",
-     "label": "water every morning"
-    },
-    {
-     "id": "toys",
-     "label": "toys and games"
-    },
-    {
-     "id": "dark",
-     "label": "a dark box"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: water every morning.",
-   "base": "e4-lc12",
-   "difficulty": 2
-  },
-  {
    "id": "xe-rm4-01",
    "sub_skill": "fluency",
    "level": 4,
@@ -1461,157 +1059,6 @@
    "hint": "Read each clue. Which one fits every clue?",
    "explain": "It is very small. It has a long tail.",
    "base": "xe-sd4-04",
-   "difficulty": 2
-  },
-  {
-   "id": "xe-ss4-01",
-   "sub_skill": "literal_comprehension",
-   "level": 4,
-   "competency": "RL1CAT-I-2b",
-   "language": "en-placeholder",
-   "task_type": "order_tiles",
-   "prompt": "Put the story in order.",
-   "tts_text": "Put the story in order.",
-   "recovery": false,
-   "tier": 1,
-   "variant": "sequence",
-   "tiles": [
-    {
-     "id": "e0",
-     "text": "Lito gets a pencil.",
-     "picture": "pencil"
-    },
-    {
-     "id": "e1",
-     "text": "He writes his name.",
-     "picture": "notebook"
-    },
-    {
-     "id": "e2",
-     "text": "He shows it to his teacher.",
-     "picture": "teacher"
-    },
-    {
-     "id": "e3",
-     "text": "The teacher smiles."
-    }
-   ],
-   "answer": "e0|e1|e2|e3",
-   "hint": "What happened first?",
-   "explain": "Lito gets a pencil. He writes his name. He shows it to his teacher. The teacher smiles.",
-   "difficulty": 2
-  },
-  {
-   "id": "xe-ss4-02",
-   "sub_skill": "literal_comprehension",
-   "level": 4,
-   "competency": "RL1CAT-I-2b",
-   "language": "en-placeholder",
-   "task_type": "order_tiles",
-   "prompt": "Put the story in order.",
-   "tts_text": "Put the story in order.",
-   "recovery": false,
-   "tier": 1,
-   "variant": "sequence",
-   "tiles": [
-    {
-     "id": "e0",
-     "text": "The farmer plants corn.",
-     "picture": "corn"
-    },
-    {
-     "id": "e1",
-     "text": "Rain waters the corn.",
-     "picture": "cloud"
-    },
-    {
-     "id": "e2",
-     "text": "The corn grows tall."
-    },
-    {
-     "id": "e3",
-     "text": "The farmer picks the corn.",
-     "picture": "farmer"
-    }
-   ],
-   "answer": "e0|e1|e2|e3",
-   "hint": "What happened first?",
-   "explain": "The farmer plants corn. Rain waters the corn. The corn grows tall. The farmer picks the corn.",
-   "difficulty": 2
-  },
-  {
-   "id": "xe-ss4-03",
-   "sub_skill": "literal_comprehension",
-   "level": 4,
-   "competency": "RL1CAT-I-2b",
-   "language": "en-placeholder",
-   "task_type": "order_tiles",
-   "prompt": "Put the story in order.",
-   "tts_text": "Put the story in order.",
-   "recovery": false,
-   "tier": 1,
-   "variant": "sequence",
-   "tiles": [
-    {
-     "id": "e0",
-     "text": "Mia puts on her shoes.",
-     "picture": "shoes"
-    },
-    {
-     "id": "e1",
-     "text": "She walks to the park.",
-     "picture": "tree"
-    },
-    {
-     "id": "e2",
-     "text": "She plays on the swing."
-    },
-    {
-     "id": "e3",
-     "text": "She walks home.",
-     "picture": "house"
-    }
-   ],
-   "answer": "e0|e1|e2|e3",
-   "hint": "What happened first?",
-   "explain": "Mia puts on her shoes. She walks to the park. She plays on the swing. She walks home.",
-   "difficulty": 2
-  },
-  {
-   "id": "xe-ss4-04",
-   "sub_skill": "literal_comprehension",
-   "level": 4,
-   "competency": "RL1CAT-I-2b",
-   "language": "en-placeholder",
-   "task_type": "order_tiles",
-   "prompt": "Put the story in order.",
-   "tts_text": "Put the story in order.",
-   "recovery": false,
-   "tier": 1,
-   "variant": "sequence",
-   "tiles": [
-    {
-     "id": "e0",
-     "text": "A bird finds a twig.",
-     "picture": "bird"
-    },
-    {
-     "id": "e1",
-     "text": "It builds a nest.",
-     "picture": "tree"
-    },
-    {
-     "id": "e2",
-     "text": "It lays three eggs."
-    },
-    {
-     "id": "e3",
-     "text": "Three chicks are born."
-    }
-   ],
-   "answer": "e0|e1|e2|e3",
-   "hint": "What happened first?",
-   "explain": "A bird finds a twig. It builds a nest. It lays three eggs. Three chicks are born.",
    "difficulty": 2
   },
   {
@@ -2443,263 +1890,797 @@
    "difficulty": 2
   },
   {
-   "id": "xe-sx4-01",
+   "id": "fs-hoof-1",
    "sub_skill": "literal_comprehension",
    "level": 4,
-   "competency": "RL1CAT-I-2b",
+   "competency": "RL1CAT-I-2a",
    "language": "en-placeholder",
-   "task_type": "order_tiles",
-   "prompt": "Put the story in order.",
-   "tts_text": "Put the story in order.",
-   "recovery": false,
-   "tier": 1,
-   "variant": "sequence",
-   "tiles": [
+   "task_type": "tap_choice",
+   "passage": "fs-hoof",
+   "prompt": "Who wants to be friends?",
+   "tts_text": "Who wants to be friends?",
+   "choices": [
     {
-     "id": "e0",
-     "text": "Ana wakes up.",
-     "picture": "sun"
+     "id": "the-turtle",
+     "label": "the turtle"
     },
     {
-     "id": "e1",
-     "text": "She eats breakfast.",
-     "picture": "bread"
+     "id": "the-carabao",
+     "label": "the carabao"
     },
     {
-     "id": "e2",
-     "text": "She goes to school.",
-     "picture": "bag"
+     "id": "the-monkey",
+     "label": "the monkey"
     }
    ],
-   "answer": "e0|e1|e2",
-   "hint": "What happened first?",
-   "explain": "Ana wakes up. She eats breakfast. She goes to school.",
+   "answer": "the-turtle",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: A turtle wants to be friends with a carabao.",
+   "base": "fs-hoof-1",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-hoof-1-r",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-hoof",
+   "prompt": "Who wants to be friends?",
+   "tts_text": "Who wants to be friends?",
+   "choices": [
+    {
+     "id": "the-turtle",
+     "label": "the turtle"
+    },
+    {
+     "id": "the-carabao",
+     "label": "the carabao"
+    }
+   ],
+   "answer": "the-turtle",
+   "recovery": true,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: A turtle wants to be friends with a carabao.",
    "difficulty": 1
   },
   {
-   "id": "xe-sx4-02",
+   "id": "fs-hoof-2",
    "sub_skill": "literal_comprehension",
    "level": 4,
-   "competency": "RL1CAT-I-2b",
+   "competency": "RL1CAT-I-2a",
    "language": "en-placeholder",
-   "task_type": "order_tiles",
-   "prompt": "Put the story in order.",
-   "tts_text": "Put the story in order.",
-   "recovery": false,
-   "tier": 1,
-   "variant": "sequence",
-   "tiles": [
+   "task_type": "tap_choice",
+   "passage": "fs-hoof",
+   "prompt": "What does the carabao say to the turtle?",
+   "tts_text": "What does the carabao say to the turtle?",
+   "choices": [
     {
-     "id": "e0",
-     "text": "Plant a seed."
+     "id": "you-are-too-big",
+     "label": "\"You are too big.\""
     },
     {
-     "id": "e1",
-     "text": "Water it every day.",
-     "picture": "water"
+     "id": "you-are-too-slow",
+     "label": "\"You are too slow.\""
     },
     {
-     "id": "e2",
-     "text": "A flower grows.",
-     "picture": "flower"
+     "id": "you-are-too-loud",
+     "label": "\"You are too loud.\""
     }
    ],
-   "answer": "e0|e1|e2",
-   "hint": "What happened first?",
-   "explain": "Plant a seed. Water it every day. A flower grows.",
+   "answer": "you-are-too-slow",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"You are too slow,\" says the carabao.",
+   "base": "fs-hoof-2",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-hoof-2-r",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-hoof",
+   "prompt": "What does the carabao say to the turtle?",
+   "tts_text": "What does the carabao say to the turtle?",
+   "choices": [
+    {
+     "id": "you-are-too-slow",
+     "label": "\"You are too slow.\""
+    },
+    {
+     "id": "you-are-too-big",
+     "label": "\"You are too big.\""
+    }
+   ],
+   "answer": "you-are-too-slow",
+   "recovery": true,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"You are too slow,\" says the carabao.",
    "difficulty": 1
   },
   {
-   "id": "xe-sx4-03",
+   "id": "fs-hoof-3",
    "sub_skill": "literal_comprehension",
    "level": 4,
-   "competency": "RL1CAT-I-2b",
+   "competency": "RL1CAT-I-2c",
    "language": "en-placeholder",
-   "task_type": "order_tiles",
-   "prompt": "Put the story in order.",
-   "tts_text": "Put the story in order.",
-   "recovery": false,
-   "tier": 1,
-   "variant": "sequence",
-   "tiles": [
+   "task_type": "tap_choice",
+   "passage": "fs-hoof",
+   "prompt": "How does the turtle feel then?",
+   "tts_text": "How does the turtle feel then?",
+   "choices": [
     {
-     "id": "e0",
-     "text": "The hen lays an egg.",
-     "picture": "hen"
+     "id": "happy",
+     "label": "happy"
     },
     {
-     "id": "e1",
-     "text": "The egg cracks."
+     "id": "sleepy",
+     "label": "sleepy"
     },
     {
-     "id": "e2",
-     "text": "A chick comes out."
+     "id": "angry",
+     "label": "angry"
     }
    ],
-   "answer": "e0|e1|e2",
-   "hint": "What happened first?",
-   "explain": "The hen lays an egg. The egg cracks. A chick comes out.",
+   "answer": "angry",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: The turtle gets angry.",
+   "base": "fs-hoof-3",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-hoof-3-r",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2c",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-hoof",
+   "prompt": "How does the turtle feel then?",
+   "tts_text": "How does the turtle feel then?",
+   "choices": [
+    {
+     "id": "angry",
+     "label": "angry"
+    },
+    {
+     "id": "happy",
+     "label": "happy"
+    }
+   ],
+   "answer": "angry",
+   "recovery": true,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: The turtle gets angry.",
    "difficulty": 1
   },
   {
-   "id": "xe-sx4-04",
+   "id": "fs-hoof-4",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-hoof",
+   "prompt": "How many hills do they race over?",
+   "tts_text": "How many hills do they race over?",
+   "choices": [
+    {
+     "id": "seven",
+     "label": "seven"
+    },
+    {
+     "id": "three",
+     "label": "three"
+    },
+    {
+     "id": "two",
+     "label": "two"
+    }
+   ],
+   "answer": "seven",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"Let us race over seven hills!\"",
+   "base": "fs-hoof-4",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-hoof-5",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-hoof",
+   "prompt": "How many days does the carabao ask for?",
+   "tts_text": "How many days does the carabao ask for?",
+   "choices": [
+    {
+     "id": "seven",
+     "label": "seven"
+    },
+    {
+     "id": "three",
+     "label": "three"
+    },
+    {
+     "id": "two",
+     "label": "two"
+    }
+   ],
+   "answer": "three",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: The carabao asks for three days to get ready.",
+   "base": "fs-hoof-5",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-hoof-6",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2f",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-hoof",
+   "prompt": "How does the turtle win?",
+   "tts_text": "How does the turtle win?",
+   "choices": [
+    {
+     "id": "he-runs-very-fast",
+     "label": "He runs very fast."
+    },
+    {
+     "id": "he-rides-on-the-carabao",
+     "label": "He rides on the carabao."
+    },
+    {
+     "id": "his-friends-wait-on-the-hills",
+     "label": "His friends wait on the hills."
+    }
+   ],
+   "answer": "his-friends-wait-on-the-hills",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: The turtle puts a turtle friend on top of each hill.",
+   "base": "fs-hoof-6",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-hoof-7",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-hoof",
+   "prompt": "What does a turtle shout at every hill?",
+   "tts_text": "What does a turtle shout at every hill?",
+   "choices": [
+    {
+     "id": "here-i-am",
+     "label": "\"Here I am!\""
+    },
+    {
+     "id": "run-faster",
+     "label": "\"Run faster!\""
+    },
+    {
+     "id": "stop",
+     "label": "\"Stop!\""
+    }
+   ],
+   "answer": "here-i-am",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: But at every hill, a turtle shouts, \"Here I am!\"",
+   "base": "fs-hoof-7",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-hoof-8",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-hoof",
+   "prompt": "What does the carabao do at the seventh hill?",
+   "tts_text": "What does the carabao do at the seventh hill?",
+   "choices": [
+    {
+     "id": "he-goes-to-sleep",
+     "label": "He goes to sleep."
+    },
+    {
+     "id": "he-kicks-the-turtle",
+     "label": "He kicks the turtle."
+    },
+    {
+     "id": "he-says-sorry",
+     "label": "He says sorry."
+    }
+   ],
+   "answer": "he-kicks-the-turtle",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: At the seventh hill, the carabao gets angry and kicks the turtle.",
+   "base": "fs-hoof-8",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-hoof-9",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2f",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-hoof",
+   "prompt": "Why does the turtle's shell not break?",
+   "tts_text": "Why does the turtle's shell not break?",
+   "choices": [
+    {
+     "id": "it-is-soft",
+     "label": "It is soft."
+    },
+    {
+     "id": "it-is-wet",
+     "label": "It is wet."
+    },
+    {
+     "id": "it-is-hard",
+     "label": "It is hard."
+    }
+   ],
+   "answer": "it-is-hard",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: The hard shell does not break.",
+   "base": "fs-hoof-9",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-hoof-10",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-hoof",
+   "prompt": "What splits in two?",
+   "tts_text": "What splits in two?",
+   "choices": [
+    {
+     "id": "the-carabao-s-hoof",
+     "label": "the carabao's hoof"
+    },
+    {
+     "id": "the-turtle-s-shell",
+     "label": "the turtle's shell"
+    },
+    {
+     "id": "the-hill",
+     "label": "the hill"
+    }
+   ],
+   "answer": "the-carabao-s-hoof",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: But the carabao's hoof splits in two.",
+   "base": "fs-hoof-10",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-crow-1",
    "sub_skill": "literal_comprehension",
    "level": 4,
    "competency": "RL1CAT-I-2b",
    "language": "en-placeholder",
    "task_type": "order_tiles",
-   "prompt": "Put the story in order.",
-   "tts_text": "Put the story in order.",
-   "recovery": false,
-   "tier": 1,
+   "passage": "fs-crow",
+   "prompt": "What happened first, next and last? Put the story in order.",
+   "tts_text": "What happened first, next and last? Put the story in order.",
    "variant": "sequence",
    "tiles": [
     {
      "id": "e0",
-     "text": "Dark clouds come.",
-     "picture": "cloud"
+     "text": "A crow finds some meat."
     },
     {
      "id": "e1",
-     "text": "Rain falls.",
-     "picture": "umbrella"
+     "text": "He eats it on top of a tree."
     },
     {
      "id": "e2",
-     "text": "The sun comes out.",
-     "picture": "sun"
+     "text": "A small bird flies by with a rat."
     }
    ],
    "answer": "e0|e1|e2",
-   "hint": "What happened first?",
-   "explain": "Dark clouds come. Rain falls. The sun comes out.",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Read the story again. What happened first?",
+   "explain": "First: A crow finds some meat. Next: He eats it on top of a tree. Last: A small bird flies by with a rat.",
    "difficulty": 1
   },
   {
-   "id": "xe-sl4-01",
+   "id": "fs-crow-2",
    "sub_skill": "literal_comprehension",
    "level": 4,
    "competency": "RL1CAT-I-2b",
    "language": "en-placeholder",
    "task_type": "order_tiles",
-   "prompt": "Put the story in order.",
-   "tts_text": "Put the story in order.",
-   "recovery": false,
-   "tier": 1,
+   "passage": "fs-crow",
+   "prompt": "What happened first, next and last? Put the story in order.",
+   "tts_text": "What happened first, next and last? Put the story in order.",
    "variant": "sequence",
    "tiles": [
     {
-     "id": "e0",
-     "text": "Ben plants a seed.",
-     "picture": "flower"
-    },
-    {
      "id": "e1",
-     "text": "He waters it every day.",
-     "picture": "water"
+     "text": "He eats it on top of a tree."
     },
     {
      "id": "e2",
-     "text": "A small leaf comes out.",
-     "picture": "leaf"
+     "text": "A small bird flies by with a rat."
     },
     {
      "id": "e3",
-     "text": "The plant grows tall.",
-     "picture": "tree"
+     "text": "The crow chases the small bird."
+    }
+   ],
+   "answer": "e1|e2|e3",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Read the story again. What happened first?",
+   "explain": "First: He eats it on top of a tree. Next: A small bird flies by with a rat. Last: The crow chases the small bird.",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-crow-3",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2b",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "passage": "fs-crow",
+   "prompt": "What happened first, next and last? Put the story in order.",
+   "tts_text": "What happened first, next and last? Put the story in order.",
+   "variant": "sequence",
+   "tiles": [
+    {
+     "id": "e2",
+     "text": "A small bird flies by with a rat."
+    },
+    {
+     "id": "e3",
+     "text": "The crow chases the small bird."
     },
     {
      "id": "e4",
-     "text": "A red flower opens.",
-     "picture": "flower"
+     "text": "A hawk takes the meat."
+    }
+   ],
+   "answer": "e2|e3|e4",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Read the story again. What happened first?",
+   "explain": "First: A small bird flies by with a rat. Next: The crow chases the small bird. Last: A hawk takes the meat.",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-crow-4",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2b",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "passage": "fs-crow",
+   "prompt": "What happened first, next and last? Put the story in order.",
+   "tts_text": "What happened first, next and last? Put the story in order.",
+   "variant": "sequence",
+   "tiles": [
+    {
+     "id": "e3",
+     "text": "The crow chases the small bird."
+    },
+    {
+     "id": "e4",
+     "text": "A hawk takes the meat."
+    },
+    {
+     "id": "e5",
+     "text": "Now the crow has nothing to eat."
+    }
+   ],
+   "answer": "e3|e4|e5",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Read the story again. What happened first?",
+   "explain": "First: The crow chases the small bird. Next: A hawk takes the meat. Last: Now the crow has nothing to eat.",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-crow-5",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2b",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "passage": "fs-crow",
+   "prompt": "What happened first, next and last? Put the story in order.",
+   "tts_text": "What happened first, next and last? Put the story in order.",
+   "variant": "sequence",
+   "tiles": [
+    {
+     "id": "e0",
+     "text": "A crow finds some meat."
+    },
+    {
+     "id": "e2",
+     "text": "A small bird flies by with a rat."
+    },
+    {
+     "id": "e4",
+     "text": "A hawk takes the meat."
+    }
+   ],
+   "answer": "e0|e2|e4",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Read the story again. What happened first?",
+   "explain": "First: A crow finds some meat. Next: A small bird flies by with a rat. Last: A hawk takes the meat.",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-crow-6",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2b",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "passage": "fs-crow",
+   "prompt": "What happened first, next and last? Put the story in order.",
+   "tts_text": "What happened first, next and last? Put the story in order.",
+   "variant": "sequence",
+   "tiles": [
+    {
+     "id": "e1",
+     "text": "He eats it on top of a tree."
+    },
+    {
+     "id": "e3",
+     "text": "The crow chases the small bird."
+    },
+    {
+     "id": "e5",
+     "text": "Now the crow has nothing to eat."
+    }
+   ],
+   "answer": "e1|e3|e5",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Read the story again. What happened first?",
+   "explain": "First: He eats it on top of a tree. Next: The crow chases the small bird. Last: Now the crow has nothing to eat.",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-crow-7",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2b",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "passage": "fs-crow",
+   "prompt": "What happened first, next and last? Put the story in order.",
+   "tts_text": "What happened first, next and last? Put the story in order.",
+   "variant": "sequence",
+   "tiles": [
+    {
+     "id": "e0",
+     "text": "A crow finds some meat."
+    },
+    {
+     "id": "e1",
+     "text": "He eats it on top of a tree."
+    },
+    {
+     "id": "e2",
+     "text": "A small bird flies by with a rat."
+    },
+    {
+     "id": "e3",
+     "text": "The crow chases the small bird."
+    }
+   ],
+   "answer": "e0|e1|e2|e3",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Read the story again. What happened first?",
+   "explain": "First: A crow finds some meat. Next: He eats it on top of a tree. Then: A small bird flies by with a rat. Last: The crow chases the small bird.",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-crow-8",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2b",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "passage": "fs-crow",
+   "prompt": "What happened first, next and last? Put the story in order.",
+   "tts_text": "What happened first, next and last? Put the story in order.",
+   "variant": "sequence",
+   "tiles": [
+    {
+     "id": "e2",
+     "text": "A small bird flies by with a rat."
+    },
+    {
+     "id": "e3",
+     "text": "The crow chases the small bird."
+    },
+    {
+     "id": "e4",
+     "text": "A hawk takes the meat."
+    },
+    {
+     "id": "e5",
+     "text": "Now the crow has nothing to eat."
+    }
+   ],
+   "answer": "e2|e3|e4|e5",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Read the story again. What happened first?",
+   "explain": "First: A small bird flies by with a rat. Next: The crow chases the small bird. Then: A hawk takes the meat. Last: Now the crow has nothing to eat.",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-crow-9",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2b",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "passage": "fs-crow",
+   "prompt": "What happened first, next and last? Put the story in order.",
+   "tts_text": "What happened first, next and last? Put the story in order.",
+   "variant": "sequence",
+   "tiles": [
+    {
+     "id": "e0",
+     "text": "A crow finds some meat."
+    },
+    {
+     "id": "e2",
+     "text": "A small bird flies by with a rat."
+    },
+    {
+     "id": "e3",
+     "text": "The crow chases the small bird."
+    },
+    {
+     "id": "e5",
+     "text": "Now the crow has nothing to eat."
+    }
+   ],
+   "answer": "e0|e2|e3|e5",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Read the story again. What happened first?",
+   "explain": "First: A crow finds some meat. Next: A small bird flies by with a rat. Then: The crow chases the small bird. Last: Now the crow has nothing to eat.",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-crow-10",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2b",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "passage": "fs-crow",
+   "prompt": "What happened first, next and last? Put the story in order.",
+   "tts_text": "What happened first, next and last? Put the story in order.",
+   "variant": "sequence",
+   "tiles": [
+    {
+     "id": "e0",
+     "text": "A crow finds some meat."
+    },
+    {
+     "id": "e1",
+     "text": "He eats it on top of a tree."
+    },
+    {
+     "id": "e2",
+     "text": "A small bird flies by with a rat."
+    },
+    {
+     "id": "e3",
+     "text": "The crow chases the small bird."
+    },
+    {
+     "id": "e4",
+     "text": "A hawk takes the meat."
     }
    ],
    "answer": "e0|e1|e2|e3|e4",
-   "hint": "What happened first?",
-   "explain": "Ben plants a seed. He waters it every day. A small leaf comes out. The plant grows tall. A red flower opens.",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Read the story again. What happened first?",
+   "explain": "First: A crow finds some meat. Next: He eats it on top of a tree. Then: A small bird flies by with a rat. After that: The crow chases the small bird. Last: A hawk takes the meat.",
    "difficulty": 3
   },
   {
-   "id": "xe-sl4-02",
+   "id": "fs-crow-11",
    "sub_skill": "literal_comprehension",
    "level": 4,
    "competency": "RL1CAT-I-2b",
    "language": "en-placeholder",
    "task_type": "order_tiles",
-   "prompt": "Put the story in order.",
-   "tts_text": "Put the story in order.",
-   "recovery": false,
-   "tier": 1,
+   "passage": "fs-crow",
+   "prompt": "What happened first, next and last? Put the story in order.",
+   "tts_text": "What happened first, next and last? Put the story in order.",
    "variant": "sequence",
    "tiles": [
     {
-     "id": "e0",
-     "text": "Ana is hungry."
-    },
-    {
      "id": "e1",
-     "text": "She takes a banana.",
-     "picture": "banana"
+     "text": "He eats it on top of a tree."
     },
     {
      "id": "e2",
-     "text": "She peels the banana.",
-     "picture": "banana"
+     "text": "A small bird flies by with a rat."
     },
     {
      "id": "e3",
-     "text": "She eats it all."
+     "text": "The crow chases the small bird."
     },
     {
      "id": "e4",
-     "text": "She throws the peel in the bin."
+     "text": "A hawk takes the meat."
+    },
+    {
+     "id": "e5",
+     "text": "Now the crow has nothing to eat."
     }
    ],
-   "answer": "e0|e1|e2|e3|e4",
-   "hint": "What happened first?",
-   "explain": "Ana is hungry. She takes a banana. She peels the banana. She eats it all. She throws the peel in the bin.",
-   "difficulty": 3
-  },
-  {
-   "id": "xe-sl4-03",
-   "sub_skill": "literal_comprehension",
-   "level": 4,
-   "competency": "RL1CAT-I-2b",
-   "language": "en-placeholder",
-   "task_type": "order_tiles",
-   "prompt": "Put the story in order.",
-   "tts_text": "Put the story in order.",
+   "answer": "e1|e2|e3|e4|e5",
    "recovery": false,
    "tier": 1,
-   "variant": "sequence",
-   "tiles": [
-    {
-     "id": "e0",
-     "text": "The hen lays an egg.",
-     "picture": "hen"
-    },
-    {
-     "id": "e1",
-     "text": "The egg gets warm."
-    },
-    {
-     "id": "e2",
-     "text": "The egg cracks."
-    },
-    {
-     "id": "e3",
-     "text": "A chick comes out.",
-     "picture": "bird"
-    },
-    {
-     "id": "e4",
-     "text": "The chick walks with the hen.",
-     "picture": "hen"
-    }
-   ],
-   "answer": "e0|e1|e2|e3|e4",
-   "hint": "What happened first?",
-   "explain": "The hen lays an egg. The egg gets warm. The egg cracks. A chick comes out. The chick walks with the hen.",
+   "hint": "Read the story again. What happened first?",
+   "explain": "First: He eats it on top of a tree. Next: A small bird flies by with a rat. Then: The crow chases the small bird. After that: A hawk takes the meat. Last: Now the crow has nothing to eat.",
    "difficulty": 3
   },
   {
@@ -3627,728 +3608,6 @@
    "difficulty": 3
   },
   {
-   "id": "e4-lc01-e",
-   "sub_skill": "literal_comprehension",
-   "level": 4,
-   "competency": "RL1CAT-I-3a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "What is a balangay?",
-   "tts_text": "What is a balangay?",
-   "answer": "boat",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e4-boat",
-   "choices": [
-    {
-     "id": "boat",
-     "label": "a big wooden boat",
-     "picture": "boat"
-    },
-    {
-     "id": "fish",
-     "label": "a kind of fish",
-     "picture": "fish"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: a big wooden boat.",
-   "base": "e4-lc01",
-   "difficulty": 1
-  },
-  {
-   "id": "e4-lc01-h",
-   "sub_skill": "literal_comprehension",
-   "level": 4,
-   "competency": "RL1CAT-I-3a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "What is a balangay?",
-   "tts_text": "What is a balangay?",
-   "answer": "boat",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e4-boat",
-   "choices": [
-    {
-     "id": "boat",
-     "label": "a big wooden boat",
-     "picture": "boat"
-    },
-    {
-     "id": "sea",
-     "label": "at the sea"
-    },
-    {
-     "id": "fish",
-     "label": "a kind of fish",
-     "picture": "fish"
-    },
-    {
-     "id": "house",
-     "label": "a small house",
-     "picture": "house"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: a big wooden boat.",
-   "base": "e4-lc01",
-   "difficulty": 3
-  },
-  {
-   "id": "e4-lc02-e",
-   "sub_skill": "literal_comprehension",
-   "level": 4,
-   "competency": "RL1CAT-I-3a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "What did people carry to trade?",
-   "tts_text": "What did people carry to trade?",
-   "answer": "rice",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e4-boat",
-   "choices": [
-    {
-     "id": "rice",
-     "label": "rice, fish and pots"
-    },
-    {
-     "id": "books",
-     "label": "books and pencils"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: rice, fish and pots.",
-   "base": "e4-lc02",
-   "difficulty": 1
-  },
-  {
-   "id": "e4-lc02-h",
-   "sub_skill": "literal_comprehension",
-   "level": 4,
-   "competency": "RL1CAT-I-3a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "What did people carry to trade?",
-   "tts_text": "What did people carry to trade?",
-   "answer": "rice",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e4-boat",
-   "choices": [
-    {
-     "id": "rice",
-     "label": "rice, fish and pots"
-    },
-    {
-     "id": "books",
-     "label": "books and pencils"
-    },
-    {
-     "id": "sea",
-     "label": "at the sea"
-    },
-    {
-     "id": "cars",
-     "label": "cars and buses"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: rice, fish and pots.",
-   "base": "e4-lc02",
-   "difficulty": 3
-  },
-  {
-   "id": "e4-lc03-e",
-   "sub_skill": "literal_comprehension",
-   "level": 4,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Where does Ana see the old balangay?",
-   "tts_text": "Where does Ana see the old balangay?",
-   "answer": "museum",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e4-boat",
-   "choices": [
-    {
-     "id": "museum",
-     "label": "at the museum"
-    },
-    {
-     "id": "home",
-     "label": "at home"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: at the museum.",
-   "base": "e4-lc03",
-   "difficulty": 1
-  },
-  {
-   "id": "e4-lc03-h",
-   "sub_skill": "literal_comprehension",
-   "level": 4,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Where does Ana see the old balangay?",
-   "tts_text": "Where does Ana see the old balangay?",
-   "answer": "museum",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e4-boat",
-   "choices": [
-    {
-     "id": "fish",
-     "label": "a kind of fish",
-     "picture": "fish"
-    },
-    {
-     "id": "sea",
-     "label": "at the sea"
-    },
-    {
-     "id": "home",
-     "label": "at home"
-    },
-    {
-     "id": "museum",
-     "label": "at the museum"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: at the museum.",
-   "base": "e4-lc03",
-   "difficulty": 3
-  },
-  {
-   "id": "e4-lc04-e",
-   "sub_skill": "literal_comprehension",
-   "level": 4,
-   "competency": "RL1CAT-I-2c",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "How does the teacher feel about the town's story?",
-   "tts_text": "How does the teacher feel about the town's story?",
-   "answer": "proud",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e4-boat",
-   "choices": [
-    {
-     "id": "proud",
-     "label": "proud"
-    },
-    {
-     "id": "bored",
-     "label": "bored"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: proud.",
-   "base": "e4-lc04",
-   "difficulty": 1
-  },
-  {
-   "id": "e4-lc04-h",
-   "sub_skill": "literal_comprehension",
-   "level": 4,
-   "competency": "RL1CAT-I-2c",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "How does the teacher feel about the town's story?",
-   "tts_text": "How does the teacher feel about the town's story?",
-   "answer": "proud",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e4-boat",
-   "choices": [
-    {
-     "id": "bored",
-     "label": "bored"
-    },
-    {
-     "id": "scared",
-     "label": "scared"
-    },
-    {
-     "id": "proud",
-     "label": "proud"
-    },
-    {
-     "id": "sea",
-     "label": "at the sea"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: proud.",
-   "base": "e4-lc04",
-   "difficulty": 3
-  },
-  {
-   "id": "e4-lc05-e",
-   "sub_skill": "literal_comprehension",
-   "level": 4,
-   "competency": "RL1CAT-I-2f",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Why did Paolo and his sister run home?",
-   "tts_text": "Why did Paolo and his sister run home?",
-   "answer": "rain",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e4-rain",
-   "choices": [
-    {
-     "id": "rain",
-     "label": "The rain began to fall."
-    },
-    {
-     "id": "dog",
-     "label": "A dog chased them."
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: The rain began to fall..",
-   "base": "e4-lc05",
-   "difficulty": 1
-  },
-  {
-   "id": "e4-lc05-h",
-   "sub_skill": "literal_comprehension",
-   "level": 4,
-   "competency": "RL1CAT-I-2f",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Why did Paolo and his sister run home?",
-   "tts_text": "Why did Paolo and his sister run home?",
-   "answer": "rain",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e4-rain",
-   "choices": [
-    {
-     "id": "moon",
-     "label": "the moon"
-    },
-    {
-     "id": "rain",
-     "label": "The rain began to fall."
-    },
-    {
-     "id": "food",
-     "label": "They were hungry."
-    },
-    {
-     "id": "dog",
-     "label": "A dog chased them."
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: The rain began to fall..",
-   "base": "e4-lc05",
-   "difficulty": 3
-  },
-  {
-   "id": "e4-lc06-e",
-   "sub_skill": "literal_comprehension",
-   "level": 4,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "What did Mother give them?",
-   "tts_text": "What did Mother give them?",
-   "answer": "soup",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e4-rain",
-   "choices": [
-    {
-     "id": "soup",
-     "label": "dry clothes and warm soup"
-    },
-    {
-     "id": "ball",
-     "label": "a new ball"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: dry clothes and warm soup.",
-   "base": "e4-lc06",
-   "difficulty": 1
-  },
-  {
-   "id": "e4-lc06-h",
-   "sub_skill": "literal_comprehension",
-   "level": 4,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "What did Mother give them?",
-   "tts_text": "What did Mother give them?",
-   "answer": "soup",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e4-rain",
-   "choices": [
-    {
-     "id": "dog",
-     "label": "A dog chased them."
-    },
-    {
-     "id": "ball",
-     "label": "a new ball"
-    },
-    {
-     "id": "soup",
-     "label": "dry clothes and warm soup"
-    },
-    {
-     "id": "cake",
-     "label": "a big cake"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: dry clothes and warm soup.",
-   "base": "e4-lc06",
-   "difficulty": 3
-  },
-  {
-   "id": "e4-lc07-e",
-   "sub_skill": "literal_comprehension",
-   "level": 4,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "What did they see after the rain?",
-   "tts_text": "What did they see after the rain?",
-   "answer": "rainbow",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e4-rain",
-   "choices": [
-    {
-     "id": "rainbow",
-     "label": "a rainbow"
-    },
-    {
-     "id": "moon",
-     "label": "the moon"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: a rainbow.",
-   "base": "e4-lc07",
-   "difficulty": 1
-  },
-  {
-   "id": "e4-lc07-h",
-   "sub_skill": "literal_comprehension",
-   "level": 4,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "What did they see after the rain?",
-   "tts_text": "What did they see after the rain?",
-   "answer": "rainbow",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e4-rain",
-   "choices": [
-    {
-     "id": "moon",
-     "label": "the moon"
-    },
-    {
-     "id": "rainbow",
-     "label": "a rainbow"
-    },
-    {
-     "id": "dog",
-     "label": "A dog chased them."
-    },
-    {
-     "id": "snow",
-     "label": "snow"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: a rainbow.",
-   "base": "e4-lc07",
-   "difficulty": 3
-  },
-  {
-   "id": "e4-lc09-e",
-   "sub_skill": "literal_comprehension",
-   "level": 4,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "What seed does the child plant?",
-   "tts_text": "What seed does the child plant?",
-   "answer": "pumpkin",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e4-garden",
-   "choices": [
-    {
-     "id": "pumpkin",
-     "picture": "pumpkin",
-     "say": "pumpkin"
-    },
-    {
-     "id": "corn",
-     "picture": "corn",
-     "say": "corn"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: pumpkin.",
-   "base": "e4-lc09",
-   "difficulty": 1
-  },
-  {
-   "id": "e4-lc09-h",
-   "sub_skill": "literal_comprehension",
-   "level": 4,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "What seed does the child plant?",
-   "tts_text": "What seed does the child plant?",
-   "answer": "pumpkin",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e4-garden",
-   "choices": [
-    {
-     "id": "proud",
-     "label": "proud"
-    },
-    {
-     "id": "mango",
-     "picture": "mango",
-     "say": "mango"
-    },
-    {
-     "id": "corn",
-     "picture": "corn",
-     "say": "corn"
-    },
-    {
-     "id": "pumpkin",
-     "picture": "pumpkin",
-     "say": "pumpkin"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: pumpkin.",
-   "base": "e4-lc09",
-   "difficulty": 3
-  },
-  {
-   "id": "e4-lc10-e",
-   "sub_skill": "literal_comprehension",
-   "level": 4,
-   "competency": "RL1CAT-I-2b",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "What comes out first?",
-   "tts_text": "What comes out first?",
-   "answer": "leaf",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e4-garden",
-   "choices": [
-    {
-     "id": "leaf",
-     "picture": "leaf",
-     "say": "leaf"
-    },
-    {
-     "id": "flower",
-     "picture": "flower",
-     "say": "flower"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: leaf.",
-   "base": "e4-lc10",
-   "difficulty": 1
-  },
-  {
-   "id": "e4-lc10-h",
-   "sub_skill": "literal_comprehension",
-   "level": 4,
-   "competency": "RL1CAT-I-2b",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "What comes out first?",
-   "tts_text": "What comes out first?",
-   "answer": "leaf",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e4-garden",
-   "choices": [
-    {
-     "id": "toys",
-     "label": "toys and games"
-    },
-    {
-     "id": "flower",
-     "picture": "flower",
-     "say": "flower"
-    },
-    {
-     "id": "leaf",
-     "picture": "leaf",
-     "say": "leaf"
-    },
-    {
-     "id": "pumpkin",
-     "picture": "pumpkin",
-     "say": "pumpkin"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: leaf.",
-   "base": "e4-lc10",
-   "difficulty": 3
-  },
-  {
-   "id": "e4-lc11-e",
-   "sub_skill": "literal_comprehension",
-   "level": 4,
-   "competency": "RL1CAT-I-2c",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "How does the child feel at the end?",
-   "tts_text": "How does the child feel at the end?",
-   "answer": "proud",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e4-garden",
-   "choices": [
-    {
-     "id": "proud",
-     "label": "proud"
-    },
-    {
-     "id": "angry",
-     "label": "angry"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: proud.",
-   "base": "e4-lc11",
-   "difficulty": 1
-  },
-  {
-   "id": "e4-lc11-h",
-   "sub_skill": "literal_comprehension",
-   "level": 4,
-   "competency": "RL1CAT-I-2c",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "How does the child feel at the end?",
-   "tts_text": "How does the child feel at the end?",
-   "answer": "proud",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e4-garden",
-   "choices": [
-    {
-     "id": "angry",
-     "label": "angry"
-    },
-    {
-     "id": "sleepy",
-     "label": "sleepy"
-    },
-    {
-     "id": "proud",
-     "label": "proud"
-    },
-    {
-     "id": "pumpkin",
-     "picture": "pumpkin",
-     "say": "pumpkin"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: proud.",
-   "base": "e4-lc11",
-   "difficulty": 3
-  },
-  {
-   "id": "e4-lc12-e",
-   "sub_skill": "literal_comprehension",
-   "level": 4,
-   "competency": "RL1CAT-I-3b",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "What helps the plant grow?",
-   "tts_text": "What helps the plant grow?",
-   "answer": "water",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e4-garden",
-   "choices": [
-    {
-     "id": "water",
-     "label": "water every morning"
-    },
-    {
-     "id": "dark",
-     "label": "a dark box"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: water every morning.",
-   "base": "e4-lc12",
-   "difficulty": 1
-  },
-  {
-   "id": "e4-lc12-h",
-   "sub_skill": "literal_comprehension",
-   "level": 4,
-   "competency": "RL1CAT-I-3b",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "What helps the plant grow?",
-   "tts_text": "What helps the plant grow?",
-   "answer": "water",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e4-garden",
-   "choices": [
-    {
-     "id": "dark",
-     "label": "a dark box"
-    },
-    {
-     "id": "water",
-     "label": "water every morning"
-    },
-    {
-     "id": "leaf",
-     "picture": "leaf",
-     "say": "leaf"
-    },
-    {
-     "id": "toys",
-     "label": "toys and games"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: water every morning.",
-   "base": "e4-lc12",
-   "difficulty": 3
-  },
-  {
    "id": "xe-sd4-01-e",
    "sub_skill": "literal_comprehension",
    "level": 4,
@@ -4662,6 +3921,666 @@
    "hint": "Read each clue. Which one fits every clue?",
    "explain": "It is very small. It has a long tail.",
    "base": "xe-sd4-04",
+   "difficulty": 3
+  },
+  {
+   "id": "fs-hoof-1-e",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-hoof",
+   "prompt": "Who wants to be friends?",
+   "tts_text": "Who wants to be friends?",
+   "choices": [
+    {
+     "id": "the-turtle",
+     "label": "the turtle"
+    },
+    {
+     "id": "the-carabao",
+     "label": "the carabao"
+    }
+   ],
+   "answer": "the-turtle",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: A turtle wants to be friends with a carabao.",
+   "base": "fs-hoof-1",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-hoof-1-h",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-hoof",
+   "prompt": "Who wants to be friends?",
+   "tts_text": "Who wants to be friends?",
+   "choices": [
+    {
+     "id": "the-monkey",
+     "label": "the monkey"
+    },
+    {
+     "id": "the-turtle",
+     "label": "the turtle"
+    },
+    {
+     "id": "the-carabao",
+     "label": "the carabao"
+    },
+    {
+     "id": "two",
+     "label": "two"
+    }
+   ],
+   "answer": "the-turtle",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: A turtle wants to be friends with a carabao.",
+   "base": "fs-hoof-1",
+   "difficulty": 3
+  },
+  {
+   "id": "fs-hoof-2-e",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-hoof",
+   "prompt": "What does the carabao say to the turtle?",
+   "tts_text": "What does the carabao say to the turtle?",
+   "choices": [
+    {
+     "id": "you-are-too-big",
+     "label": "\"You are too big.\""
+    },
+    {
+     "id": "you-are-too-slow",
+     "label": "\"You are too slow.\""
+    }
+   ],
+   "answer": "you-are-too-slow",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"You are too slow,\" says the carabao.",
+   "base": "fs-hoof-2",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-hoof-2-h",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-hoof",
+   "prompt": "What does the carabao say to the turtle?",
+   "tts_text": "What does the carabao say to the turtle?",
+   "choices": [
+    {
+     "id": "stop",
+     "label": "\"Stop!\""
+    },
+    {
+     "id": "you-are-too-loud",
+     "label": "\"You are too loud.\""
+    },
+    {
+     "id": "you-are-too-big",
+     "label": "\"You are too big.\""
+    },
+    {
+     "id": "you-are-too-slow",
+     "label": "\"You are too slow.\""
+    }
+   ],
+   "answer": "you-are-too-slow",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"You are too slow,\" says the carabao.",
+   "base": "fs-hoof-2",
+   "difficulty": 3
+  },
+  {
+   "id": "fs-hoof-3-e",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2c",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-hoof",
+   "prompt": "How does the turtle feel then?",
+   "tts_text": "How does the turtle feel then?",
+   "choices": [
+    {
+     "id": "happy",
+     "label": "happy"
+    },
+    {
+     "id": "angry",
+     "label": "angry"
+    }
+   ],
+   "answer": "angry",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: The turtle gets angry.",
+   "base": "fs-hoof-3",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-hoof-3-h",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2c",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-hoof",
+   "prompt": "How does the turtle feel then?",
+   "tts_text": "How does the turtle feel then?",
+   "choices": [
+    {
+     "id": "happy",
+     "label": "happy"
+    },
+    {
+     "id": "sleepy",
+     "label": "sleepy"
+    },
+    {
+     "id": "two",
+     "label": "two"
+    },
+    {
+     "id": "angry",
+     "label": "angry"
+    }
+   ],
+   "answer": "angry",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: The turtle gets angry.",
+   "base": "fs-hoof-3",
+   "difficulty": 3
+  },
+  {
+   "id": "fs-hoof-4-e",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-hoof",
+   "prompt": "How many hills do they race over?",
+   "tts_text": "How many hills do they race over?",
+   "choices": [
+    {
+     "id": "seven",
+     "label": "seven"
+    },
+    {
+     "id": "three",
+     "label": "three"
+    }
+   ],
+   "answer": "seven",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"Let us race over seven hills!\"",
+   "base": "fs-hoof-4",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-hoof-4-h",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-hoof",
+   "prompt": "How many hills do they race over?",
+   "tts_text": "How many hills do they race over?",
+   "choices": [
+    {
+     "id": "seven",
+     "label": "seven"
+    },
+    {
+     "id": "three",
+     "label": "three"
+    },
+    {
+     "id": "sleepy",
+     "label": "sleepy"
+    },
+    {
+     "id": "two",
+     "label": "two"
+    }
+   ],
+   "answer": "seven",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"Let us race over seven hills!\"",
+   "base": "fs-hoof-4",
+   "difficulty": 3
+  },
+  {
+   "id": "fs-hoof-5-e",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-hoof",
+   "prompt": "How many days does the carabao ask for?",
+   "tts_text": "How many days does the carabao ask for?",
+   "choices": [
+    {
+     "id": "seven",
+     "label": "seven"
+    },
+    {
+     "id": "three",
+     "label": "three"
+    }
+   ],
+   "answer": "three",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: The carabao asks for three days to get ready.",
+   "base": "fs-hoof-5",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-hoof-5-h",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-hoof",
+   "prompt": "How many days does the carabao ask for?",
+   "tts_text": "How many days does the carabao ask for?",
+   "choices": [
+    {
+     "id": "the-hill",
+     "label": "the hill"
+    },
+    {
+     "id": "seven",
+     "label": "seven"
+    },
+    {
+     "id": "two",
+     "label": "two"
+    },
+    {
+     "id": "three",
+     "label": "three"
+    }
+   ],
+   "answer": "three",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: The carabao asks for three days to get ready.",
+   "base": "fs-hoof-5",
+   "difficulty": 3
+  },
+  {
+   "id": "fs-hoof-6-e",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2f",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-hoof",
+   "prompt": "How does the turtle win?",
+   "tts_text": "How does the turtle win?",
+   "choices": [
+    {
+     "id": "he-rides-on-the-carabao",
+     "label": "He rides on the carabao."
+    },
+    {
+     "id": "his-friends-wait-on-the-hills",
+     "label": "His friends wait on the hills."
+    }
+   ],
+   "answer": "his-friends-wait-on-the-hills",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: The turtle puts a turtle friend on top of each hill.",
+   "base": "fs-hoof-6",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-hoof-6-h",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2f",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-hoof",
+   "prompt": "How does the turtle win?",
+   "tts_text": "How does the turtle win?",
+   "choices": [
+    {
+     "id": "he-runs-very-fast",
+     "label": "He runs very fast."
+    },
+    {
+     "id": "his-friends-wait-on-the-hills",
+     "label": "His friends wait on the hills."
+    },
+    {
+     "id": "he-rides-on-the-carabao",
+     "label": "He rides on the carabao."
+    },
+    {
+     "id": "happy",
+     "label": "happy"
+    }
+   ],
+   "answer": "his-friends-wait-on-the-hills",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: The turtle puts a turtle friend on top of each hill.",
+   "base": "fs-hoof-6",
+   "difficulty": 3
+  },
+  {
+   "id": "fs-hoof-7-e",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-hoof",
+   "prompt": "What does a turtle shout at every hill?",
+   "tts_text": "What does a turtle shout at every hill?",
+   "choices": [
+    {
+     "id": "here-i-am",
+     "label": "\"Here I am!\""
+    },
+    {
+     "id": "run-faster",
+     "label": "\"Run faster!\""
+    }
+   ],
+   "answer": "here-i-am",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: But at every hill, a turtle shouts, \"Here I am!\"",
+   "base": "fs-hoof-7",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-hoof-7-h",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-hoof",
+   "prompt": "What does a turtle shout at every hill?",
+   "tts_text": "What does a turtle shout at every hill?",
+   "choices": [
+    {
+     "id": "here-i-am",
+     "label": "\"Here I am!\""
+    },
+    {
+     "id": "stop",
+     "label": "\"Stop!\""
+    },
+    {
+     "id": "you-are-too-big",
+     "label": "\"You are too big.\""
+    },
+    {
+     "id": "run-faster",
+     "label": "\"Run faster!\""
+    }
+   ],
+   "answer": "here-i-am",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: But at every hill, a turtle shouts, \"Here I am!\"",
+   "base": "fs-hoof-7",
+   "difficulty": 3
+  },
+  {
+   "id": "fs-hoof-8-e",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-hoof",
+   "prompt": "What does the carabao do at the seventh hill?",
+   "tts_text": "What does the carabao do at the seventh hill?",
+   "choices": [
+    {
+     "id": "he-goes-to-sleep",
+     "label": "He goes to sleep."
+    },
+    {
+     "id": "he-kicks-the-turtle",
+     "label": "He kicks the turtle."
+    }
+   ],
+   "answer": "he-kicks-the-turtle",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: At the seventh hill, the carabao gets angry and kicks the turtle.",
+   "base": "fs-hoof-8",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-hoof-8-h",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-hoof",
+   "prompt": "What does the carabao do at the seventh hill?",
+   "tts_text": "What does the carabao do at the seventh hill?",
+   "choices": [
+    {
+     "id": "he-goes-to-sleep",
+     "label": "He goes to sleep."
+    },
+    {
+     "id": "happy",
+     "label": "happy"
+    },
+    {
+     "id": "he-says-sorry",
+     "label": "He says sorry."
+    },
+    {
+     "id": "he-kicks-the-turtle",
+     "label": "He kicks the turtle."
+    }
+   ],
+   "answer": "he-kicks-the-turtle",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: At the seventh hill, the carabao gets angry and kicks the turtle.",
+   "base": "fs-hoof-8",
+   "difficulty": 3
+  },
+  {
+   "id": "fs-hoof-9-e",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2f",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-hoof",
+   "prompt": "Why does the turtle's shell not break?",
+   "tts_text": "Why does the turtle's shell not break?",
+   "choices": [
+    {
+     "id": "it-is-soft",
+     "label": "It is soft."
+    },
+    {
+     "id": "it-is-hard",
+     "label": "It is hard."
+    }
+   ],
+   "answer": "it-is-hard",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: The hard shell does not break.",
+   "base": "fs-hoof-9",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-hoof-9-h",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2f",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-hoof",
+   "prompt": "Why does the turtle's shell not break?",
+   "tts_text": "Why does the turtle's shell not break?",
+   "choices": [
+    {
+     "id": "it-is-wet",
+     "label": "It is wet."
+    },
+    {
+     "id": "two",
+     "label": "two"
+    },
+    {
+     "id": "it-is-soft",
+     "label": "It is soft."
+    },
+    {
+     "id": "it-is-hard",
+     "label": "It is hard."
+    }
+   ],
+   "answer": "it-is-hard",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: The hard shell does not break.",
+   "base": "fs-hoof-9",
+   "difficulty": 3
+  },
+  {
+   "id": "fs-hoof-10-e",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-hoof",
+   "prompt": "What splits in two?",
+   "tts_text": "What splits in two?",
+   "choices": [
+    {
+     "id": "the-carabao-s-hoof",
+     "label": "the carabao's hoof"
+    },
+    {
+     "id": "the-hill",
+     "label": "the hill"
+    }
+   ],
+   "answer": "the-carabao-s-hoof",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: But the carabao's hoof splits in two.",
+   "base": "fs-hoof-10",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-hoof-10-h",
+   "sub_skill": "literal_comprehension",
+   "level": 4,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-hoof",
+   "prompt": "What splits in two?",
+   "tts_text": "What splits in two?",
+   "choices": [
+    {
+     "id": "the-turtle-s-shell",
+     "label": "the turtle's shell"
+    },
+    {
+     "id": "two",
+     "label": "two"
+    },
+    {
+     "id": "the-hill",
+     "label": "the hill"
+    },
+    {
+     "id": "the-carabao-s-hoof",
+     "label": "the carabao's hoof"
+    }
+   ],
+   "answer": "the-carabao-s-hoof",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: But the carabao's hoof splits in two.",
+   "base": "fs-hoof-10",
    "difficulty": 3
   }
  ]

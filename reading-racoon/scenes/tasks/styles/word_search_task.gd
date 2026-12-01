@@ -68,7 +68,7 @@ func _tap(cell: Vector2i) -> void:
 		_picked.clear()
 	_picked.append(cell)
 	_style(_buttons[cell], Palette.MANGO)
-	pop()
+	pop("scratch")
 	var text := "".join(_picked.map(func(p): return str(_grid[p.x])[p.y]))
 	_word.text = text
 	if _picked.size() >= str(_item.answer).length():

@@ -410,6 +410,8 @@ Status key: 🔴 blocks coding · 🟡 decide during build · 📝 manuscript-on
 - The teacher re-interview (2026-11-27): the Advanced section reads English, the Regular section needs the mother tongue first.
 - **Decision:** [D-048](../../brain/decisions/D-048%20Two%20language%20tracks.md). Bridge track (as D-045) and English track, set per section on the dashboard with a per-learner override, fixed from the pre-test to the post-test.
 - **Open:** CVI per track; Chapter 4 analyses each section on its own; the English track's Levels 3-4 and its tests were written new (`tools/content-gen/english.py`).
+- **Changed (2026-12-01, in the game):** the child's language pick sets the track: English = the English track (all questions in English), Filipino or Bisaya = the Bridge track, also when changed later in Settings; still fixed from the pre-test to the post-test ([D-060](../../brain/decisions/D-060%20The%20picked%20language%20picks%20the%20track.md)). The game no longer takes the track from the server. **Decided (user, 2026-12-01):** keep the mid-study lock. The dashboard's track settings are removed; the learner page shows the track of the child's tests, and the research export has a `language_track` column.
+- **Manuscript to update:** where the track is assigned (the child's language pick, not the teacher).
 
 ### 47. The way-home story without videos ✅ DECIDED (2026-11-28)
 - **Decision:** [D-049](../../brain/decisions/D-049%20The%20way-home%20story%20as%20storybook%20pages.md). Storybook pages: the opening before the pre-test, a guardian at the end of each world (finish or skip line, then its charm on the buddy), the homecoming after Mount Mayapay.
@@ -422,8 +424,26 @@ Status key: 🔴 blocks coding · 🟡 decide during build · 📝 manuscript-on
 - **Decision:** [D-056](../../brain/decisions/D-056%20Easy%20medium%20and%20hard%20questions%20picked%20from%20mastery.md). Every lesson question has a difficulty 1-3; the lesson asks the one that fits the child's P(L) (under 0.45 easy, under 0.75 medium, else hard). Rules and sources: [07-curriculum-content.md](07-curriculum-content.md) "Difficulty inside a level".
 - **Open:** teachers review the new draft questions and the cut-offs; XP by difficulty or mastery; the teacher's per-skill L1-L5 grid.
 
+### 49. Real stories in the story lessons ✅ DECIDED (2026-11-30)
+- The user: the lessons that read a story should use real stories found online (Pinoy folk tales, everyday stories), with questions written for them, each lesson with its own, and nothing made up. The built-in Library books and Watch & Listen songs go too, since teachers upload those.
+- **Decision:** [D-058](../../brain/decisions/D-058%20Lesson%20stories%20are%20real%20Filipino%20folk%20tales.md). 16 folk tales from Fansler (1921) and Cole (1916), both public domain, retold in short Grade 1 sentences with their source named; 4 per story lesson (World 3 What Next, World 4 Story Detective, World 5 What Next and Story Detective), each lesson reading only its own.
+- **Changed (user, 2026-12-01):** one medium-length tale per story lesson, every question about it, and Story Shuffle orders its own tale's events with FIRST / NEXT / LAST cue tags (Una / Sunod / Huli). The story pop-up gets PLAY / STOP and stops its voice on CLOSE. See [D-061](../../brain/decisions/D-061%20One%20tale%20per%20story%20lesson%20with%20first%20next%20last%20cues.md).
+- **Open:** teachers check the Filipino retellings and questions; Practice's Story Shuffle and What Next mini-stories and the pre/post-test stories are still drafted ones; record the new voice lines (84).
+
 ### 50. Music and sound effects ✅ DECIDED (2026-12-01)
 - The user: add sound effects and background music to set the mood and make the game feel lively, from open-licence sources, credited; the recorded buddy voice must stay clear.
 - **Decision:** [D-059](../../brain/decisions/D-059%20Music%20and%20sound%20effects%20under%20the%20voice.md). CC0 music per screen and per world (Home, map, a loop for each of the 5 worlds, Practice, stories) and Kenney's CC0 sound effects; Voice, Music and SFX buses; music and sounds duck under the voice; a Music row in Settings. Credits in `reading-racoon/assets/audio/CREDITS.md`.
-- **Open:** the team listens on a phone and a laptop and swaps any track that feels wrong (picked from descriptions); whether Practice and lessons want music at all during phonics items; a Filipino-instrument track (rondalla, kulintang) if a CC0 one turns up.
+- **Changed (user, 2026-12-01):** lessons also play their world's sounds (birds, creek, chickens, waves, wind), Racoon's footsteps (grass, soil) and each game's own sounds (train, balloon, splash, crunch, lock, pencil, tiles), all under the voice. See D-059.
+- **Open:** the team listens on a phone and a laptop and swaps any track that feels wrong (picked from descriptions); whether Practice and lessons want music at all during phonics items; a Filipino-instrument track (rondalla, kulintang) if a CC0 one turns up; Practice rounds have no world sounds yet.
 - **Manuscript to update:** FR-20 (BGM and SFX are in), the Settings screen description (three volumes), and the asset credits appendix.
+
+### 51. Teacher site redesign ✅ DECIDED (2026-12-01)
+- The user asked to redesign the teacher dashboard. With the game's own Library books and songs gone, teacher uploads are the only content the children see, so the upload pages had to be easy to use.
+- **Decision:** [D-062](../../brain/decisions/D-062%20Teacher%20site%20redesign.md) (plan A, picked from before screenshots). The game's yellow, raccoon and Nunito; a side menu on laptops and a bottom bar on phones; real tabs on the class page; shorter learner rows; Add a book and Upload a video in four steps with a tablet preview for each page; Library cards and an empty state. Only the pages changed, and all 199 PHP tests pass.
+- **Open:** teachers try the book steps on a real phone; the admin portal keeps the old look (restyle it the same way?); the manuscript's dashboard screenshots need retaking.
+
+### 52. Books come in as a PDF ✅ DECIDED (2026-12-01)
+- The user: typing a book page by page is a hassle. Teachers should upload the PDF or paste a link and have it converted, questions should be optional, and the Library should read like a book (one page on a phone with zoom, two pages on a laptop). Approved from a clickable preview.
+- **Decision:** [D-063](../../brain/decisions/D-063%20Books%20come%20in%20as%20a%20PDF.md). The teacher's browser reads the PDF with PDF.js and turns each page into a picture; links go through a server fetch that only reaches public addresses; `full_pages` books show whole pages in the new game reader (BookPages) with zoom and swipe; up to 40 pages; questions optional; "Save and publish".
+- **Open:** check the live server's `post_max_size` (a 40-page book is up to about 16 MB); try a real StoryWeaver PDF and a real phone (pinch); a PDF book can't be read aloud.
+

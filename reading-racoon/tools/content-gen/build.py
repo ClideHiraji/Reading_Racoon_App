@@ -18,6 +18,7 @@ import random
 
 import english
 import fit_game
+import folk_stories
 import story
 from words import (ANCHORS, ANIMALS, CASES, COMPUTER, FACTS, LOOKALIKE, MOVERS, NEXT_STORIES, PIKO,
                    RHYMES_EN, SENTENCES, SEQUENCES, SIGHT, SPOT_WORDS, WORDS)
@@ -122,7 +123,7 @@ L = {
     "hop": {"en": "Help Racoon cross the river! Tap the rock with the word you hear.",
             "fil": "Tulungan si Racoon na tumawid sa ilog! Pindutin ang batong may salitang narinig mo.",
             "bis": "Tabangi si Racoon sa pagtabok sa suba! Pindota ang bato nga adunay pulong nga imong nadungog."},
-    "count_read": {"en": "Read the word. How many parts does %s have? One stone for each part.",
+    "count_read": {"en": "Read the word. How many syllables does %s have? One stone for each syllable.",
                    "fil": "Basahin ang salita. Ilang pantig mayroon ang %s? Isang bato sa bawat pantig.",
                    "bis": "Basaha ang pulong. Pila ka pantig ang %s? Usa ka bato sa matag pantig."},
     "basket": {"en": "Which one starts with this sound? Drop it in the basket.",
@@ -139,7 +140,7 @@ L = {
                   "bis": "Lukso sa bato nga ang hulagway nagsugod sa kini nga tingog."},
     "rhyme": {"en": "Which one rhymes with %s?", "fil": "Alin ang katugma ng %s?",
               "bis": "Asa ang katugma sa %s?"},
-    "count": {"en": "How many parts do you hear in %s? One stone for each part.",
+    "count": {"en": "How many syllables can you hear in %s? One stone for each syllable.",
               "fil": "Ilang pantig ang naririnig mo sa %s? Isang bato sa bawat pantig.",
               "bis": "Pila ka pantig ang imong madungog sa %s? Usa ka bato sa matag pantig."},
     "fish": {"en": "Catch the fish with the word you hear.", "fil": "Hulihin ang isdang may salitang narinig mo.",
@@ -154,13 +155,13 @@ L = {
              "bis": "Tuyoka aron mabuo ang pulong sa hulagway."},
     "catch": {"en": "Catch the word for the picture.", "fil": "Hulihin ang salita ng larawan.",
               "bis": "Saloa ang pulong sa hulagway."},
-    "train": {"en": "Hook the parts to make the word.", "fil": "Ikabit ang mga pantig para mabuo ang salita.",
+    "train": {"en": "Hook the syllables to make the word.", "fil": "Ikabit ang mga pantig para mabuo ang salita.",
               "bis": "Ikabit ang mga pantig aron mabuo ang pulong."},
     "piko": {"en": "Hop on the sound you hear.", "fil": "Lumukso sa pantig na narinig mo.",
              "bis": "Lukso sa pantig nga imong nadungog."},
-    "lock": {"en": "Turn the rings to make the word, then open the lock.",
-             "fil": "Paikutin ang mga gulong para mabuo ang salita, saka buksan ang kandado.",
-             "bis": "Tuyoka ang mga ligid aron mabuo ang pulong, unya ablihi ang kandado."},
+    "lock": {"en": "Find the right combination to make the word you hear. Then open the lock.",
+             "fil": "Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado.",
+             "bis": "Pangitaa ang sakto nga kombinasyon aron mabuo ang pulong nga imong nadungog. Unya ablihi ang kandado."},
     "bingo": {"en": "Find the word you hear and mark it.", "fil": "Hanapin at markahan ang salitang narinig mo.",
               "bis": "Pangitaa ug markahi ang pulong nga imong nadungog."},
     "jumble": {"en": "Put the letters in order to spell the word you hear.",
@@ -171,7 +172,9 @@ L = {
              "bis": "Basaha, unya buhata kini."},
     "detective": {"en": "Read the clues. %s", "fil": "Basahin ang mga palatandaan. %s",
                   "bis": "Basaha ang mga timailhan. %s"},
-    "shuffle": {"en": "Put the story in order.", "fil": "Ayusin ang kuwento.", "bis": "Hanaya ang sugilanon."},
+    "shuffle": {"en": "What happened first, next and last? Put the story in order.",
+                "fil": "Ano ang nangyari una, sunod at huli? Ayusin ang kuwento.",
+                "bis": "Unsa ang nahitabo una, sunod ug katapusan? Hanaya ang sugilanon."},
     "search": {"en": "Find the word in the letters.", "fil": "Hanapin ang salita sa mga titik.",
                "bis": "Pangitaa ang pulong sa mga letra."},
     "cross": {"en": "Fill in the words for the pictures.", "fil": "Punan ang mga salita ng mga larawan.",
@@ -188,12 +191,12 @@ L = {
     "starts": {"en": "%s starts with %s.", "fil": "Nagsisimula ang %s sa %s.", "bis": "Nagsugod ang %s sa %s."},
     "rhymes": {"en": "%s and %s end the same way.", "fil": "Magkatugma ang %s at %s.",
                "bis": "Magkatugma ang %s ug %s."},
-    "parts": {"en": "%s has %d parts: %s.", "fil": "Ang %s ay may %d pantig: %s.",
+    "parts": {"en": "%s has %d syllables: %s.", "fil": "Ang %s ay may %d pantig: %s.",
               "bis": "Ang %s adunay %d ka pantig: %s."},
     "first_h": {"en": "Say each word slowly. Listen to its first sound.",
                 "fil": "Sabihin nang dahan-dahan ang bawat salita. Pakinggan ang unang tunog.",
                 "bis": "Isulti hinay-hinay ang matag pulong. Paminawa ang unang tingog."},
-    "say_slow": {"en": "Say it slowly and clap for each part.", "fil": "Sabihin nang dahan-dahan at pumalakpak sa bawat pantig.",
+    "say_slow": {"en": "Say it slowly and clap for each syllable.", "fil": "Sabihin nang dahan-dahan at pumalakpak sa bawat pantig.",
                  "bis": "Isulti hinay-hinay ug pakpak sa matag pantig."},
 }
 
@@ -559,27 +562,6 @@ def i_next(pid, lang, story_row, level, rng):
 
 # --- Lesson items for the new styles -----------------------------------------------------
 
-# Five-event stories for the hard Story Shuffle questions (draft, for teacher review). (event, picture or None)
-LONG_STORIES = {
-    "en": [
-        [("Ben plants a seed.", "flower"), ("He waters it every day.", "water"), ("A small leaf comes out.", "leaf"),
-         ("The plant grows tall.", "tree"), ("A red flower opens.", "flower")],
-        [("Ana is hungry.", None), ("She takes a banana.", "banana"), ("She peels the banana.", "banana"),
-         ("She eats it all.", None), ("She throws the peel in the bin.", None)],
-        [("The hen lays an egg.", "hen"), ("The egg gets warm.", None), ("The egg cracks.", None),
-         ("A chick comes out.", "bird"), ("The chick walks with the hen.", "hen")],
-    ],
-    "fil": [
-        [("Nagtanim si Ben ng buto.", "flower"), ("Dinilig niya ito araw-araw.", "water"), ("May lumabas na maliit na dahon.", "leaf"),
-         ("Tumaas ang halaman.", "tree"), ("Namukadkad ang pulang bulaklak.", "flower")],
-        [("Gutom si Ana.", None), ("Kumuha siya ng saging.", "banana"), ("Binalatan niya ang saging.", "banana"),
-         ("Kinain niya ito lahat.", None), ("Itinapon niya ang balat sa basurahan.", None)],
-        [("Nangitlog ang inahin.", "hen"), ("Uminit ang itlog.", None), ("Nabasag ang itlog.", None),
-         ("Lumabas ang sisiw.", "bird"), ("Naglakad ang sisiw kasama ang inahin.", "hen")],
-    ],
-}
-
-
 def more_for_thin_lessons(track, lang, pre, anchors, movers):
     """More questions for the lessons that had fewer than 8, made easy to hard (fewer or more choices, longer
     words, more parts). Each block has its own random stream, so the other content stays the same."""
@@ -639,17 +621,6 @@ def more_for_thin_lessons(track, lang, pre, anchors, movers):
         out.append(i_search("%s-wx4-%02d" % (pre, k + 1), 4, l4, word(p, l4), 4, r, picture=p))
     for k, p in enumerate(pics_of(l4, lambda p: len(word(p, l4)) in (4, 5))[:3]):   # middle grids
         out.append(i_search("%s-wm4-%02d" % (pre, k + 1), 4, l4, word(p, l4), 5, r, picture=p))
-    # World 4 and 5, Story Shuffle: stories the lessons didn't use yet (3, 4 and 5 events)
-    seq4 = SEQUENCES["en" if l4 == "en" else "fil"]
-    for k in range(4):
-        out.append(i_shuffle("%s-sx4-%02d" % (pre, k + 1), 4, l4, seq4[k]))
-    for k in range(4):
-        out.append(i_shuffle("%s-sx5-%02d" % (pre, k + 1), 5, "en", SEQUENCES["en"][4 + k]))
-    # World 4 and 5, Story Shuffle: five-event stories, the hard ones (draft, for teacher review)
-    for k, ev in enumerate(LONG_STORIES["en" if l4 == "en" else "fil"]):
-        out.append(i_shuffle("%s-sl4-%02d" % (pre, k + 1), 4, l4, ev))
-    for k, ev in enumerate(LONG_STORIES["en"]):
-        out.append(i_shuffle("%s-sl5-%02d" % (pre, k + 1), 5, "en", ev))
     # World 5, Sentence Builder: short and long sentences
     for k, s in enumerate(SENTENCES[l5 if l5 in SENTENCES else "en"][44:48]):
         out.append(i_sentence("%s-sx5b-%02d" % (pre, k + 1), 5, l5, s))
@@ -714,9 +685,6 @@ def lesson_extras(track, rng):
     for k in range(4):
         c, s, clues = mystery(rng, 6)
         out.append(i_detective("%s-sd4-%02d" % (pre, k + 1), 4, l4, cases[k % len(cases)], c, s, clues))
-    seq = SEQUENCES["en" if l4 == "en" else "fil"]
-    for k in range(4):
-        out.append(i_shuffle("%s-ss4-%02d" % (pre, k + 1), 4, l4, seq[10 + k]))
     for k, p in enumerate(pics_of(l4, lambda p: 3 <= len(word(p, l4)) <= 6)[:6]):
         out.append(i_search("%s-ws4-%02d" % (pre, k + 1), 4, l4, word(p, l4), 6, rng, picture=p))
     if track == "english":
@@ -731,9 +699,6 @@ def lesson_extras(track, rng):
                 if it:
                     out.append(it)
                     k += 1
-    # Level 5: a few more Story Shuffles in English. Word Match now lives in World 3 (vocabulary, below).
-    for k in range(3):
-        out.append(i_shuffle("%s-ss5-%02d" % (pre, k + 1), 5, "en", SEQUENCES["en"][14 + k]))
     l5 = lang[5]
     sets = match_rounds(l5, 7, 4, 3, rng) + match_rounds(l5, 9, 4, 4, rng)   # drawn only to keep the shared seed
     l3m = lang[3]
@@ -1041,9 +1006,8 @@ def difficulty(it):
         v = it.get("variant")
         if v == "sentence":
             return 1 if k <= 4 else (2 if k <= 6 else 3)
-        if v == "sequence":   # 3 events easy, 4 medium, 4 with long sentences (over 6 words each) hard
-            words = sum(len(str(x.get("text", x) if isinstance(x, dict) else x).split()) for x in it["tiles"])
-            return 1 if k <= 3 else (3 if k >= 5 or words / k > 6 else 2)
+        if v == "sequence":   # 3 events easy, 4 medium, 5 hard
+            return 1 if k <= 3 else (2 if k == 4 else 3)
         if v == "letters":
             return {3: 1, 4: 2}.get(k, 3)
         return {2: 1, 3: 2}.get(k, 3)   # syllables
@@ -1188,12 +1152,23 @@ def build_track(track, rng):
         tests = {k: copy.deepcopy(v2[k + "test"]) for k in ("pre", "post")}
     else:
         items, passages, tests = english.track()
-    items = [it for it in items + lesson_extras(track, rng) if drawn(it)]
+    # Lesson stories are retold folk tales (folk_stories.py); the drafted ones and their questions stay out.
+    drafted = {pid for pid, p in passages.items() if int(p["level"]) >= 3}
+    items = [it for it in items if it.get("passage") not in drafted]
+    passages = {pid: p for pid, p in passages.items() if pid not in drafted}
+    # Story Shuffle in the lessons puts the events of its one tale in order (drafted v2 ones stay out).
+    items = [it for it in items + lesson_extras(track, rng) if it.get("variant") != "sequence"]
+    tales, tale_passages = folk_stories.lesson_items(track, TRACK_LANG[track], TAG, L["shuffle"])
+    items += tales
+    passages.update(tale_passages)
+    items = [it for it in items if drawn(it)]
     for it in items:
         it.pop("new", None)
         # Words, hints and explanations the game needs; the pilot's English items keep the game's own hints.
         if fit_game.lang_of(it) == "bis" or "tier" in it:
             fit_game.fit(it)
+        if it.get("task_type") == "combo_lock":   # one wording for every lock: find the combination for the word
+            it["prompt"] = it["tts_text"] = t("lock", fit_game.lang_of(it))
         unique_tiles(it)
     items = variants(items)
     for it in items:

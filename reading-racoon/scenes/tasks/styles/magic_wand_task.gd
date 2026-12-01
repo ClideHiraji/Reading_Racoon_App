@@ -86,6 +86,8 @@ func show_result(chosen: String, answer: String) -> void:
 		t.tween_property(_holder, "scale", Vector2(0.1, 0.1), 0.18)
 		t.tween_callback(_show_picture.bind(now))
 		t.tween_property(_holder, "scale", Vector2.ONE, 0.25).set_trans(Tween.TRANS_BACK)
+	if chosen == answer:
+		pop("sparkle")
 	var spark := Icons.picture_rect("sparkles", 90)
 	spark.position = Vector2(-50, -30)
 	_holder.add_child(spark)

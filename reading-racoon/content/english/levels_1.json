@@ -668,8 +668,8 @@
    "competency": "RL1PA-I-2",
    "language": "en-placeholder",
    "task_type": "tap_choice",
-   "prompt": "How many parts do you hear in ant? One stone for each part.",
-   "tts_text": "How many parts do you hear in ant? One stone for each part.",
+   "prompt": "How many syllables can you hear in ant? One stone for each syllable.",
+   "tts_text": "How many syllables can you hear in ant? One stone for each syllable.",
    "recovery": false,
    "tier": 1,
    "picture": "ant",
@@ -698,8 +698,8 @@
     }
    ],
    "answer": "1",
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Ant has 1 parts: ant.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Ant has 1 syllables: ant.",
    "difficulty": 1
   },
   {
@@ -709,8 +709,8 @@
    "competency": "RL1PA-I-2",
    "language": "en-placeholder",
    "task_type": "tap_choice",
-   "prompt": "How many parts do you hear in bag? One stone for each part.",
-   "tts_text": "How many parts do you hear in bag? One stone for each part.",
+   "prompt": "How many syllables can you hear in bag? One stone for each syllable.",
+   "tts_text": "How many syllables can you hear in bag? One stone for each syllable.",
    "recovery": false,
    "tier": 1,
    "picture": "bag",
@@ -739,8 +739,8 @@
     }
    ],
    "answer": "1",
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Bag has 1 parts: bag.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Bag has 1 syllables: bag.",
    "difficulty": 1
   },
   {
@@ -750,8 +750,8 @@
    "competency": "RL1PA-I-2",
    "language": "en-placeholder",
    "task_type": "tap_choice",
-   "prompt": "How many parts do you hear in bee? One stone for each part.",
-   "tts_text": "How many parts do you hear in bee? One stone for each part.",
+   "prompt": "How many syllables can you hear in bee? One stone for each syllable.",
+   "tts_text": "How many syllables can you hear in bee? One stone for each syllable.",
    "recovery": false,
    "tier": 1,
    "picture": "bee",
@@ -780,8 +780,8 @@
     }
    ],
    "answer": "1",
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Bee has 1 parts: bee.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Bee has 1 syllables: bee.",
    "difficulty": 1
   },
   {
@@ -791,8 +791,8 @@
    "competency": "RL1PA-I-2",
    "language": "en-placeholder",
    "task_type": "tap_choice",
-   "prompt": "How many parts do you hear in box? One stone for each part.",
-   "tts_text": "How many parts do you hear in box? One stone for each part.",
+   "prompt": "How many syllables can you hear in box? One stone for each syllable.",
+   "tts_text": "How many syllables can you hear in box? One stone for each syllable.",
    "recovery": false,
    "tier": 1,
    "picture": "box",
@@ -821,8 +821,8 @@
     }
    ],
    "answer": "1",
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Box has 1 parts: box.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Box has 1 syllables: box.",
    "difficulty": 1
   },
   {
@@ -832,8 +832,8 @@
    "competency": "RL1PA-I-2",
    "language": "en-placeholder",
    "task_type": "tap_choice",
-   "prompt": "How many parts do you hear in bus? One stone for each part.",
-   "tts_text": "How many parts do you hear in bus? One stone for each part.",
+   "prompt": "How many syllables can you hear in bus? One stone for each syllable.",
+   "tts_text": "How many syllables can you hear in bus? One stone for each syllable.",
    "recovery": false,
    "tier": 1,
    "picture": "bus",
@@ -862,8 +862,8 @@
     }
    ],
    "answer": "1",
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Bus has 1 parts: bus.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Bus has 1 syllables: bus.",
    "difficulty": 1
   },
   {
@@ -873,8 +873,8 @@
    "competency": "RL1PA-I-2",
    "language": "en-placeholder",
    "task_type": "tap_choice",
-   "prompt": "How many parts do you hear in car? One stone for each part.",
-   "tts_text": "How many parts do you hear in car? One stone for each part.",
+   "prompt": "How many syllables can you hear in car? One stone for each syllable.",
+   "tts_text": "How many syllables can you hear in car? One stone for each syllable.",
    "recovery": false,
    "tier": 1,
    "picture": "car",
@@ -903,8 +903,8 @@
     }
    ],
    "answer": "1",
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Car has 1 parts: car.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Car has 1 syllables: car.",
    "difficulty": 1
   },
   {
@@ -914,8 +914,8 @@
    "competency": "RL1PA-I-2",
    "language": "en-placeholder",
    "task_type": "tap_choice",
-   "prompt": "How many parts do you hear in cat? One stone for each part.",
-   "tts_text": "How many parts do you hear in cat? One stone for each part.",
+   "prompt": "How many syllables can you hear in cat? One stone for each syllable.",
+   "tts_text": "How many syllables can you hear in cat? One stone for each syllable.",
    "recovery": false,
    "tier": 1,
    "picture": "cat",
@@ -944,8 +944,8 @@
     }
    ],
    "answer": "1",
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Cat has 1 parts: cat.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Cat has 1 syllables: cat.",
    "difficulty": 1
   },
   {
@@ -955,8 +955,8 @@
    "competency": "RL1PA-I-2",
    "language": "en-placeholder",
    "task_type": "tap_choice",
-   "prompt": "How many parts do you hear in cow? One stone for each part.",
-   "tts_text": "How many parts do you hear in cow? One stone for each part.",
+   "prompt": "How many syllables can you hear in cow? One stone for each syllable.",
+   "tts_text": "How many syllables can you hear in cow? One stone for each syllable.",
    "recovery": false,
    "tier": 1,
    "picture": "cow",
@@ -985,8 +985,8 @@
     }
    ],
    "answer": "1",
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Cow has 1 parts: cow.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Cow has 1 syllables: cow.",
    "difficulty": 1
   },
   {
@@ -2585,7 +2585,7 @@
     }
    ],
    "answer": "cat",
-   "hint": "Say it slowly and clap for each part.",
+   "hint": "Say it slowly and clap for each syllable.",
    "explain": "Hat and cat end the same way.",
    "difficulty": 1
   },
@@ -2623,7 +2623,7 @@
     }
    ],
    "answer": "star",
-   "hint": "Say it slowly and clap for each part.",
+   "hint": "Say it slowly and clap for each syllable.",
    "explain": "Car and star end the same way.",
    "base": "xe-rp1-02",
    "difficulty": 2
@@ -2668,7 +2668,7 @@
     }
    ],
    "answer": "bee",
-   "hint": "Say it slowly and clap for each part.",
+   "hint": "Say it slowly and clap for each syllable.",
    "explain": "Tree and bee end the same way.",
    "difficulty": 3
   },
@@ -2700,7 +2700,7 @@
     }
    ],
    "answer": "goat",
-   "hint": "Say it slowly and clap for each part.",
+   "hint": "Say it slowly and clap for each syllable.",
    "explain": "Boat and goat end the same way.",
    "difficulty": 1
   },
@@ -2738,7 +2738,7 @@
     }
    ],
    "answer": "bear",
-   "hint": "Say it slowly and clap for each part.",
+   "hint": "Say it slowly and clap for each syllable.",
    "explain": "Pear and bear end the same way.",
    "base": "xe-rp1-05",
    "difficulty": 2
@@ -2783,7 +2783,7 @@
     }
    ],
    "answer": "house",
-   "hint": "Say it slowly and clap for each part.",
+   "hint": "Say it slowly and clap for each syllable.",
    "explain": "Mouse and house end the same way.",
    "difficulty": 3
   },
@@ -6763,7 +6763,7 @@
     }
    ],
    "answer": "star",
-   "hint": "Say it slowly and clap for each part.",
+   "hint": "Say it slowly and clap for each syllable.",
    "explain": "Car and star end the same way.",
    "base": "xe-rp1-02",
    "difficulty": 1
@@ -6808,7 +6808,7 @@
     }
    ],
    "answer": "star",
-   "hint": "Say it slowly and clap for each part.",
+   "hint": "Say it slowly and clap for each syllable.",
    "explain": "Car and star end the same way.",
    "base": "xe-rp1-02",
    "difficulty": 3
@@ -6841,7 +6841,7 @@
     }
    ],
    "answer": "bear",
-   "hint": "Say it slowly and clap for each part.",
+   "hint": "Say it slowly and clap for each syllable.",
    "explain": "Pear and bear end the same way.",
    "base": "xe-rp1-05",
    "difficulty": 1
@@ -6886,7 +6886,7 @@
     }
    ],
    "answer": "bear",
-   "hint": "Say it slowly and clap for each part.",
+   "hint": "Say it slowly and clap for each syllable.",
    "explain": "Pear and bear end the same way.",
    "base": "xe-rp1-05",
    "difficulty": 3

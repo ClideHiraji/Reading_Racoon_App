@@ -43,8 +43,25 @@ jingle, coins, page flip. They replace the beeps that `sfx.gd` made in code.
 - Picked from tags and descriptions (the agent can't hear): the team should listen and swap any track that
   feels wrong. A swap is one file in `assets/audio/music` plus its line in CREDITS.md.
 
+**Changed (user, 2026-12-01): lessons get their world's sounds and the games their own.** The user asked
+for sound inside the lessons, different in each world, footsteps on grass or soil, the train, tapping and more.
+- A fourth bus, Ambience (feeds Music, so the Music chip covers it), plays a lesson's background: World 1 birds
+  on the meadow and a creek on the riverbank, World 2 birds in the mango grove, World 3 chickens, World 4 waves
+  and a gull, World 5 wind. Lessons only. While Racoon talks it drops 25 dB (music 15 + 10 more), and the
+  water loops have their hiss over 5 kHz softened, so /s/, /sh/ and /f/ stay clear.
+- Footsteps when Racoon walks on (grass on the meadow and riverbank, soil on the grove path), and game sounds:
+  Syllable Train toots and chugs off, Feed the Buddy crunches, Rhyme Pop pops a real balloon, Fishing and River
+  Hop splash, Magic Wand sparkles, the Combination Lock clicks, Word Match, Word Search and Crossword scratch a
+  pencil, baskets and boxes thud, tiles tap when lifted and snap into slots.
+- Sources (CC0, OpenGameArt, Freesound previews and Kenney) in `reading-racoon/assets/audio/CREDITS.md`.
+
 **Rejected:** a separate Music autoload (needs a new line in `project.godot`, which keeps local-only changes);
 a sidechain compressor on the Music bus (how deep it ducks would depend on the voice's loudness and the Voice
-chip); nature ambience under lessons (water and wind noise mask the hissing sounds /s/, /sh/, /f/).
+chip). Nature ambience under lessons was rejected at first (water and wind mask /s/, /sh/, /f/) and then asked
+for: it ducks deeper than the music instead.
 
 Details: [[10-open-issues]]
+
+**Voice speed (2026-12-01):** recorded clips play slowed with the pitch kept: questions, stories, tests, words,
+sounds and hints at 75%, the buddy's chatter and menus at 85% (the user: "speed up a little, only questions,
+stories... need clear voices"). Set in the voice lab's `compress.py` (`TEMPO`, `TEMPO_TALK`).

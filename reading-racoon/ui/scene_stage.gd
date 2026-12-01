@@ -137,7 +137,18 @@ func stand(x: float, px := 0.0) -> Rect2:
 
 ## One walk on along the river: the scene scrolls one step while Racoon bobs in place.
 func walk(seconds := WALK_TIME) -> void:
+	_footsteps(seconds)
 	await slide(STEP[_shape()], seconds)
+
+
+## A footstep each time his bob lands (every 0.4 s, as in slide()): grass, or soil on the grove's path.
+func _footsteps(seconds: float) -> void:
+	var sfx := get_node_or_null("/root/Sfx")   # looked up: tests load this class without the autoloads
+	if sfx == null:
+		return
+	var ground := "step_soil" if scene == "grove" else "step_grass"
+	for i in maxi(1, int(seconds / 0.4)):
+		get_tree().create_timer(0.4 * (i + 1)).timeout.connect(sfx.play.bind(ground))
 
 
 ## Scrolls the scene by `art_px` (the art's pixels) in `seconds`; Racoon bobs as he walks.

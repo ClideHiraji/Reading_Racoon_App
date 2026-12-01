@@ -31,6 +31,9 @@ func _get_drag_data(at: Vector2) -> Variant:
 	holder.item_rect_changed.connect(_follow.bind(holder))
 	set_drag_preview(holder)
 	modulate.a = 0.0   # the tile is in the finger now, not in the tray
+	var sfx := get_node_or_null("/root/Sfx")   # a tap as it lifts (looked up: tests load this without autoloads)
+	if sfx:
+		sfx.play("tap")
 	return {"letter": letter}
 
 

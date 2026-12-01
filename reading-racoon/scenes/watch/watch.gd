@@ -1,6 +1,6 @@
 extends Control
-## Watch & Listen: songs and chants with Racoon, read-alongs of Library books,
-## and videos the teacher picked. No ads, no internet: videos play only once downloaded.
+## Watch & Listen: videos the teacher uploaded (the app ships none).
+## No ads, no internet: videos play only once downloaded.
 ## Each kind has its own icon and colour. Yellow is kept for Adventure.
 
 const KIND_ICONS := {"song": "speaker", "read_along": "book", "video": "play"}
@@ -29,7 +29,7 @@ func _ready() -> void:
 	scroll.add_child(_list)
 	_build()
 	_column.add_child(scroll)
-	var note := Kit.label("Only songs and videos your teacher picked. No ads.", 22, Palette.INK_SOFT)
+	var note := Kit.label("Only videos your teacher picked. No ads.", 22, Palette.INK_SOFT)
 	note.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	_column.add_child(note)
 	Speech.say(GameState.talk("watch_hello"))

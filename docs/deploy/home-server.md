@@ -85,6 +85,8 @@ powershell -ExecutionPolicy Bypass -File backend\ops\windows\install-tasks.ps1
 ```
 It registers `ReadingRacoon-Queue` and `ReadingRacoon-Scheduler`: they start at boot as SYSTEM and restart after any crash (`run-forever.ps1`, logs in `storage/logs/queue-work-*.log`, `schedule-work-*.log`).
 
+If Ollama is installed, it also registers `ReadingRacoon-Ollama`: `ollama serve` at boot as SYSTEM, using the models in your `%USERPROFILE%\.ollama\models` (open the admin PowerShell from the Windows account that pulled `qwen2.5:3b`). It stops any other `ollama.exe` server first so the task gets port 11434; the tray app can keep running. Check with `curl http://127.0.0.1:11434/api/version`. To update Ollama, stop the task first (`Stop-ScheduledTask ReadingRacoon-Ollama`), because a running server keeps `ollama.exe` locked, then start it again.
+
 ### 6. The tunnel (Cloudflare)
 This is how `readingracoon.me` was set up (2026-11-26): a tunnel managed from the Cloudflare dashboard, so the laptop needs no config file.
 

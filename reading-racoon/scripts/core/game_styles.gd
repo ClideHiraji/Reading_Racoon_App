@@ -24,7 +24,7 @@ const STYLES := {
 	"sound_baskets": {"name": "Sound Baskets", "line": "Drop the right picture in the basket",
 			"skill": "Sounds", "icon": "basket"},
 	"rhyme_pop": {"name": "Rhyme Pop", "line": "Pop the balloon that rhymes", "skill": "Sounds", "icon": "bee"},
-	"sound_boxes": {"name": "Sound Boxes", "line": "One stone for each part you hear",
+	"sound_boxes": {"name": "Sound Boxes", "line": "One stone for each syllable you hear",
 			"skill": "Sounds", "icon": "box"},
 	"fishing": {"name": "Fishing", "line": "Catch the fish with the right word", "skill": "Sounds",
 			"icon": "fish"},
@@ -35,11 +35,11 @@ const STYLES := {
 	"spin_words": {"name": "Spin the Words", "line": "Spin to make new words", "skill": "Letters",
 			"icon": "repeat"},
 	"word_catch": {"name": "Word Catch", "line": "Catch the word you hear", "skill": "Words", "icon": "hand"},
-	"syllable_train": {"name": "Syllable Train", "line": "Hook the parts to make a word",
+	"syllable_train": {"name": "Syllable Train", "line": "Hook the syllables to make a word",
 			"skill": "Letters", "icon": "bus"},
 	"jumble": {"name": "Letter Jumble", "line": "Put the letters in order to spell the word",
 			"skill": "Words", "icon": "pencil"},
-	"combo_lock": {"name": "Combination Lock", "line": "Turn the rings to open the lock",
+	"combo_lock": {"name": "Combination Lock", "line": "Find the right combination to make the word",
 			"skill": "Letters", "icon": "lock"},
 	"sentence_builder": {"name": "Sentence Builder", "line": "Put the words in order", "skill": "Reading",
 			"icon": "pencil"},
@@ -76,11 +76,15 @@ const TREE_FOOD := ["apple", "banana", "coconut", "mango", "pear", "grapes"]
 
 ## Lessons that ask only the questions written for their game (the item's "variant" is the game), so every
 ## question in the lesson, the rescue too, is worded for that game. The content generator makes them.
-const OWN_QUESTIONS := ["feed_buddy", "sound_baskets", "fishing", "river_hop"]
+## What Next and Story Detective each read their own folk tales (tools/content-gen/folk_stories.py).
+const OWN_QUESTIONS := ["feed_buddy", "sound_baskets", "fishing", "river_hop", "what_next", "story_detective"]
 
-## Styles that play on a walking riverside scene with Racoon inside the task (see SceneStage).
+## Styles that play on a walking scene with Racoon inside the task (see SceneStage). World 2 walks the mango
+## grove's soil path.
 const SCENES := {"feed_buddy": "meadow", "sound_baskets": "meadow", "rhyme_pop": "meadow",
-		"fishing": "riverbank", "river_hop": "riverbank"}
+		"fishing": "riverbank", "river_hop": "riverbank",
+		"sound_boxes": "grove", "magic_wand": "grove", "spin_words": "grove", "jumble": "grove",
+		"syllable_train": "grove"}
 
 
 static func info(style: String) -> Dictionary:

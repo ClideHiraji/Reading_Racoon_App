@@ -99,6 +99,7 @@ func picked(id: String) -> void:
 	await move_to(b, mouth - Vector2(0, _px() * 0.5), 0.0 if _dropped else 0.38, 0.7)   # a drag is already there
 	var t := b.create_tween().set_parallel()
 	t.tween_property(b, "position", mouth + Vector2(0, _basket.size.y * 0.2) - b.size / 2.0, 0.42)
+	t.tween_callback(pop.bind("drop")).set_delay(0.35)   # as it lands in the basket
 	t.tween_property(b, "scale", Vector2(0.3, 0.3), 0.42)
 	t.tween_property(b, "modulate:a", 0.0, 0.42)
 	await t.finished

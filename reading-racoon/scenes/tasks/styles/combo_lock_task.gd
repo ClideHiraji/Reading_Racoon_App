@@ -85,7 +85,7 @@ func _turn(ring: int, step: int) -> void:
 	var n: int = (_rings[ring] as Array).size()
 	_at[ring] = (_at[ring] + step + n) % n
 	_labels[ring].text = str(_rings[ring][_at[ring]])
-	pop()
+	pop("click")
 	_show_word()
 
 

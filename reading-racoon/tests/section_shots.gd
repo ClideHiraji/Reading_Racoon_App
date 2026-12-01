@@ -69,6 +69,10 @@ func _run() -> void:
 		await _shot("p%02d_%s" % [k, g.id])
 		k += 1
 
+	# The app ships no books or songs; sample ones stand in for teacher uploads.
+	var sample: Dictionary = JSON.parse_string(FileAccess.get_file_as_string("res://tests/fixtures/media.json"))
+	gs.media.books = sample.books
+	gs.media.watch = sample.items
 	await _open("res://scenes/library/library.tscn")
 	await _shot("l1_library")
 	gs.open_book = "bangka-ni-lolo"

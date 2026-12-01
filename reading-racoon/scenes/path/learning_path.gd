@@ -313,14 +313,21 @@ func _coins_popup(coins: int) -> void:
 	dim.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	add_child(dim)
 	var card := PanelContainer.new()
-	card.add_theme_stylebox_override("panel", _paper_box(Palette.CARD, 32, 8))
+	card.name = "ChestCard"
+	var box := _paper_box(Palette.CARD, 32, 8)
+	box.set_content_margin_all(36)   # the coins and OK keep off the card's edge
+	card.add_theme_stylebox_override("panel", box)
 	var col := VBoxContainer.new()
 	col.alignment = BoxContainer.ALIGNMENT_CENTER
-	col.add_theme_constant_override("separation", 14)
+	col.add_theme_constant_override("separation", 18)
 	card.add_child(col)
-	col.add_child(Icons.picture_rect("coins", 120.0))
+	var coins_pic := Icons.picture_rect("coins", 120.0)
+	coins_pic.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
+	col.add_child(coins_pic)
 	var l := _label(GameState.talk("path_treasure", [coins]), 40, Palette.INK, true)
 	l.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	# A wrapping label in a CenterContainer has no width of its own: give it one, or each word stacks.
+	l.custom_minimum_size.x = minf(480.0, get_viewport_rect().size.x - 160.0)
 	col.add_child(l)
 	var ok := ChunkyButton.new()
 	ok.text = "OK"

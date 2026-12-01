@@ -79,7 +79,7 @@ func _tap_word(i: int) -> void:
 		return
 	_sel_word = i
 	_glow()
-	pop()
+	pop("tap")
 	if _sel_pic != "":
 		_join(i, _sel_pic)
 
@@ -89,7 +89,7 @@ func _tap_pic(id: String) -> void:
 		return
 	_sel_pic = id
 	_glow()
-	pop()
+	pop("tap")
 	if _sel_word >= 0:
 		_join(_sel_word, id)
 
@@ -111,6 +111,7 @@ func _join(i: int, id: String) -> void:
 	_sel_pic = ""
 	_glow()
 	_lines.queue_redraw()
+	pop("scratch")   # the pencil line
 	if _links.size() == _pairs.size():
 		_locked = true
 		answered.emit(_current(), Time.get_ticks_msec() - _started)

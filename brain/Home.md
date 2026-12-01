@@ -75,6 +75,11 @@ Every decision, with status and whether it's saved to Graphify: ![[Decisions.bas
 - [[D-055 A lesson keeps to its game]]
 - [[D-056 Easy medium and hard questions picked from mastery]]
 - [[D-057 A free local model writes the teacher report]]
+- [[D-059 Music and sound effects under the voice]]
+- [[D-060 The picked language picks the track]]
+- [[D-061 One tale per story lesson with first next last cues]]
+- [[D-062 Teacher site redesign]]
+- [[D-063 Books come in as a PDF]]
 
 ## Still open (from [[10-open-issues]])
 - 🔴 **Before the final release: delete the developer menu** (issue 30). It's debug-build-only, but it must go: `reading-racoon/ui/dev_menu.gd` (and its `.uid`), its lines in `scripts/autoload/screen.gd`, and its check at the end of `tests/ui_smoke.gd`.

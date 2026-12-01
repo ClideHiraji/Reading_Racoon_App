@@ -26,7 +26,7 @@ static func hint(item: Dictionary) -> String:
 				"syllables":
 					var word := "".join(_keys(item))
 					return ("Sabihin nang dahan-dahan: %s. Aling bahagi ang nauuna?" if fil
-							else "Say %s slowly. Which part do you hear first?") % word
+							else "Say %s slowly. Which syllable do you hear first?") % word
 				"sequence":
 					return ("Ano ang unang nangyari sa kuwento? Doon ka magsimula." if fil
 							else "What happened first in the story? Start there.")

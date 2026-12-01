@@ -4,40 +4,14 @@
  "level": 3,
  "note": "Lesson items for level 3, bridge track (D-048). Draft for teacher review.",
  "passages": {
-  "p3-aso": {
-   "level": 3.0,
-   "language": "fil-placeholder",
-   "scene": "village",
-   "title": "Ang Aso ni Lito",
-   "text": "Si Lito ay may aso. Bantay ang pangalan ng aso. Maliit at puti si Bantay. Tuwing umaga, naglalaro sila sa bakuran ng bahay kubo. Isang araw, nawala ang bola ni Lito. Hinanap ito ni Bantay. Nakita ni Bantay ang bola sa ilalim ng puno. Masaya si Lito!"
-  },
-  "p3-ilog": {
-   "level": 3.0,
+  "fs-croc": {
+   "level": 3,
    "language": "fil-placeholder",
    "scene": "river",
-   "title": "Sa Ilog Agusan",
-   "text": "Sumakay si Ana at si Tatay sa bangka. Pumunta sila sa ilog Agusan. Mainit ang araw. Nakakita si Ana ng maraming isda. Naghulog si Tatay ng lambat. Nakahuli sila ng tatlong isda. Umuwi sila bago gumabi."
-  },
-  "p3-manok": {
-   "level": 3.0,
-   "language": "fil-placeholder",
-   "scene": "village",
-   "title": "Ang Manok ni Lola",
-   "text": "May pulang manok si Lola. Tuwing umaga, tumitilaok ang manok. Nagigising si Ben. Kumakain ang manok ng mais. Isang araw, nangitlog ang manok. Kinuha ni Ben ang itlog. Ibinigay niya ito kay Lola."
-  },
-  "p3-paaralan": {
-   "level": 3,
-   "language": "fil-placeholder",
-   "scene": "village",
-   "title": "Unang Araw sa Paaralan",
-   "text": "Unang araw ni Lea sa paaralan. Dala niya ang bagong lapis at kuwaderno. Bumati si Titser Ana, \"Magandang umaga!\" Umupo si Lea sa tabi ni Rey. Nagbahagi si Lea ng krayola kay Rey. Masaya si Lea pag-uwi."
-  },
-  "p3-kalabaw": {
-   "level": 3,
-   "language": "fil-placeholder",
-   "scene": "village",
-   "title": "Ang Kalabaw ni Tatay",
-   "text": "May kalabaw si Tatay. Ang pangalan nito ay Kalog. Tuwing umaga, tumutulong si Kalog sa bukid. Sa tanghali, naliligo ito sa putikan. Gustong-gusto ni Kalog ang damo. Mahal ni Nilo si Kalog."
+   "title": "Ang Matsing at ang Buwaya",
+   "text": "Gustong tumawid ng matsing sa ilog. Humingi siya ng tulong sa buwaya. \"Sumakay ka sa likod ko,\" sabi ng buwaya. Sa gitna ng ilog, tumawa ang buwaya. \"Kakainin ko ang atay mo!\" Sabi ng matsing, \"Naiwan ko ito sa puno ng makopa. Bumalik tayo.\" Pagdating sa pampang, umakyat sa puno ang matsing. \"Naloko ako!\" sabi ng buwaya.",
+   "source_url": "https://www.gutenberg.org/ebooks/8299",
+   "credit": "Retold from \"The Monkey and the Crocodile (Tagalog version)\" (told by Engracio Abasola, of Manila) in Dean S. Fansler, Filipino Popular Tales (1921)."
   }
  },
  "items": [
@@ -229,8 +203,8 @@
    "competency": "RL1PWS-II-4",
    "language": "fil-placeholder",
    "task_type": "combo_lock",
-   "prompt": "Buksan ang kandado: buuin ang salitang narinig mo.",
-   "tts_text": "Oso. Paikutin ang dalawang gulong para mabuo ang salitang oso.",
+   "prompt": "Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado.",
+   "tts_text": "Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado.",
    "picture": "bear",
    "answer": "o|so",
    "recovery": false,
@@ -274,8 +248,8 @@
    "competency": "RL1PWS-II-4",
    "language": "fil-placeholder",
    "task_type": "combo_lock",
-   "prompt": "Buksan ang kandado: buuin ang salitang narinig mo.",
-   "tts_text": "Pato. Paikutin ang dalawang gulong para mabuo ang salitang pato.",
+   "prompt": "Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado.",
+   "tts_text": "Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado.",
    "picture": "duck",
    "answer": "pa|to",
    "recovery": false,
@@ -874,502 +848,6 @@
    "difficulty": 1
   },
   {
-   "id": "lc3-01",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p3-aso",
-   "prompt": "Sino ang may aso?",
-   "tts_text": "Sino ang may aso?",
-   "choices": [
-    {
-     "id": "lito",
-     "label": "Si Lito"
-    },
-    {
-     "id": "bantay",
-     "label": "Si Bantay"
-    },
-    {
-     "id": "ana",
-     "label": "Si Ana"
-    }
-   ],
-   "answer": "lito",
-   "recovery": false,
-   "hint": "Pakinggan ang simula ng kuwento. Kanino ang aso?",
-   "explain": "Sabi sa kuwento: Si Lito ay may aso. Si Bantay ang aso.",
-   "tier": 1,
-   "base": "lc3-01",
-   "difficulty": 2
-  },
-  {
-   "id": "lc3-02",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p3-aso",
-   "prompt": "Ano ang nawala?",
-   "tts_text": "Ano ang nawala?",
-   "choices": [
-    {
-     "id": "bola",
-     "picture": "ball",
-     "say": "bola"
-    },
-    {
-     "id": "sumbrero",
-     "picture": "hat",
-     "say": "sumbrero"
-    },
-    {
-     "id": "libro",
-     "picture": "book",
-     "say": "libro"
-    }
-   ],
-   "answer": "bola",
-   "recovery": false,
-   "hint": "Ano ang hinanap ni Bantay para kay Lito?",
-   "explain": "Sabi sa kuwento: Isang araw, nawala ang bola ni Lito.",
-   "tier": 1,
-   "base": "lc3-02",
-   "difficulty": 2
-  },
-  {
-   "id": "lc3-03",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p3-aso",
-   "prompt": "Saan nakita ang bola?",
-   "tts_text": "Saan nakita ang bola?",
-   "choices": [
-    {
-     "id": "puno",
-     "picture": "tree",
-     "say": "sa ilalim ng puno"
-    },
-    {
-     "id": "bahay",
-     "picture": "house",
-     "say": "sa loob ng bahay"
-    },
-    {
-     "id": "ilog",
-     "picture": "waves",
-     "say": "sa tabi ng ilog"
-    }
-   ],
-   "answer": "puno",
-   "recovery": false,
-   "hint": "Saan nakita ni Bantay ang bola? Isipin ang malaking halaman.",
-   "explain": "Sabi sa kuwento: Nakita ni Bantay ang bola sa ilalim ng puno.",
-   "tier": 2,
-   "base": "lc3-03",
-   "difficulty": 2
-  },
-  {
-   "id": "lc3-04",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2b",
-   "language": "fil-placeholder",
-   "task_type": "order_tiles",
-   "variant": "sequence",
-   "passage": "p3-aso",
-   "prompt": "Ayusin ang kuwento.",
-   "tts_text": "Ano ang unang nangyari? Ayusin ang kuwento.",
-   "tiles": [
-    {
-     "id": "a",
-     "picture": "ball",
-     "say": "Nawala ang bola ni Lito.",
-     "text": "Nawala ang bola ni Lito."
-    },
-    {
-     "id": "b",
-     "picture": "dog",
-     "say": "Hinanap ni Bantay ang bola.",
-     "text": "Hinanap ni Bantay ang bola."
-    },
-    {
-     "id": "c",
-     "say": "Masaya si Lito!",
-     "text": "Masaya si Lito!"
-    }
-   ],
-   "answer": "a|b|c",
-   "recovery": false,
-   "tier": 2,
-   "hint": "Ano ang unang nangyari? Doon magsimula.",
-   "explain": "Una: Nawala ang bola ni Lito.",
-   "difficulty": 1
-  },
-  {
-   "id": "lc3-05",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p3-ilog",
-   "prompt": "Sino ang kasama ni Ana?",
-   "tts_text": "Sino ang kasama ni Ana?",
-   "choices": [
-    {
-     "id": "nanay",
-     "label": "Si Nanay"
-    },
-    {
-     "id": "tatay",
-     "label": "Si Tatay"
-    },
-    {
-     "id": "lito",
-     "label": "Si Lito"
-    }
-   ],
-   "answer": "tatay",
-   "recovery": false,
-   "hint": "Sino ang sumakay sa bangka kasama ni Ana?",
-   "explain": "Sabi sa kuwento: Sumakay si Ana at si Tatay sa bangka.",
-   "tier": 1,
-   "base": "lc3-05",
-   "difficulty": 2
-  },
-  {
-   "id": "lc3-06",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p3-ilog",
-   "prompt": "Saan sila pumunta?",
-   "tts_text": "Saan sila pumunta?",
-   "choices": [
-    {
-     "id": "ilog",
-     "picture": "waves",
-     "say": "sa ilog"
-    },
-    {
-     "id": "bundok",
-     "picture": "mountain",
-     "say": "sa bundok"
-    },
-    {
-     "id": "bahay",
-     "picture": "house",
-     "say": "sa bahay"
-    }
-   ],
-   "answer": "ilog",
-   "recovery": false,
-   "hint": "Nakasakay sila sa bangka. Saan dumadaan ang bangka?",
-   "explain": "Sabi sa kuwento: Pumunta sila sa ilog Agusan.",
-   "tier": 1,
-   "base": "lc3-06",
-   "difficulty": 2
-  },
-  {
-   "id": "lc3-07",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p3-ilog",
-   "prompt": "Ilang isda ang nahuli nila?",
-   "tts_text": "Ilang isda ang nahuli nila?",
-   "choices": [
-    {
-     "id": "1",
-     "picture": "fish",
-     "repeat": 1.0,
-     "say": "isa"
-    },
-    {
-     "id": "3",
-     "picture": "fish",
-     "repeat": 3.0,
-     "say": "tatlo"
-    },
-    {
-     "id": "2",
-     "picture": "fish",
-     "repeat": 2.0,
-     "say": "dalawa"
-    }
-   ],
-   "answer": "3",
-   "recovery": false,
-   "hint": "Ilan ang isda sa lambat ni Tatay? Bilangin mo.",
-   "explain": "Sabi sa kuwento: Nakahuli sila ng tatlong isda.",
-   "tier": 2,
-   "difficulty": 2
-  },
-  {
-   "id": "lc3-08",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p3-ilog",
-   "prompt": "Kailan sila umuwi?",
-   "tts_text": "Kailan sila umuwi?",
-   "choices": [
-    {
-     "id": "gabi",
-     "say": "bago gumabi"
-    },
-    {
-     "id": "hatinggabi",
-     "say": "sa hatinggabi"
-    },
-    {
-     "id": "bukas",
-     "say": "bukas ng umaga"
-    }
-   ],
-   "answer": "gabi",
-   "recovery": false,
-   "hint": "Umuwi ba sila bago dumilim o pagkatapos?",
-   "explain": "Sabi sa kuwento: Umuwi sila bago gumabi.",
-   "tier": 2,
-   "base": "lc3-08",
-   "difficulty": 2
-  },
-  {
-   "id": "lc3-09",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p3-manok",
-   "prompt": "Ano ang kulay ng manok?",
-   "tts_text": "Ano ang kulay ng manok?",
-   "choices": [
-    {
-     "id": "pula",
-     "label": "pula"
-    },
-    {
-     "id": "puti",
-     "label": "puti"
-    },
-    {
-     "id": "itim",
-     "label": "itim"
-    }
-   ],
-   "answer": "pula",
-   "recovery": false,
-   "hint": "Ang kulay ng manok ay parang kulay ng kamatis.",
-   "explain": "Sabi sa kuwento: May pulang manok si Lola.",
-   "tier": 1,
-   "base": "lc3-09",
-   "difficulty": 2
-  },
-  {
-   "id": "lc3-10",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p3-manok",
-   "prompt": "Ano ang kinakain ng manok?",
-   "tts_text": "Ano ang kinakain ng manok?",
-   "choices": [
-    {
-     "id": "isda",
-     "picture": "fish",
-     "say": "isda"
-    },
-    {
-     "id": "mais",
-     "label": "mais",
-     "picture": "corn"
-    },
-    {
-     "id": "saging",
-     "picture": "banana",
-     "say": "saging"
-    }
-   ],
-   "answer": "mais",
-   "recovery": false,
-   "hint": "Kumakain ang manok ng maliliit na dilaw na butil.",
-   "explain": "Sabi sa kuwento: Kumakain ang manok ng mais.",
-   "tier": 1,
-   "base": "lc3-10",
-   "difficulty": 2
-  },
-  {
-   "id": "lc3-11",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p3-manok",
-   "prompt": "Kanino ibinigay ni Ben ang itlog?",
-   "tts_text": "Kanino ibinigay ni Ben ang itlog?",
-   "choices": [
-    {
-     "id": "nanay",
-     "label": "kay Nanay"
-    },
-    {
-     "id": "ana",
-     "label": "kay Ana"
-    },
-    {
-     "id": "lola",
-     "label": "kay Lola"
-    }
-   ],
-   "answer": "lola",
-   "recovery": false,
-   "hint": "Sino ang may-ari ng manok?",
-   "explain": "Sabi sa kuwento: Ibinigay ni Ben ang itlog kay Lola.",
-   "tier": 2,
-   "base": "lc3-11",
-   "difficulty": 2
-  },
-  {
-   "id": "lc3-12",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2b",
-   "language": "fil-placeholder",
-   "task_type": "order_tiles",
-   "variant": "sequence",
-   "passage": "p3-manok",
-   "prompt": "Ayusin ang kuwento.",
-   "tts_text": "Ano ang unang nangyari? Ayusin ang kuwento.",
-   "tiles": [
-    {
-     "id": "a",
-     "picture": "hen",
-     "say": "Tumilaok ang manok.",
-     "text": "Tumilaok ang manok."
-    },
-    {
-     "id": "b",
-     "picture": "hen",
-     "say": "Nangitlog ang manok.",
-     "text": "Nangitlog ang manok."
-    },
-    {
-     "id": "c",
-     "say": "Ibinigay ni Ben ang itlog kay Lola.",
-     "text": "Ibinigay ni Ben ang itlog kay Lola."
-    }
-   ],
-   "answer": "a|b|c",
-   "recovery": false,
-   "tier": 2,
-   "hint": "Ano ang unang nangyari? Doon magsimula.",
-   "explain": "Una: Tumilaok ang manok.",
-   "difficulty": 1
-  },
-  {
-   "id": "lc3-r1",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p3-aso",
-   "prompt": "Sino ang may aso?",
-   "tts_text": "Si Lito ay may aso. Sino ang may aso?",
-   "choices": [
-    {
-     "id": "lito",
-     "label": "Si Lito"
-    },
-    {
-     "id": "ana",
-     "label": "Si Ana"
-    }
-   ],
-   "answer": "lito",
-   "recovery": true,
-   "hint": "Pakinggan muli: Si Lito ay may aso.",
-   "explain": "Sabi sa kuwento: Si Lito ay may aso.",
-   "tier": 0,
-   "difficulty": 1
-  },
-  {
-   "id": "lc3-r2",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p3-ilog",
-   "prompt": "Ano ang sinakyan nila?",
-   "tts_text": "Sumakay sila sa bangka. Ano ang sinakyan nila?",
-   "choices": [
-    {
-     "id": "bangka",
-     "picture": "boat",
-     "say": "bangka"
-    },
-    {
-     "id": "bus",
-     "picture": "bus",
-     "say": "bus"
-    }
-   ],
-   "answer": "bangka",
-   "recovery": true,
-   "hint": "Sumakay sila sa tubig. Ano ang sasakyang pantubig?",
-   "explain": "Sabi sa kuwento: Sumakay sila sa bangka.",
-   "tier": 0,
-   "difficulty": 1
-  },
-  {
-   "id": "lc3-r3",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p3-aso",
-   "prompt": "Ano ang hinanap ni Bantay?",
-   "tts_text": "Hinanap ni Bantay ang bola. Ano ang hinanap ni Bantay?",
-   "choices": [
-    {
-     "id": "isda",
-     "picture": "fish",
-     "say": "isda"
-    },
-    {
-     "id": "bola",
-     "picture": "ball",
-     "say": "bola"
-    }
-   ],
-   "answer": "bola",
-   "recovery": true,
-   "hint": "Naglalaro sina Lito at Bantay ng bilog na laruan.",
-   "explain": "Sabi sa kuwento: Hinanap ni Bantay ang bola.",
-   "tier": 0,
-   "difficulty": 1
-  },
-  {
    "id": "ph3-10",
    "sub_skill": "phonics",
    "level": 3,
@@ -1885,8 +1363,8 @@
    "competency": "RL1PWS-II-4",
    "language": "fil-placeholder",
    "task_type": "combo_lock",
-   "prompt": "Buksan ang kandado: buuin ang salitang narinig mo.",
-   "tts_text": "Lobo. Paikutin ang dalawang gulong para mabuo ang salitang lobo.",
+   "prompt": "Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado.",
+   "tts_text": "Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado.",
    "picture": "balloon",
    "answer": "lo|bo",
    "recovery": false,
@@ -2422,267 +1900,6 @@
    "hint": "Basahin muli ang pangungusap. Aling salita ang bagay?",
    "explain": "Ang buo: Ang guro ay nasa paaralan.",
    "base": "fl3-20",
-   "difficulty": 2
-  },
-  {
-   "id": "lc3-13",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-II-1a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Sino ang guro?",
-   "tts_text": "Sino ang guro?",
-   "passage": "p3-paaralan",
-   "choices": [
-    {
-     "id": "lea",
-     "label": "Si Lea"
-    },
-    {
-     "id": "ana",
-     "label": "Si Titser Ana"
-    },
-    {
-     "id": "rey",
-     "label": "Si Rey"
-    }
-   ],
-   "answer": "ana",
-   "recovery": false,
-   "tier": 1,
-   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
-   "explain": "Sinasabi ng kuwento: Si Titser Ana.",
-   "base": "lc3-13",
-   "difficulty": 2
-  },
-  {
-   "id": "lc3-14",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-II-1a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Ano ang dala ni Lea?",
-   "tts_text": "Ano ang dala ni Lea?",
-   "passage": "p3-paaralan",
-   "choices": [
-    {
-     "id": "lapis",
-     "label": "bagong lapis at kuwaderno"
-    },
-    {
-     "id": "lobo",
-     "label": "lobo at bola"
-    },
-    {
-     "id": "payong",
-     "label": "payong at bag"
-    }
-   ],
-   "answer": "lapis",
-   "recovery": false,
-   "tier": 1,
-   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
-   "explain": "Sinasabi ng kuwento: bagong lapis at kuwaderno.",
-   "base": "lc3-14",
-   "difficulty": 2
-  },
-  {
-   "id": "lc3-15",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-II-1a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Ano ang ibinigay ni Lea kay Rey?",
-   "tts_text": "Ano ang ibinigay ni Lea kay Rey?",
-   "passage": "p3-paaralan",
-   "choices": [
-    {
-     "id": "lapis",
-     "label": "lapis"
-    },
-    {
-     "id": "kuwaderno",
-     "label": "kuwaderno"
-    },
-    {
-     "id": "krayola",
-     "label": "krayola"
-    }
-   ],
-   "answer": "krayola",
-   "recovery": false,
-   "tier": 2,
-   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
-   "explain": "Sinasabi ng kuwento: krayola.",
-   "base": "lc3-15",
-   "difficulty": 2
-  },
-  {
-   "id": "lc3-16",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-II-1b",
-   "language": "fil-placeholder",
-   "task_type": "order_tiles",
-   "prompt": "Ayusin ang kuwento.",
-   "tts_text": "Ano ang unang nangyari? Ayusin ang kuwento.",
-   "passage": "p3-paaralan",
-   "variant": "sequence",
-   "tiles": [
-    {
-     "id": "a",
-     "picture": "teacher",
-     "say": "Bumati si Titser Ana.",
-     "text": "Bumati si Titser Ana."
-    },
-    {
-     "id": "b",
-     "picture": "chair",
-     "say": "Umupo si Lea sa tabi ni Rey.",
-     "text": "Umupo si Lea sa tabi ni Rey."
-    },
-    {
-     "id": "c",
-     "say": "Masaya si Lea pag-uwi.",
-     "text": "Masaya si Lea pag-uwi."
-    }
-   ],
-   "answer": "a|b|c",
-   "recovery": false,
-   "tier": 2,
-   "hint": "Ano ang unang nangyari? Doon magsimula.",
-   "explain": "Una: Bumati si Titser Ana.",
-   "difficulty": 1
-  },
-  {
-   "id": "lc3-17",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-II-1a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Ano ang pangalan ng kalabaw?",
-   "tts_text": "Ano ang pangalan ng kalabaw?",
-   "passage": "p3-kalabaw",
-   "choices": [
-    {
-     "id": "kalog",
-     "label": "Kalog"
-    },
-    {
-     "id": "nilo",
-     "label": "Nilo"
-    },
-    {
-     "id": "bantay",
-     "label": "Bantay"
-    }
-   ],
-   "answer": "kalog",
-   "recovery": false,
-   "tier": 1,
-   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
-   "explain": "Sinasabi ng kuwento: Kalog.",
-   "base": "lc3-17",
-   "difficulty": 2
-  },
-  {
-   "id": "lc3-18",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-II-1a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Saan tumutulong si Kalog?",
-   "tts_text": "Saan tumutulong si Kalog?",
-   "passage": "p3-kalabaw",
-   "choices": [
-    {
-     "id": "paaralan",
-     "label": "sa paaralan"
-    },
-    {
-     "id": "bukid",
-     "label": "sa bukid"
-    },
-    {
-     "id": "ilog",
-     "label": "sa ilog"
-    }
-   ],
-   "answer": "bukid",
-   "recovery": false,
-   "tier": 1,
-   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
-   "explain": "Sinasabi ng kuwento: sa bukid.",
-   "base": "lc3-18",
-   "difficulty": 2
-  },
-  {
-   "id": "lc3-19",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-II-1a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Kailan naliligo si Kalog?",
-   "tts_text": "Kailan naliligo si Kalog?",
-   "passage": "p3-kalabaw",
-   "choices": [
-    {
-     "id": "umaga",
-     "label": "sa umaga"
-    },
-    {
-     "id": "gabi",
-     "label": "sa gabi"
-    },
-    {
-     "id": "tanghali",
-     "label": "sa tanghali"
-    }
-   ],
-   "answer": "tanghali",
-   "recovery": false,
-   "tier": 2,
-   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
-   "explain": "Sinasabi ng kuwento: sa tanghali.",
-   "base": "lc3-19",
-   "difficulty": 2
-  },
-  {
-   "id": "lc3-20",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-II-1c",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Ano ang nararamdaman ni Nilo kay Kalog?",
-   "tts_text": "Ano ang nararamdaman ni Nilo kay Kalog?",
-   "passage": "p3-kalabaw",
-   "choices": [
-    {
-     "id": "takot",
-     "label": "Takot siya kay Kalog."
-    },
-    {
-     "id": "mahal",
-     "label": "Mahal niya si Kalog."
-    },
-    {
-     "id": "galit",
-     "label": "Galit siya kay Kalog."
-    }
-   ],
-   "answer": "mahal",
-   "recovery": false,
-   "tier": 2,
-   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
-   "explain": "Sinasabi ng kuwento: Mahal niya si Kalog..",
-   "base": "lc3-20",
    "difficulty": 2
   },
   {
@@ -3299,8 +2516,8 @@
    "competency": "RL1PWS-I-4",
    "language": "fil-placeholder",
    "task_type": "combo_lock",
-   "prompt": "Paikutin ang mga gulong para mabuo ang salita, saka buksan ang kandado.",
-   "tts_text": "Paikutin ang mga gulong para mabuo ang salita, saka buksan ang kandado.",
+   "prompt": "Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado.",
+   "tts_text": "Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado.",
    "recovery": false,
    "tier": 1,
    "picture": "bear",
@@ -3342,8 +2559,8 @@
    "competency": "RL1PWS-I-4",
    "language": "fil-placeholder",
    "task_type": "combo_lock",
-   "prompt": "Paikutin ang mga gulong para mabuo ang salita, saka buksan ang kandado.",
-   "tts_text": "Paikutin ang mga gulong para mabuo ang salita, saka buksan ang kandado.",
+   "prompt": "Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado.",
+   "tts_text": "Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado.",
    "recovery": false,
    "tier": 1,
    "picture": "dog",
@@ -3385,8 +2602,8 @@
    "competency": "RL1PWS-I-4",
    "language": "fil-placeholder",
    "task_type": "combo_lock",
-   "prompt": "Paikutin ang mga gulong para mabuo ang salita, saka buksan ang kandado.",
-   "tts_text": "Paikutin ang mga gulong para mabuo ang salita, saka buksan ang kandado.",
+   "prompt": "Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado.",
+   "tts_text": "Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado.",
    "recovery": false,
    "tier": 1,
    "picture": "ball",
@@ -3428,8 +2645,8 @@
    "competency": "RL1PWS-I-4",
    "language": "fil-placeholder",
    "task_type": "combo_lock",
-   "prompt": "Paikutin ang mga gulong para mabuo ang salita, saka buksan ang kandado.",
-   "tts_text": "Paikutin ang mga gulong para mabuo ang salita, saka buksan ang kandado.",
+   "prompt": "Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado.",
+   "tts_text": "Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado.",
    "recovery": false,
    "tier": 1,
    "picture": "balloon",
@@ -3471,8 +2688,8 @@
    "competency": "RL1PWS-I-4",
    "language": "fil-placeholder",
    "task_type": "combo_lock",
-   "prompt": "Paikutin ang mga gulong para mabuo ang salita, saka buksan ang kandado.",
-   "tts_text": "Paikutin ang mga gulong para mabuo ang salita, saka buksan ang kandado.",
+   "prompt": "Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado.",
+   "tts_text": "Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado.",
    "recovery": false,
    "tier": 1,
    "picture": "bird",
@@ -4126,8 +3343,8 @@
    "competency": "RL1PWS-I-4",
    "language": "fil-placeholder",
    "task_type": "combo_lock",
-   "prompt": "Paikutin ang mga gulong para mabuo ang salita, saka buksan ang kandado.",
-   "tts_text": "Paikutin ang mga gulong para mabuo ang salita, saka buksan ang kandado.",
+   "prompt": "Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado.",
+   "tts_text": "Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado.",
    "recovery": false,
    "tier": 1,
    "picture": "cat",
@@ -4169,8 +3386,8 @@
    "competency": "RL1PWS-I-4",
    "language": "fil-placeholder",
    "task_type": "combo_lock",
-   "prompt": "Paikutin ang mga gulong para mabuo ang salita, saka buksan ang kandado.",
-   "tts_text": "Paikutin ang mga gulong para mabuo ang salita, saka buksan ang kandado.",
+   "prompt": "Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado.",
+   "tts_text": "Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado.",
    "recovery": false,
    "tier": 1,
    "picture": "cloud",
@@ -4212,8 +3429,8 @@
    "competency": "RL1PWS-I-4",
    "language": "fil-placeholder",
    "task_type": "combo_lock",
-   "prompt": "Paikutin ang mga gulong para mabuo ang salita, saka buksan ang kandado.",
-   "tts_text": "Paikutin ang mga gulong para mabuo ang salita, saka buksan ang kandado.",
+   "prompt": "Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado.",
+   "tts_text": "Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado.",
    "recovery": false,
    "tier": 1,
    "picture": "corn",
@@ -4255,8 +3472,8 @@
    "competency": "RL1PWS-I-4",
    "language": "fil-placeholder",
    "task_type": "combo_lock",
-   "prompt": "Paikutin ang mga gulong para mabuo ang salita, saka buksan ang kandado.",
-   "tts_text": "Paikutin ang mga gulong para mabuo ang salita, saka buksan ang kandado.",
+   "prompt": "Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado.",
+   "tts_text": "Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado.",
    "recovery": false,
    "tier": 1,
    "picture": "cow",
@@ -4298,8 +3515,8 @@
    "competency": "RL1PWS-I-4",
    "language": "fil-placeholder",
    "task_type": "combo_lock",
-   "prompt": "Paikutin ang mga gulong para mabuo ang salita, saka buksan ang kandado.",
-   "tts_text": "Paikutin ang mga gulong para mabuo ang salita, saka buksan ang kandado.",
+   "prompt": "Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado.",
+   "tts_text": "Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado.",
    "recovery": false,
    "tier": 1,
    "picture": "chair",
@@ -4351,8 +3568,8 @@
    "competency": "RL1PWS-I-4",
    "language": "fil-placeholder",
    "task_type": "combo_lock",
-   "prompt": "Paikutin ang mga gulong para mabuo ang salita, saka buksan ang kandado.",
-   "tts_text": "Paikutin ang mga gulong para mabuo ang salita, saka buksan ang kandado.",
+   "prompt": "Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado.",
+   "tts_text": "Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado.",
    "recovery": false,
    "tier": 1,
    "picture": "crown",
@@ -4404,8 +3621,8 @@
    "competency": "RL1PWS-I-4",
    "language": "fil-placeholder",
    "task_type": "combo_lock",
-   "prompt": "Paikutin ang mga gulong para mabuo ang salita, saka buksan ang kandado.",
-   "tts_text": "Paikutin ang mga gulong para mabuo ang salita, saka buksan ang kandado.",
+   "prompt": "Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado.",
+   "tts_text": "Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado.",
    "recovery": false,
    "tier": 1,
    "picture": "ear",
@@ -4658,6 +3875,387 @@
    "answer": "Naglalaro|ng|bola|si|Ana.",
    "hint": "Nagsisimula ang pangungusap sa malaking titik.",
    "explain": "Naglalaro ng bola si Ana.",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-croc-1",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Sino ang gustong tumawid sa ilog?",
+   "tts_text": "Sino ang gustong tumawid sa ilog?",
+   "choices": [
+    {
+     "id": "ang-matsing",
+     "label": "ang matsing"
+    },
+    {
+     "id": "ang-buwaya",
+     "label": "ang buwaya"
+    },
+    {
+     "id": "ang-pagong",
+     "label": "ang pagong"
+    }
+   ],
+   "answer": "ang-matsing",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
+   "explain": "Sabi sa kuwento: Gustong tumawid ng matsing sa ilog.",
+   "base": "fs-croc-1",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-croc-1-r",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Sino ang gustong tumawid sa ilog?",
+   "tts_text": "Sino ang gustong tumawid sa ilog?",
+   "choices": [
+    {
+     "id": "ang-matsing",
+     "label": "ang matsing"
+    },
+    {
+     "id": "ang-buwaya",
+     "label": "ang buwaya"
+    }
+   ],
+   "answer": "ang-matsing",
+   "recovery": true,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
+   "explain": "Sabi sa kuwento: Gustong tumawid ng matsing sa ilog.",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-croc-2",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Kanino humingi ng tulong ang matsing?",
+   "tts_text": "Kanino humingi ng tulong ang matsing?",
+   "choices": [
+    {
+     "id": "sa-ibon",
+     "label": "sa ibon"
+    },
+    {
+     "id": "sa-buwaya",
+     "label": "sa buwaya"
+    },
+    {
+     "id": "sa-kalabaw",
+     "label": "sa kalabaw"
+    }
+   ],
+   "answer": "sa-buwaya",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
+   "explain": "Sabi sa kuwento: Humingi siya ng tulong sa buwaya.",
+   "base": "fs-croc-2",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-croc-2-r",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Kanino humingi ng tulong ang matsing?",
+   "tts_text": "Kanino humingi ng tulong ang matsing?",
+   "choices": [
+    {
+     "id": "sa-buwaya",
+     "label": "sa buwaya"
+    },
+    {
+     "id": "sa-ibon",
+     "label": "sa ibon"
+    }
+   ],
+   "answer": "sa-buwaya",
+   "recovery": true,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
+   "explain": "Sabi sa kuwento: Humingi siya ng tulong sa buwaya.",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-croc-3",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Saan sumakay ang matsing?",
+   "tts_text": "Saan sumakay ang matsing?",
+   "choices": [
+    {
+     "id": "sa-bangka",
+     "label": "sa bangka"
+    },
+    {
+     "id": "sa-troso",
+     "label": "sa troso"
+    },
+    {
+     "id": "sa-likod-ng-buwaya",
+     "label": "sa likod ng buwaya"
+    }
+   ],
+   "answer": "sa-likod-ng-buwaya",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
+   "explain": "Sabi sa kuwento: \"Sumakay ka sa likod ko,\" sabi ng buwaya.",
+   "base": "fs-croc-3",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-croc-3-r",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Saan sumakay ang matsing?",
+   "tts_text": "Saan sumakay ang matsing?",
+   "choices": [
+    {
+     "id": "sa-likod-ng-buwaya",
+     "label": "sa likod ng buwaya"
+    },
+    {
+     "id": "sa-bangka",
+     "label": "sa bangka"
+    }
+   ],
+   "answer": "sa-likod-ng-buwaya",
+   "recovery": true,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
+   "explain": "Sabi sa kuwento: \"Sumakay ka sa likod ko,\" sabi ng buwaya.",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-croc-4",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Ano ang gustong kainin ng buwaya?",
+   "tts_text": "Ano ang gustong kainin ng buwaya?",
+   "choices": [
+    {
+     "id": "ang-atay-ng-matsing",
+     "label": "ang atay ng matsing"
+    },
+    {
+     "id": "ang-makopa",
+     "label": "ang makopa"
+    },
+    {
+     "id": "ang-isda",
+     "label": "ang isda"
+    }
+   ],
+   "answer": "ang-atay-ng-matsing",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
+   "explain": "Sabi sa kuwento: \"Kakainin ko ang atay mo!\"",
+   "base": "fs-croc-4",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-croc-5",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Saan daw naiwan ng matsing ang atay niya?",
+   "tts_text": "Saan daw naiwan ng matsing ang atay niya?",
+   "choices": [
+    {
+     "id": "sa-ilog",
+     "label": "sa ilog"
+    },
+    {
+     "id": "sa-puno-ng-makopa",
+     "label": "sa puno ng makopa"
+    },
+    {
+     "id": "sa-bahay-niya",
+     "label": "sa bahay niya"
+    }
+   ],
+   "answer": "sa-puno-ng-makopa",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
+   "explain": "Sabi sa kuwento: \"Naiwan ko ito sa puno ng makopa.\"",
+   "base": "fs-croc-5",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-croc-6",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2f",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Bakit sila bumalik?",
+   "tts_text": "Bakit sila bumalik?",
+   "choices": [
+    {
+     "id": "umulan-nang-malakas",
+     "label": "Umulan nang malakas."
+    },
+    {
+     "id": "pagod-na-ang-buwaya",
+     "label": "Pagod na ang buwaya."
+    },
+    {
+     "id": "sabi-ng-matsing-naiwan-sa-puno-ang-atay-",
+     "label": "Sabi ng matsing, naiwan sa puno ang atay niya."
+    }
+   ],
+   "answer": "sabi-ng-matsing-naiwan-sa-puno-ang-atay-",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
+   "explain": "Sabi sa kuwento: \"Naiwan ko ito sa puno ng makopa. Bumalik tayo.\"",
+   "base": "fs-croc-6",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-croc-7",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2d",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Ano ang ginawa ng matsing pagdating sa pampang?",
+   "tts_text": "Ano ang ginawa ng matsing pagdating sa pampang?",
+   "choices": [
+    {
+     "id": "umakyat-siya-sa-puno",
+     "label": "Umakyat siya sa puno."
+    },
+    {
+     "id": "tumalon-siya-sa-ilog",
+     "label": "Tumalon siya sa ilog."
+    },
+    {
+     "id": "natulog-siya",
+     "label": "Natulog siya."
+    }
+   ],
+   "answer": "umakyat-siya-sa-puno",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
+   "explain": "Sabi sa kuwento: Pagdating sa pampang, umakyat sa puno ang matsing.",
+   "base": "fs-croc-7",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-croc-8",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Sino ang nagsabing \"Naloko ako!\"?",
+   "tts_text": "Sino ang nagsabing \"Naloko ako!\"?",
+   "choices": [
+    {
+     "id": "ang-matsing",
+     "label": "ang matsing"
+    },
+    {
+     "id": "ang-buwaya",
+     "label": "ang buwaya"
+    },
+    {
+     "id": "ang-ibon",
+     "label": "ang ibon"
+    }
+   ],
+   "answer": "ang-buwaya",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
+   "explain": "Sabi sa kuwento: \"Naloko ako!\" sabi ng buwaya.",
+   "base": "fs-croc-8",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-croc-9",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2d",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Anong klaseng hayop ang matsing?",
+   "tts_text": "Anong klaseng hayop ang matsing?",
+   "choices": [
+    {
+     "id": "tamad",
+     "label": "tamad"
+    },
+    {
+     "id": "antukin",
+     "label": "antukin"
+    },
+    {
+     "id": "matalino",
+     "label": "matalino"
+    }
+   ],
+   "answer": "matalino",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
+   "explain": "Sabi sa kuwento: \"Naiwan ko ito sa puno ng makopa. Bumalik tayo.\" Pagdating sa pampang, umakyat sa puno ang matsing.",
+   "base": "fs-croc-9",
    "difficulty": 2
   },
   {
@@ -5338,605 +4936,6 @@
    "hint": "Basahin muli ang pangungusap. Aling salita ang bagay?",
    "explain": "Ang buo: Ang aso ay tumahol.",
    "base": "fl3-08",
-   "difficulty": 3
-  },
-  {
-   "id": "lc3-01-e",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p3-aso",
-   "prompt": "Sino ang may aso?",
-   "tts_text": "Sino ang may aso?",
-   "choices": [
-    {
-     "id": "lito",
-     "label": "Si Lito"
-    },
-    {
-     "id": "ana",
-     "label": "Si Ana"
-    }
-   ],
-   "answer": "lito",
-   "recovery": false,
-   "hint": "Pakinggan ang simula ng kuwento. Kanino ang aso?",
-   "explain": "Sabi sa kuwento: Si Lito ay may aso. Si Bantay ang aso.",
-   "tier": 1,
-   "base": "lc3-01",
-   "difficulty": 1
-  },
-  {
-   "id": "lc3-01-h",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p3-aso",
-   "prompt": "Sino ang may aso?",
-   "tts_text": "Sino ang may aso?",
-   "choices": [
-    {
-     "id": "bantay",
-     "label": "Si Bantay"
-    },
-    {
-     "id": "ana",
-     "label": "Si Ana"
-    },
-    {
-     "id": "lito",
-     "label": "Si Lito"
-    },
-    {
-     "id": "puno",
-     "picture": "tree",
-     "say": "sa ilalim ng puno"
-    }
-   ],
-   "answer": "lito",
-   "recovery": false,
-   "hint": "Pakinggan ang simula ng kuwento. Kanino ang aso?",
-   "explain": "Sabi sa kuwento: Si Lito ay may aso. Si Bantay ang aso.",
-   "tier": 1,
-   "base": "lc3-01",
-   "difficulty": 3
-  },
-  {
-   "id": "lc3-02-e",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p3-aso",
-   "prompt": "Ano ang nawala?",
-   "tts_text": "Ano ang nawala?",
-   "choices": [
-    {
-     "id": "bola",
-     "picture": "ball",
-     "say": "bola"
-    },
-    {
-     "id": "libro",
-     "picture": "book",
-     "say": "libro"
-    }
-   ],
-   "answer": "bola",
-   "recovery": false,
-   "hint": "Ano ang hinanap ni Bantay para kay Lito?",
-   "explain": "Sabi sa kuwento: Isang araw, nawala ang bola ni Lito.",
-   "tier": 1,
-   "base": "lc3-02",
-   "difficulty": 1
-  },
-  {
-   "id": "lc3-02-h",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p3-aso",
-   "prompt": "Ano ang nawala?",
-   "tts_text": "Ano ang nawala?",
-   "choices": [
-    {
-     "id": "bola",
-     "picture": "ball",
-     "say": "bola"
-    },
-    {
-     "id": "ana",
-     "label": "Si Ana"
-    },
-    {
-     "id": "sumbrero",
-     "picture": "hat",
-     "say": "sumbrero"
-    },
-    {
-     "id": "libro",
-     "picture": "book",
-     "say": "libro"
-    }
-   ],
-   "answer": "bola",
-   "recovery": false,
-   "hint": "Ano ang hinanap ni Bantay para kay Lito?",
-   "explain": "Sabi sa kuwento: Isang araw, nawala ang bola ni Lito.",
-   "tier": 1,
-   "base": "lc3-02",
-   "difficulty": 3
-  },
-  {
-   "id": "lc3-03-e",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p3-aso",
-   "prompt": "Saan nakita ang bola?",
-   "tts_text": "Saan nakita ang bola?",
-   "choices": [
-    {
-     "id": "puno",
-     "picture": "tree",
-     "say": "sa ilalim ng puno"
-    },
-    {
-     "id": "bahay",
-     "picture": "house",
-     "say": "sa loob ng bahay"
-    }
-   ],
-   "answer": "puno",
-   "recovery": false,
-   "hint": "Saan nakita ni Bantay ang bola? Isipin ang malaking halaman.",
-   "explain": "Sabi sa kuwento: Nakita ni Bantay ang bola sa ilalim ng puno.",
-   "tier": 2,
-   "base": "lc3-03",
-   "difficulty": 1
-  },
-  {
-   "id": "lc3-03-h",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p3-aso",
-   "prompt": "Saan nakita ang bola?",
-   "tts_text": "Saan nakita ang bola?",
-   "choices": [
-    {
-     "id": "ana",
-     "label": "Si Ana"
-    },
-    {
-     "id": "puno",
-     "picture": "tree",
-     "say": "sa ilalim ng puno"
-    },
-    {
-     "id": "bahay",
-     "picture": "house",
-     "say": "sa loob ng bahay"
-    },
-    {
-     "id": "ilog",
-     "picture": "waves",
-     "say": "sa tabi ng ilog"
-    }
-   ],
-   "answer": "puno",
-   "recovery": false,
-   "hint": "Saan nakita ni Bantay ang bola? Isipin ang malaking halaman.",
-   "explain": "Sabi sa kuwento: Nakita ni Bantay ang bola sa ilalim ng puno.",
-   "tier": 2,
-   "base": "lc3-03",
-   "difficulty": 3
-  },
-  {
-   "id": "lc3-05-e",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p3-ilog",
-   "prompt": "Sino ang kasama ni Ana?",
-   "tts_text": "Sino ang kasama ni Ana?",
-   "choices": [
-    {
-     "id": "tatay",
-     "label": "Si Tatay"
-    },
-    {
-     "id": "lito",
-     "label": "Si Lito"
-    }
-   ],
-   "answer": "tatay",
-   "recovery": false,
-   "hint": "Sino ang sumakay sa bangka kasama ni Ana?",
-   "explain": "Sabi sa kuwento: Sumakay si Ana at si Tatay sa bangka.",
-   "tier": 1,
-   "base": "lc3-05",
-   "difficulty": 1
-  },
-  {
-   "id": "lc3-05-h",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p3-ilog",
-   "prompt": "Sino ang kasama ni Ana?",
-   "tts_text": "Sino ang kasama ni Ana?",
-   "choices": [
-    {
-     "id": "lito",
-     "label": "Si Lito"
-    },
-    {
-     "id": "nanay",
-     "label": "Si Nanay"
-    },
-    {
-     "id": "ilog",
-     "picture": "waves",
-     "say": "sa ilog"
-    },
-    {
-     "id": "tatay",
-     "label": "Si Tatay"
-    }
-   ],
-   "answer": "tatay",
-   "recovery": false,
-   "hint": "Sino ang sumakay sa bangka kasama ni Ana?",
-   "explain": "Sabi sa kuwento: Sumakay si Ana at si Tatay sa bangka.",
-   "tier": 1,
-   "base": "lc3-05",
-   "difficulty": 3
-  },
-  {
-   "id": "lc3-06-e",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p3-ilog",
-   "prompt": "Saan sila pumunta?",
-   "tts_text": "Saan sila pumunta?",
-   "choices": [
-    {
-     "id": "ilog",
-     "picture": "waves",
-     "say": "sa ilog"
-    },
-    {
-     "id": "bahay",
-     "picture": "house",
-     "say": "sa bahay"
-    }
-   ],
-   "answer": "ilog",
-   "recovery": false,
-   "hint": "Nakasakay sila sa bangka. Saan dumadaan ang bangka?",
-   "explain": "Sabi sa kuwento: Pumunta sila sa ilog Agusan.",
-   "tier": 1,
-   "base": "lc3-06",
-   "difficulty": 1
-  },
-  {
-   "id": "lc3-06-h",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p3-ilog",
-   "prompt": "Saan sila pumunta?",
-   "tts_text": "Saan sila pumunta?",
-   "choices": [
-    {
-     "id": "bundok",
-     "picture": "mountain",
-     "say": "sa bundok"
-    },
-    {
-     "id": "ilog",
-     "picture": "waves",
-     "say": "sa ilog"
-    },
-    {
-     "id": "lito",
-     "label": "Si Lito"
-    },
-    {
-     "id": "bahay",
-     "picture": "house",
-     "say": "sa bahay"
-    }
-   ],
-   "answer": "ilog",
-   "recovery": false,
-   "hint": "Nakasakay sila sa bangka. Saan dumadaan ang bangka?",
-   "explain": "Sabi sa kuwento: Pumunta sila sa ilog Agusan.",
-   "tier": 1,
-   "base": "lc3-06",
-   "difficulty": 3
-  },
-  {
-   "id": "lc3-08-e",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p3-ilog",
-   "prompt": "Kailan sila umuwi?",
-   "tts_text": "Kailan sila umuwi?",
-   "choices": [
-    {
-     "id": "gabi",
-     "say": "bago gumabi"
-    },
-    {
-     "id": "hatinggabi",
-     "say": "sa hatinggabi"
-    }
-   ],
-   "answer": "gabi",
-   "recovery": false,
-   "hint": "Umuwi ba sila bago dumilim o pagkatapos?",
-   "explain": "Sabi sa kuwento: Umuwi sila bago gumabi.",
-   "tier": 2,
-   "base": "lc3-08",
-   "difficulty": 1
-  },
-  {
-   "id": "lc3-08-h",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p3-ilog",
-   "prompt": "Kailan sila umuwi?",
-   "tts_text": "Kailan sila umuwi?",
-   "choices": [
-    {
-     "id": "bus",
-     "picture": "bus",
-     "say": "bus"
-    },
-    {
-     "id": "gabi",
-     "say": "bago gumabi"
-    },
-    {
-     "id": "hatinggabi",
-     "say": "sa hatinggabi"
-    },
-    {
-     "id": "bukas",
-     "say": "bukas ng umaga"
-    }
-   ],
-   "answer": "gabi",
-   "recovery": false,
-   "hint": "Umuwi ba sila bago dumilim o pagkatapos?",
-   "explain": "Sabi sa kuwento: Umuwi sila bago gumabi.",
-   "tier": 2,
-   "base": "lc3-08",
-   "difficulty": 3
-  },
-  {
-   "id": "lc3-09-e",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p3-manok",
-   "prompt": "Ano ang kulay ng manok?",
-   "tts_text": "Ano ang kulay ng manok?",
-   "choices": [
-    {
-     "id": "pula",
-     "label": "pula"
-    },
-    {
-     "id": "itim",
-     "label": "itim"
-    }
-   ],
-   "answer": "pula",
-   "recovery": false,
-   "hint": "Ang kulay ng manok ay parang kulay ng kamatis.",
-   "explain": "Sabi sa kuwento: May pulang manok si Lola.",
-   "tier": 1,
-   "base": "lc3-09",
-   "difficulty": 1
-  },
-  {
-   "id": "lc3-09-h",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p3-manok",
-   "prompt": "Ano ang kulay ng manok?",
-   "tts_text": "Ano ang kulay ng manok?",
-   "choices": [
-    {
-     "id": "pula",
-     "label": "pula"
-    },
-    {
-     "id": "lola",
-     "label": "kay Lola"
-    },
-    {
-     "id": "itim",
-     "label": "itim"
-    },
-    {
-     "id": "puti",
-     "label": "puti"
-    }
-   ],
-   "answer": "pula",
-   "recovery": false,
-   "hint": "Ang kulay ng manok ay parang kulay ng kamatis.",
-   "explain": "Sabi sa kuwento: May pulang manok si Lola.",
-   "tier": 1,
-   "base": "lc3-09",
-   "difficulty": 3
-  },
-  {
-   "id": "lc3-10-e",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p3-manok",
-   "prompt": "Ano ang kinakain ng manok?",
-   "tts_text": "Ano ang kinakain ng manok?",
-   "choices": [
-    {
-     "id": "isda",
-     "picture": "fish",
-     "say": "isda"
-    },
-    {
-     "id": "mais",
-     "label": "mais",
-     "picture": "corn"
-    }
-   ],
-   "answer": "mais",
-   "recovery": false,
-   "hint": "Kumakain ang manok ng maliliit na dilaw na butil.",
-   "explain": "Sabi sa kuwento: Kumakain ang manok ng mais.",
-   "tier": 1,
-   "base": "lc3-10",
-   "difficulty": 1
-  },
-  {
-   "id": "lc3-10-h",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p3-manok",
-   "prompt": "Ano ang kinakain ng manok?",
-   "tts_text": "Ano ang kinakain ng manok?",
-   "choices": [
-    {
-     "id": "saging",
-     "picture": "banana",
-     "say": "saging"
-    },
-    {
-     "id": "isda",
-     "picture": "fish",
-     "say": "isda"
-    },
-    {
-     "id": "ana",
-     "label": "kay Ana"
-    },
-    {
-     "id": "mais",
-     "label": "mais",
-     "picture": "corn"
-    }
-   ],
-   "answer": "mais",
-   "recovery": false,
-   "hint": "Kumakain ang manok ng maliliit na dilaw na butil.",
-   "explain": "Sabi sa kuwento: Kumakain ang manok ng mais.",
-   "tier": 1,
-   "base": "lc3-10",
-   "difficulty": 3
-  },
-  {
-   "id": "lc3-11-e",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p3-manok",
-   "prompt": "Kanino ibinigay ni Ben ang itlog?",
-   "tts_text": "Kanino ibinigay ni Ben ang itlog?",
-   "choices": [
-    {
-     "id": "ana",
-     "label": "kay Ana"
-    },
-    {
-     "id": "lola",
-     "label": "kay Lola"
-    }
-   ],
-   "answer": "lola",
-   "recovery": false,
-   "hint": "Sino ang may-ari ng manok?",
-   "explain": "Sabi sa kuwento: Ibinigay ni Ben ang itlog kay Lola.",
-   "tier": 2,
-   "base": "lc3-11",
-   "difficulty": 1
-  },
-  {
-   "id": "lc3-11-h",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p3-manok",
-   "prompt": "Kanino ibinigay ni Ben ang itlog?",
-   "tts_text": "Kanino ibinigay ni Ben ang itlog?",
-   "choices": [
-    {
-     "id": "pula",
-     "label": "pula"
-    },
-    {
-     "id": "nanay",
-     "label": "kay Nanay"
-    },
-    {
-     "id": "lola",
-     "label": "kay Lola"
-    },
-    {
-     "id": "ana",
-     "label": "kay Ana"
-    }
-   ],
-   "answer": "lola",
-   "recovery": false,
-   "hint": "Sino ang may-ari ng manok?",
-   "explain": "Sabi sa kuwento: Ibinigay ni Ben ang itlog kay Lola.",
-   "tier": 2,
-   "base": "lc3-11",
    "difficulty": 3
   },
   {
@@ -6950,454 +5949,6 @@
    "difficulty": 3
   },
   {
-   "id": "lc3-13-e",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-II-1a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Sino ang guro?",
-   "tts_text": "Sino ang guro?",
-   "passage": "p3-paaralan",
-   "choices": [
-    {
-     "id": "lea",
-     "label": "Si Lea"
-    },
-    {
-     "id": "ana",
-     "label": "Si Titser Ana"
-    }
-   ],
-   "answer": "ana",
-   "recovery": false,
-   "tier": 1,
-   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
-   "explain": "Sinasabi ng kuwento: Si Titser Ana.",
-   "base": "lc3-13",
-   "difficulty": 1
-  },
-  {
-   "id": "lc3-13-h",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-II-1a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Sino ang guro?",
-   "tts_text": "Sino ang guro?",
-   "passage": "p3-paaralan",
-   "choices": [
-    {
-     "id": "lea",
-     "label": "Si Lea"
-    },
-    {
-     "id": "ana",
-     "label": "Si Titser Ana"
-    },
-    {
-     "id": "rey",
-     "label": "Si Rey"
-    },
-    {
-     "id": "lobo",
-     "label": "lobo at bola"
-    }
-   ],
-   "answer": "ana",
-   "recovery": false,
-   "tier": 1,
-   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
-   "explain": "Sinasabi ng kuwento: Si Titser Ana.",
-   "base": "lc3-13",
-   "difficulty": 3
-  },
-  {
-   "id": "lc3-14-e",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-II-1a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Ano ang dala ni Lea?",
-   "tts_text": "Ano ang dala ni Lea?",
-   "passage": "p3-paaralan",
-   "choices": [
-    {
-     "id": "lapis",
-     "label": "bagong lapis at kuwaderno"
-    },
-    {
-     "id": "lobo",
-     "label": "lobo at bola"
-    }
-   ],
-   "answer": "lapis",
-   "recovery": false,
-   "tier": 1,
-   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
-   "explain": "Sinasabi ng kuwento: bagong lapis at kuwaderno.",
-   "base": "lc3-14",
-   "difficulty": 1
-  },
-  {
-   "id": "lc3-14-h",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-II-1a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Ano ang dala ni Lea?",
-   "tts_text": "Ano ang dala ni Lea?",
-   "passage": "p3-paaralan",
-   "choices": [
-    {
-     "id": "lapis",
-     "label": "bagong lapis at kuwaderno"
-    },
-    {
-     "id": "payong",
-     "label": "payong at bag"
-    },
-    {
-     "id": "lobo",
-     "label": "lobo at bola"
-    },
-    {
-     "id": "kuwaderno",
-     "label": "kuwaderno"
-    }
-   ],
-   "answer": "lapis",
-   "recovery": false,
-   "tier": 1,
-   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
-   "explain": "Sinasabi ng kuwento: bagong lapis at kuwaderno.",
-   "base": "lc3-14",
-   "difficulty": 3
-  },
-  {
-   "id": "lc3-15-e",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-II-1a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Ano ang ibinigay ni Lea kay Rey?",
-   "tts_text": "Ano ang ibinigay ni Lea kay Rey?",
-   "passage": "p3-paaralan",
-   "choices": [
-    {
-     "id": "lapis",
-     "label": "lapis"
-    },
-    {
-     "id": "krayola",
-     "label": "krayola"
-    }
-   ],
-   "answer": "krayola",
-   "recovery": false,
-   "tier": 2,
-   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
-   "explain": "Sinasabi ng kuwento: krayola.",
-   "base": "lc3-15",
-   "difficulty": 1
-  },
-  {
-   "id": "lc3-15-h",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-II-1a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Ano ang ibinigay ni Lea kay Rey?",
-   "tts_text": "Ano ang ibinigay ni Lea kay Rey?",
-   "passage": "p3-paaralan",
-   "choices": [
-    {
-     "id": "lapis",
-     "label": "lapis"
-    },
-    {
-     "id": "krayola",
-     "label": "krayola"
-    },
-    {
-     "id": "kuwaderno",
-     "label": "kuwaderno"
-    },
-    {
-     "id": "lobo",
-     "label": "lobo at bola"
-    }
-   ],
-   "answer": "krayola",
-   "recovery": false,
-   "tier": 2,
-   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
-   "explain": "Sinasabi ng kuwento: krayola.",
-   "base": "lc3-15",
-   "difficulty": 3
-  },
-  {
-   "id": "lc3-17-e",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-II-1a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Ano ang pangalan ng kalabaw?",
-   "tts_text": "Ano ang pangalan ng kalabaw?",
-   "passage": "p3-kalabaw",
-   "choices": [
-    {
-     "id": "kalog",
-     "label": "Kalog"
-    },
-    {
-     "id": "bantay",
-     "label": "Bantay"
-    }
-   ],
-   "answer": "kalog",
-   "recovery": false,
-   "tier": 1,
-   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
-   "explain": "Sinasabi ng kuwento: Kalog.",
-   "base": "lc3-17",
-   "difficulty": 1
-  },
-  {
-   "id": "lc3-17-h",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-II-1a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Ano ang pangalan ng kalabaw?",
-   "tts_text": "Ano ang pangalan ng kalabaw?",
-   "passage": "p3-kalabaw",
-   "choices": [
-    {
-     "id": "kalog",
-     "label": "Kalog"
-    },
-    {
-     "id": "nilo",
-     "label": "Nilo"
-    },
-    {
-     "id": "bantay",
-     "label": "Bantay"
-    },
-    {
-     "id": "ilog",
-     "label": "sa ilog"
-    }
-   ],
-   "answer": "kalog",
-   "recovery": false,
-   "tier": 1,
-   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
-   "explain": "Sinasabi ng kuwento: Kalog.",
-   "base": "lc3-17",
-   "difficulty": 3
-  },
-  {
-   "id": "lc3-18-e",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-II-1a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Saan tumutulong si Kalog?",
-   "tts_text": "Saan tumutulong si Kalog?",
-   "passage": "p3-kalabaw",
-   "choices": [
-    {
-     "id": "bukid",
-     "label": "sa bukid"
-    },
-    {
-     "id": "ilog",
-     "label": "sa ilog"
-    }
-   ],
-   "answer": "bukid",
-   "recovery": false,
-   "tier": 1,
-   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
-   "explain": "Sinasabi ng kuwento: sa bukid.",
-   "base": "lc3-18",
-   "difficulty": 1
-  },
-  {
-   "id": "lc3-18-h",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-II-1a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Saan tumutulong si Kalog?",
-   "tts_text": "Saan tumutulong si Kalog?",
-   "passage": "p3-kalabaw",
-   "choices": [
-    {
-     "id": "ilog",
-     "label": "sa ilog"
-    },
-    {
-     "id": "paaralan",
-     "label": "sa paaralan"
-    },
-    {
-     "id": "gabi",
-     "label": "sa gabi"
-    },
-    {
-     "id": "bukid",
-     "label": "sa bukid"
-    }
-   ],
-   "answer": "bukid",
-   "recovery": false,
-   "tier": 1,
-   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
-   "explain": "Sinasabi ng kuwento: sa bukid.",
-   "base": "lc3-18",
-   "difficulty": 3
-  },
-  {
-   "id": "lc3-19-e",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-II-1a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Kailan naliligo si Kalog?",
-   "tts_text": "Kailan naliligo si Kalog?",
-   "passage": "p3-kalabaw",
-   "choices": [
-    {
-     "id": "gabi",
-     "label": "sa gabi"
-    },
-    {
-     "id": "tanghali",
-     "label": "sa tanghali"
-    }
-   ],
-   "answer": "tanghali",
-   "recovery": false,
-   "tier": 2,
-   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
-   "explain": "Sinasabi ng kuwento: sa tanghali.",
-   "base": "lc3-19",
-   "difficulty": 1
-  },
-  {
-   "id": "lc3-19-h",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-II-1a",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Kailan naliligo si Kalog?",
-   "tts_text": "Kailan naliligo si Kalog?",
-   "passage": "p3-kalabaw",
-   "choices": [
-    {
-     "id": "gabi",
-     "label": "sa gabi"
-    },
-    {
-     "id": "tanghali",
-     "label": "sa tanghali"
-    },
-    {
-     "id": "umaga",
-     "label": "sa umaga"
-    },
-    {
-     "id": "ilog",
-     "label": "sa ilog"
-    }
-   ],
-   "answer": "tanghali",
-   "recovery": false,
-   "tier": 2,
-   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
-   "explain": "Sinasabi ng kuwento: sa tanghali.",
-   "base": "lc3-19",
-   "difficulty": 3
-  },
-  {
-   "id": "lc3-20-e",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-II-1c",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Ano ang nararamdaman ni Nilo kay Kalog?",
-   "tts_text": "Ano ang nararamdaman ni Nilo kay Kalog?",
-   "passage": "p3-kalabaw",
-   "choices": [
-    {
-     "id": "mahal",
-     "label": "Mahal niya si Kalog."
-    },
-    {
-     "id": "galit",
-     "label": "Galit siya kay Kalog."
-    }
-   ],
-   "answer": "mahal",
-   "recovery": false,
-   "tier": 2,
-   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
-   "explain": "Sinasabi ng kuwento: Mahal niya si Kalog..",
-   "base": "lc3-20",
-   "difficulty": 1
-  },
-  {
-   "id": "lc3-20-h",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-II-1c",
-   "language": "fil-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Ano ang nararamdaman ni Nilo kay Kalog?",
-   "tts_text": "Ano ang nararamdaman ni Nilo kay Kalog?",
-   "passage": "p3-kalabaw",
-   "choices": [
-    {
-     "id": "takot",
-     "label": "Takot siya kay Kalog."
-    },
-    {
-     "id": "nilo",
-     "label": "Nilo"
-    },
-    {
-     "id": "galit",
-     "label": "Galit siya kay Kalog."
-    },
-    {
-     "id": "mahal",
-     "label": "Mahal niya si Kalog."
-    }
-   ],
-   "answer": "mahal",
-   "recovery": false,
-   "tier": 2,
-   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
-   "explain": "Sinasabi ng kuwento: Mahal niya si Kalog..",
-   "base": "lc3-20",
-   "difficulty": 3
-  },
-  {
    "id": "xb-pk3-01-e",
    "sub_skill": "phonics",
    "level": 3,
@@ -7605,6 +6156,600 @@
    "hint": "Makinig muli, saka tingnan ang bawat isa.",
    "explain": "Ito ay go.",
    "base": "xb-pk3-07",
+   "difficulty": 3
+  },
+  {
+   "id": "fs-croc-1-e",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Sino ang gustong tumawid sa ilog?",
+   "tts_text": "Sino ang gustong tumawid sa ilog?",
+   "choices": [
+    {
+     "id": "ang-matsing",
+     "label": "ang matsing"
+    },
+    {
+     "id": "ang-buwaya",
+     "label": "ang buwaya"
+    }
+   ],
+   "answer": "ang-matsing",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
+   "explain": "Sabi sa kuwento: Gustong tumawid ng matsing sa ilog.",
+   "base": "fs-croc-1",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-croc-1-h",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Sino ang gustong tumawid sa ilog?",
+   "tts_text": "Sino ang gustong tumawid sa ilog?",
+   "choices": [
+    {
+     "id": "ang-matsing",
+     "label": "ang matsing"
+    },
+    {
+     "id": "ang-pagong",
+     "label": "ang pagong"
+    },
+    {
+     "id": "ang-buwaya",
+     "label": "ang buwaya"
+    },
+    {
+     "id": "antukin",
+     "label": "antukin"
+    }
+   ],
+   "answer": "ang-matsing",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
+   "explain": "Sabi sa kuwento: Gustong tumawid ng matsing sa ilog.",
+   "base": "fs-croc-1",
+   "difficulty": 3
+  },
+  {
+   "id": "fs-croc-2-e",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Kanino humingi ng tulong ang matsing?",
+   "tts_text": "Kanino humingi ng tulong ang matsing?",
+   "choices": [
+    {
+     "id": "sa-ibon",
+     "label": "sa ibon"
+    },
+    {
+     "id": "sa-buwaya",
+     "label": "sa buwaya"
+    }
+   ],
+   "answer": "sa-buwaya",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
+   "explain": "Sabi sa kuwento: Humingi siya ng tulong sa buwaya.",
+   "base": "fs-croc-2",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-croc-2-h",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Kanino humingi ng tulong ang matsing?",
+   "tts_text": "Kanino humingi ng tulong ang matsing?",
+   "choices": [
+    {
+     "id": "sa-ilog",
+     "label": "sa ilog"
+    },
+    {
+     "id": "sa-buwaya",
+     "label": "sa buwaya"
+    },
+    {
+     "id": "sa-kalabaw",
+     "label": "sa kalabaw"
+    },
+    {
+     "id": "sa-ibon",
+     "label": "sa ibon"
+    }
+   ],
+   "answer": "sa-buwaya",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
+   "explain": "Sabi sa kuwento: Humingi siya ng tulong sa buwaya.",
+   "base": "fs-croc-2",
+   "difficulty": 3
+  },
+  {
+   "id": "fs-croc-3-e",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Saan sumakay ang matsing?",
+   "tts_text": "Saan sumakay ang matsing?",
+   "choices": [
+    {
+     "id": "sa-bangka",
+     "label": "sa bangka"
+    },
+    {
+     "id": "sa-likod-ng-buwaya",
+     "label": "sa likod ng buwaya"
+    }
+   ],
+   "answer": "sa-likod-ng-buwaya",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
+   "explain": "Sabi sa kuwento: \"Sumakay ka sa likod ko,\" sabi ng buwaya.",
+   "base": "fs-croc-3",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-croc-3-h",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Saan sumakay ang matsing?",
+   "tts_text": "Saan sumakay ang matsing?",
+   "choices": [
+    {
+     "id": "sa-ilog",
+     "label": "sa ilog"
+    },
+    {
+     "id": "sa-bangka",
+     "label": "sa bangka"
+    },
+    {
+     "id": "sa-likod-ng-buwaya",
+     "label": "sa likod ng buwaya"
+    },
+    {
+     "id": "sa-troso",
+     "label": "sa troso"
+    }
+   ],
+   "answer": "sa-likod-ng-buwaya",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
+   "explain": "Sabi sa kuwento: \"Sumakay ka sa likod ko,\" sabi ng buwaya.",
+   "base": "fs-croc-3",
+   "difficulty": 3
+  },
+  {
+   "id": "fs-croc-4-e",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Ano ang gustong kainin ng buwaya?",
+   "tts_text": "Ano ang gustong kainin ng buwaya?",
+   "choices": [
+    {
+     "id": "ang-atay-ng-matsing",
+     "label": "ang atay ng matsing"
+    },
+    {
+     "id": "ang-isda",
+     "label": "ang isda"
+    }
+   ],
+   "answer": "ang-atay-ng-matsing",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
+   "explain": "Sabi sa kuwento: \"Kakainin ko ang atay mo!\"",
+   "base": "fs-croc-4",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-croc-4-h",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Ano ang gustong kainin ng buwaya?",
+   "tts_text": "Ano ang gustong kainin ng buwaya?",
+   "choices": [
+    {
+     "id": "ang-makopa",
+     "label": "ang makopa"
+    },
+    {
+     "id": "ang-atay-ng-matsing",
+     "label": "ang atay ng matsing"
+    },
+    {
+     "id": "antukin",
+     "label": "antukin"
+    },
+    {
+     "id": "ang-isda",
+     "label": "ang isda"
+    }
+   ],
+   "answer": "ang-atay-ng-matsing",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
+   "explain": "Sabi sa kuwento: \"Kakainin ko ang atay mo!\"",
+   "base": "fs-croc-4",
+   "difficulty": 3
+  },
+  {
+   "id": "fs-croc-5-e",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Saan daw naiwan ng matsing ang atay niya?",
+   "tts_text": "Saan daw naiwan ng matsing ang atay niya?",
+   "choices": [
+    {
+     "id": "sa-puno-ng-makopa",
+     "label": "sa puno ng makopa"
+    },
+    {
+     "id": "sa-bahay-niya",
+     "label": "sa bahay niya"
+    }
+   ],
+   "answer": "sa-puno-ng-makopa",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
+   "explain": "Sabi sa kuwento: \"Naiwan ko ito sa puno ng makopa.\"",
+   "base": "fs-croc-5",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-croc-5-h",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Saan daw naiwan ng matsing ang atay niya?",
+   "tts_text": "Saan daw naiwan ng matsing ang atay niya?",
+   "choices": [
+    {
+     "id": "sa-ilog",
+     "label": "sa ilog"
+    },
+    {
+     "id": "sa-ibon",
+     "label": "sa ibon"
+    },
+    {
+     "id": "sa-puno-ng-makopa",
+     "label": "sa puno ng makopa"
+    },
+    {
+     "id": "sa-bahay-niya",
+     "label": "sa bahay niya"
+    }
+   ],
+   "answer": "sa-puno-ng-makopa",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
+   "explain": "Sabi sa kuwento: \"Naiwan ko ito sa puno ng makopa.\"",
+   "base": "fs-croc-5",
+   "difficulty": 3
+  },
+  {
+   "id": "fs-croc-6-e",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2f",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Bakit sila bumalik?",
+   "tts_text": "Bakit sila bumalik?",
+   "choices": [
+    {
+     "id": "umulan-nang-malakas",
+     "label": "Umulan nang malakas."
+    },
+    {
+     "id": "sabi-ng-matsing-naiwan-sa-puno-ang-atay-",
+     "label": "Sabi ng matsing, naiwan sa puno ang atay niya."
+    }
+   ],
+   "answer": "sabi-ng-matsing-naiwan-sa-puno-ang-atay-",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
+   "explain": "Sabi sa kuwento: \"Naiwan ko ito sa puno ng makopa. Bumalik tayo.\"",
+   "base": "fs-croc-6",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-croc-6-h",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2f",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Bakit sila bumalik?",
+   "tts_text": "Bakit sila bumalik?",
+   "choices": [
+    {
+     "id": "umulan-nang-malakas",
+     "label": "Umulan nang malakas."
+    },
+    {
+     "id": "sa-ilog",
+     "label": "sa ilog"
+    },
+    {
+     "id": "pagod-na-ang-buwaya",
+     "label": "Pagod na ang buwaya."
+    },
+    {
+     "id": "sabi-ng-matsing-naiwan-sa-puno-ang-atay-",
+     "label": "Sabi ng matsing, naiwan sa puno ang atay niya."
+    }
+   ],
+   "answer": "sabi-ng-matsing-naiwan-sa-puno-ang-atay-",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
+   "explain": "Sabi sa kuwento: \"Naiwan ko ito sa puno ng makopa. Bumalik tayo.\"",
+   "base": "fs-croc-6",
+   "difficulty": 3
+  },
+  {
+   "id": "fs-croc-7-e",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2d",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Ano ang ginawa ng matsing pagdating sa pampang?",
+   "tts_text": "Ano ang ginawa ng matsing pagdating sa pampang?",
+   "choices": [
+    {
+     "id": "umakyat-siya-sa-puno",
+     "label": "Umakyat siya sa puno."
+    },
+    {
+     "id": "tumalon-siya-sa-ilog",
+     "label": "Tumalon siya sa ilog."
+    }
+   ],
+   "answer": "umakyat-siya-sa-puno",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
+   "explain": "Sabi sa kuwento: Pagdating sa pampang, umakyat sa puno ang matsing.",
+   "base": "fs-croc-7",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-croc-7-h",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2d",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Ano ang ginawa ng matsing pagdating sa pampang?",
+   "tts_text": "Ano ang ginawa ng matsing pagdating sa pampang?",
+   "choices": [
+    {
+     "id": "umulan-nang-malakas",
+     "label": "Umulan nang malakas."
+    },
+    {
+     "id": "tumalon-siya-sa-ilog",
+     "label": "Tumalon siya sa ilog."
+    },
+    {
+     "id": "natulog-siya",
+     "label": "Natulog siya."
+    },
+    {
+     "id": "umakyat-siya-sa-puno",
+     "label": "Umakyat siya sa puno."
+    }
+   ],
+   "answer": "umakyat-siya-sa-puno",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
+   "explain": "Sabi sa kuwento: Pagdating sa pampang, umakyat sa puno ang matsing.",
+   "base": "fs-croc-7",
+   "difficulty": 3
+  },
+  {
+   "id": "fs-croc-8-e",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Sino ang nagsabing \"Naloko ako!\"?",
+   "tts_text": "Sino ang nagsabing \"Naloko ako!\"?",
+   "choices": [
+    {
+     "id": "ang-buwaya",
+     "label": "ang buwaya"
+    },
+    {
+     "id": "ang-ibon",
+     "label": "ang ibon"
+    }
+   ],
+   "answer": "ang-buwaya",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
+   "explain": "Sabi sa kuwento: \"Naloko ako!\" sabi ng buwaya.",
+   "base": "fs-croc-8",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-croc-8-h",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Sino ang nagsabing \"Naloko ako!\"?",
+   "tts_text": "Sino ang nagsabing \"Naloko ako!\"?",
+   "choices": [
+    {
+     "id": "ang-buwaya",
+     "label": "ang buwaya"
+    },
+    {
+     "id": "ang-ibon",
+     "label": "ang ibon"
+    },
+    {
+     "id": "antukin",
+     "label": "antukin"
+    },
+    {
+     "id": "ang-matsing",
+     "label": "ang matsing"
+    }
+   ],
+   "answer": "ang-buwaya",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
+   "explain": "Sabi sa kuwento: \"Naloko ako!\" sabi ng buwaya.",
+   "base": "fs-croc-8",
+   "difficulty": 3
+  },
+  {
+   "id": "fs-croc-9-e",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2d",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Anong klaseng hayop ang matsing?",
+   "tts_text": "Anong klaseng hayop ang matsing?",
+   "choices": [
+    {
+     "id": "antukin",
+     "label": "antukin"
+    },
+    {
+     "id": "matalino",
+     "label": "matalino"
+    }
+   ],
+   "answer": "matalino",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
+   "explain": "Sabi sa kuwento: \"Naiwan ko ito sa puno ng makopa. Bumalik tayo.\" Pagdating sa pampang, umakyat sa puno ang matsing.",
+   "base": "fs-croc-9",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-croc-9-h",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2d",
+   "language": "fil-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Anong klaseng hayop ang matsing?",
+   "tts_text": "Anong klaseng hayop ang matsing?",
+   "choices": [
+    {
+     "id": "natulog-siya",
+     "label": "Natulog siya."
+    },
+    {
+     "id": "tamad",
+     "label": "tamad"
+    },
+    {
+     "id": "matalino",
+     "label": "matalino"
+    },
+    {
+     "id": "antukin",
+     "label": "antukin"
+    }
+   ],
+   "answer": "matalino",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Basahin muli ang kuwento. Hanapin ang sagot.",
+   "explain": "Sabi sa kuwento: \"Naiwan ko ito sa puno ng makopa. Bumalik tayo.\" Pagdating sa pampang, umakyat sa puno ang matsing.",
+   "base": "fs-croc-9",
    "difficulty": 3
   }
  ]

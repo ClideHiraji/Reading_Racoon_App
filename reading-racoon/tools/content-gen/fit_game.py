@@ -19,7 +19,7 @@ H = {
     "sound_e": {"en": "The letter %s says %s.", "fil": "Ang titik na %s ang may tunog na %s.",
                 "bis": "Ang letra nga %s mao ang tingog nga %s."},
     "start_e": {"en": "%s starts with %s.", "fil": "Nagsisimula ang %s sa %s.", "bis": "Nagsugod ang %s sa %s."},
-    "parts_h": {"en": "Say %s slowly. What part comes first?", "fil": "Sabihin nang dahan-dahan ang %s. Aling pantig ang nauuna?",
+    "parts_h": {"en": "Say %s slowly. Which syllable comes first?", "fil": "Sabihin nang dahan-dahan ang %s. Aling pantig ang nauuna?",
                 "bis": "Isulti hinay-hinay ang %s. Unsang pantig ang una?"},
     "parts_e": {"en": "%s is %s.", "fil": "Ang %s ay %s.", "bis": "Ang %s mao ang %s."},
     "look_h": {"en": "Look closely at each picture.", "fil": "Tingnang mabuti ang bawat larawan.",
@@ -44,7 +44,7 @@ H = {
     "cloze_h": {"en": "Read the sentence again. Which word makes sense?", "fil": "Basahin muli ang pangungusap. Aling salita ang bagay?",
                 "bis": "Basaha pag-usab ang sentence. Unsang pulong ang haum?"},
     "cloze_e": {"en": "The whole sentence: %s", "fil": "Ang buo: %s", "bis": "Ang tibuok: %s"},
-    "count_h": {"en": "Say it slowly and clap for each part.", "fil": "Sabihin nang dahan-dahan at pumalakpak sa bawat pantig.",
+    "count_h": {"en": "Say it slowly and clap for each syllable.", "fil": "Sabihin nang dahan-dahan at pumalakpak sa bawat pantig.",
                 "bis": "Isulti hinay-hinay ug pakpak sa matag pantig."},
 }
 

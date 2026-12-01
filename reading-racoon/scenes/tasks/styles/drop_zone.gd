@@ -10,6 +10,7 @@ var caption := ""            # drawn on the basket's front ("m", "ba")
 
 func _init() -> void:
 	super()
+	drop_sound = ""   # the basket, Racoon or the scene: each game sounds its own landing
 	_label.hide()
 	mouse_filter = Control.MOUSE_FILTER_PASS
 

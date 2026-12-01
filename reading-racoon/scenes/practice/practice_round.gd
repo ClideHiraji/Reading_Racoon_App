@@ -24,6 +24,7 @@ var _results: Array = []
 var _raccoon: Raccoon
 var _bubble: SpeechBubble
 var _task: Node
+var _speak_button: ChunkyButton
 
 
 func _ready() -> void:
@@ -67,6 +68,7 @@ func _ready() -> void:
 	speak.custom_minimum_size = Vector2(96, 96)
 	speak.pressed.connect(_speak)
 	row.add_child(speak)
+	_speak_button = speak
 	_prompt = Kit.label("", 30, Palette.INK, true)
 	_prompt.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	_prompt.size_flags_vertical = Control.SIZE_SHRINK_CENTER
@@ -109,6 +111,7 @@ func _next() -> void:
 		_finish()
 		return
 	Kit.show_rounds(_dots, _items.size(), _results)
+	_drop_hear_button()   # the last round's ear; the new one comes with the task (after a story, if any)
 	var item: Dictionary = _items[_i]
 	var pid := str(item.get("passage", ""))
 	if pid != "" and pid != _shown_passage:
@@ -135,10 +138,21 @@ func _start() -> void:
 		_task = TASKS.get(item.task_type, TASKS.tap_choice).instantiate()
 	_holder.add_child(_task)
 	_task.setup(item)
+	# The ear beside the speaker replays just the word or sound to listen to.
+	_drop_hear_button()
+	var ear := ChoiceStyle.hear_button(item, _task)
+	if ear:
+		_speak_button.add_sibling(ear)
 	_task.answered.connect(_on_answered)
 	_prompt.text = item.prompt
 	Speech.new_question()
 	_speak()
+
+
+func _drop_hear_button() -> void:
+	var old := _speak_button.get_parent().get_node_or_null("HearButton")
+	if old:
+		old.free()   # now, not at frame end: the next round's ear takes the same name
 
 
 func _speak() -> void:

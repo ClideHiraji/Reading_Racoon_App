@@ -17,7 +17,7 @@ signal word_reached(index: int)
 signal finished
 
 const VOICE_DIR := "res://assets/voice/"
-const CLIP_GAP := 0.15        # seconds between two recorded sentences of a line
+const CLIP_GAP := 0.45        # seconds between two recorded sentences of a line (time for a 6-year-old to follow)
 
 ## Voice volume 0-100 (Settings; the tests turn it down).
 var volume := 80
@@ -41,6 +41,7 @@ func _ready() -> void:
 	_word.compile("\\w")
 	_player = AudioStreamPlayer.new()
 	_player.name = "RecordedVoice"
+	_player.bus = "Voice"   # Sfx turns music and sounds down while this bus is busy
 	add_child(_player)
 	_player.finished.connect(_clip_done)
 	# GameState loads first, so take its student's buddy voice now.

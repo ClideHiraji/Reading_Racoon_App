@@ -96,7 +96,7 @@ func _put(letter: String) -> void:
 		if not _letters.has(cell):
 			_letters[cell] = letter
 			(_cells[cell].label as Label).text = letter
-			pop()
+			pop("scratch")
 			break
 	# On to the next word that still has empty squares; answer when none is left.
 	for k in _words.size():

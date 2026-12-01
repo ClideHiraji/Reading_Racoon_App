@@ -101,7 +101,6 @@ func login(code: String) -> String:
 		if problem != "":
 			return problem
 		GameState.sign_in(str(res.body.token), str(res.body.get("user", {}).get("name", "")), student_id)
-		GameState.apply_track(str(res.body.get("student", {}).get("language_track", "")))
 		request_soon()
 		return ""
 	if res.code == 422:

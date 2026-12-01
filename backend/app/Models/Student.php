@@ -106,10 +106,16 @@ class Student extends Model
         return $this->user?->name ?? $this->code;
     }
 
-    /** The language track the game uses: the learner's own, else the section's. */
-    public function languageTrack(): string
+    /**
+     * The language track of the learner's latest test (Section::TRACKS key), or null before the
+     * pre-test. The game picks it from the language the child chose.
+     */
+    public function testTrack(): ?string
     {
-        return $this->language_track ?? $this->section?->language_track ?? 'bridge';
+        $payload = $this->syncEvents()->where('type', 'assessment')->orderByDesc('device_time')->value('payload');
+        $track = is_array($payload) ? ($payload['track'] ?? null) : null;
+
+        return in_array($track, array_keys(Section::TRACKS), true) ? $track : null;
     }
 
     /** True between the pre-test and the post-test: the game keeps the track it started with. */

@@ -36,7 +36,7 @@ class ExportController extends Controller
         return $this->csv('reading-racoon-students-'.now()->format('Ymd-His').'.csv', function ($out) use ($replayer) {
             $states = SkillCatalog::states();
             $skills = SkillCatalog::skills();
-            $header = ['student_code', 'section_id', 'enrolled_on', 'placed_level', 'highest_level', 'aral_band', 'skill_levels_mastered',
+            $header = ['student_code', 'section_id', 'language_track', 'enrolled_on', 'placed_level', 'highest_level', 'aral_band', 'skill_levels_mastered',
                 'responses', 'accuracy_pct', 'lessons', 'xp', 'coins', 'pre_taken_utc', 'pre_correct', 'pre_total',
                 'post_taken_utc', 'post_correct', 'post_total'];
             foreach (['pre', 'post'] as $test) {
@@ -55,7 +55,7 @@ class ExportController extends Controller
                     $p = $student->bktStates->keyBy(fn ($s) => "{$s->sub_skill}:{$s->level}");
                     $sum = fn (string $test, string $field) => array_sum(array_column($replay->assessments[$test], $field));
                     $row = [
-                        $student->code, $student->section_id, $student->created_at->toDateString(), $replay->placedLevel ?? '',
+                        $student->code, $student->section_id, $student->testTrack() ?? '', $student->created_at->toDateString(), $replay->placedLevel ?? '',
                         SectionStats::highest($student), SkillCatalog::level(SectionStats::highest($student))['band'],
                         $student->bktStates->whereNotNull('mastered_at')->count(), $replay->responses,
                         $replay->responses ? round(100 * $replay->correctResponses / $replay->responses, 1) : '',

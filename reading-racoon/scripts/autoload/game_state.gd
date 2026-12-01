@@ -53,8 +53,9 @@ var device := {}
 var collection := Collection.new()
 ## Library books and Watch & Listen items (built-in + from the teacher).
 var media := MediaLibrary.new()
-## This child's language track: "bridge" or "english", from the server. It stays the
-## same from the pre-test to the post-test.
+## This child's language track, from the language they picked for the buddy: English =
+## "english" (all questions in English), Filipino or Bisaya = "bridge" (mother tongue
+## first, then English). It stays the same from the pre-test to the post-test.
 var track := "bridge"
 var _loaded_track := ""
 ## Practice levels: {game id: [stars of level 1, level 2, ...]} (0 = not finished yet).
@@ -173,10 +174,10 @@ func load_profile() -> void:
 		practice.erase(gone)
 	story = {"seen": [], "charms": []}
 	story.merge(data.get("story", {}), true)
-	_load_content()
 	var b: Dictionary = data.get("buddy", {})
 	buddy = {"who": str(b.get("who", "")) if BUDDIES.has(str(b.get("who", ""))) else "",
 		"lang": str(b.get("lang", "en")) if TALK_LANGS.has(str(b.get("lang", "en"))) else "en"}
+	_follow_language()
 	use_buddy_voice()
 	_check_clock()
 
@@ -217,16 +218,18 @@ func _load_content() -> void:
 	story_data = s if typeof(s) == TYPE_DICTIONARY else {}
 
 
-## The server's language track for this child. It's fixed while the study runs: once the
-## pre-test is done, a new track waits until the post-test is done too.
-func apply_track(new_track: String) -> void:
-	if new_track not in QuestionBank.TRACKS or new_track == track:
-		return
-	if assessments.has("pre") and not assessments.has("post"):
-		return
-	track = new_track
+## The track follows the picked language: English = "english", Filipino or Bisaya = "bridge".
+## Fixed while the study runs: from the pre-test to the post-test it stays the track the
+## pre-test was taken in. A pre-test with no track (the dev menu's skip) doesn't fix it.
+## Then loads the track's content.
+func _follow_language() -> void:
+	var pre: Dictionary = assessments.get("pre", {})
+	var pre_track := str(pre.get("track", ""))
+	if pre_track in QuestionBank.TRACKS and not assessments.has("post"):
+		track = pre_track
+	elif buddy_chosen():
+		track = "english" if talk_language() == "en" else "bridge"
 	_load_content()
-	save_profile()
 
 
 # --- Sign-in --------------------------------------------------------------------------
@@ -318,6 +321,8 @@ func reset_progress() -> void:
 	wardrobe = Wardrobe.new()
 	collection = Collection.new()
 	buddy = {"who": "", "lang": "en"}
+	track = "bridge"   # no language picked yet
+	_load_content()
 	practice = {}
 	story = {"seen": [], "charms": []}
 	use_buddy_voice()
@@ -782,7 +787,6 @@ func apply_server_config(cfg: Dictionary) -> void:
 func apply_access(body: Dictionary) -> void:
 	if typeof(body.get("schedule")) == TYPE_DICTIONARY:
 		access.schedule = body.schedule
-	apply_track(str(body.get("language_track", "")))
 	set_server_time(str(body.get("server_time", "")))
 	save_profile()
 
@@ -961,6 +965,7 @@ func talk_language() -> String:
 
 func set_buddy(who: String, lang: String) -> void:
 	buddy = {"who": who if BUDDIES.has(who) else "roco", "lang": lang if TALK_LANGS.has(lang) else "en"}
+	_follow_language()
 	use_buddy_voice()
 	save_profile()
 	buddy_changed.emit()

@@ -297,14 +297,6 @@
   {
    "track": "bridge",
    "lang": "bis",
-   "text": "Baki. Tuyoka ang duha ka ligid aron mahimo ang pulong baki.",
-   "where": [
-    "lesson level 2"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "bis",
    "text": "Basaha ang pulong. Pindota ang hulagway.",
    "where": [
     "lesson level 2"
@@ -415,14 +407,6 @@
   {
    "track": "bridge",
    "lang": "bis",
-   "text": "Kalo. Tuyoka ang duha ka ligid aron mahimo ang pulong kalo.",
-   "where": [
-    "lesson level 2"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "bis",
    "text": "Kidlap-kidlap! Ayaw kabalaka. Tabangan ta ka makapauli!",
    "where": [
     "adventure story"
@@ -474,6 +458,14 @@
    "text": "Nakuha nimo ang suga ni Kidlap!",
    "where": [
     "adventure story"
+   ]
+  },
+  {
+   "track": "bridge",
+   "lang": "bis",
+   "text": "Pangitaa ang sakto nga kombinasyon aron mabuo ang pulong nga imong nadungog. Unya ablihi ang kandado.",
+   "where": [
+    "lesson level 2"
    ]
   },
   {
@@ -3670,6 +3662,30 @@
   {
    "track": "bridge",
    "lang": "en",
+   "text": "A hawk saw a small coling bird in a tree. \"Let us race up into the sky,\" said the hawk. \"Each of us will carry a load,\" said the coling. The coling took salt from the sea. The hawk took cotton. A crow was the judge. At first, the hawk flew higher. Then it began to rain. The wet cotton became very heavy. The rain melted the coling's salt, so his load was gone! The coling flew so high that his head touched the sun. The crow said the coling won the race.",
+   "where": [
+    "story The Hawk and the Coling"
+   ]
+  },
+  {
+   "track": "bridge",
+   "lang": "en",
+   "text": "A man loaded his horse with many coconuts. He wanted to get home fast. On the road, he met a boy. The boy said, \"If you go slowly, you will get home soon. If you go fast, it will take you all day.\" The man did not listen. He made his horse go fast. But the coconuts kept falling off the horse. Each time, he had to stop and pick them up. The man got home only at night. Going slowly would have been faster. As people say, \"Haste makes waste.\"",
+   "where": [
+    "story The Man with the Coconuts"
+   ]
+  },
+  {
+   "track": "bridge",
+   "lang": "en",
+   "text": "A pugu bird found her eggs broken. \"Why did you break my eggs?\" she asked the horse. \"The rooster crowed, and I was startled,\" said the horse. The pugu asked the rooster. \"I saw the turtle carrying his house,\" said the rooster. The turtle said, \"The firefly was carrying fire. I was afraid he would burn my house.\" The firefly said, \"I need a light, or the mosquito will sting me.\" The mosquito said, \"Juan put up his mosquito net, so I could not sting him.\" At last the pugu asked Juan. \"I did not want to lose any blood,\" said Juan.",
+   "where": [
+    "story Who Broke the Pugu's Eggs?"
+   ]
+  },
+  {
+   "track": "bridge",
+   "lang": "en",
    "text": "After the rain, the sun came out. Put the words in order.",
    "where": [
     "lesson level 5"
@@ -3679,22 +3695,6 @@
    "track": "bridge",
    "lang": "en",
    "text": "Carlo gave Joy some what? Pick the word that fits.",
-   "where": [
-    "lesson level 5"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "en",
-   "text": "How did Joy feel at the top?",
-   "where": [
-    "lesson level 5"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "en",
-   "text": "How did Leo feel when he forgot the step?",
    "where": [
     "lesson level 5"
    ]
@@ -3750,14 +3750,6 @@
   {
    "track": "bridge",
    "lang": "en",
-   "text": "Mia made a paper boat from an old notebook page. She drew a red star on its sail. After the rain stopped, she ran to the small canal near her house. She put the boat on the water. The boat floated and turned slowly. Then the water pushed it fast! Mia ran along the canal to follow it. Suddenly, the boat got stuck between two stones. Mia used a long stick to free it. The boat sailed again. Mia laughed and clapped her hands. “Tomorrow, I will make two more boats,” she said.",
-   "where": [
-    "story Mia's Paper Boat"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "en",
    "text": "Mia ran along the what? Pick the word that fits.",
    "where": [
     "lesson level 5"
@@ -3769,22 +3761,6 @@
    "text": "My friends and I play tag after class. Put the words in order.",
    "where": [
     "lesson level 5"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "en",
-   "text": "On Saturday, Ana went to the market with her father. The market was busy and loud. They bought fish, rice and green vegetables. Ana saw a stall full of bright red tomatoes, so Father bought a kilo. On the way out, Ana saw an old woman drop her bag of oranges. The oranges rolled everywhere! Ana quickly helped her pick them up. The woman smiled and gave Ana one sweet orange. At home, Ana told Mother about the busy market and the kind woman. \"I want to go again next Saturday,\" she said.",
-   "where": [
-    "story Saturday at the Market"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "en",
-   "text": "On Saturday, Joy and her big brother Carlo went to Mount Mayapay. They brought water, bread and a small map. The trail was steep and rocky. Joy felt tired, so they rested under a tall tree. Carlo gave her some water. “We are almost there,” he said. Joy smiled and kept walking. At the top, the wind was cool. They could see the Agusan River shining like a silver ribbon far below. Joy took a deep breath. “This was worth it!” she said. Before the sun went down, they walked back home together.",
-   "where": [
-    "story The Climb up Mount Mayapay"
    ]
   },
   {
@@ -3806,25 +3782,9 @@
   {
    "track": "bridge",
    "lang": "en",
-   "text": "Put the story in order.",
-   "where": [
-    "lesson level 5"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "en",
    "text": "Teacher Ana writes the date on the board. Put the words in order.",
    "where": [
     "lesson level 5"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "en",
-   "text": "The Grade 1 class practiced a dance for the school program. Every afternoon, Teacher Joy played the music, and the children practiced the steps. Leo always forgot the third step. He felt worried. His friend Mara said, \"Watch my feet, and count with me.\" They practiced together every day. On the day of the program, the class wore red and yellow costumes. When the music started, Leo counted softly and did every step right. The audience clapped loudly. Leo smiled and hugged Mara.",
-   "where": [
-    "story The School Program"
    ]
   },
   {
@@ -3847,14 +3807,6 @@
    "track": "bridge",
    "lang": "en",
    "text": "The boat floated on the water. Put the words in order.",
-   "where": [
-    "lesson level 5"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "en",
-   "text": "The boat got stuck. How did Mia free the boat?",
    "where": [
     "lesson level 5"
    ]
@@ -4006,7 +3958,7 @@
   {
    "track": "bridge",
    "lang": "en",
-   "text": "What colors were the costumes?",
+   "text": "What did the boy tell him?",
    "where": [
     "lesson level 5"
    ]
@@ -4014,7 +3966,7 @@
   {
    "track": "bridge",
    "lang": "en",
-   "text": "What did Father buy a kilo of?",
+   "text": "What did the man carry on his horse?",
    "where": [
     "lesson level 5"
    ]
@@ -4022,7 +3974,7 @@
   {
    "track": "bridge",
    "lang": "en",
-   "text": "What did Mia make the boat from?",
+   "text": "What did the man do each time?",
    "where": [
     "lesson level 5"
    ]
@@ -4030,7 +3982,7 @@
   {
    "track": "bridge",
    "lang": "en",
-   "text": "What did Mia make?",
+   "text": "What did the man do?",
    "where": [
     "lesson level 5"
    ]
@@ -4038,7 +3990,7 @@
   {
    "track": "bridge",
    "lang": "en",
-   "text": "What did she draw on the sail?",
+   "text": "What does \"Haste makes waste\" mean?",
    "where": [
     "lesson level 5"
    ]
@@ -4046,7 +3998,7 @@
   {
    "track": "bridge",
    "lang": "en",
-   "text": "What did they bring?",
+   "text": "What happened first, next and last? Put the story in order.",
    "where": [
     "lesson level 5"
    ]
@@ -4054,7 +4006,7 @@
   {
    "track": "bridge",
    "lang": "en",
-   "text": "What happened first? Put the story in order.",
+   "text": "What happened to the pugu's eggs?",
    "where": [
     "lesson level 5"
    ]
@@ -4062,7 +4014,7 @@
   {
    "track": "bridge",
    "lang": "en",
-   "text": "What will Ana probably do next Saturday?",
+   "text": "What kept falling off the horse?",
    "where": [
     "lesson level 5"
    ]
@@ -4070,7 +4022,7 @@
   {
    "track": "bridge",
    "lang": "en",
-   "text": "What will Joy probably do when she gets home?",
+   "text": "What was the turtle carrying?",
    "where": [
     "lesson level 5"
    ]
@@ -4078,7 +4030,7 @@
   {
    "track": "bridge",
    "lang": "en",
-   "text": "What will Mia do tomorrow?",
+   "text": "When did the man get home?",
    "where": [
     "lesson level 5"
    ]
@@ -4086,7 +4038,7 @@
   {
    "track": "bridge",
    "lang": "en",
-   "text": "Who played the music?",
+   "text": "Who did the man meet on the road?",
    "where": [
     "lesson level 5"
    ]
@@ -4094,7 +4046,7 @@
   {
    "track": "bridge",
    "lang": "en",
-   "text": "Who went with Ana to the market?",
+   "text": "Who did the pugu ask first?",
    "where": [
     "lesson level 5"
    ]
@@ -4102,7 +4054,15 @@
   {
    "track": "bridge",
    "lang": "en",
-   "text": "Who went with Joy?",
+   "text": "Who was carrying fire?",
+   "where": [
+    "lesson level 5"
+   ]
+  },
+  {
+   "track": "bridge",
+   "lang": "en",
+   "text": "Who was the last one the pugu asked?",
    "where": [
     "lesson level 5"
    ]
@@ -4126,7 +4086,7 @@
   {
    "track": "bridge",
    "lang": "en",
-   "text": "Why did the woman give Ana an orange?",
+   "text": "Why could the mosquito not sting Juan?",
    "where": [
     "lesson level 5"
    ]
@@ -4134,7 +4094,31 @@
   {
    "track": "bridge",
    "lang": "en",
-   "text": "Why did they rest under a tree?",
+   "text": "Why did Juan put up his mosquito net?",
+   "where": [
+    "lesson level 5"
+   ]
+  },
+  {
+   "track": "bridge",
+   "lang": "en",
+   "text": "Why did the firefly carry a light?",
+   "where": [
+    "lesson level 5"
+   ]
+  },
+  {
+   "track": "bridge",
+   "lang": "en",
+   "text": "Why did the man get home late?",
+   "where": [
+    "lesson level 5"
+   ]
+  },
+  {
+   "track": "bridge",
+   "lang": "en",
+   "text": "Why was the horse startled?",
    "where": [
     "lesson level 5"
    ]
@@ -4145,54 +4129,6 @@
    "text": "You got Haribon's golden feather!",
    "where": [
     "adventure story"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "en",
-   "text": "a blue fish",
-   "where": [
-    "lesson level 5 (answer)"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "en",
-   "text": "a paper boat",
-   "where": [
-    "lesson level 5 (answer)"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "en",
-   "text": "a paper hat",
-   "where": [
-    "lesson level 5 (answer)"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "en",
-   "text": "a paper star",
-   "where": [
-    "lesson level 5 (answer)"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "en",
-   "text": "a red star",
-   "where": [
-    "lesson level 5 (answer)"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "en",
-   "text": "a yellow sun",
-   "where": [
-    "lesson level 5 (answer)"
    ]
   },
   {
@@ -4814,14 +4750,6 @@
   {
    "track": "bridge",
    "lang": "fil",
-   "text": "Ano ang balangay?",
-   "where": [
-    "lesson level 4"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
    "text": "Ano ang dadalhin ni Ana?",
    "where": [
     "practice what_next 1"
@@ -4838,14 +4766,6 @@
   {
    "track": "bridge",
    "lang": "fil",
-   "text": "Ano ang dala ni Lea?",
-   "where": [
-    "lesson level 3"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
    "text": "Ano ang darating?",
    "where": [
     "practice what_next 10"
@@ -4854,7 +4774,15 @@
   {
    "track": "bridge",
    "lang": "fil",
-   "text": "Ano ang ginagamit sa paghuhugas ng kamay?",
+   "text": "Ano ang ginawa ng matsing pagdating sa pampang?",
+   "where": [
+    "lesson level 3"
+   ]
+  },
+  {
+   "track": "bridge",
+   "lang": "fil",
+   "text": "Ano ang ginawa ni Kalabaw sa ikapitong burol?",
    "where": [
     "lesson level 4"
    ]
@@ -4862,9 +4790,9 @@
   {
    "track": "bridge",
    "lang": "fil",
-   "text": "Ano ang ginawa nila sa mga mangga?",
+   "text": "Ano ang gustong kainin ng buwaya?",
    "where": [
-    "lesson level 4"
+    "lesson level 3"
    ]
   },
   {
@@ -4894,33 +4822,9 @@
   {
    "track": "bridge",
    "lang": "fil",
-   "text": "Ano ang ibinigay ni Lea kay Rey?",
-   "where": [
-    "lesson level 3"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
    "text": "Ano ang isusuot ni Paolo?",
    "where": [
     "practice what_next 9"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
-   "text": "Ano ang kinakain ng manok?",
-   "where": [
-    "lesson level 3"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
-   "text": "Ano ang kulay ng manok?",
-   "where": [
-    "lesson level 3"
    ]
   },
   {
@@ -4974,9 +4878,35 @@
   {
    "track": "bridge",
    "lang": "fil",
+   "text": "Ano ang nahati sa dalawa?",
+   "where": [
+    "lesson level 4"
+   ]
+  },
+  {
+   "track": "bridge",
+   "lang": "fil",
    "text": "Ano ang nakita ng unggoy?",
    "where": [
     "practice what_next 2"
+   ]
+  },
+  {
+   "track": "bridge",
+   "lang": "fil",
+   "text": "Ano ang nangyari una, sunod at huli? Ayusin ang kuwento.",
+   "where": [
+    "lesson level 4",
+    "practice story_shuffle 1",
+    "practice story_shuffle 10",
+    "practice story_shuffle 2",
+    "practice story_shuffle 3",
+    "practice story_shuffle 4",
+    "practice story_shuffle 5",
+    "practice story_shuffle 6",
+    "practice story_shuffle 7",
+    "practice story_shuffle 8",
+    "practice story_shuffle 9"
    ]
   },
   {
@@ -4990,17 +4920,9 @@
   {
    "track": "bridge",
    "lang": "fil",
-   "text": "Ano ang nararamdaman ng mga taga-Butuan sa balangay?",
+   "text": "Ano ang naramdaman ni Pagong?",
    "where": [
     "lesson level 4"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
-   "text": "Ano ang nararamdaman ni Nilo kay Kalog?",
-   "where": [
-    "lesson level 3"
    ]
   },
   {
@@ -5022,33 +4944,9 @@
   {
    "track": "bridge",
    "lang": "fil",
-   "text": "Ano ang nawala?",
-   "where": [
-    "lesson level 3"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
-   "text": "Ano ang nawawala kay Rosa?",
+   "text": "Ano ang sabi ni Kalabaw kay Pagong?",
    "where": [
     "lesson level 4"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
-   "text": "Ano ang pampatuyo ng kamay?",
-   "where": [
-    "lesson level 4"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
-   "text": "Ano ang pangalan ng kalabaw?",
-   "where": [
-    "lesson level 3"
    ]
   },
   {
@@ -5057,6 +4955,14 @@
    "text": "Ano ang sinipa ni Ben?",
    "where": [
     "practice what_next 3"
+   ]
+  },
+  {
+   "track": "bridge",
+   "lang": "fil",
+   "text": "Ano ang sinisigaw ng pagong sa bawat burol?",
+   "where": [
+    "lesson level 4"
    ]
   },
   {
@@ -5072,10 +4978,16 @@
    "lang": "fil",
    "text": "Ano ang unang nangyari? Ayusin ang kuwento.",
    "where": [
-    "lesson level 3",
-    "lesson level 4",
     "post-test",
     "pre-test"
+   ]
+  },
+  {
+   "track": "bridge",
+   "lang": "fil",
+   "text": "Anong klaseng hayop ang matsing?",
+   "where": [
+    "lesson level 3"
    ]
   },
   {
@@ -5112,24 +5024,6 @@
   {
    "track": "bridge",
    "lang": "fil",
-   "text": "Ayusin ang kuwento.",
-   "where": [
-    "lesson level 4",
-    "practice story_shuffle 1",
-    "practice story_shuffle 10",
-    "practice story_shuffle 2",
-    "practice story_shuffle 3",
-    "practice story_shuffle 4",
-    "practice story_shuffle 5",
-    "practice story_shuffle 6",
-    "practice story_shuffle 7",
-    "practice story_shuffle 8",
-    "practice story_shuffle 9"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
    "text": "Bago kumain, ano ang dapat mong gawin?",
    "where": [
     "lesson level 4"
@@ -5154,7 +5048,7 @@
   {
    "track": "bridge",
    "lang": "fil",
-   "text": "Bakit hindi nabasa si Mila?",
+   "text": "Bakit hindi nabasag ang talukab ni Pagong?",
    "where": [
     "lesson level 4"
    ]
@@ -5165,22 +5059,6 @@
    "text": "Bakit kailangan ni Lolo ang tulong ni Paolo?",
    "where": [
     "pre-test"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
-   "text": "Bakit mahalaga ang paghuhugas ng kamay?",
-   "where": [
-    "lesson level 4"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
-   "text": "Bakit malungkot si Rosa?",
-   "where": [
-    "lesson level 4"
    ]
   },
   {
@@ -5202,9 +5080,9 @@
   {
    "track": "bridge",
    "lang": "fil",
-   "text": "Bakit tumakbo pauwi si Mila?",
+   "text": "Bakit sila bumalik?",
    "where": [
-    "lesson level 4"
+    "lesson level 3"
    ]
   },
   {
@@ -5486,6 +5364,22 @@
   {
    "track": "bridge",
    "lang": "fil",
+   "text": "Gusto ni Pagong na maging kaibigan si Kalabaw. \"Napakabagal mo,\" sabi ni Kalabaw. Nagalit si Pagong. \"Magkarera tayo sa pitong burol!\" Humingi si Kalabaw ng tatlong araw para maghanda. Naglagay si Pagong ng kaibigang pagong sa tuktok ng bawat burol. Sa araw ng karera, mabilis tumakbo si Kalabaw. Pero sa bawat burol, may pagong na sumisigaw, \"Narito ako!\" Sa ikapitong burol, nagalit si Kalabaw at sinipa ang pagong. Hindi nabasag ang matigas na talukab ni Pagong. Pero nahati sa dalawa ang kuko ni Kalabaw.",
+   "where": [
+    "story Bakit Hati ang Kuko ng Kalabaw"
+   ]
+  },
+  {
+   "track": "bridge",
+   "lang": "fil",
+   "text": "Gustong tumawid ng matsing sa ilog. Humingi siya ng tulong sa buwaya. \"Sumakay ka sa likod ko,\" sabi ng buwaya. Sa gitna ng ilog, tumawa ang buwaya. \"Kakainin ko ang atay mo!\" Sabi ng matsing, \"Naiwan ko ito sa puno ng makopa. Bumalik tayo.\" Pagdating sa pampang, umakyat sa puno ang matsing. \"Naloko ako!\" sabi ng buwaya.",
+   "where": [
+    "story Ang Matsing at ang Buwaya"
+   ]
+  },
+  {
+   "track": "bridge",
+   "lang": "fil",
    "text": "Gutom ang unggoy. May nakita itong saging sa puno.",
    "where": [
     "practice story"
@@ -5741,9 +5635,19 @@
   {
    "track": "bridge",
    "lang": "fil",
-   "text": "Hinanap ni Bantay ang bola. Ano ang hinanap ni Bantay?",
+   "text": "Hanapin ang tamang kombinasyon para mabuo ang salitang narinig mo. Saka buksan ang kandado.",
    "where": [
-    "lesson level 3"
+    "lesson level 3",
+    "practice combo_lock 1",
+    "practice combo_lock 10",
+    "practice combo_lock 2",
+    "practice combo_lock 3",
+    "practice combo_lock 4",
+    "practice combo_lock 5",
+    "practice combo_lock 6",
+    "practice combo_lock 7",
+    "practice combo_lock 8",
+    "practice combo_lock 9"
    ]
   },
   {
@@ -5782,18 +5686,25 @@
   {
    "track": "bridge",
    "lang": "fil",
-   "text": "Ilang isda ang nahuli nila?",
+   "text": "Ilang araw ang hiningi ni Kalabaw para maghanda?",
    "where": [
-    "lesson level 3",
-    "pre-test"
+    "lesson level 4"
    ]
   },
   {
    "track": "bridge",
    "lang": "fil",
-   "text": "Ilang mangga ang pinitas nila?",
+   "text": "Ilang burol ang tatakbuhin nila?",
    "where": [
     "lesson level 4"
+   ]
+  },
+  {
+   "track": "bridge",
+   "lang": "fil",
+   "text": "Ilang isda ang nahuli nila?",
+   "where": [
+    "pre-test"
    ]
   },
   {
@@ -5819,22 +5730,6 @@
    "text": "Inihagis ni Lolo ang lambat sa ilog. May humila rito.",
    "where": [
     "practice story"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
-   "text": "Isang hapon, biglang dumilim ang langit. Umihip ang malakas na hangin. Tinawag ni Nanay si Mila. “Mila, umuwi ka na! Uulan na!” Tumakbo si Mila pauwi sa bahay. Pagdating niya, bumuhos ang malakas na ulan. Hindi nabasa si Mila. Nagpasalamat siya kay Nanay. Uminom sila ng mainit na tsokolate habang nakikinig sa ulan.",
-   "where": [
-    "story Ang Malakas na Ulan"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
-   "text": "Isang umaga, hindi makita ni Rosa ang kanyang lapis. Hinanap niya ito sa kanyang bag at sa ilalim ng upuan. Malungkot siya dahil may pagsusulit sila. Lumapit si Ben at sinabing, \"Hiramin mo muna ang lapis ko.\" Natuwa si Rosa at nagpasalamat. Pagkatapos ng klase, nakita ni Rosa ang lapis niya sa loob ng kanyang kuwaderno. Ibinalik niya ang lapis ni Ben at binigyan pa niya ito ng kendi.",
-   "where": [
-    "story Ang Nawawalang Lapis"
    ]
   },
   {
@@ -5880,25 +5775,9 @@
   {
    "track": "bridge",
    "lang": "fil",
-   "text": "Kailan dapat maghugas ng kamay?",
-   "where": [
-    "lesson level 4"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
    "text": "Kailan dinidiligan ni Kim ang halaman niya?",
    "where": [
     "post-test"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
-   "text": "Kailan naliligo si Kalog?",
-   "where": [
-    "lesson level 3"
    ]
   },
   {
@@ -5912,31 +5791,7 @@
   {
    "track": "bridge",
    "lang": "fil",
-   "text": "Kailan nangyari ang kuwento?",
-   "where": [
-    "lesson level 4"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
-   "text": "Kailan sila umuwi?",
-   "where": [
-    "lesson level 3"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
-   "text": "Kailan tumutulong si Rico?",
-   "where": [
-    "lesson level 4"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
-   "text": "Kanino ibinigay ni Ben ang itlog?",
+   "text": "Kanino humingi ng tulong ang matsing?",
    "where": [
     "lesson level 3"
    ]
@@ -5972,14 +5827,6 @@
    "text": "Kumikislap ang mga bituin sa langit. Ayusin ang mga salita.",
    "where": [
     "practice sentence_builder 7"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
-   "text": "Lobo. Paikutin ang dalawang gulong para mabuo ang salitang lobo.",
-   "where": [
-    "lesson level 3"
    ]
   },
   {
@@ -6075,14 +5922,6 @@
    "text": "Mahaba ang ilong nito.",
    "where": [
     "practice story_detective 6 (clue)"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
-   "text": "Mahalaga ang paghuhugas ng kamay. Ang maruming kamay ay may mikrobyo na nagdudulot ng sakit. Maghugas ng kamay bago kumain at pagkatapos gumamit ng banyo. Gumamit ng sabon at malinis na tubig. Kuskusin ang mga kamay habang nagbibilang hanggang dalawampu. Banlawan at patuyuin gamit ang malinis na tuwalya. Sa ganitong paraan, malusog at ligtas tayo.",
-   "where": [
-    "story Ang Paghuhugas ng Kamay"
    ]
   },
   {
@@ -6284,17 +6123,9 @@
   {
    "track": "bridge",
    "lang": "fil",
-   "text": "May kalabaw si Tatay. Ang pangalan nito ay Kalog. Tuwing umaga, tumutulong si Kalog sa bukid. Sa tanghali, naliligo ito sa putikan. Gustong-gusto ni Kalog ang damo. Mahal ni Nilo si Kalog.",
+   "text": "May nakitang karne ang uwak. Kinain niya ito sa itaas ng puno. Dumaan ang maliit na ibon na may dalang daga. \"Bigyan mo ako!\" sabi ng uwak. Hindi tumigil ang maliit na ibon. Iniwan ng uwak ang karne at hinabol ang maliit na ibon. Pero mas mabilis ang ibon. Nakita ng lawin ang karne at kinuha ito. Wala nang pagkain ang uwak.",
    "where": [
-    "story Ang Kalabaw ni Tatay"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
-   "text": "May pulang manok si Lola. Tuwing umaga, tumitilaok ang manok. Nagigising si Ben. Kumakain ang manok ng mais. Isang araw, nangitlog ang manok. Kinuha ni Ben ang itlog. Ibinigay niya ito kay Lola.",
-   "where": [
-    "story Ang Manok ni Lola"
+    "story Ang Sakim na Uwak"
    ]
   },
   {
@@ -6654,17 +6485,9 @@
   {
    "track": "bridge",
    "lang": "fil",
-   "text": "Noong unang panahon, gumawa ang mga tao sa Butuan ng mahahabang bangka. Tinatawag itong balangay. Gawa ito sa matibay na kahoy. Sumasakay rito ang maraming tao. Ginagamit nila ito sa paglalayag sa malawak na dagat. Dala nila ang bigas, isda at mga paninda. Ngayon, makikita pa rin ang balangay sa museo ng Butuan. Ipinagmamalaki ito ng mga taga-Butuan.",
+   "text": "Paano nanalo si Pagong?",
    "where": [
-    "story Ang Balangay"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
-   "text": "Oso. Paikutin ang dalawang gulong para mabuo ang salitang oso.",
-   "where": [
-    "lesson level 3"
+    "lesson level 4"
    ]
   },
   {
@@ -6673,32 +6496,6 @@
    "text": "Pagkatapos ng ulan, nakita namin ang bahaghari. Ayusin ang mga salita.",
    "where": [
     "practice sentence_builder 9"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
-   "text": "Paikutin ang mga gulong para mabuo ang salita, saka buksan ang kandado.",
-   "where": [
-    "lesson level 3",
-    "practice combo_lock 1",
-    "practice combo_lock 10",
-    "practice combo_lock 2",
-    "practice combo_lock 3",
-    "practice combo_lock 4",
-    "practice combo_lock 5",
-    "practice combo_lock 6",
-    "practice combo_lock 7",
-    "practice combo_lock 8",
-    "practice combo_lock 9"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
-   "text": "Pato. Paikutin ang dalawang gulong para mabuo ang salitang pato.",
-   "where": [
-    "lesson level 3"
    ]
   },
   {
@@ -6902,9 +6699,9 @@
   {
    "track": "bridge",
    "lang": "fil",
-   "text": "Saan gawa ang balangay?",
+   "text": "Saan daw naiwan ng matsing ang atay niya?",
    "where": [
-    "lesson level 4"
+    "lesson level 3"
    ]
   },
   {
@@ -6926,14 +6723,6 @@
   {
    "track": "bridge",
    "lang": "fil",
-   "text": "Saan makikita ngayon ang balangay?",
-   "where": [
-    "lesson level 4"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
    "text": "Saan nakasakay si Lolo?",
    "where": [
     "practice what_next 5"
@@ -6942,32 +6731,15 @@
   {
    "track": "bridge",
    "lang": "fil",
-   "text": "Saan nakita ang bola?",
-   "where": [
-    "lesson level 3"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
-   "text": "Saan nakita ni Rosa ang lapis niya?",
-   "where": [
-    "lesson level 4"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
    "text": "Saan sila pumunta?",
    "where": [
-    "lesson level 3",
     "pre-test"
    ]
   },
   {
    "track": "bridge",
    "lang": "fil",
-   "text": "Saan tumutulong si Kalog?",
+   "text": "Saan sumakay ang matsing?",
    "where": [
     "lesson level 3"
    ]
@@ -7000,30 +6772,6 @@
   {
    "track": "bridge",
    "lang": "fil",
-   "text": "Si Lito ay may aso. Bantay ang pangalan ng aso. Maliit at puti si Bantay. Tuwing umaga, naglalaro sila sa bakuran ng bahay kubo. Isang araw, nawala ang bola ni Lito. Hinanap ito ni Bantay. Nakita ni Bantay ang bola sa ilalim ng puno. Masaya si Lito!",
-   "where": [
-    "story Ang Aso ni Lito"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
-   "text": "Si Lito ay may aso. Sino ang may aso?",
-   "where": [
-    "lesson level 3"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
-   "text": "Si Lolo Pedro ay may hardin sa likod ng bahay. May tanim siyang mangga, saging at kamatis. Tuwing Sabado, tinutulungan siya ni Rico. Nagdidilig sila ng mga halaman. Nagbubunot din sila ng damo. Isang Sabado, hinog na ang mga mangga. Pumitas sila ng sampung mangga. Ibinahagi nila ang mga ito sa mga kapitbahay. Natuwa ang lahat.",
-   "where": [
-    "story Ang Hardin ni Lolo"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
    "text": "Sinipa ni Ben nang malakas ang bola. Lumipad ito sa bakod.",
    "where": [
     "practice story"
@@ -7040,7 +6788,15 @@
   {
    "track": "bridge",
    "lang": "fil",
-   "text": "Sino ang guro?",
+   "text": "Sino ang gustong makipagkaibigan?",
+   "where": [
+    "lesson level 4"
+   ]
+  },
+  {
+   "track": "bridge",
+   "lang": "fil",
+   "text": "Sino ang gustong tumawid sa ilog?",
    "where": [
     "lesson level 3"
    ]
@@ -7050,24 +6806,15 @@
    "lang": "fil",
    "text": "Sino ang kasama ni Ana?",
    "where": [
-    "lesson level 3",
     "pre-test"
    ]
   },
   {
    "track": "bridge",
    "lang": "fil",
-   "text": "Sino ang may aso?",
+   "text": "Sino ang nagsabing \"Naloko ako!\"?",
    "where": [
     "lesson level 3"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
-   "text": "Sino ang nagpahiram ng lapis?",
-   "where": [
-    "lesson level 4"
    ]
   },
   {
@@ -7081,31 +6828,7 @@
   {
    "track": "bridge",
    "lang": "fil",
-   "text": "Sino ang tumutulong kay Lolo Pedro?",
-   "where": [
-    "lesson level 4"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
    "text": "Sumakay kami sa ano papuntang paaralan? Piliin ang tamang salita.",
-   "where": [
-    "lesson level 3"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
-   "text": "Sumakay si Ana at si Tatay sa bangka. Pumunta sila sa ilog Agusan. Mainit ang araw. Nakakita si Ana ng maraming isda. Naghulog si Tatay ng lambat. Nakahuli sila ng tatlong isda. Umuwi sila bago gumabi.",
-   "where": [
-    "story Sa Ilog Agusan"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
-   "text": "Sumakay sila sa bangka. Ano ang sinakyan nila?",
    "where": [
     "lesson level 3"
    ]
@@ -7250,14 +6973,6 @@
   {
    "track": "bridge",
    "lang": "fil",
-   "text": "Unang araw ni Lea sa paaralan. Dala niya ang bagong lapis at kuwaderno. Bumati si Titser Ana, \"Magandang umaga!\" Umupo si Lea sa tabi ni Rey. Nagbahagi si Lea ng krayola kay Rey. Masaya si Lea pag-uwi.",
-   "where": [
-    "story Unang Araw sa Paaralan"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
    "text": "Wala itong paa.",
    "where": [
     "practice story_detective 5 (clue)",
@@ -7369,14 +7084,6 @@
   {
    "track": "bridge",
    "lang": "fil",
-   "text": "bago gumabi",
-   "where": [
-    "lesson level 3 (answer)"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
    "text": "bahay",
    "where": [
     "lesson level 3 (answer)",
@@ -7455,22 +7162,6 @@
   {
    "track": "bridge",
    "lang": "fil",
-   "text": "bukas ng umaga",
-   "where": [
-    "lesson level 3 (answer)"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
-   "text": "bus",
-   "where": [
-    "lesson level 3 (answer)"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
    "text": "buwan",
    "where": [
     "practice combo_lock 8 (speaker card)"
@@ -7492,14 +7183,6 @@
    "where": [
     "lesson level 4 (answer)",
     "practice combo_lock 8 (speaker card)"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
-   "text": "dalawa",
-   "where": [
-    "lesson level 3 (answer)"
    ]
   },
   {
@@ -7593,38 +7276,6 @@
    "text": "ice",
    "where": [
     "lesson level 3 (answer)"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
-   "text": "isa",
-   "where": [
-    "lesson level 3 (answer)"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
-   "text": "isang mahabang bangka",
-   "where": [
-    "lesson level 4 (answer)"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
-   "text": "isang malaking bahay",
-   "where": [
-    "lesson level 4 (answer)"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
-   "text": "isang matandang puno",
-   "where": [
-    "lesson level 4 (answer)"
    ]
   },
   {
@@ -8005,14 +7656,6 @@
   {
    "track": "bridge",
    "lang": "fil",
-   "text": "sa bahay",
-   "where": [
-    "lesson level 3 (answer)"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
    "text": "sa bukid",
    "where": [
     "pre-test (answer)"
@@ -8021,42 +7664,9 @@
   {
    "track": "bridge",
    "lang": "fil",
-   "text": "sa bundok",
-   "where": [
-    "lesson level 3 (answer)"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
-   "text": "sa hatinggabi",
-   "where": [
-    "lesson level 3 (answer)"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
-   "text": "sa ilalim ng puno",
-   "where": [
-    "lesson level 3 (answer)"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
    "text": "sa ilog",
    "where": [
-    "lesson level 3 (answer)",
     "pre-test (answer)"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
-   "text": "sa loob ng bahay",
-   "where": [
-    "lesson level 3 (answer)"
    ]
   },
   {
@@ -8065,14 +7675,6 @@
    "text": "sa paaralan",
    "where": [
     "pre-test (answer)"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
-   "text": "sa tabi ng ilog",
-   "where": [
-    "lesson level 3 (answer)"
    ]
   },
   {
@@ -8163,14 +7765,6 @@
    "text": "tasa",
    "where": [
     "practice combo_lock 3 (speaker card)"
-   ]
-  },
-  {
-   "track": "bridge",
-   "lang": "fil",
-   "text": "tatlo",
-   "where": [
-    "lesson level 3 (answer)"
    ]
   },
   {
@@ -8279,9 +7873,57 @@
   {
    "track": "english",
    "lang": "en",
+   "text": "A crow finds some meat. He eats it on top of a tree. A small bird flies by with a dead rat. \"Give me some!\" says the crow. The small bird does not stop. The crow leaves his meat and chases the small bird. But she is too fast. A hawk sees the meat and takes it. Now the crow has nothing to eat.",
+   "where": [
+    "story The Greedy Crow"
+   ]
+  },
+  {
+   "track": "english",
+   "lang": "en",
    "text": "A farmer works in the ___.",
    "where": [
     "lesson level 4"
+   ]
+  },
+  {
+   "track": "english",
+   "lang": "en",
+   "text": "A hawk saw a small coling bird in a tree. \"Let us race up into the sky,\" said the hawk. \"Each of us will carry a load,\" said the coling. The coling took salt from the sea. The hawk took cotton. A crow was the judge. At first, the hawk flew higher. Then it began to rain. The wet cotton became very heavy. The rain melted the coling's salt, so his load was gone! The coling flew so high that his head touched the sun. The crow said the coling won the race.",
+   "where": [
+    "story The Hawk and the Coling"
+   ]
+  },
+  {
+   "track": "english",
+   "lang": "en",
+   "text": "A man loaded his horse with many coconuts. He wanted to get home fast. On the road, he met a boy. The boy said, \"If you go slowly, you will get home soon. If you go fast, it will take you all day.\" The man did not listen. He made his horse go fast. But the coconuts kept falling off the horse. Each time, he had to stop and pick them up. The man got home only at night. Going slowly would have been faster. As people say, \"Haste makes waste.\"",
+   "where": [
+    "story The Man with the Coconuts"
+   ]
+  },
+  {
+   "track": "english",
+   "lang": "en",
+   "text": "A monkey wants to cross the river. He asks a crocodile for help. \"Sit on my back,\" says the crocodile. In the river, he laughs. \"I will eat your liver!\" The monkey says, \"I left it on the macopa tree. Let us go back.\" Back on land, he runs up the tree. \"I am a fool,\" says the crocodile.",
+   "where": [
+    "story The Monkey and the Crocodile"
+   ]
+  },
+  {
+   "track": "english",
+   "lang": "en",
+   "text": "A pugu bird found her eggs broken. \"Why did you break my eggs?\" she asked the horse. \"The rooster crowed, and I was startled,\" said the horse. The pugu asked the rooster. \"I saw the turtle carrying his house,\" said the rooster. The turtle said, \"The firefly was carrying fire. I was afraid he would burn my house.\" The firefly said, \"I need a light, or the mosquito will sting me.\" The mosquito said, \"Juan put up his mosquito net, so I could not sting him.\" At last the pugu asked Juan. \"I did not want to lose any blood,\" said Juan.",
+   "where": [
+    "story Who Broke the Pugu's Eggs?"
+   ]
+  },
+  {
+   "track": "english",
+   "lang": "en",
+   "text": "A turtle wants to be friends with a carabao. \"You are too slow,\" says the carabao. The turtle gets angry. \"Let us race over seven hills!\" The carabao asks for three days to get ready. The turtle puts a turtle friend on top of each hill. On race day, the carabao runs fast. But at every hill, a turtle shouts, \"Here I am!\" At the seventh hill, the carabao gets angry and kicks the turtle. The hard shell does not break. But the carabao's hoof splits in two.",
+   "where": [
+    "story Why the Carabao's Hoof Is Split"
    ]
   },
   {
@@ -8320,7 +7962,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "Ba. Na. Na. Tap the parts to build banana.",
+   "text": "Ba. Na. Na. Tap the syllables to build banana.",
    "where": [
     "lesson level 2"
    ]
@@ -8424,7 +8066,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "But. Ter. Fly. Tap the parts to build butterfly.",
+   "text": "But. Ter. Fly. Tap the syllables to build butterfly.",
    "where": [
     "lesson level 2"
    ]
@@ -8689,6 +8331,24 @@
     "practice crossword 7",
     "practice crossword 8",
     "practice crossword 9"
+   ]
+  },
+  {
+   "track": "english",
+   "lang": "en",
+   "text": "Find the right combination to make the word you hear. Then open the lock.",
+   "where": [
+    "lesson level 3",
+    "practice combo_lock 1",
+    "practice combo_lock 10",
+    "practice combo_lock 2",
+    "practice combo_lock 3",
+    "practice combo_lock 4",
+    "practice combo_lock 5",
+    "practice combo_lock 6",
+    "practice combo_lock 7",
+    "practice combo_lock 8",
+    "practice combo_lock 9"
    ]
   },
   {
@@ -9043,7 +8703,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "Hook the parts to make the word.",
+   "text": "Hook the syllables to make the word.",
    "where": [
     "lesson level 2",
     "practice syllable_train 1",
@@ -9069,23 +8729,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "How did Joy feel at the top?",
-   "where": [
-    "lesson level 5"
-   ]
-  },
-  {
-   "track": "english",
-   "lang": "en",
-   "text": "How did Lito feel at the end?",
-   "where": [
-    "lesson level 3"
-   ]
-  },
-  {
-   "track": "english",
-   "lang": "en",
-   "text": "How does the child feel at the end?",
+   "text": "How does the turtle feel then?",
    "where": [
     "lesson level 4"
    ]
@@ -9093,7 +8737,15 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "How does the teacher feel about the town's story?",
+   "text": "How does the turtle win?",
+   "where": [
+    "lesson level 4"
+   ]
+  },
+  {
+   "track": "english",
+   "lang": "en",
+   "text": "How many days does the carabao ask for?",
    "where": [
     "lesson level 4"
    ]
@@ -9109,15 +8761,15 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "How many fish do they catch?",
+   "text": "How many hills do they race over?",
    "where": [
-    "lesson level 3"
+    "lesson level 4"
    ]
   },
   {
    "track": "english",
    "lang": "en",
-   "text": "How many parts do you hear in airplane? One stone for each part.",
+   "text": "How many syllables can you hear in airplane? One stone for each syllable.",
    "where": [
     "practice sound_boxes 8"
    ]
@@ -9125,7 +8777,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "How many parts do you hear in ant? One stone for each part.",
+   "text": "How many syllables can you hear in ant? One stone for each syllable.",
    "where": [
     "lesson level 1",
     "practice sound_boxes 1"
@@ -9134,7 +8786,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "How many parts do you hear in apple? One stone for each part.",
+   "text": "How many syllables can you hear in apple? One stone for each syllable.",
    "where": [
     "lesson level 2",
     "practice sound_boxes 5",
@@ -9144,7 +8796,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "How many parts do you hear in bag? One stone for each part.",
+   "text": "How many syllables can you hear in bag? One stone for each syllable.",
    "where": [
     "lesson level 1",
     "practice sound_boxes 1"
@@ -9153,7 +8805,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "How many parts do you hear in balloon? One stone for each part.",
+   "text": "How many syllables can you hear in balloon? One stone for each syllable.",
    "where": [
     "practice sound_boxes 7"
    ]
@@ -9161,7 +8813,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "How many parts do you hear in banana? One stone for each part.",
+   "text": "How many syllables can you hear in banana? One stone for each syllable.",
    "where": [
     "lesson level 2",
     "practice sound_boxes 10",
@@ -9171,7 +8823,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "How many parts do you hear in bee? One stone for each part.",
+   "text": "How many syllables can you hear in bee? One stone for each syllable.",
    "where": [
     "lesson level 1",
     "practice sound_boxes 1"
@@ -9180,7 +8832,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "How many parts do you hear in box? One stone for each part.",
+   "text": "How many syllables can you hear in box? One stone for each syllable.",
    "where": [
     "lesson level 1",
     "practice sound_boxes 1"
@@ -9189,7 +8841,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "How many parts do you hear in bus? One stone for each part.",
+   "text": "How many syllables can you hear in bus? One stone for each syllable.",
    "where": [
     "lesson level 1",
     "practice sound_boxes 1"
@@ -9198,7 +8850,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "How many parts do you hear in butterfly? One stone for each part.",
+   "text": "How many syllables can you hear in butterfly? One stone for each syllable.",
    "where": [
     "practice sound_boxes 4",
     "practice sound_boxes 9"
@@ -9207,7 +8859,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "How many parts do you hear in car? One stone for each part.",
+   "text": "How many syllables can you hear in car? One stone for each syllable.",
    "where": [
     "lesson level 1",
     "practice sound_boxes 2"
@@ -9216,7 +8868,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "How many parts do you hear in carabao? One stone for each part.",
+   "text": "How many syllables can you hear in carabao? One stone for each syllable.",
    "where": [
     "lesson level 2",
     "practice sound_boxes 7"
@@ -9225,7 +8877,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "How many parts do you hear in cat? One stone for each part.",
+   "text": "How many syllables can you hear in cat? One stone for each syllable.",
    "where": [
     "lesson level 1",
     "practice sound_boxes 2"
@@ -9234,7 +8886,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "How many parts do you hear in coconut? One stone for each part.",
+   "text": "How many syllables can you hear in coconut? One stone for each syllable.",
    "where": [
     "lesson level 2",
     "practice sound_boxes 7"
@@ -9243,7 +8895,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "How many parts do you hear in cow? One stone for each part.",
+   "text": "How many syllables can you hear in cow? One stone for each syllable.",
    "where": [
     "lesson level 1",
     "practice sound_boxes 2"
@@ -9252,7 +8904,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "How many parts do you hear in cup? One stone for each part.",
+   "text": "How many syllables can you hear in cup? One stone for each syllable.",
    "where": [
     "practice sound_boxes 2"
    ]
@@ -9260,7 +8912,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "How many parts do you hear in dog? One stone for each part.",
+   "text": "How many syllables can you hear in dog? One stone for each syllable.",
    "where": [
     "practice sound_boxes 2"
    ]
@@ -9268,7 +8920,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "How many parts do you hear in ear? One stone for each part.",
+   "text": "How many syllables can you hear in ear? One stone for each syllable.",
    "where": [
     "practice sound_boxes 3"
    ]
@@ -9276,7 +8928,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "How many parts do you hear in elephant? One stone for each part.",
+   "text": "How many syllables can you hear in elephant? One stone for each syllable.",
    "where": [
     "lesson level 2",
     "practice sound_boxes 4",
@@ -9286,7 +8938,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "How many parts do you hear in flower? One stone for each part.",
+   "text": "How many syllables can you hear in flower? One stone for each syllable.",
    "where": [
     "practice sound_boxes 10",
     "practice sound_boxes 6"
@@ -9295,7 +8947,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "How many parts do you hear in hat? One stone for each part.",
+   "text": "How many syllables can you hear in hat? One stone for each syllable.",
    "where": [
     "practice sound_boxes 3"
    ]
@@ -9303,7 +8955,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "How many parts do you hear in hen? One stone for each part.",
+   "text": "How many syllables can you hear in hen? One stone for each syllable.",
    "where": [
     "practice sound_boxes 3"
    ]
@@ -9311,7 +8963,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "How many parts do you hear in hut? One stone for each part.",
+   "text": "How many syllables can you hear in hut? One stone for each syllable.",
    "where": [
     "practice sound_boxes 3"
    ]
@@ -9319,7 +8971,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "How many parts do you hear in mango? One stone for each part.",
+   "text": "How many syllables can you hear in mango? One stone for each syllable.",
    "where": [
     "lesson level 2",
     "practice sound_boxes 5",
@@ -9329,7 +8981,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "How many parts do you hear in monkey? One stone for each part.",
+   "text": "How many syllables can you hear in monkey? One stone for each syllable.",
    "where": [
     "practice sound_boxes 10",
     "practice sound_boxes 6"
@@ -9338,7 +8990,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "How many parts do you hear in mountain? One stone for each part.",
+   "text": "How many syllables can you hear in mountain? One stone for each syllable.",
    "where": [
     "practice sound_boxes 4",
     "practice sound_boxes 8"
@@ -9347,7 +8999,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "How many parts do you hear in pencil? One stone for each part.",
+   "text": "How many syllables can you hear in pencil? One stone for each syllable.",
    "where": [
     "practice sound_boxes 10",
     "practice sound_boxes 6"
@@ -9356,7 +9008,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "How many parts do you hear in pig? One stone for each part.",
+   "text": "How many syllables can you hear in pig? One stone for each syllable.",
    "where": [
     "practice sound_boxes 3"
    ]
@@ -9364,7 +9016,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "How many parts do you hear in pumpkin? One stone for each part.",
+   "text": "How many syllables can you hear in pumpkin? One stone for each syllable.",
    "where": [
     "practice sound_boxes 7"
    ]
@@ -9372,7 +9024,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "How many parts do you hear in rabbit? One stone for each part.",
+   "text": "How many syllables can you hear in rabbit? One stone for each syllable.",
    "where": [
     "practice sound_boxes 6"
    ]
@@ -9380,7 +9032,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "How many parts do you hear in scissors? One stone for each part.",
+   "text": "How many syllables can you hear in scissors? One stone for each syllable.",
    "where": [
     "practice sound_boxes 4",
     "practice sound_boxes 8"
@@ -9389,7 +9041,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "How many parts do you hear in table? One stone for each part.",
+   "text": "How many syllables can you hear in table? One stone for each syllable.",
    "where": [
     "lesson level 2",
     "practice sound_boxes 5",
@@ -9399,7 +9051,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "How many parts do you hear in tomato? One stone for each part.",
+   "text": "How many syllables can you hear in tomato? One stone for each syllable.",
    "where": [
     "lesson level 2",
     "practice sound_boxes 6",
@@ -9409,7 +9061,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "How many parts do you hear in umbrella? One stone for each part.",
+   "text": "How many syllables can you hear in umbrella? One stone for each syllable.",
    "where": [
     "lesson level 2",
     "practice sound_boxes 4",
@@ -9419,7 +9071,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "How many parts do you hear in water? One stone for each part.",
+   "text": "How many syllables can you hear in water? One stone for each syllable.",
    "where": [
     "practice sound_boxes 10",
     "practice sound_boxes 5"
@@ -9428,7 +9080,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "How many parts do you hear in watermelon? One stone for each part.",
+   "text": "How many syllables can you hear in watermelon? One stone for each syllable.",
    "where": [
     "lesson level 2",
     "practice sound_boxes 9"
@@ -9753,14 +9405,6 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "Lito has a dog. Its name is Bantay. Bantay is small and white. Every morning, they play in the yard of their bahay kubo. One day, Lito's ball is lost. Bantay looks for it. He finds the ball under a tree. Lito is happy!",
-   "where": [
-    "story Lito's Dog"
-   ]
-  },
-  {
-   "track": "english",
-   "lang": "en",
    "text": "Lito plants a seed. He waters it every day.",
    "where": [
     "practice story"
@@ -9786,14 +9430,6 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "Lola has a red hen. The hen lives under the house. Every day, the hen lays one egg. Ben picks up the egg and gives it to Lola. Lola cooks the egg for breakfast. Ben says, \"Thank you, Lola!\"",
-   "where": [
-    "story The Red Hen"
-   ]
-  },
-  {
-   "track": "english",
-   "lang": "en",
    "text": "Lola tells us stories before we sleep. Put the words in order.",
    "where": [
     "lesson level 5",
@@ -9811,14 +9447,6 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "Long ago, people in Butuan sailed in big wooden boats called balangay. A balangay was long and strong. Many people could ride in one boat. They used paddles and sails to cross the sea. They carried rice, fish and pots to trade with other islands. Today, Ana visits the museum with her class. She sees an old balangay. \"It is so big!\" she says. Her teacher smiles and says, \"Our town has a proud story.\"",
-   "where": [
-    "story The Balangay"
-   ]
-  },
-  {
-   "track": "english",
-   "lang": "en",
    "text": "Look at the moon. Put the words in order.",
    "where": [
     "practice sentence_builder 2"
@@ -9827,25 +9455,9 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "Mia and her father go to the Agusan River. They ride a small boat. Father throws his net. Mia sees birds flying over the water. After a while, they pull up the net. They catch three fish. Mia claps her hands.",
-   "where": [
-    "story At the River"
-   ]
-  },
-  {
-   "track": "english",
-   "lang": "en",
    "text": "Mia laughed and clapped her hands. Put the words in order.",
    "where": [
     "lesson level 5"
-   ]
-  },
-  {
-   "track": "english",
-   "lang": "en",
-   "text": "Mia made a paper boat from an old notebook page. She drew a red star on its sail. After the rain stopped, she ran to the small canal near her house. She put the boat on the water. The boat floated and turned slowly. Then the water pushed it fast! Mia ran along the canal to follow it. Suddenly, the boat got stuck between two stones. Mia used a long stick to free it. The boat sailed again. Mia laughed and clapped her hands. “Tomorrow, I will make two more boats,” she said.",
-   "where": [
-    "story Mia's Paper Boat"
    ]
   },
   {
@@ -9956,30 +9568,6 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "On Saturday, Joy and her big brother Carlo went to Mount Mayapay. They brought water, bread and a small map. The trail was steep and rocky. Joy felt tired, so they rested under a tall tree. Carlo gave her some water. “We are almost there,” he said. Joy smiled and kept walking. At the top, the wind was cool. They could see the Agusan River shining like a silver ribbon far below. Joy took a deep breath. “This was worth it!” she said. Before the sun went down, they walked back home together.",
-   "where": [
-    "story The Climb up Mount Mayapay"
-   ]
-  },
-  {
-   "track": "english",
-   "lang": "en",
-   "text": "One afternoon, dark clouds covered the sky. Soon, the rain began to fall. Paolo and his little sister were still playing outside. Paolo took his sister's hand, and they ran home. Mother gave them dry clothes and warm soup. They sat by the window and watched the rain. When the rain stopped, they saw a rainbow over the trees. Paolo's sister laughed and pointed at the colors.",
-   "where": [
-    "story A Rainy Day"
-   ]
-  },
-  {
-   "track": "english",
-   "lang": "en",
-   "text": "Our class has a garden behind the school. Each child plants one seed. I plant a pumpkin seed. Every morning, I water it. After one week, a small green leaf comes out. After two months, my plant has a big yellow flower. Then a little pumpkin grows. My teacher says, \"You took good care of your plant.\" I feel proud.",
-   "where": [
-    "story The School Garden"
-   ]
-  },
-  {
-   "track": "english",
-   "lang": "en",
    "text": "Our class plants seeds in the garden. Put the words in order.",
    "where": [
     "practice sentence_builder 8"
@@ -10029,27 +9617,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "Put the story in order.",
-   "where": [
-    "lesson level 3",
-    "lesson level 4",
-    "lesson level 5",
-    "practice story_shuffle 1",
-    "practice story_shuffle 10",
-    "practice story_shuffle 2",
-    "practice story_shuffle 3",
-    "practice story_shuffle 4",
-    "practice story_shuffle 5",
-    "practice story_shuffle 6",
-    "practice story_shuffle 7",
-    "practice story_shuffle 8",
-    "practice story_shuffle 9"
-   ]
-  },
-  {
-   "track": "english",
-   "lang": "en",
-   "text": "Rab. Bit. Tap the parts to build rabbit.",
+   "text": "Rab. Bit. Tap the syllables to build rabbit.",
    "where": [
     "lesson level 2"
    ]
@@ -10151,7 +9719,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "Read the word. How many parts does apple have? One stone for each part.",
+   "text": "Read the word. How many syllables does apple have? One stone for each syllable.",
    "where": [
     "lesson level 3"
    ]
@@ -10159,7 +9727,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "Read the word. How many parts does banana have? One stone for each part.",
+   "text": "Read the word. How many syllables does banana have? One stone for each syllable.",
    "where": [
     "lesson level 3"
    ]
@@ -10167,7 +9735,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "Read the word. How many parts does carabao have? One stone for each part.",
+   "text": "Read the word. How many syllables does carabao have? One stone for each syllable.",
    "where": [
     "lesson level 3"
    ]
@@ -10175,7 +9743,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "Read the word. How many parts does mango have? One stone for each part.",
+   "text": "Read the word. How many syllables does mango have? One stone for each syllable.",
    "where": [
     "lesson level 3"
    ]
@@ -10183,7 +9751,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "Read the word. How many parts does table have? One stone for each part.",
+   "text": "Read the word. How many syllables does table have? One stone for each syllable.",
    "where": [
     "lesson level 3"
    ]
@@ -10191,7 +9759,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "Read the word. How many parts does tomato have? One stone for each part.",
+   "text": "Read the word. How many syllables does tomato have? One stone for each syllable.",
    "where": [
     "lesson level 3"
    ]
@@ -10199,7 +9767,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "Read the word. How many parts does water have? One stone for each part.",
+   "text": "Read the word. How many syllables does water have? One stone for each syllable.",
    "where": [
     "lesson level 3"
    ]
@@ -10207,7 +9775,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "Read the word. How many parts does watermelon have? One stone for each part.",
+   "text": "Read the word. How many syllables does watermelon have? One stone for each syllable.",
    "where": [
     "lesson level 3"
    ]
@@ -10527,14 +10095,6 @@
    "track": "english",
    "lang": "en",
    "text": "The boat floated on the water. Put the words in order.",
-   "where": [
-    "lesson level 5"
-   ]
-  },
-  {
-   "track": "english",
-   "lang": "en",
-   "text": "The boat got stuck. How did Mia free the boat?",
    "where": [
     "lesson level 5"
    ]
@@ -11184,24 +10744,6 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "Turn the rings to make the word, then open the lock.",
-   "where": [
-    "lesson level 3",
-    "practice combo_lock 1",
-    "practice combo_lock 10",
-    "practice combo_lock 2",
-    "practice combo_lock 3",
-    "practice combo_lock 4",
-    "practice combo_lock 5",
-    "practice combo_lock 6",
-    "practice combo_lock 7",
-    "practice combo_lock 8",
-    "practice combo_lock 9"
-   ]
-  },
-  {
-   "track": "english",
-   "lang": "en",
    "text": "Waaah! Nanay!",
    "where": [
     "adventure story"
@@ -11323,31 +10865,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "What comes out first?",
-   "where": [
-    "lesson level 4"
-   ]
-  },
-  {
-   "track": "english",
-   "lang": "en",
-   "text": "What did Bantay find?",
-   "where": [
-    "lesson level 3"
-   ]
-  },
-  {
-   "track": "english",
-   "lang": "en",
-   "text": "What did Lito lose?",
-   "where": [
-    "lesson level 3"
-   ]
-  },
-  {
-   "track": "english",
-   "lang": "en",
-   "text": "What did Mia make?",
+   "text": "What did the boy tell him?",
    "where": [
     "lesson level 5"
    ]
@@ -11355,23 +10873,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "What did Mother give them?",
-   "where": [
-    "lesson level 4"
-   ]
-  },
-  {
-   "track": "english",
-   "lang": "en",
-   "text": "What did people carry to trade?",
-   "where": [
-    "lesson level 4"
-   ]
-  },
-  {
-   "track": "english",
-   "lang": "en",
-   "text": "What did she draw on the sail?",
+   "text": "What did the man carry on his horse?",
    "where": [
     "lesson level 5"
    ]
@@ -11379,7 +10881,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "What did they bring?",
+   "text": "What did the man do each time?",
    "where": [
     "lesson level 5"
    ]
@@ -11387,9 +10889,9 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "What did they see after the rain?",
+   "text": "What did the man do?",
    "where": [
-    "lesson level 4"
+    "lesson level 5"
    ]
   },
   {
@@ -11398,6 +10900,14 @@
    "text": "What do the children carry?",
    "where": [
     "practice what_next 10"
+   ]
+  },
+  {
+   "track": "english",
+   "lang": "en",
+   "text": "What does \"Haste makes waste\" mean?",
+   "where": [
+    "lesson level 5"
    ]
   },
   {
@@ -11419,7 +10929,39 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "What does Mia see over the water?",
+   "text": "What does Mom put candles on?",
+   "where": [
+    "practice what_next 6"
+   ]
+  },
+  {
+   "track": "english",
+   "lang": "en",
+   "text": "What does a turtle shout at every hill?",
+   "where": [
+    "lesson level 4"
+   ]
+  },
+  {
+   "track": "english",
+   "lang": "en",
+   "text": "What does the carabao do at the seventh hill?",
+   "where": [
+    "lesson level 4"
+   ]
+  },
+  {
+   "track": "english",
+   "lang": "en",
+   "text": "What does the carabao say to the turtle?",
+   "where": [
+    "lesson level 4"
+   ]
+  },
+  {
+   "track": "english",
+   "lang": "en",
+   "text": "What does the crocodile want to eat?",
    "where": [
     "lesson level 3"
    ]
@@ -11427,9 +10969,9 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "What does Mom put candles on?",
+   "text": "What does the monkey do on land?",
    "where": [
-    "practice what_next 6"
+    "lesson level 3"
    ]
   },
   {
@@ -11451,9 +10993,27 @@
   {
    "track": "english",
    "lang": "en",
+   "text": "What happened first, next and last? Put the story in order.",
+   "where": [
+    "lesson level 4",
+    "lesson level 5",
+    "practice story_shuffle 1",
+    "practice story_shuffle 10",
+    "practice story_shuffle 2",
+    "practice story_shuffle 3",
+    "practice story_shuffle 4",
+    "practice story_shuffle 5",
+    "practice story_shuffle 6",
+    "practice story_shuffle 7",
+    "practice story_shuffle 8",
+    "practice story_shuffle 9"
+   ]
+  },
+  {
+   "track": "english",
+   "lang": "en",
    "text": "What happened first? Put the story in order.",
    "where": [
-    "lesson level 5",
     "post-test",
     "pre-test"
    ]
@@ -11461,17 +11021,9 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "What helps the plant grow?",
+   "text": "What happened to the pugu's eggs?",
    "where": [
-    "lesson level 4"
-   ]
-  },
-  {
-   "track": "english",
-   "lang": "en",
-   "text": "What is a balangay?",
-   "where": [
-    "lesson level 4"
+    "lesson level 5"
    ]
   },
   {
@@ -11501,7 +11053,15 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "What is the dog's name?",
+   "text": "What kept falling off the horse?",
+   "where": [
+    "lesson level 5"
+   ]
+  },
+  {
+   "track": "english",
+   "lang": "en",
+   "text": "What kind of animal is the monkey?",
    "where": [
     "lesson level 3"
    ]
@@ -11509,9 +11069,17 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "What seed does the child plant?",
+   "text": "What splits in two?",
    "where": [
     "lesson level 4"
+   ]
+  },
+  {
+   "track": "english",
+   "lang": "en",
+   "text": "What was the turtle carrying?",
+   "where": [
+    "lesson level 5"
    ]
   },
   {
@@ -11528,22 +11096,6 @@
    "text": "What will Ana take?",
    "where": [
     "practice what_next 1"
-   ]
-  },
-  {
-   "track": "english",
-   "lang": "en",
-   "text": "What will Joy probably do when she gets home?",
-   "where": [
-    "lesson level 5"
-   ]
-  },
-  {
-   "track": "english",
-   "lang": "en",
-   "text": "What will Mia do tomorrow?",
-   "where": [
-    "lesson level 5"
    ]
   },
   {
@@ -11581,14 +11133,6 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "What will the hen do tomorrow?",
-   "where": [
-    "lesson level 3"
-   ]
-  },
-  {
-   "track": "english",
-   "lang": "en",
    "text": "What will the monkey climb?",
    "where": [
     "practice what_next 2"
@@ -11614,6 +11158,14 @@
   {
    "track": "english",
    "lang": "en",
+   "text": "When did the man get home?",
+   "where": [
+    "lesson level 5"
+   ]
+  },
+  {
+   "track": "english",
+   "lang": "en",
    "text": "When does Lolo Ben go fishing?",
    "where": [
     "pre-test"
@@ -11630,22 +11182,6 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "Where did Bantay find the ball?",
-   "where": [
-    "lesson level 3"
-   ]
-  },
-  {
-   "track": "english",
-   "lang": "en",
-   "text": "Where do Mia and her father go?",
-   "where": [
-    "lesson level 3"
-   ]
-  },
-  {
-   "track": "english",
-   "lang": "en",
    "text": "Where do they go?",
    "where": [
     "pre-test"
@@ -11654,15 +11190,15 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "Where does Ana see the old balangay?",
+   "text": "Where does the monkey say his liver is?",
    "where": [
-    "lesson level 4"
+    "lesson level 3"
    ]
   },
   {
    "track": "english",
    "lang": "en",
-   "text": "Where does the hen live?",
+   "text": "Where does the monkey sit?",
    "where": [
     "lesson level 3"
    ]
@@ -12047,6 +11583,30 @@
   {
    "track": "english",
    "lang": "en",
+   "text": "Who did the man meet on the road?",
+   "where": [
+    "lesson level 5"
+   ]
+  },
+  {
+   "track": "english",
+   "lang": "en",
+   "text": "Who did the pugu ask first?",
+   "where": [
+    "lesson level 5"
+   ]
+  },
+  {
+   "track": "english",
+   "lang": "en",
+   "text": "Who does the monkey ask for help?",
+   "where": [
+    "lesson level 3"
+   ]
+  },
+  {
+   "track": "english",
+   "lang": "en",
    "text": "Who goes with Ana?",
    "where": [
     "pre-test"
@@ -12055,15 +11615,7 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "Who lives under the house?",
-   "where": [
-    "lesson level 3"
-   ]
-  },
-  {
-   "track": "english",
-   "lang": "en",
-   "text": "Who picks up the egg?",
+   "text": "Who says, \"I am a fool\"?",
    "where": [
     "lesson level 3"
    ]
@@ -12079,7 +11631,31 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "Who went with Joy?",
+   "text": "Who wants to be friends?",
+   "where": [
+    "lesson level 4"
+   ]
+  },
+  {
+   "track": "english",
+   "lang": "en",
+   "text": "Who wants to cross the river?",
+   "where": [
+    "lesson level 3"
+   ]
+  },
+  {
+   "track": "english",
+   "lang": "en",
+   "text": "Who was carrying fire?",
+   "where": [
+    "lesson level 5"
+   ]
+  },
+  {
+   "track": "english",
+   "lang": "en",
+   "text": "Who was the last one the pugu asked?",
    "where": [
     "lesson level 5"
    ]
@@ -12103,6 +11679,22 @@
   {
    "track": "english",
    "lang": "en",
+   "text": "Why could the mosquito not sting Juan?",
+   "where": [
+    "lesson level 5"
+   ]
+  },
+  {
+   "track": "english",
+   "lang": "en",
+   "text": "Why did Juan put up his mosquito net?",
+   "where": [
+    "lesson level 5"
+   ]
+  },
+  {
+   "track": "english",
+   "lang": "en",
    "text": "Why did Kim jump?",
    "where": [
     "post-test"
@@ -12119,9 +11711,17 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "Why did Paolo and his sister run home?",
+   "text": "Why did the firefly carry a light?",
    "where": [
-    "lesson level 4"
+    "lesson level 5"
+   ]
+  },
+  {
+   "track": "english",
+   "lang": "en",
+   "text": "Why did the man get home late?",
+   "where": [
+    "lesson level 5"
    ]
   },
   {
@@ -12135,17 +11735,25 @@
   {
    "track": "english",
    "lang": "en",
-   "text": "Why did they rest under a tree?",
+   "text": "Why do they go back?",
    "where": [
-    "lesson level 5"
+    "lesson level 3"
    ]
   },
   {
    "track": "english",
    "lang": "en",
-   "text": "Why does Ben say thank you?",
+   "text": "Why does the turtle's shell not break?",
    "where": [
-    "lesson level 3"
+    "lesson level 4"
+   ]
+  },
+  {
+   "track": "english",
+   "lang": "en",
+   "text": "Why was the horse startled?",
+   "where": [
+    "lesson level 5"
    ]
   },
   {
@@ -12439,7 +12047,6 @@
    "lang": "en",
    "text": "ball",
    "where": [
-    "lesson level 3 (answer)",
     "practice fishing 4 (speaker card)",
     "practice rhyme_pop 6 (answer)",
     "practice rhyme_pop 8 (answer)",
@@ -13104,7 +12711,6 @@
    "where": [
     "lesson level 1 (answer)",
     "lesson level 3 (answer)",
-    "lesson level 4 (answer)",
     "practice feed_buddy 1 (answer)",
     "practice feed_buddy 1 (speaker card)",
     "practice feed_buddy 10 (answer)",
@@ -13469,7 +13075,6 @@
    "where": [
     "lesson level 1 (answer)",
     "lesson level 3 (speaker card)",
-    "lesson level 4 (answer)",
     "practice combo_lock 2 (speaker card)",
     "practice combo_lock 5 (speaker card)",
     "practice combo_lock 8 (speaker card)",
@@ -13980,7 +13585,6 @@
    "text": "leaf",
    "where": [
     "lesson level 1 (answer)",
-    "lesson level 4 (answer)",
     "practice fishing 6 (speaker card)",
     "practice jumble 6 (speaker card)",
     "practice rhyme_pop 1 (answer)",
@@ -14042,7 +13646,6 @@
     "lesson level 1 (answer)",
     "lesson level 2 (speaker card)",
     "lesson level 3 (speaker card)",
-    "lesson level 4 (answer)",
     "practice combo_lock 1 (speaker card)",
     "practice combo_lock 4 (speaker card)",
     "practice combo_lock 7 (speaker card)",
@@ -15076,7 +14679,6 @@
    "text": "waves",
    "where": [
     "lesson level 1 (answer)",
-    "lesson level 3 (answer)",
     "lesson level 4 (answer)",
     "practice fishing 10 (speaker card)",
     "practice jumble 8 (speaker card)",

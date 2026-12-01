@@ -26,14 +26,16 @@ var results: Array = []
 var events: Array = []
 var placed_level := 0
 var style := ""                   # tests keep plain cards, so the two tests stay alike
+var track := "bridge"             # sent with the result, so the dashboard shows the child's track
 
 var _index := -1
 
 
 func _init(p_model: StudentModel, p_kind: String, p_bank: QuestionBank = null,
-		track: String = "bridge") -> void:
+		p_track: String = "bridge") -> void:
 	model = p_model
 	kind = p_kind
+	track = p_track
 	if p_bank:
 		bank = p_bank
 	else:
@@ -85,7 +87,7 @@ func _finish() -> void:
 		placed_level = model.place(results)
 		events.append({"type": "placement", "payload": {"start_level": placed_level}})
 	events.append({"type": "assessment", "payload": {"kind": kind, "scores": scores(),
-			"correct": _correct(), "total": results.size()}})
+			"correct": _correct(), "total": results.size(), "track": track}})
 
 
 ## Per sub-skill, for the results screen: passed when replaying its answers

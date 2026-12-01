@@ -172,6 +172,33 @@ static func speaker_card(text: String, language: String, fs: int = 56) -> Chunky
 	return b
 
 
+## The ear button beside the question's speaker: it replays only the word, sound or syllable to listen to
+## (the item's "audio"), not the whole question. null when the item has none, its clip isn't recorded, or the
+## task already shows its own "Hear it" card. Silent ear? Check that the word's clip is in assets/voice.
+static func hear_button(item: Dictionary, task: Node = null) -> ChunkyButton:
+	var text := str(item.get("audio", {}).get("value", ""))
+	var language := str(item.get("language", "en"))
+	var speech: Node = (Engine.get_main_loop() as SceneTree).root.get_node_or_null("Speech")
+	if text == "" or speech == null or not speech.has_line(text, language):
+		return null
+	if task and task.find_children("*", "ChunkyButton", true, false).any(func(c): return c.tooltip_text == "Hear it"):
+		return null
+	var b := ChunkyButton.new()
+	b.name = "HearButton"
+	b.face_color = Palette.ORANGE
+	b.icon_name = "ear"
+	b.icon_px = 48
+	b.expand_icon = true
+	b.icon_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	b.radius = 48
+	b.lift = 6
+	b.custom_minimum_size = Vector2(96, 96)
+	b.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+	b.tooltip_text = "Hear the word"
+	b.pressed.connect(func(): speech.say(text, language))
+	return b
+
+
 ## A paper answer card: its picture, its word, or both. `drag` makes it a tile you can drag.
 static func card(c: Dictionary, px: Vector2, drag: bool = false, word_px: int = 44) -> ChunkyButton:
 	var b: ChunkyButton = LetterTile.new() if drag else ChunkyButton.new()
@@ -241,11 +268,12 @@ func fly(from: Control, to: Vector2, seconds: float = 0.45) -> void:
 	copy.queue_free()
 
 
-## A little pop sound (looked up by path: tests load these scripts without the autoloads).
-func pop() -> void:
+## A little pop, or the game's own sound (Sfx.SOUNDS: "click", "splash" ...). Looked up by path: tests load
+## these scripts without the autoloads.
+func pop(sound := "pop") -> void:
 	var sfx := get_node_or_null("/root/Sfx") if is_inside_tree() else null
 	if sfx:
-		sfx.play("pop")
+		sfx.play(sound)
 
 
 ## The buddy on screen (lesson or Practice), or null.

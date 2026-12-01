@@ -112,7 +112,7 @@
    ],
    "answer": "1",
    "recovery": false,
-   "hint": "Say cat and clap for each part. How many claps?",
+   "hint": "Say cat and clap for each syllable. How many claps?",
    "explain": "Cat has 1 clap.",
    "difficulty": 2
   },
@@ -310,7 +310,7 @@
    "task_type": "order_tiles",
    "variant": "syllables",
    "prompt": "Build the word banana.",
-   "tts_text": "Ba. Na. Na. Tap the parts to build banana.",
+   "tts_text": "Ba. Na. Na. Tap the syllables to build banana.",
    "picture": "banana",
    "tiles": [
     {
@@ -339,7 +339,7 @@
    "task_type": "order_tiles",
    "variant": "syllables",
    "prompt": "Build the word rabbit.",
-   "tts_text": "Rab. Bit. Tap the parts to build rabbit.",
+   "tts_text": "Rab. Bit. Tap the syllables to build rabbit.",
    "picture": "rabbit",
    "tiles": [
     "rab",
@@ -358,7 +358,7 @@
    "task_type": "order_tiles",
    "variant": "syllables",
    "prompt": "Build the word butterfly.",
-   "tts_text": "But. Ter. Fly. Tap the parts to build butterfly.",
+   "tts_text": "But. Ter. Fly. Tap the syllables to build butterfly.",
    "picture": "butterfly",
    "tiles": [
     "but",
@@ -1023,8 +1023,8 @@
    "competency": "RL1PA-I-2",
    "language": "en-placeholder",
    "task_type": "tap_choice",
-   "prompt": "How many parts do you hear in banana? One stone for each part.",
-   "tts_text": "How many parts do you hear in banana? One stone for each part.",
+   "prompt": "How many syllables can you hear in banana? One stone for each syllable.",
+   "tts_text": "How many syllables can you hear in banana? One stone for each syllable.",
    "recovery": false,
    "tier": 1,
    "picture": "banana",
@@ -1053,8 +1053,8 @@
     }
    ],
    "answer": "3",
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Banana has 3 parts: ba-na-na.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Banana has 3 syllables: ba-na-na.",
    "difficulty": 2
   },
   {
@@ -1064,8 +1064,8 @@
    "competency": "RL1PA-I-2",
    "language": "en-placeholder",
    "task_type": "tap_choice",
-   "prompt": "How many parts do you hear in tomato? One stone for each part.",
-   "tts_text": "How many parts do you hear in tomato? One stone for each part.",
+   "prompt": "How many syllables can you hear in tomato? One stone for each syllable.",
+   "tts_text": "How many syllables can you hear in tomato? One stone for each syllable.",
    "recovery": false,
    "tier": 1,
    "picture": "tomato",
@@ -1094,8 +1094,8 @@
     }
    ],
    "answer": "3",
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Tomato has 3 parts: to-ma-to.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Tomato has 3 syllables: to-ma-to.",
    "difficulty": 2
   },
   {
@@ -1105,8 +1105,8 @@
    "competency": "RL1PA-I-2",
    "language": "en-placeholder",
    "task_type": "tap_choice",
-   "prompt": "How many parts do you hear in carabao? One stone for each part.",
-   "tts_text": "How many parts do you hear in carabao? One stone for each part.",
+   "prompt": "How many syllables can you hear in carabao? One stone for each syllable.",
+   "tts_text": "How many syllables can you hear in carabao? One stone for each syllable.",
    "recovery": false,
    "tier": 1,
    "picture": "carabao",
@@ -1135,8 +1135,8 @@
     }
    ],
    "answer": "3",
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Carabao has 3 parts: car-a-bao.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Carabao has 3 syllables: car-a-bao.",
    "difficulty": 2
   },
   {
@@ -1146,8 +1146,8 @@
    "competency": "RL1PA-I-2",
    "language": "en-placeholder",
    "task_type": "tap_choice",
-   "prompt": "How many parts do you hear in coconut? One stone for each part.",
-   "tts_text": "How many parts do you hear in coconut? One stone for each part.",
+   "prompt": "How many syllables can you hear in coconut? One stone for each syllable.",
+   "tts_text": "How many syllables can you hear in coconut? One stone for each syllable.",
    "recovery": false,
    "tier": 1,
    "picture": "coconut",
@@ -1176,8 +1176,8 @@
     }
    ],
    "answer": "3",
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Coconut has 3 parts: co-co-nut.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Coconut has 3 syllables: co-co-nut.",
    "difficulty": 2
   },
   {
@@ -1187,8 +1187,8 @@
    "competency": "RL1PA-I-2",
    "language": "en-placeholder",
    "task_type": "tap_choice",
-   "prompt": "How many parts do you hear in elephant? One stone for each part.",
-   "tts_text": "How many parts do you hear in elephant? One stone for each part.",
+   "prompt": "How many syllables can you hear in elephant? One stone for each syllable.",
+   "tts_text": "How many syllables can you hear in elephant? One stone for each syllable.",
    "recovery": false,
    "tier": 1,
    "picture": "elephant",
@@ -1217,8 +1217,8 @@
     }
    ],
    "answer": "3",
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Elephant has 3 parts: el-e-phant.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Elephant has 3 syllables: el-e-phant.",
    "difficulty": 2
   },
   {
@@ -1228,8 +1228,8 @@
    "competency": "RL1PA-I-2",
    "language": "en-placeholder",
    "task_type": "tap_choice",
-   "prompt": "How many parts do you hear in umbrella? One stone for each part.",
-   "tts_text": "How many parts do you hear in umbrella? One stone for each part.",
+   "prompt": "How many syllables can you hear in umbrella? One stone for each syllable.",
+   "tts_text": "How many syllables can you hear in umbrella? One stone for each syllable.",
    "recovery": false,
    "tier": 1,
    "picture": "umbrella",
@@ -1258,8 +1258,8 @@
     }
    ],
    "answer": "3",
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Umbrella has 3 parts: um-brel-la.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Umbrella has 3 syllables: um-brel-la.",
    "difficulty": 2
   },
   {
@@ -1290,7 +1290,7 @@
     }
    ],
    "answer": "h",
-   "hint": "Say it slowly and clap for each part.",
+   "hint": "Say it slowly and clap for each syllable.",
    "explain": "It is hat.",
    "from_word": "cat",
    "word_after": "hat",
@@ -1324,7 +1324,7 @@
     }
    ],
    "answer": "b",
-   "hint": "Say it slowly and clap for each part.",
+   "hint": "Say it slowly and clap for each syllable.",
    "explain": "It is boat.",
    "from_word": "goat",
    "word_after": "boat",
@@ -1358,7 +1358,7 @@
     }
    ],
    "answer": "p",
-   "hint": "Say it slowly and clap for each part.",
+   "hint": "Say it slowly and clap for each syllable.",
    "explain": "It is pear.",
    "from_word": "bear",
    "word_after": "pear",
@@ -1392,7 +1392,7 @@
     }
    ],
    "answer": "m",
-   "hint": "Say it slowly and clap for each part.",
+   "hint": "Say it slowly and clap for each syllable.",
    "explain": "It is mouse.",
    "from_word": "house",
    "word_after": "mouse",
@@ -1426,7 +1426,7 @@
     }
    ],
    "answer": "c",
-   "hint": "Say it slowly and clap for each part.",
+   "hint": "Say it slowly and clap for each syllable.",
    "explain": "It is cat.",
    "from_word": "hat",
    "word_after": "cat",
@@ -1460,7 +1460,7 @@
     }
    ],
    "answer": "t",
-   "hint": "Say it slowly and clap for each part.",
+   "hint": "Say it slowly and clap for each syllable.",
    "explain": "It is cat.",
    "from_word": "car",
    "word_after": "cat",
@@ -1752,8 +1752,8 @@
    "competency": "RL1PA-I-2",
    "language": "en-placeholder",
    "task_type": "tap_choice",
-   "prompt": "How many parts do you hear in watermelon? One stone for each part.",
-   "tts_text": "How many parts do you hear in watermelon? One stone for each part.",
+   "prompt": "How many syllables can you hear in watermelon? One stone for each syllable.",
+   "tts_text": "How many syllables can you hear in watermelon? One stone for each syllable.",
    "recovery": false,
    "tier": 1,
    "picture": "watermelon",
@@ -1782,8 +1782,8 @@
     }
    ],
    "answer": "4",
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Watermelon has 4 parts: wa-ter-mel-on.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Watermelon has 4 syllables: wa-ter-mel-on.",
    "difficulty": 3
   },
   {
@@ -1793,8 +1793,8 @@
    "competency": "RL1PA-I-2",
    "language": "en-placeholder",
    "task_type": "tap_choice",
-   "prompt": "How many parts do you hear in apple? One stone for each part.",
-   "tts_text": "How many parts do you hear in apple? One stone for each part.",
+   "prompt": "How many syllables can you hear in apple? One stone for each syllable.",
+   "tts_text": "How many syllables can you hear in apple? One stone for each syllable.",
    "recovery": false,
    "tier": 1,
    "picture": "apple",
@@ -1823,8 +1823,8 @@
     }
    ],
    "answer": "2",
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Apple has 2 parts: ap-ple.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Apple has 2 syllables: ap-ple.",
    "difficulty": 1
   },
   {
@@ -1834,8 +1834,8 @@
    "competency": "RL1PA-I-2",
    "language": "en-placeholder",
    "task_type": "tap_choice",
-   "prompt": "How many parts do you hear in mango? One stone for each part.",
-   "tts_text": "How many parts do you hear in mango? One stone for each part.",
+   "prompt": "How many syllables can you hear in mango? One stone for each syllable.",
+   "tts_text": "How many syllables can you hear in mango? One stone for each syllable.",
    "recovery": false,
    "tier": 1,
    "picture": "mango",
@@ -1864,8 +1864,8 @@
     }
    ],
    "answer": "2",
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Mango has 2 parts: man-go.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Mango has 2 syllables: man-go.",
    "difficulty": 1
   },
   {
@@ -1875,8 +1875,8 @@
    "competency": "RL1PA-I-2",
    "language": "en-placeholder",
    "task_type": "tap_choice",
-   "prompt": "How many parts do you hear in table? One stone for each part.",
-   "tts_text": "How many parts do you hear in table? One stone for each part.",
+   "prompt": "How many syllables can you hear in table? One stone for each syllable.",
+   "tts_text": "How many syllables can you hear in table? One stone for each syllable.",
    "recovery": false,
    "tier": 1,
    "picture": "table",
@@ -1905,8 +1905,8 @@
     }
    ],
    "answer": "2",
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Table has 2 parts: ta-ble.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Table has 2 syllables: ta-ble.",
    "difficulty": 1
   },
   {
@@ -1933,7 +1933,7 @@
     }
    ],
    "answer": "c",
-   "hint": "Say it slowly and clap for each part.",
+   "hint": "Say it slowly and clap for each syllable.",
    "explain": "It is car.",
    "difficulty": 1
   },
@@ -1965,7 +1965,7 @@
     }
    ],
    "answer": "c",
-   "hint": "Say it slowly and clap for each part.",
+   "hint": "Say it slowly and clap for each syllable.",
    "explain": "It is cat.",
    "difficulty": 2
   },
@@ -2001,7 +2001,7 @@
     }
    ],
    "answer": "c",
-   "hint": "Say it slowly and clap for each part.",
+   "hint": "Say it slowly and clap for each syllable.",
    "explain": "It is cow.",
    "difficulty": 3
   },
@@ -2029,7 +2029,7 @@
     }
    ],
    "answer": "c",
-   "hint": "Say it slowly and clap for each part.",
+   "hint": "Say it slowly and clap for each syllable.",
    "explain": "It is cup.",
    "difficulty": 1
   },
@@ -2061,7 +2061,7 @@
     }
    ],
    "answer": "d",
-   "hint": "Say it slowly and clap for each part.",
+   "hint": "Say it slowly and clap for each syllable.",
    "explain": "It is dog.",
    "difficulty": 2
   },
@@ -2097,7 +2097,7 @@
     }
    ],
    "answer": "e",
-   "hint": "Say it slowly and clap for each part.",
+   "hint": "Say it slowly and clap for each syllable.",
    "explain": "It is ear.",
    "difficulty": 3
   },
@@ -2108,8 +2108,8 @@
    "competency": "RL1PA-I-2",
    "language": "en-placeholder",
    "task_type": "order_tiles",
-   "prompt": "Hook the parts to make the word.",
-   "tts_text": "Hook the parts to make the word.",
+   "prompt": "Hook the syllables to make the word.",
+   "tts_text": "Hook the syllables to make the word.",
    "recovery": false,
    "tier": 1,
    "variant": "syllables",
@@ -2121,8 +2121,8 @@
     "on"
    ],
    "answer": "wa|ter|mel|on",
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Watermelon has 4 parts: wa-ter-mel-on.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Watermelon has 4 syllables: wa-ter-mel-on.",
    "difficulty": 3
   },
   {
@@ -2132,8 +2132,8 @@
    "competency": "RL1PA-I-2",
    "language": "en-placeholder",
    "task_type": "order_tiles",
-   "prompt": "Hook the parts to make the word.",
-   "tts_text": "Hook the parts to make the word.",
+   "prompt": "Hook the syllables to make the word.",
+   "tts_text": "Hook the syllables to make the word.",
    "recovery": false,
    "tier": 1,
    "variant": "syllables",
@@ -2144,8 +2144,8 @@
     "bao"
    ],
    "answer": "car|a|bao",
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Carabao has 3 parts: car-a-bao.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Carabao has 3 syllables: car-a-bao.",
    "difficulty": 2
   },
   {
@@ -2155,8 +2155,8 @@
    "competency": "RL1PA-I-2",
    "language": "en-placeholder",
    "task_type": "order_tiles",
-   "prompt": "Hook the parts to make the word.",
-   "tts_text": "Hook the parts to make the word.",
+   "prompt": "Hook the syllables to make the word.",
+   "tts_text": "Hook the syllables to make the word.",
    "recovery": false,
    "tier": 1,
    "variant": "syllables",
@@ -2167,8 +2167,8 @@
     "phant"
    ],
    "answer": "el|e|phant",
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Elephant has 3 parts: el-e-phant.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Elephant has 3 syllables: el-e-phant.",
    "difficulty": 2
   },
   {
@@ -2178,8 +2178,8 @@
    "competency": "RL1PA-I-2",
    "language": "en-placeholder",
    "task_type": "order_tiles",
-   "prompt": "Hook the parts to make the word.",
-   "tts_text": "Hook the parts to make the word.",
+   "prompt": "Hook the syllables to make the word.",
+   "tts_text": "Hook the syllables to make the word.",
    "recovery": false,
    "tier": 1,
    "variant": "syllables",
@@ -2190,8 +2190,8 @@
     "la"
    ],
    "answer": "um|brel|la",
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Umbrella has 3 parts: um-brel-la.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Umbrella has 3 syllables: um-brel-la.",
    "difficulty": 2
   },
   {
@@ -2201,8 +2201,8 @@
    "competency": "RL1PA-I-2",
    "language": "en-placeholder",
    "task_type": "order_tiles",
-   "prompt": "Hook the parts to make the word.",
-   "tts_text": "Hook the parts to make the word.",
+   "prompt": "Hook the syllables to make the word.",
+   "tts_text": "Hook the syllables to make the word.",
    "recovery": false,
    "tier": 1,
    "variant": "syllables",
@@ -2212,8 +2212,8 @@
     "ple"
    ],
    "answer": "ap|ple",
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Apple has 2 parts: ap-ple.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Apple has 2 syllables: ap-ple.",
    "difficulty": 1
   },
   {
@@ -2223,8 +2223,8 @@
    "competency": "RL1PA-I-2",
    "language": "en-placeholder",
    "task_type": "order_tiles",
-   "prompt": "Hook the parts to make the word.",
-   "tts_text": "Hook the parts to make the word.",
+   "prompt": "Hook the syllables to make the word.",
+   "tts_text": "Hook the syllables to make the word.",
    "recovery": false,
    "tier": 1,
    "variant": "syllables",
@@ -2234,8 +2234,8 @@
     "go"
    ],
    "answer": "man|go",
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Mango has 2 parts: man-go.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Mango has 2 syllables: man-go.",
    "difficulty": 1
   },
   {

@@ -375,7 +375,11 @@ func _gui_input(event: InputEvent) -> void:
 			return
 		_last_tap = Time.get_ticks_msec()
 		_own_move = ""
-		play(TAPS[_tap_n % TAPS.size()])
+		var move: String = TAPS[_tap_n % TAPS.size()]
+		play(move)
+		var sfx := get_node_or_null("/root/Sfx")   # looked up: tests load him without the autoloads
+		if sfx:
+			sfx.play("hop" if "jump" in move or "hop" in move else "pop")
 		_tap_n += 1
 		tapped.emit()
 		if _pet:

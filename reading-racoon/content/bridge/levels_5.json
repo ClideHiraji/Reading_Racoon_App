@@ -4,33 +4,32 @@
  "level": 5,
  "note": "Lesson items for level 5, bridge track (D-048). Draft for teacher review.",
  "passages": {
-  "p5-mayapay": {
-   "level": 5,
-   "language": "en-placeholder",
-   "scene": "mountain",
-   "title": "The Climb up Mount Mayapay",
-   "text": "On Saturday, Joy and her big brother Carlo went to Mount Mayapay. They brought water, bread and a small map. The trail was steep and rocky. Joy felt tired, so they rested under a tall tree. Carlo gave her some water. “We are almost there,” he said. Joy smiled and kept walking. At the top, the wind was cool. They could see the Agusan River shining like a silver ribbon far below. Joy took a deep breath. “This was worth it!” she said. Before the sun went down, they walked back home together."
-  },
-  "p5-boat": {
-   "level": 5,
-   "language": "en-placeholder",
-   "scene": "river",
-   "title": "Mia's Paper Boat",
-   "text": "Mia made a paper boat from an old notebook page. She drew a red star on its sail. After the rain stopped, she ran to the small canal near her house. She put the boat on the water. The boat floated and turned slowly. Then the water pushed it fast! Mia ran along the canal to follow it. Suddenly, the boat got stuck between two stones. Mia used a long stick to free it. The boat sailed again. Mia laughed and clapped her hands. “Tomorrow, I will make two more boats,” she said."
-  },
-  "p5-market": {
+  "fs-coconuts": {
    "level": 5,
    "language": "en-placeholder",
    "scene": "village",
-   "title": "Saturday at the Market",
-   "text": "On Saturday, Ana went to the market with her father. The market was busy and loud. They bought fish, rice and green vegetables. Ana saw a stall full of bright red tomatoes, so Father bought a kilo. On the way out, Ana saw an old woman drop her bag of oranges. The oranges rolled everywhere! Ana quickly helped her pick them up. The woman smiled and gave Ana one sweet orange. At home, Ana told Mother about the busy market and the kind woman. \"I want to go again next Saturday,\" she said."
+   "title": "The Man with the Coconuts",
+   "text": "A man loaded his horse with many coconuts. He wanted to get home fast. On the road, he met a boy. The boy said, \"If you go slowly, you will get home soon. If you go fast, it will take you all day.\" The man did not listen. He made his horse go fast. But the coconuts kept falling off the horse. Each time, he had to stop and pick them up. The man got home only at night. Going slowly would have been faster. As people say, \"Haste makes waste.\"",
+   "source_url": "https://www.gutenberg.org/ebooks/12814",
+   "credit": "Retold from \"The Man with the Cocoanuts\" (told by a Tinguian tale) in Mabel Cook Cole, Philippine Folk Tales (1916)."
   },
-  "p5-program": {
+  "fs-pugu": {
    "level": 5,
    "language": "en-placeholder",
-   "scene": "village",
-   "title": "The School Program",
-   "text": "The Grade 1 class practiced a dance for the school program. Every afternoon, Teacher Joy played the music, and the children practiced the steps. Leo always forgot the third step. He felt worried. His friend Mara said, \"Watch my feet, and count with me.\" They practiced together every day. On the day of the program, the class wore red and yellow costumes. When the music started, Leo counted softly and did every step right. The audience clapped loudly. Leo smiled and hugged Mara."
+   "scene": "grove",
+   "title": "Who Broke the Pugu's Eggs?",
+   "text": "A pugu bird found her eggs broken. \"Why did you break my eggs?\" she asked the horse. \"The rooster crowed, and I was startled,\" said the horse. The pugu asked the rooster. \"I saw the turtle carrying his house,\" said the rooster. The turtle said, \"The firefly was carrying fire. I was afraid he would burn my house.\" The firefly said, \"I need a light, or the mosquito will sting me.\" The mosquito said, \"Juan put up his mosquito net, so I could not sting him.\" At last the pugu asked Juan. \"I did not want to lose any blood,\" said Juan.",
+   "source_url": "https://www.gutenberg.org/ebooks/8299",
+   "credit": "Retold from \"The Pugu's Case\" (told by Bienvenido Tan, of Manila, who got the story from Pampanga) in Dean S. Fansler, Filipino Popular Tales (1921)."
+  },
+  "fs-coling": {
+   "level": 5,
+   "language": "en-placeholder",
+   "scene": "bay",
+   "title": "The Hawk and the Coling",
+   "text": "A hawk saw a small coling bird in a tree. \"Let us race up into the sky,\" said the hawk. \"Each of us will carry a load,\" said the coling. The coling took salt from the sea. The hawk took cotton. A crow was the judge. At first, the hawk flew higher. Then it began to rain. The wet cotton became very heavy. The rain melted the coling's salt, so his load was gone! The coling flew so high that his head touched the sun. The crow said the coling won the race.",
+   "source_url": "https://www.gutenberg.org/ebooks/8299",
+   "credit": "Retold from \"The Hawk and the Coling\" (told by Agapito Gaa, of Taal, Batangas) in Dean S. Fansler, Filipino Popular Tales (1921)."
   }
  },
  "items": [
@@ -283,374 +282,6 @@
    "difficulty": 2
   },
   {
-   "id": "lc5-01",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p5-mayapay",
-   "prompt": "Who went with Joy?",
-   "tts_text": "Who went with Joy?",
-   "choices": [
-    {
-     "id": "mother",
-     "label": "her mother"
-    },
-    {
-     "id": "carlo",
-     "label": "her brother Carlo"
-    },
-    {
-     "id": "ana",
-     "label": "her friend Ana"
-    }
-   ],
-   "answer": "carlo",
-   "recovery": false,
-   "hint": "Who is in Joy's family? Listen to the first sentence.",
-   "explain": "The story says: Joy and her big brother Carlo went to Mount Mayapay.",
-   "tier": 1,
-   "base": "lc5-01",
-   "difficulty": 2
-  },
-  {
-   "id": "lc5-02",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p5-mayapay",
-   "prompt": "What did they bring?",
-   "tts_text": "What did they bring?",
-   "choices": [
-    {
-     "id": "map",
-     "label": "water, bread and a map"
-    },
-    {
-     "id": "kite",
-     "label": "a ball and a kite"
-    },
-    {
-     "id": "books",
-     "label": "books and pencils"
-    }
-   ],
-   "answer": "map",
-   "recovery": false,
-   "hint": "What would you need on a long walk up a mountain?",
-   "explain": "The story says: They brought water, bread and a small map.",
-   "tier": 1,
-   "base": "lc5-02",
-   "difficulty": 2
-  },
-  {
-   "id": "lc5-03",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-I-2f",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p5-mayapay",
-   "prompt": "Why did they rest under a tree?",
-   "tts_text": "Why did they rest under a tree?",
-   "choices": [
-    {
-     "id": "rain",
-     "label": "It was raining."
-    },
-    {
-     "id": "lost",
-     "label": "They were lost."
-    },
-    {
-     "id": "tired",
-     "label": "Joy felt tired."
-    }
-   ],
-   "answer": "tired",
-   "recovery": false,
-   "hint": "How did Joy feel on the steep, rocky trail?",
-   "explain": "The story says: Joy felt tired, so they rested under a tall tree.",
-   "tier": 2,
-   "base": "lc5-03",
-   "difficulty": 2
-  },
-  {
-   "id": "lc5-04",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-I-2c",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p5-mayapay",
-   "prompt": "How did Joy feel at the top?",
-   "tts_text": "How did Joy feel at the top?",
-   "choices": [
-    {
-     "id": "proud",
-     "label": "happy and proud"
-    },
-    {
-     "id": "scared",
-     "label": "scared"
-    },
-    {
-     "id": "angry",
-     "label": "angry"
-    }
-   ],
-   "answer": "proud",
-   "recovery": false,
-   "hint": "Joy smiled and said, This was worth it! How do you feel when you finish something hard?",
-   "explain": "Joy smiled and said, This was worth it! She felt happy and proud.",
-   "tier": 2,
-   "base": "lc5-04",
-   "difficulty": 2
-  },
-  {
-   "id": "lc5-05",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-I-2d",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p5-mayapay",
-   "prompt": "What will Joy probably do at home?",
-   "tts_text": "What will Joy probably do when she gets home?",
-   "choices": [
-    {
-     "id": "tell",
-     "label": "Tell Mama about the climb."
-    },
-    {
-     "id": "night",
-     "label": "Climb the mountain again at night."
-    },
-    {
-     "id": "throw",
-     "label": "Throw away the map."
-    }
-   ],
-   "answer": "tell",
-   "recovery": false,
-   "hint": "What do you do when something exciting happens to you?",
-   "explain": "Joy had a great day, so she will probably tell Mama about the climb.",
-   "tier": 2,
-   "base": "lc5-05",
-   "difficulty": 2
-  },
-  {
-   "id": "lc5-06",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-I-2b",
-   "language": "en-placeholder",
-   "task_type": "order_tiles",
-   "variant": "sequence",
-   "passage": "p5-mayapay",
-   "prompt": "Put the story in order.",
-   "tts_text": "What happened first? Put the story in order.",
-   "tiles": [
-    {
-     "id": "a",
-     "picture": "mountain",
-     "say": "They walked up the rocky trail.",
-     "text": "They walked up the rocky trail."
-    },
-    {
-     "id": "b",
-     "picture": "tree",
-     "say": "They rested under a tall tree.",
-     "text": "They rested under a tall tree."
-    },
-    {
-     "id": "c",
-     "picture": "waves",
-     "say": "They saw the river from the top.",
-     "text": "They saw the river from the top."
-    }
-   ],
-   "answer": "a|b|c",
-   "recovery": false,
-   "tier": 2,
-   "hint": "What happened first? Start there.",
-   "explain": "First: They walked up the rocky trail.",
-   "difficulty": 1
-  },
-  {
-   "id": "lc5-07",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p5-boat",
-   "prompt": "What did Mia make?",
-   "tts_text": "What did Mia make?",
-   "choices": [
-    {
-     "id": "boat",
-     "picture": "boat",
-     "say": "a paper boat"
-    },
-    {
-     "id": "hat",
-     "picture": "hat",
-     "say": "a paper hat"
-    },
-    {
-     "id": "star",
-     "picture": "star",
-     "say": "a paper star"
-    }
-   ],
-   "answer": "boat",
-   "recovery": false,
-   "hint": "She made it from a notebook page, and it floats on water.",
-   "explain": "The story says: Mia made a paper boat from an old notebook page.",
-   "tier": 1,
-   "base": "lc5-07",
-   "difficulty": 2
-  },
-  {
-   "id": "lc5-08",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p5-boat",
-   "prompt": "What did she draw on the sail?",
-   "tts_text": "What did she draw on the sail?",
-   "choices": [
-    {
-     "id": "fish",
-     "picture": "fish",
-     "say": "a blue fish"
-    },
-    {
-     "id": "star",
-     "picture": "star",
-     "say": "a red star"
-    },
-    {
-     "id": "sun",
-     "picture": "sun",
-     "say": "a yellow sun"
-    }
-   ],
-   "answer": "star",
-   "recovery": false,
-   "hint": "It shines in the night sky, and this one is red.",
-   "explain": "The story says: She drew a red star on its sail.",
-   "tier": 1,
-   "base": "lc5-08",
-   "difficulty": 2
-  },
-  {
-   "id": "lc5-09",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-I-3b",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p5-boat",
-   "prompt": "How did Mia free the boat?",
-   "tts_text": "The boat got stuck. How did Mia free the boat?",
-   "choices": [
-    {
-     "id": "shoe",
-     "label": "with her shoe"
-    },
-    {
-     "id": "rope",
-     "label": "with a rope"
-    },
-    {
-     "id": "stick",
-     "label": "with a long stick"
-    }
-   ],
-   "answer": "stick",
-   "recovery": false,
-   "hint": "She used something long to reach the boat.",
-   "explain": "The story says: Mia used a long stick to free it.",
-   "tier": 1,
-   "base": "lc5-09",
-   "difficulty": 2
-  },
-  {
-   "id": "lc5-10",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-I-2d",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p5-boat",
-   "prompt": "What will Mia do tomorrow?",
-   "tts_text": "What will Mia do tomorrow?",
-   "choices": [
-    {
-     "id": "two",
-     "label": "Make two more boats."
-    },
-    {
-     "id": "bed",
-     "label": "Stay in bed all day."
-    },
-    {
-     "id": "throw",
-     "label": "Throw her boat away."
-    }
-   ],
-   "answer": "two",
-   "recovery": false,
-   "hint": "Listen to what Mia said at the end of the story.",
-   "explain": "Mia said: Tomorrow, I will make two more boats.",
-   "tier": 2,
-   "base": "lc5-10",
-   "difficulty": 2
-  },
-  {
-   "id": "lc5-11",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-I-2b",
-   "language": "en-placeholder",
-   "task_type": "order_tiles",
-   "variant": "sequence",
-   "passage": "p5-boat",
-   "prompt": "Put the story in order.",
-   "tts_text": "What happened first? Put the story in order.",
-   "tiles": [
-    {
-     "id": "a",
-     "picture": "boat",
-     "say": "Mia made a paper boat.",
-     "text": "Mia made a paper boat."
-    },
-    {
-     "id": "b",
-     "say": "The boat got stuck between stones.",
-     "text": "The boat got stuck between stones."
-    },
-    {
-     "id": "c",
-     "say": "Mia freed the boat with a stick.",
-     "text": "Mia freed the boat with a stick."
-    }
-   ],
-   "answer": "a|b|c",
-   "recovery": false,
-   "tier": 2,
-   "hint": "What happened first? Start there.",
-   "explain": "First: Mia made a paper boat.",
-   "difficulty": 1
-  },
-  {
    "id": "fl5-09",
    "sub_skill": "fluency",
    "level": 5,
@@ -766,38 +397,6 @@
    "hint": "Read the sentence again. Which word makes sense?",
    "explain": "The whole sentence: We line up when the bell rings.",
    "base": "fl5-12",
-   "difficulty": 2
-  },
-  {
-   "id": "lc5-12",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-II-1a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "What did Mia make the boat from?",
-   "tts_text": "What did Mia make the boat from?",
-   "passage": "p5-boat",
-   "hint": "Look at the first sentence of the story.",
-   "explain": "The story says: Mia made a paper boat from an old notebook page.",
-   "choices": [
-    {
-     "id": "page",
-     "label": "an old notebook page"
-    },
-    {
-     "id": "leaf",
-     "label": "a banana leaf"
-    },
-    {
-     "id": "wood",
-     "label": "a piece of wood"
-    }
-   ],
-   "answer": "page",
-   "recovery": false,
-   "tier": 1,
-   "base": "lc5-12",
    "difficulty": 2
   },
   {
@@ -1060,374 +659,6 @@
    "difficulty": 2
   },
   {
-   "id": "lc5-13",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-II-1a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Who went with Ana to the market?",
-   "tts_text": "Who went with Ana to the market?",
-   "passage": "p5-market",
-   "hint": "Look at the first sentence.",
-   "explain": "The story says: Ana went to the market with her father.",
-   "choices": [
-    {
-     "id": "father",
-     "label": "her father"
-    },
-    {
-     "id": "mother",
-     "label": "her mother"
-    },
-    {
-     "id": "teacher",
-     "label": "her teacher"
-    }
-   ],
-   "answer": "father",
-   "recovery": false,
-   "tier": 1,
-   "base": "lc5-13",
-   "difficulty": 2
-  },
-  {
-   "id": "lc5-14",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-II-1a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "What did Father buy a kilo of?",
-   "tts_text": "What did Father buy a kilo of?",
-   "passage": "p5-market",
-   "hint": "They were bright red.",
-   "explain": "Father bought a kilo of tomatoes.",
-   "choices": [
-    {
-     "id": "oranges",
-     "label": "oranges"
-    },
-    {
-     "id": "tomatoes",
-     "label": "tomatoes"
-    },
-    {
-     "id": "mangoes",
-     "label": "mangoes"
-    }
-   ],
-   "answer": "tomatoes",
-   "recovery": false,
-   "tier": 1,
-   "base": "lc5-14",
-   "difficulty": 2
-  },
-  {
-   "id": "lc5-15",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-II-1f",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Why did the woman give Ana an orange?",
-   "tts_text": "Why did the woman give Ana an orange?",
-   "passage": "p5-market",
-   "hint": "What did Ana do when the oranges rolled away?",
-   "explain": "Ana helped her, so the woman thanked her with an orange.",
-   "choices": [
-    {
-     "id": "hungry",
-     "label": "Ana was hungry."
-    },
-    {
-     "id": "paid",
-     "label": "Ana paid for it."
-    },
-    {
-     "id": "helped",
-     "label": "Ana helped her pick up the oranges."
-    }
-   ],
-   "answer": "helped",
-   "recovery": false,
-   "tier": 2,
-   "base": "lc5-15",
-   "difficulty": 2
-  },
-  {
-   "id": "lc5-16",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-II-1d",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "What will Ana probably do next Saturday?",
-   "tts_text": "What will Ana probably do next Saturday?",
-   "passage": "p5-market",
-   "hint": "Read what Ana said at the end.",
-   "explain": "Ana said: I want to go again next Saturday.",
-   "choices": [
-    {
-     "id": "market",
-     "label": "Go to the market again."
-    },
-    {
-     "id": "bed",
-     "label": "Stay in bed all day."
-    },
-    {
-     "id": "beach",
-     "label": "Go to the beach."
-    }
-   ],
-   "answer": "market",
-   "recovery": false,
-   "tier": 2,
-   "base": "lc5-16",
-   "difficulty": 2
-  },
-  {
-   "id": "lc5-17",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-II-1a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Who played the music?",
-   "tts_text": "Who played the music?",
-   "passage": "p5-program",
-   "hint": "Who helped the class every afternoon?",
-   "explain": "Teacher Joy played the music.",
-   "choices": [
-    {
-     "id": "mara",
-     "label": "Mara"
-    },
-    {
-     "id": "joy",
-     "label": "Teacher Joy"
-    },
-    {
-     "id": "leo",
-     "label": "Leo"
-    }
-   ],
-   "answer": "joy",
-   "recovery": false,
-   "tier": 1,
-   "base": "lc5-17",
-   "difficulty": 2
-  },
-  {
-   "id": "lc5-18",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-II-1a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "What colors were the costumes?",
-   "tts_text": "What colors were the costumes?",
-   "passage": "p5-program",
-   "hint": "Read about the day of the program.",
-   "explain": "The class wore red and yellow costumes.",
-   "choices": [
-    {
-     "id": "red",
-     "label": "red and yellow"
-    },
-    {
-     "id": "blue",
-     "label": "blue and white"
-    },
-    {
-     "id": "green",
-     "label": "green and pink"
-    }
-   ],
-   "answer": "red",
-   "recovery": false,
-   "tier": 1,
-   "base": "lc5-18",
-   "difficulty": 2
-  },
-  {
-   "id": "lc5-19",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-II-1c",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "How did Leo feel when he forgot the step?",
-   "tts_text": "How did Leo feel when he forgot the step?",
-   "passage": "p5-program",
-   "hint": "Read what happened when Leo forgot the third step.",
-   "explain": "Leo felt worried.",
-   "choices": [
-    {
-     "id": "proud",
-     "label": "proud"
-    },
-    {
-     "id": "sleepy",
-     "label": "sleepy"
-    },
-    {
-     "id": "worried",
-     "label": "worried"
-    }
-   ],
-   "answer": "worried",
-   "recovery": false,
-   "tier": 2,
-   "base": "lc5-19",
-   "difficulty": 2
-  },
-  {
-   "id": "lc5-20",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-II-1b",
-   "language": "en-placeholder",
-   "task_type": "order_tiles",
-   "prompt": "Put the story in order.",
-   "tts_text": "What happened first? Put the story in order.",
-   "passage": "p5-program",
-   "variant": "sequence",
-   "tiles": [
-    {
-     "id": "a",
-     "text": "Leo forgot the third step."
-    },
-    {
-     "id": "b",
-     "text": "Mara helped Leo practice."
-    },
-    {
-     "id": "c",
-     "text": "The audience clapped loudly."
-    }
-   ],
-   "answer": "a|b|c",
-   "recovery": false,
-   "tier": 2,
-   "hint": "What happened first? Start there.",
-   "explain": "First: Leo forgot the third step.",
-   "difficulty": 1
-  },
-  {
-   "id": "xb-ss5-01",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-I-2b",
-   "language": "en-placeholder",
-   "task_type": "order_tiles",
-   "prompt": "Put the story in order.",
-   "tts_text": "Put the story in order.",
-   "recovery": false,
-   "tier": 1,
-   "variant": "sequence",
-   "tiles": [
-    {
-     "id": "e0",
-     "text": "Dad buys a cake.",
-     "picture": "cake"
-    },
-    {
-     "id": "e1",
-     "text": "We sing a song."
-    },
-    {
-     "id": "e2",
-     "text": "Ana blows the candle."
-    },
-    {
-     "id": "e3",
-     "text": "We eat the cake."
-    }
-   ],
-   "answer": "e0|e1|e2|e3",
-   "hint": "What happened first?",
-   "explain": "Dad buys a cake. We sing a song. Ana blows the candle. We eat the cake.",
-   "difficulty": 2
-  },
-  {
-   "id": "xb-ss5-02",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-I-2b",
-   "language": "en-placeholder",
-   "task_type": "order_tiles",
-   "prompt": "Put the story in order.",
-   "tts_text": "Put the story in order.",
-   "recovery": false,
-   "tier": 1,
-   "variant": "sequence",
-   "tiles": [
-    {
-     "id": "e0",
-     "text": "The monkey sees a banana.",
-     "picture": "monkey"
-    },
-    {
-     "id": "e1",
-     "text": "It climbs the tree.",
-     "picture": "tree"
-    },
-    {
-     "id": "e2",
-     "text": "It picks the banana.",
-     "picture": "banana"
-    },
-    {
-     "id": "e3",
-     "text": "It eats the banana."
-    }
-   ],
-   "answer": "e0|e1|e2|e3",
-   "hint": "What happened first?",
-   "explain": "The monkey sees a banana. It climbs the tree. It picks the banana. It eats the banana.",
-   "difficulty": 2
-  },
-  {
-   "id": "xb-ss5-03",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-I-2b",
-   "language": "en-placeholder",
-   "task_type": "order_tiles",
-   "prompt": "Put the story in order.",
-   "tts_text": "Put the story in order.",
-   "recovery": false,
-   "tier": 1,
-   "variant": "sequence",
-   "tiles": [
-    {
-     "id": "e0",
-     "text": "We get our umbrella.",
-     "picture": "umbrella"
-    },
-    {
-     "id": "e1",
-     "text": "We walk in the rain.",
-     "picture": "cloud"
-    },
-    {
-     "id": "e2",
-     "text": "We get home.",
-     "picture": "house"
-    },
-    {
-     "id": "e3",
-     "text": "We dry our feet."
-    }
-   ],
-   "answer": "e0|e1|e2|e3",
-   "hint": "What happened first?",
-   "explain": "We get our umbrella. We walk in the rain. We get home. We dry our feet.",
-   "difficulty": 2
-  },
-  {
    "id": "xb-ss5e-01",
    "sub_skill": "fluency",
    "level": 5,
@@ -1495,264 +726,6 @@
    "hint": "A sentence starts with a capital letter.",
    "explain": "A bird can fly.",
    "difficulty": 1
-  },
-  {
-   "id": "xb-sx5-01",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-I-2b",
-   "language": "en-placeholder",
-   "task_type": "order_tiles",
-   "prompt": "Put the story in order.",
-   "tts_text": "Put the story in order.",
-   "recovery": false,
-   "tier": 1,
-   "variant": "sequence",
-   "tiles": [
-    {
-     "id": "e0",
-     "text": "Ben gets a ball.",
-     "picture": "ball"
-    },
-    {
-     "id": "e1",
-     "text": "He kicks it."
-    },
-    {
-     "id": "e2",
-     "text": "It goes far away."
-    }
-   ],
-   "answer": "e0|e1|e2",
-   "hint": "What happened first?",
-   "explain": "Ben gets a ball. He kicks it. It goes far away.",
-   "difficulty": 1
-  },
-  {
-   "id": "xb-sx5-02",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-I-2b",
-   "language": "en-placeholder",
-   "task_type": "order_tiles",
-   "prompt": "Put the story in order.",
-   "tts_text": "Put the story in order.",
-   "recovery": false,
-   "tier": 1,
-   "variant": "sequence",
-   "tiles": [
-    {
-     "id": "e0",
-     "text": "Mom buys a mango.",
-     "picture": "mango"
-    },
-    {
-     "id": "e1",
-     "text": "She cuts it."
-    },
-    {
-     "id": "e2",
-     "text": "We eat it."
-    }
-   ],
-   "answer": "e0|e1|e2",
-   "hint": "What happened first?",
-   "explain": "Mom buys a mango. She cuts it. We eat it.",
-   "difficulty": 1
-  },
-  {
-   "id": "xb-sx5-03",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-I-2b",
-   "language": "en-placeholder",
-   "task_type": "order_tiles",
-   "prompt": "Put the story in order.",
-   "tts_text": "Put the story in order.",
-   "recovery": false,
-   "tier": 1,
-   "variant": "sequence",
-   "tiles": [
-    {
-     "id": "e0",
-     "text": "Lolo gets in the boat.",
-     "picture": "boat"
-    },
-    {
-     "id": "e1",
-     "text": "He casts his net."
-    },
-    {
-     "id": "e2",
-     "text": "He catches a fish.",
-     "picture": "fish"
-    }
-   ],
-   "answer": "e0|e1|e2",
-   "hint": "What happened first?",
-   "explain": "Lolo gets in the boat. He casts his net. He catches a fish.",
-   "difficulty": 1
-  },
-  {
-   "id": "xb-sx5-04",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-I-2b",
-   "language": "en-placeholder",
-   "task_type": "order_tiles",
-   "prompt": "Put the story in order.",
-   "tts_text": "Put the story in order.",
-   "recovery": false,
-   "tier": 1,
-   "variant": "sequence",
-   "tiles": [
-    {
-     "id": "e0",
-     "text": "The cat sees a mouse.",
-     "picture": "cat"
-    },
-    {
-     "id": "e1",
-     "text": "The mouse runs.",
-     "picture": "mouse"
-    },
-    {
-     "id": "e2",
-     "text": "The mouse hides in a box.",
-     "picture": "box"
-    }
-   ],
-   "answer": "e0|e1|e2",
-   "hint": "What happened first?",
-   "explain": "The cat sees a mouse. The mouse runs. The mouse hides in a box.",
-   "difficulty": 1
-  },
-  {
-   "id": "xb-sl5-01",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-I-2b",
-   "language": "en-placeholder",
-   "task_type": "order_tiles",
-   "prompt": "Put the story in order.",
-   "tts_text": "Put the story in order.",
-   "recovery": false,
-   "tier": 1,
-   "variant": "sequence",
-   "tiles": [
-    {
-     "id": "e0",
-     "text": "Ben plants a seed.",
-     "picture": "flower"
-    },
-    {
-     "id": "e1",
-     "text": "He waters it every day.",
-     "picture": "water"
-    },
-    {
-     "id": "e2",
-     "text": "A small leaf comes out.",
-     "picture": "leaf"
-    },
-    {
-     "id": "e3",
-     "text": "The plant grows tall.",
-     "picture": "tree"
-    },
-    {
-     "id": "e4",
-     "text": "A red flower opens.",
-     "picture": "flower"
-    }
-   ],
-   "answer": "e0|e1|e2|e3|e4",
-   "hint": "What happened first?",
-   "explain": "Ben plants a seed. He waters it every day. A small leaf comes out. The plant grows tall. A red flower opens.",
-   "difficulty": 3
-  },
-  {
-   "id": "xb-sl5-02",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-I-2b",
-   "language": "en-placeholder",
-   "task_type": "order_tiles",
-   "prompt": "Put the story in order.",
-   "tts_text": "Put the story in order.",
-   "recovery": false,
-   "tier": 1,
-   "variant": "sequence",
-   "tiles": [
-    {
-     "id": "e0",
-     "text": "Ana is hungry."
-    },
-    {
-     "id": "e1",
-     "text": "She takes a banana.",
-     "picture": "banana"
-    },
-    {
-     "id": "e2",
-     "text": "She peels the banana.",
-     "picture": "banana"
-    },
-    {
-     "id": "e3",
-     "text": "She eats it all."
-    },
-    {
-     "id": "e4",
-     "text": "She throws the peel in the bin."
-    }
-   ],
-   "answer": "e0|e1|e2|e3|e4",
-   "hint": "What happened first?",
-   "explain": "Ana is hungry. She takes a banana. She peels the banana. She eats it all. She throws the peel in the bin.",
-   "difficulty": 3
-  },
-  {
-   "id": "xb-sl5-03",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-I-2b",
-   "language": "en-placeholder",
-   "task_type": "order_tiles",
-   "prompt": "Put the story in order.",
-   "tts_text": "Put the story in order.",
-   "recovery": false,
-   "tier": 1,
-   "variant": "sequence",
-   "tiles": [
-    {
-     "id": "e0",
-     "text": "The hen lays an egg.",
-     "picture": "hen"
-    },
-    {
-     "id": "e1",
-     "text": "The egg gets warm."
-    },
-    {
-     "id": "e2",
-     "text": "The egg cracks."
-    },
-    {
-     "id": "e3",
-     "text": "A chick comes out.",
-     "picture": "bird"
-    },
-    {
-     "id": "e4",
-     "text": "The chick walks with the hen.",
-     "picture": "hen"
-    }
-   ],
-   "answer": "e0|e1|e2|e3|e4",
-   "hint": "What happened first?",
-   "explain": "The hen lays an egg. The egg gets warm. The egg cracks. A chick comes out. The chick walks with the hen.",
-   "difficulty": 3
   },
   {
    "id": "xb-sx5b-01",
@@ -2132,6 +1105,1148 @@
    "difficulty": 2
   },
   {
+   "id": "fs-coconuts-1",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-coconuts",
+   "prompt": "What did the man carry on his horse?",
+   "tts_text": "What did the man carry on his horse?",
+   "choices": [
+    {
+     "id": "coconuts",
+     "label": "coconuts"
+    },
+    {
+     "id": "mangoes",
+     "label": "mangoes"
+    },
+    {
+     "id": "rice",
+     "label": "rice"
+    }
+   ],
+   "answer": "coconuts",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: A man loaded his horse with many coconuts.",
+   "base": "fs-coconuts-1",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-coconuts-1-r",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-coconuts",
+   "prompt": "What did the man carry on his horse?",
+   "tts_text": "What did the man carry on his horse?",
+   "choices": [
+    {
+     "id": "coconuts",
+     "label": "coconuts"
+    },
+    {
+     "id": "mangoes",
+     "label": "mangoes"
+    }
+   ],
+   "answer": "coconuts",
+   "recovery": true,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: A man loaded his horse with many coconuts.",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-coconuts-2",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-coconuts",
+   "prompt": "Who did the man meet on the road?",
+   "tts_text": "Who did the man meet on the road?",
+   "choices": [
+    {
+     "id": "a-farmer",
+     "label": "a farmer"
+    },
+    {
+     "id": "a-boy",
+     "label": "a boy"
+    },
+    {
+     "id": "a-dog",
+     "label": "a dog"
+    }
+   ],
+   "answer": "a-boy",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: On the road, he met a boy.",
+   "base": "fs-coconuts-2",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-coconuts-2-r",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-coconuts",
+   "prompt": "Who did the man meet on the road?",
+   "tts_text": "Who did the man meet on the road?",
+   "choices": [
+    {
+     "id": "a-boy",
+     "label": "a boy"
+    },
+    {
+     "id": "a-farmer",
+     "label": "a farmer"
+    }
+   ],
+   "answer": "a-boy",
+   "recovery": true,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: On the road, he met a boy.",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-coconuts-3",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-coconuts",
+   "prompt": "What did the boy tell him?",
+   "tts_text": "What did the boy tell him?",
+   "choices": [
+    {
+     "id": "go-fast-to-get-home-soon",
+     "label": "Go fast to get home soon."
+    },
+    {
+     "id": "stay-here-tonight",
+     "label": "Stay here tonight."
+    },
+    {
+     "id": "go-slowly-to-get-home-soon",
+     "label": "Go slowly to get home soon."
+    }
+   ],
+   "answer": "go-slowly-to-get-home-soon",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"If you go slowly, you will get home soon.\"",
+   "base": "fs-coconuts-3",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-coconuts-3-r",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-coconuts",
+   "prompt": "What did the boy tell him?",
+   "tts_text": "What did the boy tell him?",
+   "choices": [
+    {
+     "id": "go-slowly-to-get-home-soon",
+     "label": "Go slowly to get home soon."
+    },
+    {
+     "id": "go-fast-to-get-home-soon",
+     "label": "Go fast to get home soon."
+    }
+   ],
+   "answer": "go-slowly-to-get-home-soon",
+   "recovery": true,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"If you go slowly, you will get home soon.\"",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-coconuts-4",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-coconuts",
+   "prompt": "What did the man do?",
+   "tts_text": "What did the man do?",
+   "choices": [
+    {
+     "id": "he-made-his-horse-go-fast",
+     "label": "He made his horse go fast."
+    },
+    {
+     "id": "he-went-slowly",
+     "label": "He went slowly."
+    },
+    {
+     "id": "he-stayed-with-the-boy",
+     "label": "He stayed with the boy."
+    }
+   ],
+   "answer": "he-made-his-horse-go-fast",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: The man did not listen. He made his horse go fast.",
+   "base": "fs-coconuts-4",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-coconuts-5",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-coconuts",
+   "prompt": "What kept falling off the horse?",
+   "tts_text": "What kept falling off the horse?",
+   "choices": [
+    {
+     "id": "the-man",
+     "label": "the man"
+    },
+    {
+     "id": "the-coconuts",
+     "label": "the coconuts"
+    },
+    {
+     "id": "the-boy-s-hat",
+     "label": "the boy's hat"
+    }
+   ],
+   "answer": "the-coconuts",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: But the coconuts kept falling off the horse.",
+   "base": "fs-coconuts-5",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-coconuts-6",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-coconuts",
+   "prompt": "What did the man do each time?",
+   "tts_text": "What did the man do each time?",
+   "choices": [
+    {
+     "id": "he-left-them-on-the-road",
+     "label": "He left them on the road."
+    },
+    {
+     "id": "he-ate-them",
+     "label": "He ate them."
+    },
+    {
+     "id": "he-stopped-and-picked-them-up",
+     "label": "He stopped and picked them up."
+    }
+   ],
+   "answer": "he-stopped-and-picked-them-up",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: Each time, he had to stop and pick them up.",
+   "base": "fs-coconuts-6",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-coconuts-7",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-coconuts",
+   "prompt": "When did the man get home?",
+   "tts_text": "When did the man get home?",
+   "choices": [
+    {
+     "id": "at-night",
+     "label": "at night"
+    },
+    {
+     "id": "in-the-morning",
+     "label": "in the morning"
+    },
+    {
+     "id": "at-noon",
+     "label": "at noon"
+    }
+   ],
+   "answer": "at-night",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: The man got home only at night.",
+   "base": "fs-coconuts-7",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-coconuts-8",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2f",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-coconuts",
+   "prompt": "Why did the man get home late?",
+   "tts_text": "Why did the man get home late?",
+   "choices": [
+    {
+     "id": "the-horse-fell-asleep",
+     "label": "The horse fell asleep."
+    },
+    {
+     "id": "the-coconuts-kept-falling-off",
+     "label": "The coconuts kept falling off."
+    },
+    {
+     "id": "he-got-lost",
+     "label": "He got lost."
+    }
+   ],
+   "answer": "the-coconuts-kept-falling-off",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: But the coconuts kept falling off the horse.",
+   "base": "fs-coconuts-8",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-coconuts-9",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2d",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-coconuts",
+   "prompt": "What does \"Haste makes waste\" mean?",
+   "tts_text": "What does \"Haste makes waste\" mean?",
+   "choices": [
+    {
+     "id": "always-eat-fast",
+     "label": "Always eat fast."
+    },
+    {
+     "id": "run-every-day",
+     "label": "Run every day."
+    },
+    {
+     "id": "going-too-fast-can-make-things-go-wrong",
+     "label": "Going too fast can make things go wrong."
+    }
+   ],
+   "answer": "going-too-fast-can-make-things-go-wrong",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: Going slowly would have been faster.",
+   "base": "fs-coconuts-9",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-pugu-1",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-pugu",
+   "prompt": "What happened to the pugu's eggs?",
+   "tts_text": "What happened to the pugu's eggs?",
+   "choices": [
+    {
+     "id": "they-broke",
+     "label": "They broke."
+    },
+    {
+     "id": "they-hatched",
+     "label": "They hatched."
+    },
+    {
+     "id": "they-were-lost",
+     "label": "They were lost."
+    }
+   ],
+   "answer": "they-broke",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: A pugu bird found her eggs broken.",
+   "base": "fs-pugu-1",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-pugu-1-r",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-pugu",
+   "prompt": "What happened to the pugu's eggs?",
+   "tts_text": "What happened to the pugu's eggs?",
+   "choices": [
+    {
+     "id": "they-broke",
+     "label": "They broke."
+    },
+    {
+     "id": "they-hatched",
+     "label": "They hatched."
+    }
+   ],
+   "answer": "they-broke",
+   "recovery": true,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: A pugu bird found her eggs broken.",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-pugu-2",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-pugu",
+   "prompt": "Who did the pugu ask first?",
+   "tts_text": "Who did the pugu ask first?",
+   "choices": [
+    {
+     "id": "the-rooster",
+     "label": "the rooster"
+    },
+    {
+     "id": "the-horse",
+     "label": "the horse"
+    },
+    {
+     "id": "juan",
+     "label": "Juan"
+    }
+   ],
+   "answer": "the-horse",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"Why did you break my eggs?\" she asked the horse.",
+   "base": "fs-pugu-2",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-pugu-2-r",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-pugu",
+   "prompt": "Who did the pugu ask first?",
+   "tts_text": "Who did the pugu ask first?",
+   "choices": [
+    {
+     "id": "the-horse",
+     "label": "the horse"
+    },
+    {
+     "id": "the-rooster",
+     "label": "the rooster"
+    }
+   ],
+   "answer": "the-horse",
+   "recovery": true,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"Why did you break my eggs?\" she asked the horse.",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-pugu-3",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2f",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-pugu",
+   "prompt": "Why was the horse startled?",
+   "tts_text": "Why was the horse startled?",
+   "choices": [
+    {
+     "id": "a-dog-barked",
+     "label": "A dog barked."
+    },
+    {
+     "id": "it-started-to-rain",
+     "label": "It started to rain."
+    },
+    {
+     "id": "the-rooster-crowed",
+     "label": "The rooster crowed."
+    }
+   ],
+   "answer": "the-rooster-crowed",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"The rooster crowed, and I was startled,\" said the horse.",
+   "base": "fs-pugu-3",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-pugu-3-r",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2f",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-pugu",
+   "prompt": "Why was the horse startled?",
+   "tts_text": "Why was the horse startled?",
+   "choices": [
+    {
+     "id": "the-rooster-crowed",
+     "label": "The rooster crowed."
+    },
+    {
+     "id": "a-dog-barked",
+     "label": "A dog barked."
+    }
+   ],
+   "answer": "the-rooster-crowed",
+   "recovery": true,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"The rooster crowed, and I was startled,\" said the horse.",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-pugu-4",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-pugu",
+   "prompt": "What was the turtle carrying?",
+   "tts_text": "What was the turtle carrying?",
+   "choices": [
+    {
+     "id": "his-house",
+     "label": "his house"
+    },
+    {
+     "id": "fire",
+     "label": "fire"
+    },
+    {
+     "id": "eggs",
+     "label": "eggs"
+    }
+   ],
+   "answer": "his-house",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"I saw the turtle carrying his house,\" said the rooster.",
+   "base": "fs-pugu-4",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-pugu-5",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-pugu",
+   "prompt": "Who was carrying fire?",
+   "tts_text": "Who was carrying fire?",
+   "choices": [
+    {
+     "id": "the-turtle",
+     "label": "the turtle"
+    },
+    {
+     "id": "the-firefly",
+     "label": "the firefly"
+    },
+    {
+     "id": "the-mosquito",
+     "label": "the mosquito"
+    }
+   ],
+   "answer": "the-firefly",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: The turtle said, \"The firefly was carrying fire.\"",
+   "base": "fs-pugu-5",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-pugu-6",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2f",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-pugu",
+   "prompt": "Why did the firefly carry a light?",
+   "tts_text": "Why did the firefly carry a light?",
+   "choices": [
+    {
+     "id": "to-see-the-road",
+     "label": "to see the road"
+    },
+    {
+     "id": "to-cook-his-food",
+     "label": "to cook his food"
+    },
+    {
+     "id": "so-the-mosquito-would-not-sting-him",
+     "label": "so the mosquito would not sting him"
+    }
+   ],
+   "answer": "so-the-mosquito-would-not-sting-him",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"I need a light, or the mosquito will sting me.\"",
+   "base": "fs-pugu-6",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-pugu-7",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2f",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-pugu",
+   "prompt": "Why could the mosquito not sting Juan?",
+   "tts_text": "Why could the mosquito not sting Juan?",
+   "choices": [
+    {
+     "id": "juan-put-up-his-mosquito-net",
+     "label": "Juan put up his mosquito net."
+    },
+    {
+     "id": "juan-ran-away",
+     "label": "Juan ran away."
+    },
+    {
+     "id": "it-was-raining",
+     "label": "It was raining."
+    }
+   ],
+   "answer": "juan-put-up-his-mosquito-net",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"Juan put up his mosquito net, so I could not sting him.\"",
+   "base": "fs-pugu-7",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-pugu-8",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-pugu",
+   "prompt": "Who was the last one the pugu asked?",
+   "tts_text": "Who was the last one the pugu asked?",
+   "choices": [
+    {
+     "id": "the-horse",
+     "label": "the horse"
+    },
+    {
+     "id": "juan",
+     "label": "Juan"
+    },
+    {
+     "id": "the-mosquito",
+     "label": "the mosquito"
+    }
+   ],
+   "answer": "juan",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: At last the pugu asked Juan.",
+   "base": "fs-pugu-8",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-pugu-9",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2f",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-pugu",
+   "prompt": "Why did Juan put up his mosquito net?",
+   "tts_text": "Why did Juan put up his mosquito net?",
+   "choices": [
+    {
+     "id": "it-was-cold",
+     "label": "It was cold."
+    },
+    {
+     "id": "he-wanted-to-catch-fish",
+     "label": "He wanted to catch fish."
+    },
+    {
+     "id": "he-did-not-want-to-lose-blood",
+     "label": "He did not want to lose blood."
+    }
+   ],
+   "answer": "he-did-not-want-to-lose-blood",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"I did not want to lose any blood,\" said Juan.",
+   "base": "fs-pugu-9",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-coling-1",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2b",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "passage": "fs-coling",
+   "prompt": "What happened first, next and last? Put the story in order.",
+   "tts_text": "What happened first, next and last? Put the story in order.",
+   "variant": "sequence",
+   "tiles": [
+    {
+     "id": "e0",
+     "text": "The hawk asked the coling to race."
+    },
+    {
+     "id": "e1",
+     "text": "The coling took salt from the sea."
+    },
+    {
+     "id": "e3",
+     "text": "It began to rain."
+    }
+   ],
+   "answer": "e0|e1|e3",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Read the story again. What happened first?",
+   "explain": "First: The hawk asked the coling to race. Next: The coling took salt from the sea. Last: It began to rain.",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-coling-2",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2b",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "passage": "fs-coling",
+   "prompt": "What happened first, next and last? Put the story in order.",
+   "tts_text": "What happened first, next and last? Put the story in order.",
+   "variant": "sequence",
+   "tiles": [
+    {
+     "id": "e0",
+     "text": "The hawk asked the coling to race."
+    },
+    {
+     "id": "e2",
+     "text": "The hawk took cotton."
+    },
+    {
+     "id": "e4",
+     "text": "The wet cotton became very heavy."
+    }
+   ],
+   "answer": "e0|e2|e4",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Read the story again. What happened first?",
+   "explain": "First: The hawk asked the coling to race. Next: The hawk took cotton. Last: The wet cotton became very heavy.",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-coling-3",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2b",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "passage": "fs-coling",
+   "prompt": "What happened first, next and last? Put the story in order.",
+   "tts_text": "What happened first, next and last? Put the story in order.",
+   "variant": "sequence",
+   "tiles": [
+    {
+     "id": "e2",
+     "text": "The hawk took cotton."
+    },
+    {
+     "id": "e3",
+     "text": "It began to rain."
+    },
+    {
+     "id": "e4",
+     "text": "The wet cotton became very heavy."
+    }
+   ],
+   "answer": "e2|e3|e4",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Read the story again. What happened first?",
+   "explain": "First: The hawk took cotton. Next: It began to rain. Last: The wet cotton became very heavy.",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-coling-4",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2b",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "passage": "fs-coling",
+   "prompt": "What happened first, next and last? Put the story in order.",
+   "tts_text": "What happened first, next and last? Put the story in order.",
+   "variant": "sequence",
+   "tiles": [
+    {
+     "id": "e3",
+     "text": "It began to rain."
+    },
+    {
+     "id": "e4",
+     "text": "The wet cotton became very heavy."
+    },
+    {
+     "id": "e6",
+     "text": "The crow said the coling won."
+    }
+   ],
+   "answer": "e3|e4|e6",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Read the story again. What happened first?",
+   "explain": "First: It began to rain. Next: The wet cotton became very heavy. Last: The crow said the coling won.",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-coling-5",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2b",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "passage": "fs-coling",
+   "prompt": "What happened first, next and last? Put the story in order.",
+   "tts_text": "What happened first, next and last? Put the story in order.",
+   "variant": "sequence",
+   "tiles": [
+    {
+     "id": "e1",
+     "text": "The coling took salt from the sea."
+    },
+    {
+     "id": "e5",
+     "text": "The coling flew up to the sun."
+    },
+    {
+     "id": "e6",
+     "text": "The crow said the coling won."
+    }
+   ],
+   "answer": "e1|e5|e6",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Read the story again. What happened first?",
+   "explain": "First: The coling took salt from the sea. Next: The coling flew up to the sun. Last: The crow said the coling won.",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-coling-6",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2b",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "passage": "fs-coling",
+   "prompt": "What happened first, next and last? Put the story in order.",
+   "tts_text": "What happened first, next and last? Put the story in order.",
+   "variant": "sequence",
+   "tiles": [
+    {
+     "id": "e0",
+     "text": "The hawk asked the coling to race."
+    },
+    {
+     "id": "e3",
+     "text": "It began to rain."
+    },
+    {
+     "id": "e6",
+     "text": "The crow said the coling won."
+    }
+   ],
+   "answer": "e0|e3|e6",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Read the story again. What happened first?",
+   "explain": "First: The hawk asked the coling to race. Next: It began to rain. Last: The crow said the coling won.",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-coling-7",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2b",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "passage": "fs-coling",
+   "prompt": "What happened first, next and last? Put the story in order.",
+   "tts_text": "What happened first, next and last? Put the story in order.",
+   "variant": "sequence",
+   "tiles": [
+    {
+     "id": "e0",
+     "text": "The hawk asked the coling to race."
+    },
+    {
+     "id": "e1",
+     "text": "The coling took salt from the sea."
+    },
+    {
+     "id": "e3",
+     "text": "It began to rain."
+    },
+    {
+     "id": "e5",
+     "text": "The coling flew up to the sun."
+    }
+   ],
+   "answer": "e0|e1|e3|e5",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Read the story again. What happened first?",
+   "explain": "First: The hawk asked the coling to race. Next: The coling took salt from the sea. Then: It began to rain. Last: The coling flew up to the sun.",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-coling-8",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2b",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "passage": "fs-coling",
+   "prompt": "What happened first, next and last? Put the story in order.",
+   "tts_text": "What happened first, next and last? Put the story in order.",
+   "variant": "sequence",
+   "tiles": [
+    {
+     "id": "e0",
+     "text": "The hawk asked the coling to race."
+    },
+    {
+     "id": "e2",
+     "text": "The hawk took cotton."
+    },
+    {
+     "id": "e4",
+     "text": "The wet cotton became very heavy."
+    },
+    {
+     "id": "e6",
+     "text": "The crow said the coling won."
+    }
+   ],
+   "answer": "e0|e2|e4|e6",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Read the story again. What happened first?",
+   "explain": "First: The hawk asked the coling to race. Next: The hawk took cotton. Then: The wet cotton became very heavy. Last: The crow said the coling won.",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-coling-9",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2b",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "passage": "fs-coling",
+   "prompt": "What happened first, next and last? Put the story in order.",
+   "tts_text": "What happened first, next and last? Put the story in order.",
+   "variant": "sequence",
+   "tiles": [
+    {
+     "id": "e2",
+     "text": "The hawk took cotton."
+    },
+    {
+     "id": "e3",
+     "text": "It began to rain."
+    },
+    {
+     "id": "e5",
+     "text": "The coling flew up to the sun."
+    },
+    {
+     "id": "e6",
+     "text": "The crow said the coling won."
+    }
+   ],
+   "answer": "e2|e3|e5|e6",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Read the story again. What happened first?",
+   "explain": "First: The hawk took cotton. Next: It began to rain. Then: The coling flew up to the sun. Last: The crow said the coling won.",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-coling-10",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2b",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "passage": "fs-coling",
+   "prompt": "What happened first, next and last? Put the story in order.",
+   "tts_text": "What happened first, next and last? Put the story in order.",
+   "variant": "sequence",
+   "tiles": [
+    {
+     "id": "e0",
+     "text": "The hawk asked the coling to race."
+    },
+    {
+     "id": "e1",
+     "text": "The coling took salt from the sea."
+    },
+    {
+     "id": "e3",
+     "text": "It began to rain."
+    },
+    {
+     "id": "e4",
+     "text": "The wet cotton became very heavy."
+    },
+    {
+     "id": "e6",
+     "text": "The crow said the coling won."
+    }
+   ],
+   "answer": "e0|e1|e3|e4|e6",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Read the story again. What happened first?",
+   "explain": "First: The hawk asked the coling to race. Next: The coling took salt from the sea. Then: It began to rain. After that: The wet cotton became very heavy. Last: The crow said the coling won.",
+   "difficulty": 3
+  },
+  {
+   "id": "fs-coling-11",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2b",
+   "language": "en-placeholder",
+   "task_type": "order_tiles",
+   "passage": "fs-coling",
+   "prompt": "What happened first, next and last? Put the story in order.",
+   "tts_text": "What happened first, next and last? Put the story in order.",
+   "variant": "sequence",
+   "tiles": [
+    {
+     "id": "e0",
+     "text": "The hawk asked the coling to race."
+    },
+    {
+     "id": "e2",
+     "text": "The hawk took cotton."
+    },
+    {
+     "id": "e3",
+     "text": "It began to rain."
+    },
+    {
+     "id": "e5",
+     "text": "The coling flew up to the sun."
+    },
+    {
+     "id": "e6",
+     "text": "The crow said the coling won."
+    }
+   ],
+   "answer": "e0|e2|e3|e5|e6",
+   "recovery": false,
+   "tier": 1,
+   "hint": "Read the story again. What happened first?",
+   "explain": "First: The hawk asked the coling to race. Next: The hawk took cotton. Then: It began to rain. After that: The coling flew up to the sun. Last: The crow said the coling won.",
+   "difficulty": 3
+  },
+  {
    "id": "fl5-05-e",
    "sub_skill": "fluency",
    "level": 5,
@@ -2324,595 +2439,6 @@
    "difficulty": 3
   },
   {
-   "id": "lc5-01-e",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p5-mayapay",
-   "prompt": "Who went with Joy?",
-   "tts_text": "Who went with Joy?",
-   "choices": [
-    {
-     "id": "carlo",
-     "label": "her brother Carlo"
-    },
-    {
-     "id": "ana",
-     "label": "her friend Ana"
-    }
-   ],
-   "answer": "carlo",
-   "recovery": false,
-   "hint": "Who is in Joy's family? Listen to the first sentence.",
-   "explain": "The story says: Joy and her big brother Carlo went to Mount Mayapay.",
-   "tier": 1,
-   "base": "lc5-01",
-   "difficulty": 1
-  },
-  {
-   "id": "lc5-01-h",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p5-mayapay",
-   "prompt": "Who went with Joy?",
-   "tts_text": "Who went with Joy?",
-   "choices": [
-    {
-     "id": "proud",
-     "label": "happy and proud"
-    },
-    {
-     "id": "carlo",
-     "label": "her brother Carlo"
-    },
-    {
-     "id": "ana",
-     "label": "her friend Ana"
-    },
-    {
-     "id": "mother",
-     "label": "her mother"
-    }
-   ],
-   "answer": "carlo",
-   "recovery": false,
-   "hint": "Who is in Joy's family? Listen to the first sentence.",
-   "explain": "The story says: Joy and her big brother Carlo went to Mount Mayapay.",
-   "tier": 1,
-   "base": "lc5-01",
-   "difficulty": 3
-  },
-  {
-   "id": "lc5-02-e",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p5-mayapay",
-   "prompt": "What did they bring?",
-   "tts_text": "What did they bring?",
-   "choices": [
-    {
-     "id": "map",
-     "label": "water, bread and a map"
-    },
-    {
-     "id": "books",
-     "label": "books and pencils"
-    }
-   ],
-   "answer": "map",
-   "recovery": false,
-   "hint": "What would you need on a long walk up a mountain?",
-   "explain": "The story says: They brought water, bread and a small map.",
-   "tier": 1,
-   "base": "lc5-02",
-   "difficulty": 1
-  },
-  {
-   "id": "lc5-02-h",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p5-mayapay",
-   "prompt": "What did they bring?",
-   "tts_text": "What did they bring?",
-   "choices": [
-    {
-     "id": "books",
-     "label": "books and pencils"
-    },
-    {
-     "id": "kite",
-     "label": "a ball and a kite"
-    },
-    {
-     "id": "map",
-     "label": "water, bread and a map"
-    },
-    {
-     "id": "ana",
-     "label": "her friend Ana"
-    }
-   ],
-   "answer": "map",
-   "recovery": false,
-   "hint": "What would you need on a long walk up a mountain?",
-   "explain": "The story says: They brought water, bread and a small map.",
-   "tier": 1,
-   "base": "lc5-02",
-   "difficulty": 3
-  },
-  {
-   "id": "lc5-03-e",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-I-2f",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p5-mayapay",
-   "prompt": "Why did they rest under a tree?",
-   "tts_text": "Why did they rest under a tree?",
-   "choices": [
-    {
-     "id": "lost",
-     "label": "They were lost."
-    },
-    {
-     "id": "tired",
-     "label": "Joy felt tired."
-    }
-   ],
-   "answer": "tired",
-   "recovery": false,
-   "hint": "How did Joy feel on the steep, rocky trail?",
-   "explain": "The story says: Joy felt tired, so they rested under a tall tree.",
-   "tier": 2,
-   "base": "lc5-03",
-   "difficulty": 1
-  },
-  {
-   "id": "lc5-03-h",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-I-2f",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p5-mayapay",
-   "prompt": "Why did they rest under a tree?",
-   "tts_text": "Why did they rest under a tree?",
-   "choices": [
-    {
-     "id": "map",
-     "label": "water, bread and a map"
-    },
-    {
-     "id": "lost",
-     "label": "They were lost."
-    },
-    {
-     "id": "tired",
-     "label": "Joy felt tired."
-    },
-    {
-     "id": "rain",
-     "label": "It was raining."
-    }
-   ],
-   "answer": "tired",
-   "recovery": false,
-   "hint": "How did Joy feel on the steep, rocky trail?",
-   "explain": "The story says: Joy felt tired, so they rested under a tall tree.",
-   "tier": 2,
-   "base": "lc5-03",
-   "difficulty": 3
-  },
-  {
-   "id": "lc5-04-e",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-I-2c",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p5-mayapay",
-   "prompt": "How did Joy feel at the top?",
-   "tts_text": "How did Joy feel at the top?",
-   "choices": [
-    {
-     "id": "proud",
-     "label": "happy and proud"
-    },
-    {
-     "id": "angry",
-     "label": "angry"
-    }
-   ],
-   "answer": "proud",
-   "recovery": false,
-   "hint": "Joy smiled and said, This was worth it! How do you feel when you finish something hard?",
-   "explain": "Joy smiled and said, This was worth it! She felt happy and proud.",
-   "tier": 2,
-   "base": "lc5-04",
-   "difficulty": 1
-  },
-  {
-   "id": "lc5-04-h",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-I-2c",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p5-mayapay",
-   "prompt": "How did Joy feel at the top?",
-   "tts_text": "How did Joy feel at the top?",
-   "choices": [
-    {
-     "id": "ana",
-     "label": "her friend Ana"
-    },
-    {
-     "id": "angry",
-     "label": "angry"
-    },
-    {
-     "id": "proud",
-     "label": "happy and proud"
-    },
-    {
-     "id": "scared",
-     "label": "scared"
-    }
-   ],
-   "answer": "proud",
-   "recovery": false,
-   "hint": "Joy smiled and said, This was worth it! How do you feel when you finish something hard?",
-   "explain": "Joy smiled and said, This was worth it! She felt happy and proud.",
-   "tier": 2,
-   "base": "lc5-04",
-   "difficulty": 3
-  },
-  {
-   "id": "lc5-05-e",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-I-2d",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p5-mayapay",
-   "prompt": "What will Joy probably do at home?",
-   "tts_text": "What will Joy probably do when she gets home?",
-   "choices": [
-    {
-     "id": "tell",
-     "label": "Tell Mama about the climb."
-    },
-    {
-     "id": "night",
-     "label": "Climb the mountain again at night."
-    }
-   ],
-   "answer": "tell",
-   "recovery": false,
-   "hint": "What do you do when something exciting happens to you?",
-   "explain": "Joy had a great day, so she will probably tell Mama about the climb.",
-   "tier": 2,
-   "base": "lc5-05",
-   "difficulty": 1
-  },
-  {
-   "id": "lc5-05-h",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-I-2d",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p5-mayapay",
-   "prompt": "What will Joy probably do at home?",
-   "tts_text": "What will Joy probably do when she gets home?",
-   "choices": [
-    {
-     "id": "tell",
-     "label": "Tell Mama about the climb."
-    },
-    {
-     "id": "night",
-     "label": "Climb the mountain again at night."
-    },
-    {
-     "id": "lost",
-     "label": "They were lost."
-    },
-    {
-     "id": "throw",
-     "label": "Throw away the map."
-    }
-   ],
-   "answer": "tell",
-   "recovery": false,
-   "hint": "What do you do when something exciting happens to you?",
-   "explain": "Joy had a great day, so she will probably tell Mama about the climb.",
-   "tier": 2,
-   "base": "lc5-05",
-   "difficulty": 3
-  },
-  {
-   "id": "lc5-07-e",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p5-boat",
-   "prompt": "What did Mia make?",
-   "tts_text": "What did Mia make?",
-   "choices": [
-    {
-     "id": "boat",
-     "picture": "boat",
-     "say": "a paper boat"
-    },
-    {
-     "id": "hat",
-     "picture": "hat",
-     "say": "a paper hat"
-    }
-   ],
-   "answer": "boat",
-   "recovery": false,
-   "hint": "She made it from a notebook page, and it floats on water.",
-   "explain": "The story says: Mia made a paper boat from an old notebook page.",
-   "tier": 1,
-   "base": "lc5-07",
-   "difficulty": 1
-  },
-  {
-   "id": "lc5-07-h",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p5-boat",
-   "prompt": "What did Mia make?",
-   "tts_text": "What did Mia make?",
-   "choices": [
-    {
-     "id": "hat",
-     "picture": "hat",
-     "say": "a paper hat"
-    },
-    {
-     "id": "star",
-     "picture": "star",
-     "say": "a paper star"
-    },
-    {
-     "id": "boat",
-     "picture": "boat",
-     "say": "a paper boat"
-    },
-    {
-     "id": "sun",
-     "picture": "sun",
-     "say": "a yellow sun"
-    }
-   ],
-   "answer": "boat",
-   "recovery": false,
-   "hint": "She made it from a notebook page, and it floats on water.",
-   "explain": "The story says: Mia made a paper boat from an old notebook page.",
-   "tier": 1,
-   "base": "lc5-07",
-   "difficulty": 3
-  },
-  {
-   "id": "lc5-08-e",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p5-boat",
-   "prompt": "What did she draw on the sail?",
-   "tts_text": "What did she draw on the sail?",
-   "choices": [
-    {
-     "id": "fish",
-     "picture": "fish",
-     "say": "a blue fish"
-    },
-    {
-     "id": "star",
-     "picture": "star",
-     "say": "a red star"
-    }
-   ],
-   "answer": "star",
-   "recovery": false,
-   "hint": "It shines in the night sky, and this one is red.",
-   "explain": "The story says: She drew a red star on its sail.",
-   "tier": 1,
-   "base": "lc5-08",
-   "difficulty": 1
-  },
-  {
-   "id": "lc5-08-h",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p5-boat",
-   "prompt": "What did she draw on the sail?",
-   "tts_text": "What did she draw on the sail?",
-   "choices": [
-    {
-     "id": "hat",
-     "picture": "hat",
-     "say": "a paper hat"
-    },
-    {
-     "id": "star",
-     "picture": "star",
-     "say": "a red star"
-    },
-    {
-     "id": "fish",
-     "picture": "fish",
-     "say": "a blue fish"
-    },
-    {
-     "id": "sun",
-     "picture": "sun",
-     "say": "a yellow sun"
-    }
-   ],
-   "answer": "star",
-   "recovery": false,
-   "hint": "It shines in the night sky, and this one is red.",
-   "explain": "The story says: She drew a red star on its sail.",
-   "tier": 1,
-   "base": "lc5-08",
-   "difficulty": 3
-  },
-  {
-   "id": "lc5-09-e",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-I-3b",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p5-boat",
-   "prompt": "How did Mia free the boat?",
-   "tts_text": "The boat got stuck. How did Mia free the boat?",
-   "choices": [
-    {
-     "id": "rope",
-     "label": "with a rope"
-    },
-    {
-     "id": "stick",
-     "label": "with a long stick"
-    }
-   ],
-   "answer": "stick",
-   "recovery": false,
-   "hint": "She used something long to reach the boat.",
-   "explain": "The story says: Mia used a long stick to free it.",
-   "tier": 1,
-   "base": "lc5-09",
-   "difficulty": 1
-  },
-  {
-   "id": "lc5-09-h",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-I-3b",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p5-boat",
-   "prompt": "How did Mia free the boat?",
-   "tts_text": "The boat got stuck. How did Mia free the boat?",
-   "choices": [
-    {
-     "id": "rope",
-     "label": "with a rope"
-    },
-    {
-     "id": "shoe",
-     "label": "with her shoe"
-    },
-    {
-     "id": "two",
-     "label": "Make two more boats."
-    },
-    {
-     "id": "stick",
-     "label": "with a long stick"
-    }
-   ],
-   "answer": "stick",
-   "recovery": false,
-   "hint": "She used something long to reach the boat.",
-   "explain": "The story says: Mia used a long stick to free it.",
-   "tier": 1,
-   "base": "lc5-09",
-   "difficulty": 3
-  },
-  {
-   "id": "lc5-10-e",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-I-2d",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p5-boat",
-   "prompt": "What will Mia do tomorrow?",
-   "tts_text": "What will Mia do tomorrow?",
-   "choices": [
-    {
-     "id": "two",
-     "label": "Make two more boats."
-    },
-    {
-     "id": "bed",
-     "label": "Stay in bed all day."
-    }
-   ],
-   "answer": "two",
-   "recovery": false,
-   "hint": "Listen to what Mia said at the end of the story.",
-   "explain": "Mia said: Tomorrow, I will make two more boats.",
-   "tier": 2,
-   "base": "lc5-10",
-   "difficulty": 1
-  },
-  {
-   "id": "lc5-10-h",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-I-2d",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "passage": "p5-boat",
-   "prompt": "What will Mia do tomorrow?",
-   "tts_text": "What will Mia do tomorrow?",
-   "choices": [
-    {
-     "id": "throw",
-     "label": "Throw her boat away."
-    },
-    {
-     "id": "two",
-     "label": "Make two more boats."
-    },
-    {
-     "id": "bed",
-     "label": "Stay in bed all day."
-    },
-    {
-     "id": "sun",
-     "picture": "sun",
-     "say": "a yellow sun"
-    }
-   ],
-   "answer": "two",
-   "recovery": false,
-   "hint": "Listen to what Mia said at the end of the story.",
-   "explain": "Mia said: Tomorrow, I will make two more boats.",
-   "tier": 2,
-   "base": "lc5-10",
-   "difficulty": 3
-  },
-  {
    "id": "fl5-10-e",
    "sub_skill": "fluency",
    "level": 5,
@@ -3038,71 +2564,6 @@
    "hint": "Read the sentence again. Which word makes sense?",
    "explain": "The whole sentence: We line up when the bell rings.",
    "base": "fl5-12",
-   "difficulty": 3
-  },
-  {
-   "id": "lc5-12-e",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-II-1a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "What did Mia make the boat from?",
-   "tts_text": "What did Mia make the boat from?",
-   "passage": "p5-boat",
-   "hint": "Look at the first sentence of the story.",
-   "explain": "The story says: Mia made a paper boat from an old notebook page.",
-   "choices": [
-    {
-     "id": "page",
-     "label": "an old notebook page"
-    },
-    {
-     "id": "leaf",
-     "label": "a banana leaf"
-    }
-   ],
-   "answer": "page",
-   "recovery": false,
-   "tier": 1,
-   "base": "lc5-12",
-   "difficulty": 1
-  },
-  {
-   "id": "lc5-12-h",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-II-1a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "What did Mia make the boat from?",
-   "tts_text": "What did Mia make the boat from?",
-   "passage": "p5-boat",
-   "hint": "Look at the first sentence of the story.",
-   "explain": "The story says: Mia made a paper boat from an old notebook page.",
-   "choices": [
-    {
-     "id": "page",
-     "label": "an old notebook page"
-    },
-    {
-     "id": "wood",
-     "label": "a piece of wood"
-    },
-    {
-     "id": "leaf",
-     "label": "a banana leaf"
-    },
-    {
-     "id": "sun",
-     "picture": "sun",
-     "say": "a yellow sun"
-    }
-   ],
-   "answer": "page",
-   "recovery": false,
-   "tier": 1,
-   "base": "lc5-12",
    "difficulty": 3
   },
   {
@@ -3366,451 +2827,1191 @@
    "difficulty": 3
   },
   {
-   "id": "lc5-13-e",
+   "id": "fs-coconuts-1-e",
    "sub_skill": "literal_comprehension",
    "level": 5,
-   "competency": "RL1CAT-II-1a",
+   "competency": "RL1CAT-I-2a",
    "language": "en-placeholder",
    "task_type": "tap_choice",
-   "prompt": "Who went with Ana to the market?",
-   "tts_text": "Who went with Ana to the market?",
-   "passage": "p5-market",
-   "hint": "Look at the first sentence.",
-   "explain": "The story says: Ana went to the market with her father.",
+   "passage": "fs-coconuts",
+   "prompt": "What did the man carry on his horse?",
+   "tts_text": "What did the man carry on his horse?",
    "choices": [
     {
-     "id": "father",
-     "label": "her father"
-    },
-    {
-     "id": "mother",
-     "label": "her mother"
-    }
-   ],
-   "answer": "father",
-   "recovery": false,
-   "tier": 1,
-   "base": "lc5-13",
-   "difficulty": 1
-  },
-  {
-   "id": "lc5-13-h",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-II-1a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Who went with Ana to the market?",
-   "tts_text": "Who went with Ana to the market?",
-   "passage": "p5-market",
-   "hint": "Look at the first sentence.",
-   "explain": "The story says: Ana went to the market with her father.",
-   "choices": [
-    {
-     "id": "teacher",
-     "label": "her teacher"
-    },
-    {
-     "id": "father",
-     "label": "her father"
-    },
-    {
-     "id": "mother",
-     "label": "her mother"
-    },
-    {
-     "id": "bed",
-     "label": "Stay in bed all day."
-    }
-   ],
-   "answer": "father",
-   "recovery": false,
-   "tier": 1,
-   "base": "lc5-13",
-   "difficulty": 3
-  },
-  {
-   "id": "lc5-14-e",
-   "sub_skill": "literal_comprehension",
-   "level": 5,
-   "competency": "RL1CAT-II-1a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "What did Father buy a kilo of?",
-   "tts_text": "What did Father buy a kilo of?",
-   "passage": "p5-market",
-   "hint": "They were bright red.",
-   "explain": "Father bought a kilo of tomatoes.",
-   "choices": [
-    {
-     "id": "tomatoes",
-     "label": "tomatoes"
+     "id": "coconuts",
+     "label": "coconuts"
     },
     {
      "id": "mangoes",
      "label": "mangoes"
     }
    ],
-   "answer": "tomatoes",
+   "answer": "coconuts",
    "recovery": false,
    "tier": 1,
-   "base": "lc5-14",
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: A man loaded his horse with many coconuts.",
+   "base": "fs-coconuts-1",
    "difficulty": 1
   },
   {
-   "id": "lc5-14-h",
+   "id": "fs-coconuts-1-h",
    "sub_skill": "literal_comprehension",
    "level": 5,
-   "competency": "RL1CAT-II-1a",
+   "competency": "RL1CAT-I-2a",
    "language": "en-placeholder",
    "task_type": "tap_choice",
-   "prompt": "What did Father buy a kilo of?",
-   "tts_text": "What did Father buy a kilo of?",
-   "passage": "p5-market",
-   "hint": "They were bright red.",
-   "explain": "Father bought a kilo of tomatoes.",
+   "passage": "fs-coconuts",
+   "prompt": "What did the man carry on his horse?",
+   "tts_text": "What did the man carry on his horse?",
    "choices": [
     {
-     "id": "tomatoes",
-     "label": "tomatoes"
+     "id": "rice",
+     "label": "rice"
+    },
+    {
+     "id": "the-coconuts",
+     "label": "the coconuts"
+    },
+    {
+     "id": "coconuts",
+     "label": "coconuts"
     },
     {
      "id": "mangoes",
      "label": "mangoes"
-    },
-    {
-     "id": "bed",
-     "label": "Stay in bed all day."
-    },
-    {
-     "id": "oranges",
-     "label": "oranges"
     }
    ],
-   "answer": "tomatoes",
+   "answer": "coconuts",
    "recovery": false,
    "tier": 1,
-   "base": "lc5-14",
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: A man loaded his horse with many coconuts.",
+   "base": "fs-coconuts-1",
    "difficulty": 3
   },
   {
-   "id": "lc5-15-e",
+   "id": "fs-coconuts-2-e",
    "sub_skill": "literal_comprehension",
    "level": 5,
-   "competency": "RL1CAT-II-1f",
+   "competency": "RL1CAT-I-2a",
    "language": "en-placeholder",
    "task_type": "tap_choice",
-   "prompt": "Why did the woman give Ana an orange?",
-   "tts_text": "Why did the woman give Ana an orange?",
-   "passage": "p5-market",
-   "hint": "What did Ana do when the oranges rolled away?",
-   "explain": "Ana helped her, so the woman thanked her with an orange.",
+   "passage": "fs-coconuts",
+   "prompt": "Who did the man meet on the road?",
+   "tts_text": "Who did the man meet on the road?",
    "choices": [
     {
-     "id": "hungry",
-     "label": "Ana was hungry."
+     "id": "a-boy",
+     "label": "a boy"
     },
     {
-     "id": "helped",
-     "label": "Ana helped her pick up the oranges."
+     "id": "a-dog",
+     "label": "a dog"
     }
    ],
-   "answer": "helped",
+   "answer": "a-boy",
    "recovery": false,
-   "tier": 2,
-   "base": "lc5-15",
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: On the road, he met a boy.",
+   "base": "fs-coconuts-2",
    "difficulty": 1
   },
   {
-   "id": "lc5-15-h",
+   "id": "fs-coconuts-2-h",
    "sub_skill": "literal_comprehension",
    "level": 5,
-   "competency": "RL1CAT-II-1f",
+   "competency": "RL1CAT-I-2a",
    "language": "en-placeholder",
    "task_type": "tap_choice",
-   "prompt": "Why did the woman give Ana an orange?",
-   "tts_text": "Why did the woman give Ana an orange?",
-   "passage": "p5-market",
-   "hint": "What did Ana do when the oranges rolled away?",
-   "explain": "Ana helped her, so the woman thanked her with an orange.",
+   "passage": "fs-coconuts",
+   "prompt": "Who did the man meet on the road?",
+   "tts_text": "Who did the man meet on the road?",
    "choices": [
     {
-     "id": "paid",
-     "label": "Ana paid for it."
+     "id": "a-farmer",
+     "label": "a farmer"
     },
     {
-     "id": "oranges",
-     "label": "oranges"
+     "id": "a-boy",
+     "label": "a boy"
     },
     {
-     "id": "helped",
-     "label": "Ana helped her pick up the oranges."
+     "id": "at-noon",
+     "label": "at noon"
     },
     {
-     "id": "hungry",
-     "label": "Ana was hungry."
+     "id": "a-dog",
+     "label": "a dog"
     }
    ],
-   "answer": "helped",
+   "answer": "a-boy",
    "recovery": false,
-   "tier": 2,
-   "base": "lc5-15",
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: On the road, he met a boy.",
+   "base": "fs-coconuts-2",
    "difficulty": 3
   },
   {
-   "id": "lc5-16-e",
+   "id": "fs-coconuts-3-e",
    "sub_skill": "literal_comprehension",
    "level": 5,
-   "competency": "RL1CAT-II-1d",
+   "competency": "RL1CAT-I-2a",
    "language": "en-placeholder",
    "task_type": "tap_choice",
-   "prompt": "What will Ana probably do next Saturday?",
-   "tts_text": "What will Ana probably do next Saturday?",
-   "passage": "p5-market",
-   "hint": "Read what Ana said at the end.",
-   "explain": "Ana said: I want to go again next Saturday.",
+   "passage": "fs-coconuts",
+   "prompt": "What did the boy tell him?",
+   "tts_text": "What did the boy tell him?",
    "choices": [
     {
-     "id": "market",
-     "label": "Go to the market again."
+     "id": "stay-here-tonight",
+     "label": "Stay here tonight."
     },
     {
-     "id": "bed",
-     "label": "Stay in bed all day."
+     "id": "go-slowly-to-get-home-soon",
+     "label": "Go slowly to get home soon."
     }
    ],
-   "answer": "market",
+   "answer": "go-slowly-to-get-home-soon",
    "recovery": false,
-   "tier": 2,
-   "base": "lc5-16",
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"If you go slowly, you will get home soon.\"",
+   "base": "fs-coconuts-3",
    "difficulty": 1
   },
   {
-   "id": "lc5-16-h",
+   "id": "fs-coconuts-3-h",
    "sub_skill": "literal_comprehension",
    "level": 5,
-   "competency": "RL1CAT-II-1d",
+   "competency": "RL1CAT-I-2a",
    "language": "en-placeholder",
    "task_type": "tap_choice",
-   "prompt": "What will Ana probably do next Saturday?",
-   "tts_text": "What will Ana probably do next Saturday?",
-   "passage": "p5-market",
-   "hint": "Read what Ana said at the end.",
-   "explain": "Ana said: I want to go again next Saturday.",
+   "passage": "fs-coconuts",
+   "prompt": "What did the boy tell him?",
+   "tts_text": "What did the boy tell him?",
    "choices": [
     {
-     "id": "paid",
-     "label": "Ana paid for it."
+     "id": "go-fast-to-get-home-soon",
+     "label": "Go fast to get home soon."
     },
     {
-     "id": "market",
-     "label": "Go to the market again."
+     "id": "stay-here-tonight",
+     "label": "Stay here tonight."
     },
     {
-     "id": "bed",
-     "label": "Stay in bed all day."
+     "id": "going-too-fast-can-make-things-go-wrong",
+     "label": "Going too fast can make things go wrong."
     },
     {
-     "id": "beach",
-     "label": "Go to the beach."
+     "id": "go-slowly-to-get-home-soon",
+     "label": "Go slowly to get home soon."
     }
    ],
-   "answer": "market",
+   "answer": "go-slowly-to-get-home-soon",
    "recovery": false,
-   "tier": 2,
-   "base": "lc5-16",
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"If you go slowly, you will get home soon.\"",
+   "base": "fs-coconuts-3",
    "difficulty": 3
   },
   {
-   "id": "lc5-17-e",
+   "id": "fs-coconuts-4-e",
    "sub_skill": "literal_comprehension",
    "level": 5,
-   "competency": "RL1CAT-II-1a",
+   "competency": "RL1CAT-I-2a",
    "language": "en-placeholder",
    "task_type": "tap_choice",
-   "prompt": "Who played the music?",
-   "tts_text": "Who played the music?",
-   "passage": "p5-program",
-   "hint": "Who helped the class every afternoon?",
-   "explain": "Teacher Joy played the music.",
+   "passage": "fs-coconuts",
+   "prompt": "What did the man do?",
+   "tts_text": "What did the man do?",
    "choices": [
     {
-     "id": "mara",
-     "label": "Mara"
+     "id": "he-made-his-horse-go-fast",
+     "label": "He made his horse go fast."
     },
     {
-     "id": "joy",
-     "label": "Teacher Joy"
+     "id": "he-stayed-with-the-boy",
+     "label": "He stayed with the boy."
     }
    ],
-   "answer": "joy",
+   "answer": "he-made-his-horse-go-fast",
    "recovery": false,
    "tier": 1,
-   "base": "lc5-17",
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: The man did not listen. He made his horse go fast.",
+   "base": "fs-coconuts-4",
    "difficulty": 1
   },
   {
-   "id": "lc5-17-h",
+   "id": "fs-coconuts-4-h",
    "sub_skill": "literal_comprehension",
    "level": 5,
-   "competency": "RL1CAT-II-1a",
+   "competency": "RL1CAT-I-2a",
    "language": "en-placeholder",
    "task_type": "tap_choice",
-   "prompt": "Who played the music?",
-   "tts_text": "Who played the music?",
-   "passage": "p5-program",
-   "hint": "Who helped the class every afternoon?",
-   "explain": "Teacher Joy played the music.",
+   "passage": "fs-coconuts",
+   "prompt": "What did the man do?",
+   "tts_text": "What did the man do?",
    "choices": [
     {
-     "id": "leo",
-     "label": "Leo"
+     "id": "he-went-slowly",
+     "label": "He went slowly."
     },
     {
-     "id": "red",
-     "label": "red and yellow"
+     "id": "he-made-his-horse-go-fast",
+     "label": "He made his horse go fast."
     },
     {
-     "id": "joy",
-     "label": "Teacher Joy"
+     "id": "he-stayed-with-the-boy",
+     "label": "He stayed with the boy."
     },
     {
-     "id": "mara",
-     "label": "Mara"
+     "id": "he-got-lost",
+     "label": "He got lost."
     }
    ],
-   "answer": "joy",
+   "answer": "he-made-his-horse-go-fast",
    "recovery": false,
    "tier": 1,
-   "base": "lc5-17",
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: The man did not listen. He made his horse go fast.",
+   "base": "fs-coconuts-4",
    "difficulty": 3
   },
   {
-   "id": "lc5-18-e",
+   "id": "fs-coconuts-5-e",
    "sub_skill": "literal_comprehension",
    "level": 5,
-   "competency": "RL1CAT-II-1a",
+   "competency": "RL1CAT-I-2a",
    "language": "en-placeholder",
    "task_type": "tap_choice",
-   "prompt": "What colors were the costumes?",
-   "tts_text": "What colors were the costumes?",
-   "passage": "p5-program",
-   "hint": "Read about the day of the program.",
-   "explain": "The class wore red and yellow costumes.",
+   "passage": "fs-coconuts",
+   "prompt": "What kept falling off the horse?",
+   "tts_text": "What kept falling off the horse?",
    "choices": [
     {
-     "id": "red",
-     "label": "red and yellow"
+     "id": "the-coconuts",
+     "label": "the coconuts"
     },
     {
-     "id": "blue",
-     "label": "blue and white"
+     "id": "the-boy-s-hat",
+     "label": "the boy's hat"
     }
    ],
-   "answer": "red",
+   "answer": "the-coconuts",
    "recovery": false,
    "tier": 1,
-   "base": "lc5-18",
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: But the coconuts kept falling off the horse.",
+   "base": "fs-coconuts-5",
    "difficulty": 1
   },
   {
-   "id": "lc5-18-h",
+   "id": "fs-coconuts-5-h",
    "sub_skill": "literal_comprehension",
    "level": 5,
-   "competency": "RL1CAT-II-1a",
+   "competency": "RL1CAT-I-2a",
    "language": "en-placeholder",
    "task_type": "tap_choice",
-   "prompt": "What colors were the costumes?",
-   "tts_text": "What colors were the costumes?",
-   "passage": "p5-program",
-   "hint": "Read about the day of the program.",
-   "explain": "The class wore red and yellow costumes.",
+   "passage": "fs-coconuts",
+   "prompt": "What kept falling off the horse?",
+   "tts_text": "What kept falling off the horse?",
    "choices": [
     {
-     "id": "leo",
-     "label": "Leo"
+     "id": "the-boy-s-hat",
+     "label": "the boy's hat"
     },
     {
-     "id": "blue",
-     "label": "blue and white"
+     "id": "the-horse-fell-asleep",
+     "label": "The horse fell asleep."
     },
     {
-     "id": "red",
-     "label": "red and yellow"
+     "id": "the-coconuts",
+     "label": "the coconuts"
     },
     {
-     "id": "green",
-     "label": "green and pink"
+     "id": "the-man",
+     "label": "the man"
     }
    ],
-   "answer": "red",
+   "answer": "the-coconuts",
    "recovery": false,
    "tier": 1,
-   "base": "lc5-18",
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: But the coconuts kept falling off the horse.",
+   "base": "fs-coconuts-5",
    "difficulty": 3
   },
   {
-   "id": "lc5-19-e",
+   "id": "fs-coconuts-6-e",
    "sub_skill": "literal_comprehension",
    "level": 5,
-   "competency": "RL1CAT-II-1c",
+   "competency": "RL1CAT-I-2a",
    "language": "en-placeholder",
    "task_type": "tap_choice",
-   "prompt": "How did Leo feel when he forgot the step?",
-   "tts_text": "How did Leo feel when he forgot the step?",
-   "passage": "p5-program",
-   "hint": "Read what happened when Leo forgot the third step.",
-   "explain": "Leo felt worried.",
+   "passage": "fs-coconuts",
+   "prompt": "What did the man do each time?",
+   "tts_text": "What did the man do each time?",
    "choices": [
     {
-     "id": "proud",
-     "label": "proud"
+     "id": "he-ate-them",
+     "label": "He ate them."
     },
     {
-     "id": "worried",
-     "label": "worried"
+     "id": "he-stopped-and-picked-them-up",
+     "label": "He stopped and picked them up."
     }
    ],
-   "answer": "worried",
+   "answer": "he-stopped-and-picked-them-up",
    "recovery": false,
-   "tier": 2,
-   "base": "lc5-19",
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: Each time, he had to stop and pick them up.",
+   "base": "fs-coconuts-6",
    "difficulty": 1
   },
   {
-   "id": "lc5-19-h",
+   "id": "fs-coconuts-6-h",
    "sub_skill": "literal_comprehension",
    "level": 5,
-   "competency": "RL1CAT-II-1c",
+   "competency": "RL1CAT-I-2a",
    "language": "en-placeholder",
    "task_type": "tap_choice",
-   "prompt": "How did Leo feel when he forgot the step?",
-   "tts_text": "How did Leo feel when he forgot the step?",
-   "passage": "p5-program",
-   "hint": "Read what happened when Leo forgot the third step.",
-   "explain": "Leo felt worried.",
+   "passage": "fs-coconuts",
+   "prompt": "What did the man do each time?",
+   "tts_text": "What did the man do each time?",
    "choices": [
     {
-     "id": "proud",
-     "label": "proud"
+     "id": "he-got-lost",
+     "label": "He got lost."
     },
     {
-     "id": "red",
-     "label": "red and yellow"
+     "id": "he-stopped-and-picked-them-up",
+     "label": "He stopped and picked them up."
     },
     {
-     "id": "sleepy",
-     "label": "sleepy"
+     "id": "he-ate-them",
+     "label": "He ate them."
     },
     {
-     "id": "worried",
-     "label": "worried"
+     "id": "he-left-them-on-the-road",
+     "label": "He left them on the road."
     }
    ],
-   "answer": "worried",
+   "answer": "he-stopped-and-picked-them-up",
    "recovery": false,
-   "tier": 2,
-   "base": "lc5-19",
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: Each time, he had to stop and pick them up.",
+   "base": "fs-coconuts-6",
+   "difficulty": 3
+  },
+  {
+   "id": "fs-coconuts-7-e",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-coconuts",
+   "prompt": "When did the man get home?",
+   "tts_text": "When did the man get home?",
+   "choices": [
+    {
+     "id": "at-night",
+     "label": "at night"
+    },
+    {
+     "id": "in-the-morning",
+     "label": "in the morning"
+    }
+   ],
+   "answer": "at-night",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: The man got home only at night.",
+   "base": "fs-coconuts-7",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-coconuts-7-h",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-coconuts",
+   "prompt": "When did the man get home?",
+   "tts_text": "When did the man get home?",
+   "choices": [
+    {
+     "id": "in-the-morning",
+     "label": "in the morning"
+    },
+    {
+     "id": "at-night",
+     "label": "at night"
+    },
+    {
+     "id": "at-noon",
+     "label": "at noon"
+    },
+    {
+     "id": "a-dog",
+     "label": "a dog"
+    }
+   ],
+   "answer": "at-night",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: The man got home only at night.",
+   "base": "fs-coconuts-7",
+   "difficulty": 3
+  },
+  {
+   "id": "fs-coconuts-8-e",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2f",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-coconuts",
+   "prompt": "Why did the man get home late?",
+   "tts_text": "Why did the man get home late?",
+   "choices": [
+    {
+     "id": "the-coconuts-kept-falling-off",
+     "label": "The coconuts kept falling off."
+    },
+    {
+     "id": "he-got-lost",
+     "label": "He got lost."
+    }
+   ],
+   "answer": "the-coconuts-kept-falling-off",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: But the coconuts kept falling off the horse.",
+   "base": "fs-coconuts-8",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-coconuts-8-h",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2f",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-coconuts",
+   "prompt": "Why did the man get home late?",
+   "tts_text": "Why did the man get home late?",
+   "choices": [
+    {
+     "id": "the-coconuts-kept-falling-off",
+     "label": "The coconuts kept falling off."
+    },
+    {
+     "id": "the-horse-fell-asleep",
+     "label": "The horse fell asleep."
+    },
+    {
+     "id": "the-man",
+     "label": "the man"
+    },
+    {
+     "id": "he-got-lost",
+     "label": "He got lost."
+    }
+   ],
+   "answer": "the-coconuts-kept-falling-off",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: But the coconuts kept falling off the horse.",
+   "base": "fs-coconuts-8",
+   "difficulty": 3
+  },
+  {
+   "id": "fs-coconuts-9-e",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2d",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-coconuts",
+   "prompt": "What does \"Haste makes waste\" mean?",
+   "tts_text": "What does \"Haste makes waste\" mean?",
+   "choices": [
+    {
+     "id": "always-eat-fast",
+     "label": "Always eat fast."
+    },
+    {
+     "id": "going-too-fast-can-make-things-go-wrong",
+     "label": "Going too fast can make things go wrong."
+    }
+   ],
+   "answer": "going-too-fast-can-make-things-go-wrong",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: Going slowly would have been faster.",
+   "base": "fs-coconuts-9",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-coconuts-9-h",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2d",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-coconuts",
+   "prompt": "What does \"Haste makes waste\" mean?",
+   "tts_text": "What does \"Haste makes waste\" mean?",
+   "choices": [
+    {
+     "id": "always-eat-fast",
+     "label": "Always eat fast."
+    },
+    {
+     "id": "going-too-fast-can-make-things-go-wrong",
+     "label": "Going too fast can make things go wrong."
+    },
+    {
+     "id": "go-fast-to-get-home-soon",
+     "label": "Go fast to get home soon."
+    },
+    {
+     "id": "run-every-day",
+     "label": "Run every day."
+    }
+   ],
+   "answer": "going-too-fast-can-make-things-go-wrong",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: Going slowly would have been faster.",
+   "base": "fs-coconuts-9",
+   "difficulty": 3
+  },
+  {
+   "id": "fs-pugu-1-e",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-pugu",
+   "prompt": "What happened to the pugu's eggs?",
+   "tts_text": "What happened to the pugu's eggs?",
+   "choices": [
+    {
+     "id": "they-broke",
+     "label": "They broke."
+    },
+    {
+     "id": "they-hatched",
+     "label": "They hatched."
+    }
+   ],
+   "answer": "they-broke",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: A pugu bird found her eggs broken.",
+   "base": "fs-pugu-1",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-pugu-1-h",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-pugu",
+   "prompt": "What happened to the pugu's eggs?",
+   "tts_text": "What happened to the pugu's eggs?",
+   "choices": [
+    {
+     "id": "they-hatched",
+     "label": "They hatched."
+    },
+    {
+     "id": "they-broke",
+     "label": "They broke."
+    },
+    {
+     "id": "they-were-lost",
+     "label": "They were lost."
+    },
+    {
+     "id": "the-horse",
+     "label": "the horse"
+    }
+   ],
+   "answer": "they-broke",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: A pugu bird found her eggs broken.",
+   "base": "fs-pugu-1",
+   "difficulty": 3
+  },
+  {
+   "id": "fs-pugu-2-e",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-pugu",
+   "prompt": "Who did the pugu ask first?",
+   "tts_text": "Who did the pugu ask first?",
+   "choices": [
+    {
+     "id": "the-horse",
+     "label": "the horse"
+    },
+    {
+     "id": "juan",
+     "label": "Juan"
+    }
+   ],
+   "answer": "the-horse",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"Why did you break my eggs?\" she asked the horse.",
+   "base": "fs-pugu-2",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-pugu-2-h",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-pugu",
+   "prompt": "Who did the pugu ask first?",
+   "tts_text": "Who did the pugu ask first?",
+   "choices": [
+    {
+     "id": "juan",
+     "label": "Juan"
+    },
+    {
+     "id": "the-horse",
+     "label": "the horse"
+    },
+    {
+     "id": "the-rooster",
+     "label": "the rooster"
+    },
+    {
+     "id": "they-broke",
+     "label": "They broke."
+    }
+   ],
+   "answer": "the-horse",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"Why did you break my eggs?\" she asked the horse.",
+   "base": "fs-pugu-2",
+   "difficulty": 3
+  },
+  {
+   "id": "fs-pugu-3-e",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2f",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-pugu",
+   "prompt": "Why was the horse startled?",
+   "tts_text": "Why was the horse startled?",
+   "choices": [
+    {
+     "id": "it-started-to-rain",
+     "label": "It started to rain."
+    },
+    {
+     "id": "the-rooster-crowed",
+     "label": "The rooster crowed."
+    }
+   ],
+   "answer": "the-rooster-crowed",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"The rooster crowed, and I was startled,\" said the horse.",
+   "base": "fs-pugu-3",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-pugu-3-h",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2f",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-pugu",
+   "prompt": "Why was the horse startled?",
+   "tts_text": "Why was the horse startled?",
+   "choices": [
+    {
+     "id": "the-horse",
+     "label": "the horse"
+    },
+    {
+     "id": "it-started-to-rain",
+     "label": "It started to rain."
+    },
+    {
+     "id": "a-dog-barked",
+     "label": "A dog barked."
+    },
+    {
+     "id": "the-rooster-crowed",
+     "label": "The rooster crowed."
+    }
+   ],
+   "answer": "the-rooster-crowed",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"The rooster crowed, and I was startled,\" said the horse.",
+   "base": "fs-pugu-3",
+   "difficulty": 3
+  },
+  {
+   "id": "fs-pugu-4-e",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-pugu",
+   "prompt": "What was the turtle carrying?",
+   "tts_text": "What was the turtle carrying?",
+   "choices": [
+    {
+     "id": "his-house",
+     "label": "his house"
+    },
+    {
+     "id": "eggs",
+     "label": "eggs"
+    }
+   ],
+   "answer": "his-house",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"I saw the turtle carrying his house,\" said the rooster.",
+   "base": "fs-pugu-4",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-pugu-4-h",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-pugu",
+   "prompt": "What was the turtle carrying?",
+   "tts_text": "What was the turtle carrying?",
+   "choices": [
+    {
+     "id": "eggs",
+     "label": "eggs"
+    },
+    {
+     "id": "fire",
+     "label": "fire"
+    },
+    {
+     "id": "his-house",
+     "label": "his house"
+    },
+    {
+     "id": "he-wanted-to-catch-fish",
+     "label": "He wanted to catch fish."
+    }
+   ],
+   "answer": "his-house",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"I saw the turtle carrying his house,\" said the rooster.",
+   "base": "fs-pugu-4",
+   "difficulty": 3
+  },
+  {
+   "id": "fs-pugu-5-e",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-pugu",
+   "prompt": "Who was carrying fire?",
+   "tts_text": "Who was carrying fire?",
+   "choices": [
+    {
+     "id": "the-firefly",
+     "label": "the firefly"
+    },
+    {
+     "id": "the-mosquito",
+     "label": "the mosquito"
+    }
+   ],
+   "answer": "the-firefly",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: The turtle said, \"The firefly was carrying fire.\"",
+   "base": "fs-pugu-5",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-pugu-5-h",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-pugu",
+   "prompt": "Who was carrying fire?",
+   "tts_text": "Who was carrying fire?",
+   "choices": [
+    {
+     "id": "the-turtle",
+     "label": "the turtle"
+    },
+    {
+     "id": "the-mosquito",
+     "label": "the mosquito"
+    },
+    {
+     "id": "the-firefly",
+     "label": "the firefly"
+    },
+    {
+     "id": "the-horse",
+     "label": "the horse"
+    }
+   ],
+   "answer": "the-firefly",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: The turtle said, \"The firefly was carrying fire.\"",
+   "base": "fs-pugu-5",
+   "difficulty": 3
+  },
+  {
+   "id": "fs-pugu-6-e",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2f",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-pugu",
+   "prompt": "Why did the firefly carry a light?",
+   "tts_text": "Why did the firefly carry a light?",
+   "choices": [
+    {
+     "id": "to-cook-his-food",
+     "label": "to cook his food"
+    },
+    {
+     "id": "so-the-mosquito-would-not-sting-him",
+     "label": "so the mosquito would not sting him"
+    }
+   ],
+   "answer": "so-the-mosquito-would-not-sting-him",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"I need a light, or the mosquito will sting me.\"",
+   "base": "fs-pugu-6",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-pugu-6-h",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2f",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-pugu",
+   "prompt": "Why did the firefly carry a light?",
+   "tts_text": "Why did the firefly carry a light?",
+   "choices": [
+    {
+     "id": "to-cook-his-food",
+     "label": "to cook his food"
+    },
+    {
+     "id": "so-the-mosquito-would-not-sting-him",
+     "label": "so the mosquito would not sting him"
+    },
+    {
+     "id": "to-see-the-road",
+     "label": "to see the road"
+    },
+    {
+     "id": "juan",
+     "label": "Juan"
+    }
+   ],
+   "answer": "so-the-mosquito-would-not-sting-him",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"I need a light, or the mosquito will sting me.\"",
+   "base": "fs-pugu-6",
+   "difficulty": 3
+  },
+  {
+   "id": "fs-pugu-7-e",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2f",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-pugu",
+   "prompt": "Why could the mosquito not sting Juan?",
+   "tts_text": "Why could the mosquito not sting Juan?",
+   "choices": [
+    {
+     "id": "juan-put-up-his-mosquito-net",
+     "label": "Juan put up his mosquito net."
+    },
+    {
+     "id": "it-was-raining",
+     "label": "It was raining."
+    }
+   ],
+   "answer": "juan-put-up-his-mosquito-net",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"Juan put up his mosquito net, so I could not sting him.\"",
+   "base": "fs-pugu-7",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-pugu-7-h",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2f",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-pugu",
+   "prompt": "Why could the mosquito not sting Juan?",
+   "tts_text": "Why could the mosquito not sting Juan?",
+   "choices": [
+    {
+     "id": "juan",
+     "label": "Juan"
+    },
+    {
+     "id": "juan-put-up-his-mosquito-net",
+     "label": "Juan put up his mosquito net."
+    },
+    {
+     "id": "it-was-raining",
+     "label": "It was raining."
+    },
+    {
+     "id": "juan-ran-away",
+     "label": "Juan ran away."
+    }
+   ],
+   "answer": "juan-put-up-his-mosquito-net",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"Juan put up his mosquito net, so I could not sting him.\"",
+   "base": "fs-pugu-7",
+   "difficulty": 3
+  },
+  {
+   "id": "fs-pugu-8-e",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-pugu",
+   "prompt": "Who was the last one the pugu asked?",
+   "tts_text": "Who was the last one the pugu asked?",
+   "choices": [
+    {
+     "id": "the-horse",
+     "label": "the horse"
+    },
+    {
+     "id": "juan",
+     "label": "Juan"
+    }
+   ],
+   "answer": "juan",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: At last the pugu asked Juan.",
+   "base": "fs-pugu-8",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-pugu-8-h",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-pugu",
+   "prompt": "Who was the last one the pugu asked?",
+   "tts_text": "Who was the last one the pugu asked?",
+   "choices": [
+    {
+     "id": "the-horse",
+     "label": "the horse"
+    },
+    {
+     "id": "juan-ran-away",
+     "label": "Juan ran away."
+    },
+    {
+     "id": "juan",
+     "label": "Juan"
+    },
+    {
+     "id": "the-mosquito",
+     "label": "the mosquito"
+    }
+   ],
+   "answer": "juan",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: At last the pugu asked Juan.",
+   "base": "fs-pugu-8",
+   "difficulty": 3
+  },
+  {
+   "id": "fs-pugu-9-e",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2f",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-pugu",
+   "prompt": "Why did Juan put up his mosquito net?",
+   "tts_text": "Why did Juan put up his mosquito net?",
+   "choices": [
+    {
+     "id": "it-was-cold",
+     "label": "It was cold."
+    },
+    {
+     "id": "he-did-not-want-to-lose-blood",
+     "label": "He did not want to lose blood."
+    }
+   ],
+   "answer": "he-did-not-want-to-lose-blood",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"I did not want to lose any blood,\" said Juan.",
+   "base": "fs-pugu-9",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-pugu-9-h",
+   "sub_skill": "literal_comprehension",
+   "level": 5,
+   "competency": "RL1CAT-I-2f",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-pugu",
+   "prompt": "Why did Juan put up his mosquito net?",
+   "tts_text": "Why did Juan put up his mosquito net?",
+   "choices": [
+    {
+     "id": "he-wanted-to-catch-fish",
+     "label": "He wanted to catch fish."
+    },
+    {
+     "id": "his-house",
+     "label": "his house"
+    },
+    {
+     "id": "he-did-not-want-to-lose-blood",
+     "label": "He did not want to lose blood."
+    },
+    {
+     "id": "it-was-cold",
+     "label": "It was cold."
+    }
+   ],
+   "answer": "he-did-not-want-to-lose-blood",
+   "recovery": false,
+   "tier": 1,
+   "variant": "story_detective",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"I did not want to lose any blood,\" said Juan.",
+   "base": "fs-pugu-9",
    "difficulty": 3
   }
  ]

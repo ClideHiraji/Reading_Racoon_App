@@ -3,8 +3,10 @@ extends SceneStyle
 ## (or comes up from the ground) onto the grass in front of him. Drag the food you heard to him, or tap it: it
 ## goes to his hand and is checked there (green or orange). A drag that lands on him skips the trip to his hand.
 ## Right: he eats it, and after his praise the other food fades and he walks on. Wrong: he tosses it back.
-## Letter questions: one food lies on the grass and its first letter is asked; the letters float above him and
-## the food. Tap the right letter and he eats the food; a wrong letter fades.
+## When the answer is shown instead, he walks on too and all the food stays behind.
+## Letter questions: one food lies on the grass just right of him and its first letter is asked; the letters
+## stand beside the food on a laptop and above it on a phone. Tap the right letter and he eats the food; a
+## wrong letter fades.
 ## Content: a tap-choice item whose answers are all food (GameStyles.FOOD), or a food picture with letters.
 ## Debug by hand: `spots` holds where each food lies (field pixels); _food is the letter question's food.
 
@@ -69,7 +71,8 @@ func layout() -> void:
 	lay_on_grass(left, _px(), func(id): return GameStyles.TREE_FOOD.has(str(choice(id).get("picture", ""))))
 
 
-## The food on the grass just right of Racoon, the letters in a row above it (not over his head).
+## The food on the grass just right of Racoon and the letters in a row: on a laptop to its right at its
+## height (one group), on a phone above it (not over his head).
 func _lay_letters(left: float) -> void:
 	var s := stage()
 	var px := _px()
@@ -83,13 +86,15 @@ func _lay_letters(left: float) -> void:
 	shade.position = Vector2(at.x - px * 0.4, at.y + px / 2.0 - 12.0 * k())
 	var ids: Array = _cards.keys()
 	var gap := 18.0 * k()
-	var lp := minf(LETTER_PX * k(), (field.size.x - left - 20.0) / ids.size() - gap)
-	var y := maxf(10.0, at.y - px / 2.0 - lp - 16.0 * k())
+	var wide := Kit.landscape()
+	var x0 := left + px + gap * 2.0 if wide else left
+	var lp := minf(LETTER_PX * k(), (field.size.x - x0 - 20.0) / ids.size() - gap)
+	var y := at.y - lp / 2.0 if wide else maxf(10.0, at.y - px / 2.0 - lp - 16.0 * k())
 	for i in ids.size():
 		var b: Control = _cards[ids[i]]
 		b.custom_minimum_size = Vector2(lp, lp)
 		b.size = Vector2(lp, lp)
-		b.position = Vector2(left + i * (lp + gap), y)
+		b.position = Vector2(x0 + i * (lp + gap), y)
 	if not _arrived:   # the food drops in (or comes up), the letters pop in
 		_arrived = true
 		var tree := GameStyles.TREE_FOOD.has(str(_item.picture))
@@ -178,9 +183,27 @@ func _eat(b: Control, r: Rect2, who: Control) -> void:
 	t.tween_property(b, "position", to_field(r.position + r.size * Vector2(0.5, 0.4)) - b.size / 2.0, 0.55)
 	t.tween_property(b, "scale", Vector2(0.12, 0.12), 0.55)
 	t.tween_property(b, "modulate:a", 0.0, 0.55)
+	t.tween_callback(pop.bind("crunch")).set_delay(0.4)   # as it reaches his mouth
 	if who is Raccoon:
 		(who as Raccoon).play("happy")
 	await t.finished
+
+
+## Answer shown after the second try: nothing was eaten, so he walks on after explaining (leave()) and every
+## thing stays behind on the grass.
+func show_result(chosen: String, answer: String) -> void:
+	super(chosen, answer)
+	if chosen != answer:
+		walk_after = "_none"   # not a choice id, so no thing is kept
+
+
+## The letter question's food, if he didn't eat it, stays behind too.
+func walk_on(kept: String) -> void:
+	var s := stage()
+	if _food and s and not _food.has_meta("busy"):
+		stay_behind(_food, s.step_on_screen())
+		stay_behind(shades["_food"], s.step_on_screen())
+	await super(kept)
 
 
 ## Wrong letter, second try: it fades and can't be picked (the tint is cleared first).

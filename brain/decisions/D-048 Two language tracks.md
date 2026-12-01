@@ -36,4 +36,7 @@ re-interview):
 **Rejected:** one track for both sections (above); a free choice per child in the game (a 6-year-old could switch
 mid-study).
 
+**Changed (2026-12-01):** the child's language pick sets the track, not the teacher; the pre-test to post-test
+lock stays. See [[D-060 The picked language picks the track]].
+
 Details: [[10-open-issues]] (issue 46), [[D-045 Lesson language follows MATATAG]]

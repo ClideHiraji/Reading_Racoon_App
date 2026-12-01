@@ -1,0 +1,387 @@
+{
+	"_note": "Sample books and songs for the tests and screenshot scripts only. The game ships none: teachers upload them on the teacher site.",
+	"books": [
+		{
+			"id": "racoon-boat",
+			"title": "Racoon's Little Boat",
+			"language": "en-placeholder",
+			"level": "easy",
+			"cover": "river",
+			"credit": "Written for Reading Racoon. Placeholder for teacher review.",
+			"words": [
+				{
+					"word": "boat",
+					"picture": "boat"
+				},
+				{
+					"word": "fish",
+					"picture": "fish"
+				},
+				{
+					"word": "sun",
+					"picture": "sun"
+				}
+			],
+			"pages": [
+				{
+					"text": "Racoon has a little boat.",
+					"scene": "river",
+					"pictures": [
+						"raccoon",
+						"boat"
+					]
+				},
+				{
+					"text": "The boat is on the river.",
+					"scene": "river",
+					"pictures": [
+						"boat",
+						"waves"
+					]
+				},
+				{
+					"text": "Racoon sees a fish.",
+					"scene": "river",
+					"pictures": [
+						"fish"
+					]
+				},
+				{
+					"text": "The fish jumps up, up, up!",
+					"scene": "river",
+					"pictures": [
+						"fish",
+						"sun"
+					]
+				},
+				{
+					"text": "Splash! Racoon is wet.",
+					"scene": "river",
+					"pictures": [
+						"waves",
+						"raccoon"
+					]
+				},
+				{
+					"text": "Racoon laughs. What a fun day!",
+					"scene": "river",
+					"pictures": [
+						"sun",
+						"raccoon"
+					]
+				}
+			],
+			"questions": [
+				{
+					"prompt": "What does Racoon see?",
+					"choices": [
+						{
+							"id": "fish",
+							"label": "fish",
+							"picture": "fish"
+						},
+						{
+							"id": "cat",
+							"label": "cat",
+							"picture": "cat"
+						}
+					],
+					"answer": "fish"
+				},
+				{
+					"prompt": "Where is the boat?",
+					"choices": [
+						{
+							"id": "house",
+							"label": "house",
+							"picture": "house"
+						},
+						{
+							"id": "river",
+							"label": "river",
+							"picture": "waves"
+						}
+					],
+					"answer": "river"
+				}
+			]
+		},
+		{
+			"id": "bangka-ni-lolo",
+			"title": "Ang Bangka ni Lolo",
+			"language": "fil-placeholder",
+			"level": "easy",
+			"cover": "river",
+			"credit": "Isinulat para sa Reading Racoon. Pansamantala, para suriin ng guro.",
+			"words": [
+				{
+					"word": "bangka",
+					"picture": "boat"
+				},
+				{
+					"word": "isda",
+					"picture": "fish"
+				},
+				{
+					"word": "bahay",
+					"picture": "house"
+				}
+			],
+			"pages": [
+				{
+					"text": "May bangka si Lolo.",
+					"scene": "river",
+					"pictures": [
+						"boat"
+					]
+				},
+				{
+					"text": "Sumakay si Lolo sa bangka.",
+					"scene": "river",
+					"pictures": [
+						"boat",
+						"waves"
+					]
+				},
+				{
+					"text": "Dala niya ang lambat at baon.",
+					"scene": "river",
+					"pictures": [
+						"bag"
+					]
+				},
+				{
+					"text": "Maraming isda sa ilog.",
+					"scene": "river",
+					"pictures": [
+						"fish",
+						"waves"
+					]
+				},
+				{
+					"text": "Nakahuli si Lolo ng isda!",
+					"scene": "river",
+					"pictures": [
+						"fish"
+					]
+				},
+				{
+					"text": "Masaya si Lolo pag-uwi sa bahay.",
+					"scene": "village",
+					"pictures": [
+						"house",
+						"sun"
+					]
+				}
+			],
+			"questions": [
+				{
+					"prompt": "Ano ang sinakyan ni Lolo?",
+					"choices": [
+						{
+							"id": "bangka",
+							"label": "bangka",
+							"picture": "boat"
+						},
+						{
+							"id": "bus",
+							"label": "bus",
+							"picture": "bus"
+						}
+					],
+					"answer": "bangka"
+				},
+				{
+					"prompt": "Ano ang nahuli ni Lolo?",
+					"choices": [
+						{
+							"id": "pusa",
+							"label": "pusa",
+							"picture": "cat"
+						},
+						{
+							"id": "isda",
+							"label": "isda",
+							"picture": "fish"
+						}
+					],
+					"answer": "isda"
+				}
+			]
+		},
+		{
+			"id": "pagong-matsing",
+			"title": "Si Pagong ug si Matsing",
+			"language": "bis-placeholder",
+			"level": "medium",
+			"cover": "river",
+			"credit": "A Philippine folk tale, retold for Reading Racoon. Placeholder for teacher review (Bisaya).",
+			"words": [
+				{
+					"word": "saging",
+					"picture": "banana"
+				},
+				{
+					"word": "suba",
+					"picture": "waves"
+				}
+			],
+			"pages": [
+				{
+					"text": "Si Pagong ug si Matsing managhigala.",
+					"scene": "river",
+					"pictures": []
+				},
+				{
+					"text": "Nakakita sila ug saging sa suba.",
+					"scene": "river",
+					"pictures": [
+						"banana",
+						"waves"
+					]
+				},
+				{
+					"text": "Gibahin nila ang saging.",
+					"scene": "river",
+					"pictures": [
+						"banana"
+					]
+				},
+				{
+					"text": "Gitanom ni Pagong ang iyang tunga.",
+					"scene": "grove",
+					"pictures": [
+						"banana",
+						"tree"
+					]
+				},
+				{
+					"text": "Gikaon ni Matsing ang iyang tunga.",
+					"scene": "grove",
+					"pictures": [
+						"banana"
+					]
+				},
+				{
+					"text": "Mitubo ang saging ni Pagong. Daghan na ang bunga!",
+					"scene": "grove",
+					"pictures": [
+						"tree",
+						"banana"
+					]
+				}
+			],
+			"questions": [
+				{
+					"prompt": "Unsa ang nakit-an nila sa suba?",
+					"choices": [
+						{
+							"id": "saging",
+							"label": "saging",
+							"picture": "banana"
+						},
+						{
+							"id": "isda",
+							"label": "isda",
+							"picture": "fish"
+						}
+					],
+					"answer": "saging"
+				},
+				{
+					"prompt": "Kang kinsa ang saging nga mitubo?",
+					"choices": [
+						{
+							"id": "pagong",
+							"label": "Pagong"
+						},
+						{
+							"id": "matsing",
+							"label": "Matsing"
+						}
+					],
+					"answer": "pagong"
+				}
+			]
+		}
+	],
+	"items": [
+		{
+			"id": "abc-chant",
+			"kind": "song",
+			"title": "The ABC Sound Chant",
+			"language": "en-placeholder",
+			"scene": "home",
+			"minutes": 2,
+			"lines": [
+				{
+					"text": "A, a, apple! A says a.",
+					"pictures": [
+						"apple"
+					]
+				},
+				{
+					"text": "B, b, ball! B says b.",
+					"pictures": [
+						"ball"
+					]
+				},
+				{
+					"text": "C, c, cat! C says c.",
+					"pictures": [
+						"cat"
+					]
+				},
+				{
+					"text": "D, d, dog! D says d.",
+					"pictures": [
+						"dog"
+					]
+				},
+				{
+					"text": "F, f, fish! F says f.",
+					"pictures": [
+						"fish"
+					]
+				},
+				{
+					"text": "S, s, sun! S says s.",
+					"pictures": [
+						"sun"
+					]
+				},
+				{
+					"text": "Sing it again, sing it with me!",
+					"pictures": [
+						"star"
+					]
+				}
+			],
+			"check": {
+				"prompt": "Which one starts with b?",
+				"choices": [
+					{
+						"id": "ball",
+						"label": "ball",
+						"picture": "ball"
+					},
+					{
+						"id": "cat",
+						"label": "cat",
+						"picture": "cat"
+					}
+				],
+				"answer": "ball"
+			}
+		},
+		{
+			"id": "read-bangka",
+			"kind": "read_along",
+			"title": "Ang Bangka ni Lolo",
+			"language": "fil-placeholder",
+			"scene": "river",
+			"minutes": 2,
+			"book": "bangka-ni-lolo"
+		}
+	]
+}

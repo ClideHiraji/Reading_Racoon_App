@@ -71,7 +71,7 @@ canvas code that runs these flows is kept at [[2026-11-29 canvas Play board.html
   river runs through every lesson, grass and flowers on both banks, Racoon's stone on the bank beside his lesson,
   and a dense forest down both sides, drawn with circles in `world_trail.gd` (no picture memory).
 
-## World 2 · Mango Grove, redone (user, 2026-11-29) — canvas: order only, game: not yet
+## World 2 · Mango Grove, redone (user, 2026-11-29) — canvas ✅, game: ✅ 2026-11-30 (every lesson walks the grove; what is left: "World 2 in the game" below)
 - **Order (canvas Page 1, World 2 row):** 1 Magic Wand Swap, 2 Spin the Words, 3 Combination Lock, 4 Sound Boxes,
   5 Syllable Train. **Hidden Picture Hunt is removed** (no use for reading comprehension). On the canvas Word Catch
   now sits in the World 3 row: **World 3 becomes Piko, Word Match, Word Catch, Sentence Builder, What Happens Next?**
@@ -101,25 +101,27 @@ canvas code that runs these flows is kept at [[2026-11-29 canvas Play board.html
 - **In the game (to do):** `GameStyles.WORLD_LESSONS[2]` and the generator's `GAME_WORLD` (drop hidden_hunt, move
   combo_lock and sound_boxes to World 2, word_match and word_catch to World 3, read_make into World 5 lesson 1), World 2 questions of their own like World 1
   (`OWN_QUESTIONS`), a "grove" scene in `ui/scene_stage.gd` + `tools/scene-art/make_scenes.py`, and each style on it.
+  ✅ 2026-11-30: the order, the generator, the grove scene and every World 2 style on it. Not yet: World 2
+  questions of their own (`OWN_QUESTIONS`).
 - **Canvas:** the user asked for quick, low-cost canvas updates; the effort goes into the game. **The canvas is for the
   look only** (user, 2026-11-29: its behaviour is buggy): the game is built from these notes in Godot, not by copying
   the canvas code. Later canvas notes: no big speaker beside the chest (the question card's speaker stays); on a
   phone the Sound Boxes stand in a column with a check-mark-only DONE button; the train is big like Artboard 5 (a
   large engine and cars on the rail, the picture board and the box of words on the left).
-- **Racoon and his bubble (user, 2026-11-30; canvas done, game not yet):** in every World 2 lesson his speech
+- **Racoon and his bubble (user, 2026-11-30; canvas done, game ✅ 2026-11-30):** in every World 2 lesson his speech
   bubble sits **below him**, under his feet past the soil path, tail pointing up. In Magic Wand Swap Racoon is
   **bigger** (laptop 160 to 210 px wide, phone 150 to 200, like Combination Lock). **On the phone Racoon is the
   same size in every World 2 lesson: 200 px wide** (user, 2026-11-30: "be consistent"), **and on the laptop:
   210 px wide** in every World 2 lesson.
-- **Magic Wand Swap on the laptop (user, 2026-11-30; canvas done, game not yet):** the found thing sits **left of**
+- **Magic Wand Swap on the laptop (user, 2026-11-30; canvas done, game ✅ 2026-11-30):** the found thing sits **left of**
   the word; the letter choices go **under** the word; all of it stands **on the soil path** (scaled down to fit
   the path). The phone layout stays as it is (user: "it's good"). Then (same day): the found thing **beside
   Racoon** (30 px gap) and Racoon with the found thing, word and letters **centred together** on the screen.
-- **Spin the Words on the phone (user, 2026-11-30; canvas done, game not yet):** the picture sign goes **up above**
+- **Spin the Words on the phone (user, 2026-11-30; canvas done, game ✅ 2026-11-30):** the picture sign goes **up above**
   the wheel and the word, **centred** over them, on a short leg that stands **in the grass** behind them (not a
   tall post down between them); the wheel and the word stay on the path. The row is narrower, so everything is
   drawn bigger to use the space. Laptop unchanged.
-- **Combination Lock on the laptop (user, 2026-11-30; canvas done, game not yet):** Racoon **closer to the chest**
+- **Combination Lock on the laptop (user, 2026-11-30; canvas done, game not yet: it moved to World 3 lesson 1 the same day, so its chest layout comes with the village walk):** Racoon **closer to the chest**
   (30 px gap, the pair centred on the screen); the OPEN button goes **under the chest** and is a bit smaller
   (200 x 76 instead of 260 x 100, text 30 px) but still easy to see. A **square undo button with an undo icon**
   (lighter orange `#ffc98a` with OPEN's darker edge, dark icon, as tall as OPEN) sits **left of OPEN**, on the laptop and the phone; it turns the rings back to where
@@ -131,19 +133,19 @@ canvas code that runs these flows is kept at [[2026-11-29 canvas Play board.html
   tried and undone, user 2026-11-30.) A 2 ring chest on the phone has wider rings (190 instead of 150) so the
   chest looks about square. Racoon's bubble (under his feet) must never cover
   the buttons: on the laptop he stands farther from the chest when it would (gap 30 px or more).
-- **Sound Boxes, World 2 lesson 4 (user, 2026-11-30; canvas done, game not yet):** the check (DONE) button goes
+- **Sound Boxes, World 2 lesson 4, now lesson 1 (user, 2026-11-30; canvas done, game ✅ 2026-11-30):** the check (DONE) button goes
   **under the boxes**, centred, below the path, on the laptop and the phone. Laptop: the boxes sit a little higher
   on the path. Phone: the column of boxes moves right, clear of Racoon's bubble, so the bubble never covers the
   check button and there is breathing space beside him.
-- **Syllable Train on the laptop, matched to the updated Artboard 5 (user, 2026-11-30; canvas done, game not
-  yet):** the picture on a **sign on its post, left of the train**; a **bigger engine**; **one long rail** across;
+- **Syllable Train on the laptop, matched to the updated Artboard 5 (user, 2026-11-30; canvas done, game ✅
+  2026-11-30):** the picture on a **sign on its post, left of the train**; a **bigger engine**; **one long rail** across;
   the parts each in **their own wooden box ("box of choices") in a row on the path under the rail** (no single
   crate). A placed part leaves its box empty; a wrong answer puts the parts back in their boxes. Phone unchanged.
   Then (same day): the **train and its rail stand in the grass**, just above the soil path, and the rail runs
   **across the whole screen**; the boxes of parts (a bit smaller, 0.9) sit **on the path** under the rail. The
   **picture sign stands on the path**, left of the boxes, and is drawn **over the rail and the train**. The train
   **never covers the question card** (it shrinks to fit under it).
-- **Syllable Train on the phone (user, 2026-11-30; canvas done, game not yet):** nothing is rescaled by the number
+- **Syllable Train on the phone (user, 2026-11-30; canvas done, game ✅ 2026-11-30):** nothing is rescaled by the number
   of syllables. The **train stands in the grass, higher up**, on a rail across the screen; its cars always fit on
   screen and a long train lets its **engine run off the left edge**. The **picture sign stands in the grass behind
   the train, not on the rail**. The **boxes of parts sit on the path** right of Racoon, **2 per row** (3 or 4
@@ -153,7 +155,23 @@ canvas code that runs these flows is kept at [[2026-11-29 canvas Play board.html
 - **Syllable Train motion (user, 2026-11-30, reminder):** right answer: the train **drives forward** (engine
   first, to the left) **out of the frame**, then **a new train rolls in** from the right with the next picture.
   The rail, the sign and the boxes stay. **Smoke puffs** rise from the chimney while the train moves (arriving
-  and leaving), and stop when it stands still. Canvas done (laptop and phone), game not yet (game: particles).
+  and leaving), and stop when it stands still. Canvas done (laptop and phone), game ✅ 2026-11-30 (`CPUParticles2D`
+  puffs; the scene does not scroll at the station).
+- **World 2 in the game ✅ 2026-11-30.** Every World 2 lesson (Sound Boxes, Magic Wand Swap, Spin the Words, Letter
+  Jumble, Syllable Train) walks the grove: `GameStyles.SCENES`, scene `grove` in `ui/scene_stage.gd` (no river; Racoon
+  on the soil path). The lesson puts him at the canvas spot (laptop 40 px from the left, 210 px wide; phone 22 px,
+  200 px), in front of the task's things, with his bubble under his feet, and stands the task on the path right of
+  him (`FitBox.area`; a phone draws it up to 1.3x). Laptop Magic Wand and Letter Jumble put him and the found thing
+  side by side in the middle; right, the thing flies into his paws. After each finished question (right, or the
+  answer shown, like World 1 since the same day) he walks on and the task stays behind (`SceneStage.walk_past`); at
+  the station the train drives off instead (`order_tiles_task.gd` `leave()`). Wooden signs and boxes: `ui/wood.gd`.
+  Screenshots: [[2026-11-30 world 2 grove laptop.png]], [[2026-11-30 world 2 grove phone.png]]
+  (`tests/scene_shots.gd -- --world=2`).
+  **Still left for World 2:** its own questions (`OWN_QUESTIONS`, Magic Wand's voice-only "You found ..."); Practice
+  has no scene (as World 1); Racoon's pick-up and throw moves (the found thing just flies into him); Sound Boxes'
+  boxes don't sink into the ground (they turn green and stay behind as he walks); Letter Jumble's letters are blue
+  (the canvas has plum); Spin the Words keeps the game's bigger wheel, so on a phone it is fitted to the narrow space
+  right of Racoon; checks on a real phone and the team laptops (frame rate with the smoke).
 - **World 3 background, Bahay Kubo Village (user, 2026-11-30, Artboard 4 on Page 2; canvas: Piko, game: not
   yet):** sun and clouds in the sky, **bahay kubo houses with trees between them along a dirt road**, green grass,
   and the same soil path at the bottom as the grove. Drawn by `tools/scene-art/make_scenes.py` (scene `village`,
@@ -163,7 +181,7 @@ canvas code that runs these flows is kept at [[2026-11-29 canvas Play board.html
   walk the village** (user, 2026-11-30): Piko, Word Match, Word Catch, Sentence Builder, What Happens Next?. On the
   canvas Sentence Builder and What Happens Next? share their boards with World 5, so those show the village too
   until World 5 gets its own scene.
-- **Lessons ordered by skill (user, 2026-11-30; canvas done, game not yet).** Inside each world the lessons go
+- **Lessons ordered by skill (user, 2026-11-30; canvas done, game ✅ 2026-11-30).** Inside each world the lessons go
   Phonological Awareness, Phonics, Vocabulary, Reading Fluency, Literal Comprehension; each world's story lesson
   stays last (River Hop, Syllable Train). Skill and level per lesson (L = world):
   - World 1: Feed the Buddy (PA L1), Rhyme Pop (PA L1), Sound Baskets (Phonics L1), Fishing (Phonics L1), River Hop (PA L1, story end).
@@ -180,13 +198,13 @@ canvas code that runs these flows is kept at [[2026-11-29 canvas Play board.html
   World 5 to World 3 and tagged vocabulary (8); Read It, Make It Happen tagged **fluency** (`RL1CAT-I-1`, 8 in
   World 4) plus 8 new in World 5. A test checks each of these lessons has at least 3 questions of its skill.
   Still mixed by design (BKT picks the skill): Feed the Buddy, Sound Baskets, Fishing, Word Catch. Not yet in the
-  game: the World 2-4 walking scenes and layouts from the canvas.
-- **Swap (user, 2026-11-30; canvas done, game not yet):** Letter Jumble moves to **World 2 lesson 3** (it walks
+  game: the World 3-4 walking scenes and layouts from the canvas (World 2 ✅ 2026-11-30, see above).
+- **Swap (user, 2026-11-30; canvas done, game ✅ 2026-11-30: the order, and Letter Jumble walks the grove):** Letter Jumble moves to **World 2 lesson 3** (it walks
   the mango grove) and **Combination Lock moves to World 3 lesson 1** (it walks the bahay kubo village). World 2:
   Magic Wand Swap, Spin the Words, Letter Jumble, Sound Boxes, Syllable Train. World 3: Combination Lock, Word
   Match, Word Catch, Sentence Builder, What Happens Next?. Both keep every layout fix made on the canvas.
 - **Piko is REMOVED; World 3 lesson 1 is now Letter Jumble (later swapped to World 2 lesson 3, see above) (user, 2026-11-30: "remove piko, it's hard to
-  implement"; canvas done, game not yet).** Racoon walks the village path and finds something (its picture); its
+  implement"; canvas done, game ✅ 2026-11-30: Piko gone, the `jumble` style in, laid out on the grove as below).** Racoon walks the village path and finds something (its picture); its
   word is only heard (speaker in the question card, never written). Empty boxes, one per letter, with the
   letters jumbled under them (never shown in the right order). Tap the letters in order; they fill the boxes
   left to right; tap a filled box to take it and the ones after it back. When every box is full the word is
@@ -201,7 +219,7 @@ canvas code that runs these flows is kept at [[2026-11-29 canvas Play board.html
   Racoon stands at the start line. Tap a square: he **tosses his stone** onto it. Right: he **hops** up to that
   square and picks the stone up, then the view goes back to the village and he walks on. Wrong: the square
   shakes and the stone comes back; usual 2-try rule.
-- **Picture signs (user, 2026-11-30; canvas done, game not yet):** every wooden picture sign (Syllable Train,
+- **Picture signs (user, 2026-11-30; canvas done, game ✅ 2026-11-30, `Wood.picture`):** every wooden picture sign (Syllable Train,
   Spin the Words) has a **white sheet under the picture**, so brown pictures still show on the wood.
 
 ## Rules for every corrected style (the game must keep all of these)

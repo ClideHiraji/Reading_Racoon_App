@@ -45,8 +45,6 @@ class AccessStatusController extends Controller
             'opens_at' => $decision['opens_at'],
             'used_minutes' => $used,
             'schedule' => $schedule->toApi(),
-            // The game switches track only before the pre-test or after the post-test.
-            'language_track' => $student->languageTrack(),
         ]);
     }
 }

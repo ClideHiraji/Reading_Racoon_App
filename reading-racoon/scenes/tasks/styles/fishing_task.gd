@@ -143,6 +143,7 @@ func picked(id: String) -> void:
 	var cast := create_tween()
 	cast.tween_property(self, "_line_end", mouth, 0.45)
 	await cast.finished
+	pop("splash")   # the hook goes in
 	var reel := create_tween().set_parallel()
 	var hang := _tip + Vector2(0, 40.0 * k())
 	reel.tween_property(self, "_line_end", hang, 0.55)

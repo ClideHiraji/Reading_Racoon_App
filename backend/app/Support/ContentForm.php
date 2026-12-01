@@ -34,17 +34,28 @@ final class ContentForm
             'pages.*.pictures' => ['nullable', 'string', 'max:200'],
             'pages.*.image' => ['nullable', 'image', 'mimes:png,jpg,jpeg', 'max:'.$c['max_image_kb']],
             'pages.*.remove_image' => ['nullable', 'boolean'],
-            'questions' => ['required', 'array', 'size:2'],
-            'questions.*.prompt' => ['required', 'string', 'max:200'],
-            'questions.*.choices' => ['required', 'array', 'max:3'],
+            // A page picture made in the browser from a PDF page: "data:image/jpeg;base64,..."
+            // (a data URL, not a file, so a 40-page book isn't stopped by PHP's max_file_uploads).
+            'pages.*.image_data' => ['nullable', 'string', 'max:'.(int) ceil($c['max_image_kb'] * 1024 * 4 / 3 + 64)],
+            'pages.*.has_image' => ['nullable', 'boolean'],
+            'full_pages' => ['nullable', 'boolean'],
+            // Questions are optional: up to two, and only the ones with a question typed count.
+            'questions' => ['nullable', 'array', 'max:2'],
+            'questions.*.prompt' => ['nullable', 'string', 'max:200'],
+            'questions.*.choices' => ['nullable', 'array', 'max:3'],
             'questions.*.choices.*.label' => ['nullable', 'string', 'max:60'],
             'questions.*.choices.*.picture' => ['nullable', Rule::in($c['pictures'])],
-            'questions.*.answer' => ['required', 'integer', 'between:0,2'],
+            'questions.*.answer' => ['nullable', 'integer', 'between:0,2'],
         ], self::messages());
 
         $validator->after(function (ValidatorInstance $v) use ($request) {
-            if (collect($request->input('pages', []))->filter(fn ($p) => filled($p['text'] ?? null))->isEmpty()) {
-                $v->errors()->add('pages', 'Write the text of at least one page.');
+            if (collect($request->input('pages', []))->filter(fn ($p, $slot) => self::pageUsed($request, $slot))->isEmpty()) {
+                $v->errors()->add('pages', 'Add at least one page: its words or its picture.');
+            }
+            foreach ($request->input('pages', []) as $i => $page) {
+                if (filled($page['image_data'] ?? null) && self::decodeImage((string) $page['image_data']) === null) {
+                    $v->errors()->add("pages.$i.image", 'Page '.($i + 1).': the picture could not be read. Choose the PDF again.');
+                }
             }
             foreach ($request->input('pages', []) as $i => $page) {
                 if (self::badPictures($page['pictures'] ?? '') !== []) {
@@ -52,7 +63,9 @@ final class ContentForm
                 }
             }
             foreach ($request->input('questions', []) as $q => $question) {
-                self::checkQuestion($v, "questions.$q", $question, 'Question '.($q + 1));
+                if (filled($question['prompt'] ?? null)) {
+                    self::checkQuestion($v, "questions.$q", $question, 'Question '.($q + 1));
+                }
             }
             self::words((string) $request->input('words', ''), $v);
         });
@@ -61,12 +74,12 @@ final class ContentForm
         $pages = [];
         $slots = [];
         foreach ($data['pages'] as $slot => $page) {
-            if (! filled($page['text'] ?? null)) {
+            if (! self::pageUsed($request, $slot)) {
                 continue;
             }
             $slots[$slot] = count($pages);
             $pages[] = [
-                'text' => trim($page['text']),
+                'text' => trim((string) ($page['text'] ?? '')),
                 'scene' => $page['scene'] ?? $data['cover'],
                 'pictures' => self::pictures($page['pictures'] ?? ''),
             ];
@@ -77,7 +90,10 @@ final class ContentForm
             'body' => [
                 'words' => self::words((string) ($data['words'] ?? '')),
                 'pages' => $pages,
-                'questions' => array_values(array_map(fn (array $q) => self::question($q), $data['questions'])),
+                'questions' => array_values(array_map(fn (array $q) => self::question($q),
+                    array_filter($data['questions'] ?? [], fn ($q) => filled($q['prompt'] ?? null)))),
+                // Each page is one whole picture (from a PDF): the game shows it like a printed book.
+                'full_pages' => (bool) ($data['full_pages'] ?? false),
             ],
             'slots' => $slots,
             'sections' => array_map('intval', $data['sections'] ?? []),
@@ -119,6 +135,42 @@ final class ContentForm
             'file' => $request->file('file'),
             'sections' => array_map('intval', $data['sections'] ?? []),
         ];
+    }
+
+    /**
+     * A page slot counts when it has words, a new picture, or keeps its saved picture.
+     */
+    private static function pageUsed(Request $request, int|string $slot): bool
+    {
+        $page = (array) $request->input("pages.$slot", []);
+        $keeps = filter_var($page['has_image'] ?? false, FILTER_VALIDATE_BOOLEAN)
+            && ! filter_var($page['remove_image'] ?? false, FILTER_VALIDATE_BOOLEAN);
+
+        return filled($page['text'] ?? null) || filled($page['image_data'] ?? null)
+            || $request->hasFile("pages.$slot.image") || $keeps;
+    }
+
+    /**
+     * A page picture sent as a data URL, checked: a real JPEG or PNG within the size limit.
+     *
+     * @return array{bytes: string, extension: string}|null
+     */
+    public static function decodeImage(string $dataUrl): ?array
+    {
+        if (! preg_match('#^data:image/(jpeg|png);base64,([A-Za-z0-9+/=]+)$#', $dataUrl, $m)) {
+            return null;
+        }
+        $bytes = base64_decode($m[2], true);
+        if ($bytes === false || strlen($bytes) > config('reading_racoon.content.max_image_kb') * 1024) {
+            return null;
+        }
+        $info = @getimagesizefromstring($bytes);
+        $type = $m[1] === 'png' ? IMAGETYPE_PNG : IMAGETYPE_JPEG;
+        if ($info === false || $info[2] !== $type || $info[0] < 1 || $info[0] > 4000 || $info[1] > 4000) {
+            return null;
+        }
+
+        return ['bytes' => $bytes, 'extension' => $m[1] === 'png' ? 'png' : 'jpg'];
     }
 
     /**

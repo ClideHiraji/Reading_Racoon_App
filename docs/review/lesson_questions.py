@@ -6,7 +6,7 @@ import sys
 
 CONTENT, OUT = sys.argv[1], sys.argv[2]
 FOOD = {"apple", "banana", "coconut", "corn", "grapes", "mango", "pear", "pumpkin", "tomato", "watermelon"}
-OWN = {"feed_buddy", "sound_baskets", "fishing", "river_hop"}
+OWN = {"feed_buddy", "sound_baskets", "fishing", "river_hop", "what_next", "story_detective"}
 
 
 def acc(style, it):

@@ -283,7 +283,7 @@ func _animate_stars(count: int) -> void:
 			star.size = Vector2(px, px) * 2.1
 			star.position = Vector2(px, px) * -0.55 + Vector2(0, y)
 			holder.add_child(star)
-			get_tree().create_timer(0.3 + i * 0.35).timeout.connect(Sfx.play.bind("pop"))
+			get_tree().create_timer(0.3 + i * 0.35).timeout.connect(Sfx.play.bind("star"))
 		else:
 			var star := Icons.rect("star", px, Palette.PAPER_DEEP.darkened(0.08))
 			star.position = Vector2(0, y)

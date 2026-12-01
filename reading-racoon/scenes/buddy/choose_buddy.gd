@@ -1,8 +1,9 @@
 extends Control
 ## Choose your buddy: Roco the boy raccoon or Rina the girl, and the language the buddy
 ## talks in: English, Filipino or Bisaya. Shows the first time a student plays, and again
-## from the profile chip on Home. Lessons keep their own language; this only changes
-## what the buddy says and the menus.
+## from the profile chip on Home and Settings. The language also picks the questions:
+## English = all-English lessons and tests, Filipino or Bisaya = the bridge track
+## (GameState._follow_language; kept from the pre-test to the post-test).
 ## Tapping a buddy or a language plays a sample in that voice and language, before anything is saved.
 
 const BUDDIES := ["roco", "rina"]

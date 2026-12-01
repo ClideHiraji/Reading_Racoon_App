@@ -4,26 +4,14 @@
  "level": 3,
  "note": "Lesson items for level 3, english track (D-048). Draft for teacher review.",
  "passages": {
-  "e3-dog": {
+  "fs-croc": {
    "level": 3,
-   "scene": "village",
-   "title": "Lito's Dog",
-   "text": "Lito has a dog. Its name is Bantay. Bantay is small and white. Every morning, they play in the yard of their bahay kubo. One day, Lito's ball is lost. Bantay looks for it. He finds the ball under a tree. Lito is happy!",
-   "language": "en-placeholder"
-  },
-  "e3-river": {
-   "level": 3,
+   "language": "en-placeholder",
    "scene": "river",
-   "title": "At the River",
-   "text": "Mia and her father go to the Agusan River. They ride a small boat. Father throws his net. Mia sees birds flying over the water. After a while, they pull up the net. They catch three fish. Mia claps her hands.",
-   "language": "en-placeholder"
-  },
-  "e3-hen": {
-   "level": 3,
-   "scene": "village",
-   "title": "The Red Hen",
-   "text": "Lola has a red hen. The hen lives under the house. Every day, the hen lays one egg. Ben picks up the egg and gives it to Lola. Lola cooks the egg for breakfast. Ben says, \"Thank you, Lola!\"",
-   "language": "en-placeholder"
+   "title": "The Monkey and the Crocodile",
+   "text": "A monkey wants to cross the river. He asks a crocodile for help. \"Sit on my back,\" says the crocodile. In the river, he laughs. \"I will eat your liver!\" The monkey says, \"I left it on the macopa tree. Let us go back.\" Back on land, he runs up the tree. \"I am a fool,\" says the crocodile.",
+   "source_url": "https://www.gutenberg.org/ebooks/8299",
+   "credit": "Retold from \"The Monkey and the Crocodile (Tagalog version)\" (told by Engracio Abasola, of Manila) in Dean S. Fansler, Filipino Popular Tales (1921)."
   }
  },
  "items": [
@@ -915,7 +903,7 @@
     "rab",
     "bit"
    ],
-   "hint": "Say rabbit slowly. What part comes first?",
+   "hint": "Say rabbit slowly. Which syllable comes first?",
    "explain": "rabbit is rab-bit.",
    "difficulty": 1
   },
@@ -937,7 +925,7 @@
     "pen",
     "cil"
    ],
-   "hint": "Say pencil slowly. What part comes first?",
+   "hint": "Say pencil slowly. Which syllable comes first?",
    "explain": "pencil is pen-cil.",
    "difficulty": 1
   },
@@ -959,7 +947,7 @@
     "ap",
     "ple"
    ],
-   "hint": "Say apple slowly. What part comes first?",
+   "hint": "Say apple slowly. Which syllable comes first?",
    "explain": "apple is ap-ple.",
    "difficulty": 1
   },
@@ -981,7 +969,7 @@
     "mon",
     "key"
    ],
-   "hint": "Say monkey slowly. What part comes first?",
+   "hint": "Say monkey slowly. Which syllable comes first?",
    "explain": "monkey is mon-key.",
    "difficulty": 1
   },
@@ -1003,7 +991,7 @@
     "ta",
     "ble"
    ],
-   "hint": "Say table slowly. What part comes first?",
+   "hint": "Say table slowly. Which syllable comes first?",
    "explain": "table is ta-ble.",
    "difficulty": 1
   },
@@ -1026,7 +1014,7 @@
     "ter",
     "fly"
    ],
-   "hint": "Say butterfly slowly. What part comes first?",
+   "hint": "Say butterfly slowly. Which syllable comes first?",
    "explain": "butterfly is but-ter-fly.",
    "difficulty": 2
   },
@@ -1062,7 +1050,7 @@
      "label": "m"
     }
    ],
-   "hint": "Say cat slowly. What part comes first?",
+   "hint": "Say cat slowly. Which syllable comes first?",
    "explain": "c and at make cat.",
    "difficulty": 3
   },
@@ -1098,7 +1086,7 @@
      "label": "h"
     }
    ],
-   "hint": "Say dog slowly. What part comes first?",
+   "hint": "Say dog slowly. Which syllable comes first?",
    "explain": "d and og make dog.",
    "difficulty": 3
   },
@@ -1134,7 +1122,7 @@
      "label": "t"
     }
    ],
-   "hint": "Say hen slowly. What part comes first?",
+   "hint": "Say hen slowly. Which syllable comes first?",
    "explain": "h and en make hen.",
    "difficulty": 3
   },
@@ -1170,503 +1158,9 @@
      "label": "l"
     }
    ],
-   "hint": "Say box slowly. What part comes first?",
+   "hint": "Say box slowly. Which syllable comes first?",
    "explain": "b and ox make box.",
    "difficulty": 3
-  },
-  {
-   "id": "e3-lc01",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "What is the dog's name?",
-   "tts_text": "What is the dog's name?",
-   "answer": "bantay",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e3-dog",
-   "choices": [
-    {
-     "id": "bantay",
-     "label": "Bantay"
-    },
-    {
-     "id": "lito",
-     "label": "Lito"
-    },
-    {
-     "id": "bola",
-     "label": "Bola"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: Bantay.",
-   "base": "e3-lc01",
-   "difficulty": 2
-  },
-  {
-   "id": "e3-lc02",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "What did Lito lose?",
-   "tts_text": "What did Lito lose?",
-   "answer": "ball",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e3-dog",
-   "choices": [
-    {
-     "id": "ball",
-     "picture": "ball",
-     "say": "ball"
-    },
-    {
-     "id": "hat",
-     "picture": "hat",
-     "say": "hat"
-    },
-    {
-     "id": "book",
-     "picture": "book",
-     "say": "book"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: ball.",
-   "base": "e3-lc02",
-   "difficulty": 2
-  },
-  {
-   "id": "e3-lc03",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Where did Bantay find the ball?",
-   "tts_text": "Where did Bantay find the ball?",
-   "answer": "tree",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e3-dog",
-   "choices": [
-    {
-     "id": "tree",
-     "label": "under a tree",
-     "picture": "tree"
-    },
-    {
-     "id": "house",
-     "label": "in the house",
-     "picture": "house"
-    },
-    {
-     "id": "river",
-     "label": "in the river",
-     "picture": "waves"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: under a tree.",
-   "base": "e3-lc03",
-   "difficulty": 2
-  },
-  {
-   "id": "e3-lc04",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2c",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "How did Lito feel at the end?",
-   "tts_text": "How did Lito feel at the end?",
-   "answer": "happy",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e3-dog",
-   "choices": [
-    {
-     "id": "happy",
-     "label": "happy"
-    },
-    {
-     "id": "sad",
-     "label": "sad"
-    },
-    {
-     "id": "angry",
-     "label": "angry"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: happy.",
-   "base": "e3-lc04",
-   "difficulty": 2
-  },
-  {
-   "id": "e3-lc05",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Where do Mia and her father go?",
-   "tts_text": "Where do Mia and her father go?",
-   "answer": "river",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e3-river",
-   "choices": [
-    {
-     "id": "river",
-     "label": "to the river",
-     "picture": "waves"
-    },
-    {
-     "id": "mountain",
-     "label": "to the mountain",
-     "picture": "mountain"
-    },
-    {
-     "id": "school",
-     "label": "to school",
-     "picture": "book"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: to the river.",
-   "base": "e3-lc05",
-   "difficulty": 2
-  },
-  {
-   "id": "e3-lc06",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "How many fish do they catch?",
-   "tts_text": "How many fish do they catch?",
-   "answer": "3",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e3-river",
-   "choices": [
-    {
-     "id": "1",
-     "picture": "fish",
-     "repeat": 1,
-     "say": "fish"
-    },
-    {
-     "id": "2",
-     "picture": "fish",
-     "repeat": 2,
-     "say": "fish"
-    },
-    {
-     "id": "3",
-     "picture": "fish",
-     "repeat": 3,
-     "say": "fish"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: fish.",
-   "difficulty": 2
-  },
-  {
-   "id": "e3-lc07",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "What does Mia see over the water?",
-   "tts_text": "What does Mia see over the water?",
-   "answer": "bird",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e3-river",
-   "choices": [
-    {
-     "id": "bird",
-     "picture": "bird",
-     "say": "bird"
-    },
-    {
-     "id": "bee",
-     "picture": "bee",
-     "say": "bee"
-    },
-    {
-     "id": "butterfly",
-     "picture": "butterfly",
-     "say": "butterfly"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: bird.",
-   "base": "e3-lc07",
-   "difficulty": 2
-  },
-  {
-   "id": "e3-lc08",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2b",
-   "language": "en-placeholder",
-   "task_type": "order_tiles",
-   "prompt": "Put the story in order.",
-   "tts_text": "Put the story in order.",
-   "answer": "a|b|c",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e3-river",
-   "variant": "sequence",
-   "tiles": [
-    {
-     "id": "a",
-     "text": "They ride a small boat.",
-     "picture": "boat"
-    },
-    {
-     "id": "b",
-     "text": "Father throws his net.",
-     "picture": "waves"
-    },
-    {
-     "id": "c",
-     "text": "They catch three fish.",
-     "picture": "fish"
-    }
-   ],
-   "hint": "What happened first? Start there.",
-   "explain": "First: They ride a small boat.",
-   "difficulty": 1
-  },
-  {
-   "id": "e3-lc09",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Where does the hen live?",
-   "tts_text": "Where does the hen live?",
-   "answer": "house",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e3-hen",
-   "choices": [
-    {
-     "id": "house",
-     "label": "under the house",
-     "picture": "house"
-    },
-    {
-     "id": "tree",
-     "label": "in a tree",
-     "picture": "tree"
-    },
-    {
-     "id": "boat",
-     "label": "in a boat",
-     "picture": "boat"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: under the house.",
-   "base": "e3-lc09",
-   "difficulty": 2
-  },
-  {
-   "id": "e3-lc10",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Who picks up the egg?",
-   "tts_text": "Who picks up the egg?",
-   "answer": "ben",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e3-hen",
-   "choices": [
-    {
-     "id": "ben",
-     "label": "Ben"
-    },
-    {
-     "id": "lola",
-     "label": "Lola"
-    },
-    {
-     "id": "hen",
-     "label": "the hen"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: Ben.",
-   "base": "e3-lc10",
-   "difficulty": 2
-  },
-  {
-   "id": "e3-lc11",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2f",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Why does Ben say thank you?",
-   "tts_text": "Why does Ben say thank you?",
-   "answer": "cook",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e3-hen",
-   "choices": [
-    {
-     "id": "cook",
-     "label": "Lola cooks the egg for him."
-    },
-    {
-     "id": "hen",
-     "label": "The hen is red."
-    },
-    {
-     "id": "play",
-     "label": "He wants to play."
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: Lola cooks the egg for him..",
-   "base": "e3-lc11",
-   "difficulty": 2
-  },
-  {
-   "id": "e3-lc12",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2d",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "What will the hen do tomorrow?",
-   "tts_text": "What will the hen do tomorrow?",
-   "answer": "egg",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e3-hen",
-   "choices": [
-    {
-     "id": "egg",
-     "label": "lay another egg"
-    },
-    {
-     "id": "fly",
-     "label": "fly to the moon"
-    },
-    {
-     "id": "swim",
-     "label": "swim in the river"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: lay another egg.",
-   "base": "e3-lc12",
-   "difficulty": 2
-  },
-  {
-   "id": "e3-lr01",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "What did Bantay find?",
-   "tts_text": "What did Bantay find?",
-   "answer": "ball",
-   "recovery": true,
-   "tier": 1,
-   "passage": "e3-dog",
-   "choices": [
-    {
-     "id": "ball",
-     "picture": "ball",
-     "say": "ball"
-    },
-    {
-     "id": "hat",
-     "picture": "hat",
-     "say": "hat"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: ball.",
-   "difficulty": 1
-  },
-  {
-   "id": "e3-lr02",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Where do Mia and her father go?",
-   "tts_text": "Where do Mia and her father go?",
-   "answer": "waves",
-   "recovery": true,
-   "tier": 1,
-   "passage": "e3-river",
-   "choices": [
-    {
-     "id": "waves",
-     "picture": "waves",
-     "say": "waves"
-    },
-    {
-     "id": "mountain",
-     "picture": "mountain",
-     "say": "mountain"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: waves.",
-   "difficulty": 1
-  },
-  {
-   "id": "e3-lr03",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Who lives under the house?",
-   "tts_text": "Who lives under the house?",
-   "answer": "hen",
-   "recovery": true,
-   "tier": 1,
-   "passage": "e3-hen",
-   "choices": [
-    {
-     "id": "hen",
-     "picture": "hen",
-     "say": "hen"
-    },
-    {
-     "id": "dog",
-     "picture": "dog",
-     "say": "dog"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: hen.",
-   "difficulty": 1
   },
   {
    "id": "xe-pk3-01",
@@ -2282,8 +1776,8 @@
    "competency": "RL1PWS-I-4",
    "language": "en-placeholder",
    "task_type": "combo_lock",
-   "prompt": "Turn the rings to make the word, then open the lock.",
-   "tts_text": "Turn the rings to make the word, then open the lock.",
+   "prompt": "Find the right combination to make the word you hear. Then open the lock.",
+   "tts_text": "Find the right combination to make the word you hear. Then open the lock.",
    "recovery": false,
    "tier": 1,
    "picture": "apple",
@@ -2314,8 +1808,8 @@
     "kind": "word",
     "value": "apple"
    },
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Apple has 2 parts: ap-ple.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Apple has 2 syllables: ap-ple.",
    "difficulty": 2
   },
   {
@@ -2325,8 +1819,8 @@
    "competency": "RL1PWS-I-4",
    "language": "en-placeholder",
    "task_type": "combo_lock",
-   "prompt": "Turn the rings to make the word, then open the lock.",
-   "tts_text": "Turn the rings to make the word, then open the lock.",
+   "prompt": "Find the right combination to make the word you hear. Then open the lock.",
+   "tts_text": "Find the right combination to make the word you hear. Then open the lock.",
    "recovery": false,
    "tier": 1,
    "picture": "mango",
@@ -2357,8 +1851,8 @@
     "kind": "word",
     "value": "mango"
    },
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Mango has 2 parts: man-go.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Mango has 2 syllables: man-go.",
    "difficulty": 2
   },
   {
@@ -2368,8 +1862,8 @@
    "competency": "RL1PWS-I-4",
    "language": "en-placeholder",
    "task_type": "combo_lock",
-   "prompt": "Turn the rings to make the word, then open the lock.",
-   "tts_text": "Turn the rings to make the word, then open the lock.",
+   "prompt": "Find the right combination to make the word you hear. Then open the lock.",
+   "tts_text": "Find the right combination to make the word you hear. Then open the lock.",
    "recovery": false,
    "tier": 1,
    "picture": "table",
@@ -2400,8 +1894,8 @@
     "kind": "word",
     "value": "table"
    },
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Table has 2 parts: ta-ble.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Table has 2 syllables: ta-ble.",
    "difficulty": 1
   },
   {
@@ -2411,8 +1905,8 @@
    "competency": "RL1PWS-I-4",
    "language": "en-placeholder",
    "task_type": "combo_lock",
-   "prompt": "Turn the rings to make the word, then open the lock.",
-   "tts_text": "Turn the rings to make the word, then open the lock.",
+   "prompt": "Find the right combination to make the word you hear. Then open the lock.",
+   "tts_text": "Find the right combination to make the word you hear. Then open the lock.",
    "recovery": false,
    "tier": 1,
    "picture": "water",
@@ -2443,8 +1937,8 @@
     "kind": "word",
     "value": "water"
    },
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Water has 2 parts: wa-ter.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Water has 2 syllables: wa-ter.",
    "difficulty": 2
   },
   {
@@ -2454,8 +1948,8 @@
    "competency": "RL1PWS-I-4",
    "language": "en-placeholder",
    "task_type": "combo_lock",
-   "prompt": "Turn the rings to make the word, then open the lock.",
-   "tts_text": "Turn the rings to make the word, then open the lock.",
+   "prompt": "Find the right combination to make the word you hear. Then open the lock.",
+   "tts_text": "Find the right combination to make the word you hear. Then open the lock.",
    "recovery": false,
    "tier": 1,
    "picture": "flower",
@@ -2486,8 +1980,8 @@
     "kind": "word",
     "value": "flower"
    },
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Flower has 2 parts: flow-er.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Flower has 2 syllables: flow-er.",
    "difficulty": 2
   },
   {
@@ -2781,8 +2275,8 @@
    "competency": "RL1PWS-II-5",
    "language": "en-placeholder",
    "task_type": "tap_choice",
-   "prompt": "Read the word. How many parts does apple have? One stone for each part.",
-   "tts_text": "Read the word. How many parts does apple have? One stone for each part.",
+   "prompt": "Read the word. How many syllables does apple have? One stone for each syllable.",
+   "tts_text": "Read the word. How many syllables does apple have? One stone for each syllable.",
    "recovery": false,
    "tier": 1,
    "picture": "apple",
@@ -2811,8 +2305,8 @@
     }
    ],
    "answer": "2",
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Apple has 2 parts: ap-ple.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Apple has 2 syllables: ap-ple.",
    "difficulty": 1
   },
   {
@@ -2822,8 +2316,8 @@
    "competency": "RL1PWS-II-5",
    "language": "en-placeholder",
    "task_type": "tap_choice",
-   "prompt": "Read the word. How many parts does banana have? One stone for each part.",
-   "tts_text": "Read the word. How many parts does banana have? One stone for each part.",
+   "prompt": "Read the word. How many syllables does banana have? One stone for each syllable.",
+   "tts_text": "Read the word. How many syllables does banana have? One stone for each syllable.",
    "recovery": false,
    "tier": 1,
    "picture": "banana",
@@ -2852,8 +2346,8 @@
     }
    ],
    "answer": "3",
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Banana has 3 parts: ba-na-na.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Banana has 3 syllables: ba-na-na.",
    "difficulty": 2
   },
   {
@@ -2863,8 +2357,8 @@
    "competency": "RL1PWS-II-5",
    "language": "en-placeholder",
    "task_type": "tap_choice",
-   "prompt": "Read the word. How many parts does watermelon have? One stone for each part.",
-   "tts_text": "Read the word. How many parts does watermelon have? One stone for each part.",
+   "prompt": "Read the word. How many syllables does watermelon have? One stone for each syllable.",
+   "tts_text": "Read the word. How many syllables does watermelon have? One stone for each syllable.",
    "recovery": false,
    "tier": 1,
    "picture": "watermelon",
@@ -2893,8 +2387,8 @@
     }
    ],
    "answer": "4",
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Watermelon has 4 parts: wa-ter-mel-on.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Watermelon has 4 syllables: wa-ter-mel-on.",
    "difficulty": 3
   },
   {
@@ -2904,8 +2398,8 @@
    "competency": "RL1PWS-II-5",
    "language": "en-placeholder",
    "task_type": "tap_choice",
-   "prompt": "Read the word. How many parts does mango have? One stone for each part.",
-   "tts_text": "Read the word. How many parts does mango have? One stone for each part.",
+   "prompt": "Read the word. How many syllables does mango have? One stone for each syllable.",
+   "tts_text": "Read the word. How many syllables does mango have? One stone for each syllable.",
    "recovery": false,
    "tier": 1,
    "picture": "mango",
@@ -2934,8 +2428,8 @@
     }
    ],
    "answer": "2",
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Mango has 2 parts: man-go.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Mango has 2 syllables: man-go.",
    "difficulty": 1
   },
   {
@@ -2945,8 +2439,8 @@
    "competency": "RL1PWS-II-5",
    "language": "en-placeholder",
    "task_type": "tap_choice",
-   "prompt": "Read the word. How many parts does tomato have? One stone for each part.",
-   "tts_text": "Read the word. How many parts does tomato have? One stone for each part.",
+   "prompt": "Read the word. How many syllables does tomato have? One stone for each syllable.",
+   "tts_text": "Read the word. How many syllables does tomato have? One stone for each syllable.",
    "recovery": false,
    "tier": 1,
    "picture": "tomato",
@@ -2975,8 +2469,8 @@
     }
    ],
    "answer": "3",
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Tomato has 3 parts: to-ma-to.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Tomato has 3 syllables: to-ma-to.",
    "difficulty": 2
   },
   {
@@ -2986,8 +2480,8 @@
    "competency": "RL1PWS-II-5",
    "language": "en-placeholder",
    "task_type": "tap_choice",
-   "prompt": "Read the word. How many parts does table have? One stone for each part.",
-   "tts_text": "Read the word. How many parts does table have? One stone for each part.",
+   "prompt": "Read the word. How many syllables does table have? One stone for each syllable.",
+   "tts_text": "Read the word. How many syllables does table have? One stone for each syllable.",
    "recovery": false,
    "tier": 1,
    "picture": "table",
@@ -3016,8 +2510,8 @@
     }
    ],
    "answer": "2",
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Table has 2 parts: ta-ble.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Table has 2 syllables: ta-ble.",
    "difficulty": 1
   },
   {
@@ -3027,8 +2521,8 @@
    "competency": "RL1PWS-II-5",
    "language": "en-placeholder",
    "task_type": "tap_choice",
-   "prompt": "Read the word. How many parts does carabao have? One stone for each part.",
-   "tts_text": "Read the word. How many parts does carabao have? One stone for each part.",
+   "prompt": "Read the word. How many syllables does carabao have? One stone for each syllable.",
+   "tts_text": "Read the word. How many syllables does carabao have? One stone for each syllable.",
    "recovery": false,
    "tier": 1,
    "picture": "carabao",
@@ -3057,8 +2551,8 @@
     }
    ],
    "answer": "3",
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Carabao has 3 parts: car-a-bao.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Carabao has 3 syllables: car-a-bao.",
    "difficulty": 2
   },
   {
@@ -3068,8 +2562,8 @@
    "competency": "RL1PWS-II-5",
    "language": "en-placeholder",
    "task_type": "tap_choice",
-   "prompt": "Read the word. How many parts does water have? One stone for each part.",
-   "tts_text": "Read the word. How many parts does water have? One stone for each part.",
+   "prompt": "Read the word. How many syllables does water have? One stone for each syllable.",
+   "tts_text": "Read the word. How many syllables does water have? One stone for each syllable.",
    "recovery": false,
    "tier": 1,
    "picture": "water",
@@ -3098,8 +2592,8 @@
     }
    ],
    "answer": "2",
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Water has 2 parts: wa-ter.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Water has 2 syllables: wa-ter.",
    "difficulty": 1
   },
   {
@@ -3109,8 +2603,8 @@
    "competency": "RL1PWS-I-4",
    "language": "en-placeholder",
    "task_type": "combo_lock",
-   "prompt": "Turn the rings to make the word, then open the lock.",
-   "tts_text": "Turn the rings to make the word, then open the lock.",
+   "prompt": "Find the right combination to make the word you hear. Then open the lock.",
+   "tts_text": "Find the right combination to make the word you hear. Then open the lock.",
    "recovery": false,
    "tier": 1,
    "picture": "monkey",
@@ -3141,8 +2635,8 @@
     "kind": "word",
     "value": "monkey"
    },
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Monkey has 2 parts: mon-key.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Monkey has 2 syllables: mon-key.",
    "difficulty": 2
   },
   {
@@ -3152,8 +2646,8 @@
    "competency": "RL1PWS-I-4",
    "language": "en-placeholder",
    "task_type": "combo_lock",
-   "prompt": "Turn the rings to make the word, then open the lock.",
-   "tts_text": "Turn the rings to make the word, then open the lock.",
+   "prompt": "Find the right combination to make the word you hear. Then open the lock.",
+   "tts_text": "Find the right combination to make the word you hear. Then open the lock.",
    "recovery": false,
    "tier": 1,
    "picture": "pencil",
@@ -3184,8 +2678,8 @@
     "kind": "word",
     "value": "pencil"
    },
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Pencil has 2 parts: pen-cil.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Pencil has 2 syllables: pen-cil.",
    "difficulty": 2
   },
   {
@@ -3195,8 +2689,8 @@
    "competency": "RL1PWS-I-4",
    "language": "en-placeholder",
    "task_type": "combo_lock",
-   "prompt": "Turn the rings to make the word, then open the lock.",
-   "tts_text": "Turn the rings to make the word, then open the lock.",
+   "prompt": "Find the right combination to make the word you hear. Then open the lock.",
+   "tts_text": "Find the right combination to make the word you hear. Then open the lock.",
    "recovery": false,
    "tier": 1,
    "picture": "rabbit",
@@ -3227,8 +2721,8 @@
     "kind": "word",
     "value": "rabbit"
    },
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Rabbit has 2 parts: rab-bit.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Rabbit has 2 syllables: rab-bit.",
    "difficulty": 2
   },
   {
@@ -3238,8 +2732,8 @@
    "competency": "RL1PWS-I-4",
    "language": "en-placeholder",
    "task_type": "combo_lock",
-   "prompt": "Turn the rings to make the word, then open the lock.",
-   "tts_text": "Turn the rings to make the word, then open the lock.",
+   "prompt": "Find the right combination to make the word you hear. Then open the lock.",
+   "tts_text": "Find the right combination to make the word you hear. Then open the lock.",
    "recovery": false,
    "tier": 1,
    "picture": "balloon",
@@ -3270,8 +2764,8 @@
     "kind": "word",
     "value": "balloon"
    },
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Balloon has 2 parts: bal-loon.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Balloon has 2 syllables: bal-loon.",
    "difficulty": 2
   },
   {
@@ -3281,8 +2775,8 @@
    "competency": "RL1PWS-I-4",
    "language": "en-placeholder",
    "task_type": "combo_lock",
-   "prompt": "Turn the rings to make the word, then open the lock.",
-   "tts_text": "Turn the rings to make the word, then open the lock.",
+   "prompt": "Find the right combination to make the word you hear. Then open the lock.",
+   "tts_text": "Find the right combination to make the word you hear. Then open the lock.",
    "recovery": false,
    "tier": 1,
    "picture": "carabao",
@@ -3323,8 +2817,8 @@
     "kind": "word",
     "value": "carabao"
    },
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Carabao has 3 parts: car-a-bao.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Carabao has 3 syllables: car-a-bao.",
    "difficulty": 3
   },
   {
@@ -3334,8 +2828,8 @@
    "competency": "RL1PWS-I-4",
    "language": "en-placeholder",
    "task_type": "combo_lock",
-   "prompt": "Turn the rings to make the word, then open the lock.",
-   "tts_text": "Turn the rings to make the word, then open the lock.",
+   "prompt": "Find the right combination to make the word you hear. Then open the lock.",
+   "tts_text": "Find the right combination to make the word you hear. Then open the lock.",
    "recovery": false,
    "tier": 1,
    "picture": "elephant",
@@ -3376,8 +2870,8 @@
     "kind": "word",
     "value": "elephant"
    },
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Elephant has 3 parts: el-e-phant.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Elephant has 3 syllables: el-e-phant.",
    "difficulty": 3
   },
   {
@@ -3387,8 +2881,8 @@
    "competency": "RL1PWS-I-4",
    "language": "en-placeholder",
    "task_type": "combo_lock",
-   "prompt": "Turn the rings to make the word, then open the lock.",
-   "tts_text": "Turn the rings to make the word, then open the lock.",
+   "prompt": "Find the right combination to make the word you hear. Then open the lock.",
+   "tts_text": "Find the right combination to make the word you hear. Then open the lock.",
    "recovery": false,
    "tier": 1,
    "picture": "umbrella",
@@ -3429,8 +2923,8 @@
     "kind": "word",
     "value": "umbrella"
    },
-   "hint": "Say it slowly and clap for each part.",
-   "explain": "Umbrella has 3 parts: um-brel-la.",
+   "hint": "Say it slowly and clap for each syllable.",
+   "explain": "Umbrella has 3 syllables: um-brel-la.",
    "difficulty": 3
   },
   {
@@ -3642,6 +3136,387 @@
    "answer": "I|eat|a|big|banana.",
    "hint": "A sentence starts with a capital letter.",
    "explain": "I eat a big banana.",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-croc-1",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Who wants to cross the river?",
+   "tts_text": "Who wants to cross the river?",
+   "choices": [
+    {
+     "id": "the-monkey",
+     "label": "the monkey"
+    },
+    {
+     "id": "the-crocodile",
+     "label": "the crocodile"
+    },
+    {
+     "id": "the-turtle",
+     "label": "the turtle"
+    }
+   ],
+   "answer": "the-monkey",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: A monkey wants to cross the river.",
+   "base": "fs-croc-1",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-croc-1-r",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Who wants to cross the river?",
+   "tts_text": "Who wants to cross the river?",
+   "choices": [
+    {
+     "id": "the-monkey",
+     "label": "the monkey"
+    },
+    {
+     "id": "the-crocodile",
+     "label": "the crocodile"
+    }
+   ],
+   "answer": "the-monkey",
+   "recovery": true,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: A monkey wants to cross the river.",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-croc-2",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Who does the monkey ask for help?",
+   "tts_text": "Who does the monkey ask for help?",
+   "choices": [
+    {
+     "id": "a-bird",
+     "label": "a bird"
+    },
+    {
+     "id": "the-crocodile",
+     "label": "the crocodile"
+    },
+    {
+     "id": "a-carabao",
+     "label": "a carabao"
+    }
+   ],
+   "answer": "the-crocodile",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: He asks a crocodile for help.",
+   "base": "fs-croc-2",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-croc-2-r",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Who does the monkey ask for help?",
+   "tts_text": "Who does the monkey ask for help?",
+   "choices": [
+    {
+     "id": "the-crocodile",
+     "label": "the crocodile"
+    },
+    {
+     "id": "a-bird",
+     "label": "a bird"
+    }
+   ],
+   "answer": "the-crocodile",
+   "recovery": true,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: He asks a crocodile for help.",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-croc-3",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Where does the monkey sit?",
+   "tts_text": "Where does the monkey sit?",
+   "choices": [
+    {
+     "id": "on-a-boat",
+     "label": "on a boat"
+    },
+    {
+     "id": "on-a-log",
+     "label": "on a log"
+    },
+    {
+     "id": "on-the-crocodile-s-back",
+     "label": "on the crocodile's back"
+    }
+   ],
+   "answer": "on-the-crocodile-s-back",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"Sit on my back,\" says the crocodile.",
+   "base": "fs-croc-3",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-croc-3-r",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Where does the monkey sit?",
+   "tts_text": "Where does the monkey sit?",
+   "choices": [
+    {
+     "id": "on-the-crocodile-s-back",
+     "label": "on the crocodile's back"
+    },
+    {
+     "id": "on-a-boat",
+     "label": "on a boat"
+    }
+   ],
+   "answer": "on-the-crocodile-s-back",
+   "recovery": true,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"Sit on my back,\" says the crocodile.",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-croc-4",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "What does the crocodile want to eat?",
+   "tts_text": "What does the crocodile want to eat?",
+   "choices": [
+    {
+     "id": "the-monkey-s-liver",
+     "label": "the monkey's liver"
+    },
+    {
+     "id": "macopa-fruit",
+     "label": "macopa fruit"
+    },
+    {
+     "id": "fish",
+     "label": "fish"
+    }
+   ],
+   "answer": "the-monkey-s-liver",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"I will eat your liver!\"",
+   "base": "fs-croc-4",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-croc-5",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Where does the monkey say his liver is?",
+   "tts_text": "Where does the monkey say his liver is?",
+   "choices": [
+    {
+     "id": "in-the-river",
+     "label": "in the river"
+    },
+    {
+     "id": "on-the-macopa-tree",
+     "label": "on the macopa tree"
+    },
+    {
+     "id": "in-his-house",
+     "label": "in his house"
+    }
+   ],
+   "answer": "on-the-macopa-tree",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"I left it on the macopa tree.\"",
+   "base": "fs-croc-5",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-croc-6",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2f",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Why do they go back?",
+   "tts_text": "Why do they go back?",
+   "choices": [
+    {
+     "id": "it-starts-to-rain",
+     "label": "It starts to rain."
+    },
+    {
+     "id": "the-crocodile-is-tired",
+     "label": "The crocodile is tired."
+    },
+    {
+     "id": "the-monkey-says-his-liver-is-on-the-tree",
+     "label": "The monkey says his liver is on the tree."
+    }
+   ],
+   "answer": "the-monkey-says-his-liver-is-on-the-tree",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"I left it on the macopa tree. Let us go back.\"",
+   "base": "fs-croc-6",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-croc-7",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2d",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "What does the monkey do on land?",
+   "tts_text": "What does the monkey do on land?",
+   "choices": [
+    {
+     "id": "he-runs-up-the-tree",
+     "label": "He runs up the tree."
+    },
+    {
+     "id": "he-jumps-in-the-river",
+     "label": "He jumps in the river."
+    },
+    {
+     "id": "he-goes-to-sleep",
+     "label": "He goes to sleep."
+    }
+   ],
+   "answer": "he-runs-up-the-tree",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: Back on land, he runs up the tree.",
+   "base": "fs-croc-7",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-croc-8",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Who says, \"I am a fool\"?",
+   "tts_text": "Who says, \"I am a fool\"?",
+   "choices": [
+    {
+     "id": "the-monkey",
+     "label": "the monkey"
+    },
+    {
+     "id": "the-crocodile",
+     "label": "the crocodile"
+    },
+    {
+     "id": "a-bird",
+     "label": "a bird"
+    }
+   ],
+   "answer": "the-crocodile",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"I am a fool,\" says the crocodile.",
+   "base": "fs-croc-8",
+   "difficulty": 2
+  },
+  {
+   "id": "fs-croc-9",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2d",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "What kind of animal is the monkey?",
+   "tts_text": "What kind of animal is the monkey?",
+   "choices": [
+    {
+     "id": "lazy",
+     "label": "lazy"
+    },
+    {
+     "id": "sleepy",
+     "label": "sleepy"
+    },
+    {
+     "id": "clever",
+     "label": "clever"
+    }
+   ],
+   "answer": "clever",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"I left it on the macopa tree. Let us go back.\" Back on land, he runs up the tree.",
+   "base": "fs-croc-9",
    "difficulty": 2
   },
   {
@@ -4873,678 +4748,6 @@
    "difficulty": 3
   },
   {
-   "id": "e3-lc01-e",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "What is the dog's name?",
-   "tts_text": "What is the dog's name?",
-   "answer": "bantay",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e3-dog",
-   "choices": [
-    {
-     "id": "bantay",
-     "label": "Bantay"
-    },
-    {
-     "id": "lito",
-     "label": "Lito"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: Bantay.",
-   "base": "e3-lc01",
-   "difficulty": 1
-  },
-  {
-   "id": "e3-lc01-h",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "What is the dog's name?",
-   "tts_text": "What is the dog's name?",
-   "answer": "bantay",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e3-dog",
-   "choices": [
-    {
-     "id": "bantay",
-     "label": "Bantay"
-    },
-    {
-     "id": "lito",
-     "label": "Lito"
-    },
-    {
-     "id": "book",
-     "picture": "book",
-     "say": "book"
-    },
-    {
-     "id": "bola",
-     "label": "Bola"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: Bantay.",
-   "base": "e3-lc01",
-   "difficulty": 3
-  },
-  {
-   "id": "e3-lc02-e",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "What did Lito lose?",
-   "tts_text": "What did Lito lose?",
-   "answer": "ball",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e3-dog",
-   "choices": [
-    {
-     "id": "ball",
-     "picture": "ball",
-     "say": "ball"
-    },
-    {
-     "id": "hat",
-     "picture": "hat",
-     "say": "hat"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: ball.",
-   "base": "e3-lc02",
-   "difficulty": 1
-  },
-  {
-   "id": "e3-lc02-h",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "What did Lito lose?",
-   "tts_text": "What did Lito lose?",
-   "answer": "ball",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e3-dog",
-   "choices": [
-    {
-     "id": "hat",
-     "picture": "hat",
-     "say": "hat"
-    },
-    {
-     "id": "ball",
-     "picture": "ball",
-     "say": "ball"
-    },
-    {
-     "id": "book",
-     "picture": "book",
-     "say": "book"
-    },
-    {
-     "id": "bola",
-     "label": "Bola"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: ball.",
-   "base": "e3-lc02",
-   "difficulty": 3
-  },
-  {
-   "id": "e3-lc03-e",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Where did Bantay find the ball?",
-   "tts_text": "Where did Bantay find the ball?",
-   "answer": "tree",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e3-dog",
-   "choices": [
-    {
-     "id": "tree",
-     "label": "under a tree",
-     "picture": "tree"
-    },
-    {
-     "id": "house",
-     "label": "in the house",
-     "picture": "house"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: under a tree.",
-   "base": "e3-lc03",
-   "difficulty": 1
-  },
-  {
-   "id": "e3-lc03-h",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Where did Bantay find the ball?",
-   "tts_text": "Where did Bantay find the ball?",
-   "answer": "tree",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e3-dog",
-   "choices": [
-    {
-     "id": "sad",
-     "label": "sad"
-    },
-    {
-     "id": "tree",
-     "label": "under a tree",
-     "picture": "tree"
-    },
-    {
-     "id": "house",
-     "label": "in the house",
-     "picture": "house"
-    },
-    {
-     "id": "river",
-     "label": "in the river",
-     "picture": "waves"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: under a tree.",
-   "base": "e3-lc03",
-   "difficulty": 3
-  },
-  {
-   "id": "e3-lc04-e",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2c",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "How did Lito feel at the end?",
-   "tts_text": "How did Lito feel at the end?",
-   "answer": "happy",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e3-dog",
-   "choices": [
-    {
-     "id": "happy",
-     "label": "happy"
-    },
-    {
-     "id": "angry",
-     "label": "angry"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: happy.",
-   "base": "e3-lc04",
-   "difficulty": 1
-  },
-  {
-   "id": "e3-lc04-h",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2c",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "How did Lito feel at the end?",
-   "tts_text": "How did Lito feel at the end?",
-   "answer": "happy",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e3-dog",
-   "choices": [
-    {
-     "id": "sad",
-     "label": "sad"
-    },
-    {
-     "id": "happy",
-     "label": "happy"
-    },
-    {
-     "id": "angry",
-     "label": "angry"
-    },
-    {
-     "id": "hat",
-     "picture": "hat",
-     "say": "hat"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: happy.",
-   "base": "e3-lc04",
-   "difficulty": 3
-  },
-  {
-   "id": "e3-lc05-e",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Where do Mia and her father go?",
-   "tts_text": "Where do Mia and her father go?",
-   "answer": "river",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e3-river",
-   "choices": [
-    {
-     "id": "river",
-     "label": "to the river",
-     "picture": "waves"
-    },
-    {
-     "id": "mountain",
-     "label": "to the mountain",
-     "picture": "mountain"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: to the river.",
-   "base": "e3-lc05",
-   "difficulty": 1
-  },
-  {
-   "id": "e3-lc05-h",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Where do Mia and her father go?",
-   "tts_text": "Where do Mia and her father go?",
-   "answer": "river",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e3-river",
-   "choices": [
-    {
-     "id": "mountain",
-     "label": "to the mountain",
-     "picture": "mountain"
-    },
-    {
-     "id": "3",
-     "picture": "fish",
-     "repeat": 3,
-     "say": "fish"
-    },
-    {
-     "id": "river",
-     "label": "to the river",
-     "picture": "waves"
-    },
-    {
-     "id": "school",
-     "label": "to school",
-     "picture": "book"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: to the river.",
-   "base": "e3-lc05",
-   "difficulty": 3
-  },
-  {
-   "id": "e3-lc07-e",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "What does Mia see over the water?",
-   "tts_text": "What does Mia see over the water?",
-   "answer": "bird",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e3-river",
-   "choices": [
-    {
-     "id": "bird",
-     "picture": "bird",
-     "say": "bird"
-    },
-    {
-     "id": "bee",
-     "picture": "bee",
-     "say": "bee"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: bird.",
-   "base": "e3-lc07",
-   "difficulty": 1
-  },
-  {
-   "id": "e3-lc07-h",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "What does Mia see over the water?",
-   "tts_text": "What does Mia see over the water?",
-   "answer": "bird",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e3-river",
-   "choices": [
-    {
-     "id": "bird",
-     "picture": "bird",
-     "say": "bird"
-    },
-    {
-     "id": "3",
-     "picture": "fish",
-     "repeat": 3,
-     "say": "fish"
-    },
-    {
-     "id": "bee",
-     "picture": "bee",
-     "say": "bee"
-    },
-    {
-     "id": "butterfly",
-     "picture": "butterfly",
-     "say": "butterfly"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: bird.",
-   "base": "e3-lc07",
-   "difficulty": 3
-  },
-  {
-   "id": "e3-lc09-e",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Where does the hen live?",
-   "tts_text": "Where does the hen live?",
-   "answer": "house",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e3-hen",
-   "choices": [
-    {
-     "id": "house",
-     "label": "under the house",
-     "picture": "house"
-    },
-    {
-     "id": "boat",
-     "label": "in a boat",
-     "picture": "boat"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: under the house.",
-   "base": "e3-lc09",
-   "difficulty": 1
-  },
-  {
-   "id": "e3-lc09-h",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Where does the hen live?",
-   "tts_text": "Where does the hen live?",
-   "answer": "house",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e3-hen",
-   "choices": [
-    {
-     "id": "tree",
-     "label": "in a tree",
-     "picture": "tree"
-    },
-    {
-     "id": "boat",
-     "label": "in a boat",
-     "picture": "boat"
-    },
-    {
-     "id": "hen",
-     "label": "the hen"
-    },
-    {
-     "id": "house",
-     "label": "under the house",
-     "picture": "house"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: under the house.",
-   "base": "e3-lc09",
-   "difficulty": 3
-  },
-  {
-   "id": "e3-lc10-e",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Who picks up the egg?",
-   "tts_text": "Who picks up the egg?",
-   "answer": "ben",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e3-hen",
-   "choices": [
-    {
-     "id": "ben",
-     "label": "Ben"
-    },
-    {
-     "id": "lola",
-     "label": "Lola"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: Ben.",
-   "base": "e3-lc10",
-   "difficulty": 1
-  },
-  {
-   "id": "e3-lc10-h",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2a",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Who picks up the egg?",
-   "tts_text": "Who picks up the egg?",
-   "answer": "ben",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e3-hen",
-   "choices": [
-    {
-     "id": "dog",
-     "picture": "dog",
-     "say": "dog"
-    },
-    {
-     "id": "lola",
-     "label": "Lola"
-    },
-    {
-     "id": "ben",
-     "label": "Ben"
-    },
-    {
-     "id": "hen",
-     "label": "the hen"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: Ben.",
-   "base": "e3-lc10",
-   "difficulty": 3
-  },
-  {
-   "id": "e3-lc11-e",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2f",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Why does Ben say thank you?",
-   "tts_text": "Why does Ben say thank you?",
-   "answer": "cook",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e3-hen",
-   "choices": [
-    {
-     "id": "cook",
-     "label": "Lola cooks the egg for him."
-    },
-    {
-     "id": "play",
-     "label": "He wants to play."
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: Lola cooks the egg for him..",
-   "base": "e3-lc11",
-   "difficulty": 1
-  },
-  {
-   "id": "e3-lc11-h",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2f",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "Why does Ben say thank you?",
-   "tts_text": "Why does Ben say thank you?",
-   "answer": "cook",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e3-hen",
-   "choices": [
-    {
-     "id": "play",
-     "label": "He wants to play."
-    },
-    {
-     "id": "hen",
-     "label": "The hen is red."
-    },
-    {
-     "id": "cook",
-     "label": "Lola cooks the egg for him."
-    },
-    {
-     "id": "egg",
-     "label": "lay another egg"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: Lola cooks the egg for him..",
-   "base": "e3-lc11",
-   "difficulty": 3
-  },
-  {
-   "id": "e3-lc12-e",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2d",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "What will the hen do tomorrow?",
-   "tts_text": "What will the hen do tomorrow?",
-   "answer": "egg",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e3-hen",
-   "choices": [
-    {
-     "id": "egg",
-     "label": "lay another egg"
-    },
-    {
-     "id": "fly",
-     "label": "fly to the moon"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: lay another egg.",
-   "base": "e3-lc12",
-   "difficulty": 1
-  },
-  {
-   "id": "e3-lc12-h",
-   "sub_skill": "literal_comprehension",
-   "level": 3,
-   "competency": "RL1CAT-I-2d",
-   "language": "en-placeholder",
-   "task_type": "tap_choice",
-   "prompt": "What will the hen do tomorrow?",
-   "tts_text": "What will the hen do tomorrow?",
-   "answer": "egg",
-   "recovery": false,
-   "tier": 1,
-   "passage": "e3-hen",
-   "choices": [
-    {
-     "id": "egg",
-     "label": "lay another egg"
-    },
-    {
-     "id": "swim",
-     "label": "swim in the river"
-    },
-    {
-     "id": "fly",
-     "label": "fly to the moon"
-    },
-    {
-     "id": "lola",
-     "label": "Lola"
-    }
-   ],
-   "hint": "Read the story again. Look for the answer.",
-   "explain": "The story tells us: lay another egg.",
-   "base": "e3-lc12",
-   "difficulty": 3
-  },
-  {
    "id": "xe-pk3-01-e",
    "sub_skill": "phonics",
    "level": 3,
@@ -5752,6 +4955,600 @@
    "hint": "Listen again, then look at each one.",
    "explain": "It is ug.",
    "base": "xe-pk3-07",
+   "difficulty": 3
+  },
+  {
+   "id": "fs-croc-1-e",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Who wants to cross the river?",
+   "tts_text": "Who wants to cross the river?",
+   "choices": [
+    {
+     "id": "the-monkey",
+     "label": "the monkey"
+    },
+    {
+     "id": "the-crocodile",
+     "label": "the crocodile"
+    }
+   ],
+   "answer": "the-monkey",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: A monkey wants to cross the river.",
+   "base": "fs-croc-1",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-croc-1-h",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Who wants to cross the river?",
+   "tts_text": "Who wants to cross the river?",
+   "choices": [
+    {
+     "id": "the-monkey",
+     "label": "the monkey"
+    },
+    {
+     "id": "the-turtle",
+     "label": "the turtle"
+    },
+    {
+     "id": "the-crocodile",
+     "label": "the crocodile"
+    },
+    {
+     "id": "the-monkey-s-liver",
+     "label": "the monkey's liver"
+    }
+   ],
+   "answer": "the-monkey",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: A monkey wants to cross the river.",
+   "base": "fs-croc-1",
+   "difficulty": 3
+  },
+  {
+   "id": "fs-croc-2-e",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Who does the monkey ask for help?",
+   "tts_text": "Who does the monkey ask for help?",
+   "choices": [
+    {
+     "id": "a-bird",
+     "label": "a bird"
+    },
+    {
+     "id": "the-crocodile",
+     "label": "the crocodile"
+    }
+   ],
+   "answer": "the-crocodile",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: He asks a crocodile for help.",
+   "base": "fs-croc-2",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-croc-2-h",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Who does the monkey ask for help?",
+   "tts_text": "Who does the monkey ask for help?",
+   "choices": [
+    {
+     "id": "the-turtle",
+     "label": "the turtle"
+    },
+    {
+     "id": "the-crocodile",
+     "label": "the crocodile"
+    },
+    {
+     "id": "a-carabao",
+     "label": "a carabao"
+    },
+    {
+     "id": "a-bird",
+     "label": "a bird"
+    }
+   ],
+   "answer": "the-crocodile",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: He asks a crocodile for help.",
+   "base": "fs-croc-2",
+   "difficulty": 3
+  },
+  {
+   "id": "fs-croc-3-e",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Where does the monkey sit?",
+   "tts_text": "Where does the monkey sit?",
+   "choices": [
+    {
+     "id": "on-a-boat",
+     "label": "on a boat"
+    },
+    {
+     "id": "on-the-crocodile-s-back",
+     "label": "on the crocodile's back"
+    }
+   ],
+   "answer": "on-the-crocodile-s-back",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"Sit on my back,\" says the crocodile.",
+   "base": "fs-croc-3",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-croc-3-h",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Where does the monkey sit?",
+   "tts_text": "Where does the monkey sit?",
+   "choices": [
+    {
+     "id": "on-the-macopa-tree",
+     "label": "on the macopa tree"
+    },
+    {
+     "id": "on-a-boat",
+     "label": "on a boat"
+    },
+    {
+     "id": "on-the-crocodile-s-back",
+     "label": "on the crocodile's back"
+    },
+    {
+     "id": "on-a-log",
+     "label": "on a log"
+    }
+   ],
+   "answer": "on-the-crocodile-s-back",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"Sit on my back,\" says the crocodile.",
+   "base": "fs-croc-3",
+   "difficulty": 3
+  },
+  {
+   "id": "fs-croc-4-e",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "What does the crocodile want to eat?",
+   "tts_text": "What does the crocodile want to eat?",
+   "choices": [
+    {
+     "id": "the-monkey-s-liver",
+     "label": "the monkey's liver"
+    },
+    {
+     "id": "fish",
+     "label": "fish"
+    }
+   ],
+   "answer": "the-monkey-s-liver",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"I will eat your liver!\"",
+   "base": "fs-croc-4",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-croc-4-h",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "What does the crocodile want to eat?",
+   "tts_text": "What does the crocodile want to eat?",
+   "choices": [
+    {
+     "id": "macopa-fruit",
+     "label": "macopa fruit"
+    },
+    {
+     "id": "the-monkey-s-liver",
+     "label": "the monkey's liver"
+    },
+    {
+     "id": "the-turtle",
+     "label": "the turtle"
+    },
+    {
+     "id": "fish",
+     "label": "fish"
+    }
+   ],
+   "answer": "the-monkey-s-liver",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"I will eat your liver!\"",
+   "base": "fs-croc-4",
+   "difficulty": 3
+  },
+  {
+   "id": "fs-croc-5-e",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Where does the monkey say his liver is?",
+   "tts_text": "Where does the monkey say his liver is?",
+   "choices": [
+    {
+     "id": "on-the-macopa-tree",
+     "label": "on the macopa tree"
+    },
+    {
+     "id": "in-his-house",
+     "label": "in his house"
+    }
+   ],
+   "answer": "on-the-macopa-tree",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"I left it on the macopa tree.\"",
+   "base": "fs-croc-5",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-croc-5-h",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Where does the monkey say his liver is?",
+   "tts_text": "Where does the monkey say his liver is?",
+   "choices": [
+    {
+     "id": "in-the-river",
+     "label": "in the river"
+    },
+    {
+     "id": "on-a-log",
+     "label": "on a log"
+    },
+    {
+     "id": "on-the-macopa-tree",
+     "label": "on the macopa tree"
+    },
+    {
+     "id": "in-his-house",
+     "label": "in his house"
+    }
+   ],
+   "answer": "on-the-macopa-tree",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"I left it on the macopa tree.\"",
+   "base": "fs-croc-5",
+   "difficulty": 3
+  },
+  {
+   "id": "fs-croc-6-e",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2f",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Why do they go back?",
+   "tts_text": "Why do they go back?",
+   "choices": [
+    {
+     "id": "it-starts-to-rain",
+     "label": "It starts to rain."
+    },
+    {
+     "id": "the-monkey-says-his-liver-is-on-the-tree",
+     "label": "The monkey says his liver is on the tree."
+    }
+   ],
+   "answer": "the-monkey-says-his-liver-is-on-the-tree",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"I left it on the macopa tree. Let us go back.\"",
+   "base": "fs-croc-6",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-croc-6-h",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2f",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Why do they go back?",
+   "tts_text": "Why do they go back?",
+   "choices": [
+    {
+     "id": "it-starts-to-rain",
+     "label": "It starts to rain."
+    },
+    {
+     "id": "the-turtle",
+     "label": "the turtle"
+    },
+    {
+     "id": "the-crocodile-is-tired",
+     "label": "The crocodile is tired."
+    },
+    {
+     "id": "the-monkey-says-his-liver-is-on-the-tree",
+     "label": "The monkey says his liver is on the tree."
+    }
+   ],
+   "answer": "the-monkey-says-his-liver-is-on-the-tree",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"I left it on the macopa tree. Let us go back.\"",
+   "base": "fs-croc-6",
+   "difficulty": 3
+  },
+  {
+   "id": "fs-croc-7-e",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2d",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "What does the monkey do on land?",
+   "tts_text": "What does the monkey do on land?",
+   "choices": [
+    {
+     "id": "he-runs-up-the-tree",
+     "label": "He runs up the tree."
+    },
+    {
+     "id": "he-goes-to-sleep",
+     "label": "He goes to sleep."
+    }
+   ],
+   "answer": "he-runs-up-the-tree",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: Back on land, he runs up the tree.",
+   "base": "fs-croc-7",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-croc-7-h",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2d",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "What does the monkey do on land?",
+   "tts_text": "What does the monkey do on land?",
+   "choices": [
+    {
+     "id": "the-monkey-says-his-liver-is-on-the-tree",
+     "label": "The monkey says his liver is on the tree."
+    },
+    {
+     "id": "he-jumps-in-the-river",
+     "label": "He jumps in the river."
+    },
+    {
+     "id": "he-goes-to-sleep",
+     "label": "He goes to sleep."
+    },
+    {
+     "id": "he-runs-up-the-tree",
+     "label": "He runs up the tree."
+    }
+   ],
+   "answer": "he-runs-up-the-tree",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: Back on land, he runs up the tree.",
+   "base": "fs-croc-7",
+   "difficulty": 3
+  },
+  {
+   "id": "fs-croc-8-e",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Who says, \"I am a fool\"?",
+   "tts_text": "Who says, \"I am a fool\"?",
+   "choices": [
+    {
+     "id": "the-crocodile",
+     "label": "the crocodile"
+    },
+    {
+     "id": "a-bird",
+     "label": "a bird"
+    }
+   ],
+   "answer": "the-crocodile",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"I am a fool,\" says the crocodile.",
+   "base": "fs-croc-8",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-croc-8-h",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2a",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "Who says, \"I am a fool\"?",
+   "tts_text": "Who says, \"I am a fool\"?",
+   "choices": [
+    {
+     "id": "the-crocodile",
+     "label": "the crocodile"
+    },
+    {
+     "id": "a-bird",
+     "label": "a bird"
+    },
+    {
+     "id": "the-turtle",
+     "label": "the turtle"
+    },
+    {
+     "id": "the-monkey",
+     "label": "the monkey"
+    }
+   ],
+   "answer": "the-crocodile",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"I am a fool,\" says the crocodile.",
+   "base": "fs-croc-8",
+   "difficulty": 3
+  },
+  {
+   "id": "fs-croc-9-e",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2d",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "What kind of animal is the monkey?",
+   "tts_text": "What kind of animal is the monkey?",
+   "choices": [
+    {
+     "id": "lazy",
+     "label": "lazy"
+    },
+    {
+     "id": "clever",
+     "label": "clever"
+    }
+   ],
+   "answer": "clever",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"I left it on the macopa tree. Let us go back.\" Back on land, he runs up the tree.",
+   "base": "fs-croc-9",
+   "difficulty": 1
+  },
+  {
+   "id": "fs-croc-9-h",
+   "sub_skill": "literal_comprehension",
+   "level": 3,
+   "competency": "RL1CAT-I-2d",
+   "language": "en-placeholder",
+   "task_type": "tap_choice",
+   "passage": "fs-croc",
+   "prompt": "What kind of animal is the monkey?",
+   "tts_text": "What kind of animal is the monkey?",
+   "choices": [
+    {
+     "id": "in-the-river",
+     "label": "in the river"
+    },
+    {
+     "id": "lazy",
+     "label": "lazy"
+    },
+    {
+     "id": "clever",
+     "label": "clever"
+    },
+    {
+     "id": "sleepy",
+     "label": "sleepy"
+    }
+   ],
+   "answer": "clever",
+   "recovery": false,
+   "tier": 1,
+   "variant": "what_next",
+   "hint": "Read the story again. Look for the answer.",
+   "explain": "The story says: \"I left it on the macopa tree. Let us go back.\" Back on land, he runs up the tree.",
+   "base": "fs-croc-9",
    "difficulty": 3
   }
  ]

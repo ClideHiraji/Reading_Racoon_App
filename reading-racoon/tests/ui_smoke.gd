@@ -22,6 +22,47 @@ func _frames(n: int = 3) -> void:
 		await process_frame
 
 
+## Waits until `cond` holds, `max_s` seconds at most: the lesson moves on only after Racoon stops talking,
+## so how long depends on the recorded clips, not a fixed time.
+## The book button opens the story again over the question: quiet until PLAY, PLAY/STOP toggles,
+## CLOSE stays on screen and stops any voice at once, so nothing talks over the choices.
+func _check_story_peek(lesson: Node) -> void:
+	var voice = root.get_node("Speech")
+	lesson.get_node("%StoryButton").pressed.emit()
+	await _frames(3)
+	var peek: Control = lesson._peek
+	check(peek != null and peek.is_visible_in_tree(), "the book button opens the story")
+	if peek == null:
+		return
+	var page: StoryPage = peek.find_children("*", "", true, false).filter(func(n): return n is StoryPage)[0]
+	check(not page._text.playing() and not voice.speaking(), "a story opened again stays quiet until PLAY")
+	var play: ChunkyButton = page.find_child("PlayButton", true, false)
+	check(play.text == "PLAY", "the story has a PLAY button")
+	play.pressed.emit()
+	await _frames()
+	check(page._text.playing() and play.text == "STOP", "PLAY reads it and turns into STOP")
+	play.pressed.emit()
+	await _frames()
+	check(not page._text.playing() and play.text == "PLAY", "STOP stops the reading")
+	var close: ChunkyButton = null
+	for b in page.find_children("*", "", true, false):
+		if b is ChunkyButton and b.text == "CLOSE":
+			close = b
+	var screen: Rect2 = lesson.get_viewport_rect()
+	check(close != null and screen.encloses(close.get_global_rect()), "CLOSE is on screen even for a long story")
+	voice.say("Great job!")   # a recorded line playing when the child closes it
+	close.pressed.emit()
+	await _frames(3)
+	check(lesson._peek == null and not voice.speaking(), "closing the story stops the voice at once")
+
+
+func _until(cond: Callable, max_s: float) -> void:
+	var t := 0.0
+	while not cond.call() and t < max_s:
+		await create_timer(0.1).timeout
+		t += 0.1
+
+
 ## The open card's way out (Screen.back's "back_cancel"), or null when no card is open.
 func _top_cancel() -> BaseButton:
 	var found: BaseButton = null
@@ -40,6 +81,11 @@ func _run() -> void:
 	await _frames(8)
 	# Before the pre-test is finished: no story and no button to watch it; the map waits with the test card.
 	check(current_scene.name == "LearningPath" and gs.pending_stories().is_empty(), "no story before the pre-test")
+	var sfx := root.get_node("Sfx")
+	check(sfx.track == "map", "the map plays its music")
+	check(sfx.SOUNDS.all(func(n): return not sfx._streams[n].is_empty()) and sfx._streams["step_grass"].size() == 4,
+			"every sound has its file (footsteps: four each)")
+	check(sfx.ambience == "", "no world sounds outside a lesson")
 	check(current_scene.find_child("PreTestCard", true, false) != null, "the pre-test card waits on the map")
 	check(current_scene.find_child("StoryButton", true, false) == null, "no story button before the pre-test")
 	gs.story.seen = ["opening"]   # even a child who saw it before can't replay it yet
@@ -54,6 +100,7 @@ func _run() -> void:
 	check(current_scene.name == "StoryBook", "the opening story comes first after the pre-test")
 	var book := current_scene
 	check(book._pages.size() == 6 and book._bubble != null, "the opening has its 6 pages")
+	check(sfx.track == "story", "a story plays the story music")
 	for i in 6:
 		book._turn()
 		await _frames(2)
@@ -81,6 +128,8 @@ func _run() -> void:
 	await _frames(5)
 	var lesson := current_scene
 	check(lesson.name == "Lesson", "lesson opens")
+	check(sfx.track == "river", "a World 1 lesson plays the river music")
+	check(sfx.ambience == "meadow", "and the meadow's birds (Feed the Buddy walks the meadow)")
 	var model_before: Dictionary = gs.model.to_dict()
 	var queued_before: int = gs.store.read_queue().size()
 
@@ -103,7 +152,7 @@ func _run() -> void:
 	check(lesson.get_node("%SheetDetail").text == HintText.explain(first_item), "with the explanation")
 	check(not lesson.get_node("%ContinueButton").visible, "no CONTINUE button")
 	check(lesson.session.hearts.hearts == 1, "a second heart goes")
-	await create_timer(6.5).timeout
+	await _until(func(): return not lesson.sheet.visible and lesson._item != first_item, 15.0)
 	check(not lesson.sheet.visible and lesson._item != first_item, "on to the next question by itself")
 	# A right answer: a short word from Racoon, no heart back, and on by itself.
 	var second_item: Dictionary = lesson._item
@@ -113,7 +162,7 @@ func _run() -> void:
 	lesson._task.answered.emit(str(second_item.answer), 800)
 	await _frames()
 	check(not lesson.sheet.visible and lesson.session.hearts.hearts == 1, "right: no sheet, no heart back")
-	await create_timer(1.6).timeout
+	await _until(func(): return lesson._item != second_item, 10.0)   # after Racoon's praise ends
 	check(lesson._item != second_item, "and the next question comes by itself")
 	check(gs.model.to_dict() == model_before and gs.store.read_queue().size() == queued_before,
 			"nothing is saved while the lesson runs")
@@ -167,6 +216,16 @@ func _run() -> void:
 		current_scene.get_node("%GoButton").pressed.emit()   # a Level Up shows the new world first
 		await _frames(5)
 	check(current_scene.name == "LearningPath", "back on the path")
+	# The chest's coins card: wide enough that its line doesn't stack word by word, and on screen.
+	current_scene._coins_popup(25)
+	await _frames(20)   # its pop-in tween settles
+	var chest: Control = current_scene.find_child("ChestCard", true, false)
+	var chest_label: Label = chest.find_children("*", "Label", true, false)[0]
+	check(chest.size.x >= 400.0 and chest_label.get_line_count() <= 2
+			and current_scene.get_viewport_rect().encloses(chest.get_global_rect()),
+			"the chest card reads on one or two lines, on screen (%s, %d lines)" % [chest.size, chest_label.get_line_count()])
+	chest.get_parent().get_parent().queue_free()
+	await _frames()
 
 	# Level 3: story pages and the new task types run through the real scenes.
 	gs.lesson_seed = 7   # repeatable picks
@@ -176,6 +235,7 @@ func _run() -> void:
 		gs.start_lesson(3, node, false)
 		await _frames(5)
 		lesson = current_scene
+		check(sfx.track == "village" and sfx.ambience == "village", "a World 3 lesson plays the village music and chickens")
 		for i in 40:
 			if current_scene != lesson:
 				break
@@ -186,12 +246,38 @@ func _run() -> void:
 				await _frames(3)
 				continue
 			seen[lesson._item.task_type] = true
+			if lesson._item.has("passage") and not seen.has("peek"):
+				seen["peek"] = true
+				await _check_story_peek(lesson)
 			t.answered.emit(str(lesson._item.answer), 900)
 			await _frames(2)
 			lesson._on_continue()
 			await _frames(4)
 		check(current_scene.name == "LessonComplete", "level 3 lesson %d completes" % node)
 	check(seen.has("story"), "a story page was shown (%s)" % str(seen.keys()))
+	check(seen.has("peek"), "the story was opened again from the book button")
+	# Story Shuffle (World 4): its one tale first, then slots tagged 1 FIRST ... LAST.
+	gs.model.highest_unlocked = 4
+	gs.start_lesson(4, GameStyles.WORLD_LESSONS[4].find("story_shuffle"), false)
+	await _frames(5)
+	lesson = current_scene
+	check(lesson._task is StoryPage, "Story Shuffle shows its story first")
+	var tale := str(lesson._item.get("passage", ""))
+	lesson._task.done.emit()
+	await _frames(3)
+	var tags: Array = lesson._task.find_children("Cue", "PanelContainer", true, false)
+	var words: Array = tags.map(func(c): return (c.get_child(0) as Label).text.split("
+")[1])
+	check(tags.size() == lesson._item.tiles.size() and words[0] in ["FIRST", "UNA"] and words[-1] in ["LAST", "HULI"],
+			"each Story Shuffle slot has its cue (%s)" % str(words))
+	for i in 3:
+		lesson._task.answered.emit(str(lesson._item.answer), 900)
+		await _frames(2)
+		lesson._on_continue()
+		await _frames(4)
+		check(lesson._item.get("passage", "") == tale, "every Story Shuffle question is about the same tale")
+	lesson._leave()
+	await _frames(5)
 	check(seen.has("order_tiles") or seen.has("spin_words"),
 			"a new task type was played (%s)" % str(seen.keys()))
 	gs.lesson_seed = -1
@@ -280,6 +366,8 @@ func _run() -> void:
 	current_scene.get_node("%ContinueButton").pressed.emit()
 	await _frames(5)
 	check(current_scene.name == "Hub", "the home hub opens after the test (D-015)")
+	await _frames(2)
+	check(sfx.track == "home" and sfx.ambience == "", "Home plays its music, and the lesson's world sounds stop")
 
 	# Home, with the Play picker folded in (D-022).
 	var hub := current_scene
@@ -355,7 +443,7 @@ func _run() -> void:
 
 	# Practice, Library, Watch & Listen and the collections (D-017).
 	gs.reset_progress()
-	gs.assessments = {"pre": {"total": 20}}
+	gs.assessments = {"pre": {"total": 20, "track": "bridge"}}
 	gs.model.highest_unlocked = 3
 	var coins := int(gs.wallet.coins)
 	gs.open_section("practice")
@@ -408,17 +496,48 @@ func _run() -> void:
 		pr._task.answered.emit(str(pr._items[pr._i].answer), 500)
 		await create_timer(1.7).timeout
 	check(pr._right == pr._items.size(), "lesson tasks work in practice")
+	# The ear beside the question replays only the word to listen to, never the whole question.
+	var speech := root.get_node("Speech")
+	var hear_item := {"audio": {"kind": "word", "value": "apple"}, "language": "en-placeholder",
+			"tts_text": "apple. Tap its picture."}
+	var ear := ChoiceStyle.hear_button(hear_item)
+	check(ear != null and ear.tooltip_text == "Hear the word", "a question with a word to hear gets an ear button")
+	if ear:
+		ear.pressed.emit()
+		var playing: String = speech._now.get("stream", Resource.new()).resource_path.get_file()
+		check(playing == speech.clip_key(speech.buddy, "en", "apple") + ".mp3", "the ear says just the word (%s)" % playing)
+		ear.free()
+	check(ChoiceStyle.hear_button({"prompt": "Tap it."}) == null, "no word to hear, no ear")
+	var with_card := Control.new()
+	with_card.add_child(ChoiceStyle.speaker_card("apple", "en"))
+	check(ChoiceStyle.hear_button(hear_item, with_card) == null, "no second ear when the task shows its own Hear it card")
+	with_card.free()
+	speech.new_question()
 	check(int(gs.practice.get("syllable_train", [0])[0]) == 3, "a level all right keeps 3 stars")
 	check(PracticePool.level_open(gs.practice.syllable_train, 2), "finishing level 1 opens level 2")
 	check(gs.model.highest_unlocked == 3, "practice never changes the level (no BKT)")
 
+	# The app ships no books or songs: with nothing from the teacher, both screens say so.
+	check(gs.media.books.is_empty() and gs.media.watch.is_empty(), "no built-in books or songs")
 	gs.open_section("library")
 	await _frames(5)
 	var lib := current_scene
-	check(lib.name == "Library" and lib._grid.get_child_count() >= 8, "the Library shows its books")
+	check(lib.name == "Library" and lib._grid.get_child_count() == 1 and lib._grid.get_child(0) is Label
+			and lib._grid.get_child(0).size.x >= lib._grid.size.x - 1.0, "an empty Library shows one message across")
+	gs.open_section("watch")
+	await _frames(5)
+	check(current_scene.name == "Watch" and current_scene._list.get_child(0) is Label, "an empty Watch & Listen says so")
+	# From here on, sample books and songs stand in for teacher uploads.
+	var sample: Dictionary = JSON.parse_string(FileAccess.get_file_as_string("res://tests/fixtures/media.json"))
+	gs.media.books = sample.books
+	gs.media.watch = sample.items
+	gs.open_section("library")
+	await _frames(5)
+	lib = current_scene
+	check(lib.name == "Library" and lib._grid.get_child_count() == 3, "the Library shows its books")
 	lib._pick_lang("bis")
 	await _frames(3)
-	check(lib._grid.get_child_count() == 2, "the Bisaya filter shows the Bisaya books")
+	check(lib._grid.get_child_count() == 1, "the Bisaya filter shows the Bisaya book")
 	gs.open_book = "racoon-boat"
 	change_scene_to_file("res://scenes/library/reader.tscn")
 	await _frames(6)
@@ -439,9 +558,43 @@ func _run() -> void:
 	check(gs.collection.words.has("boat"), "the book's words land in My Word Book")
 	check(gs.collection.count("books") == 1, "a books sticker")
 
+	# A book made from a PDF: each page is one picture, and this teacher added no questions.
+	DirAccess.make_dir_recursive_absolute("user://content")
+	var pdf_pages := []
+	for i in 3:
+		var img := Image.create(300, 400, false, Image.FORMAT_RGB8)
+		img.fill(Color(0.9, 0.8 - i * 0.2, 0.3))
+		var path := "user://content/pdf-page-%d.png" % i
+		img.save_png(path)
+		pdf_pages.append({"text": "Page %d" % (i + 1), "image": path})
+	gs.media.books.append({"id": "pdf-book", "title": "A PDF book", "language": "fil", "level": "easy",
+			"full_pages": true, "pages": pdf_pages, "questions": [], "credit": "Test, CC BY 4.0"})
+	gs.open_book = "pdf-book"
+	change_scene_to_file("res://scenes/library/reader.tscn")
+	await _frames(6)
+	rd = current_scene
+	check(rd._full and rd._spreads.size() == (2 if Kit.landscape() else 3),
+			"a PDF book shows whole pages: one at a time on a phone, the cover then two on a laptop")
+	check(rd._pages_view._book.get_child_count() == 1 and rd._pages_view._book.get_child(0) is TextureRect
+			and rd._pages_view._book.get_child(0).custom_minimum_size.y > 100, "the cover is the first page's picture")
+	rd._pages_view.zoom_by(0.5)
+	check(is_equal_approx(rd._pages_view._book.scale.x, 1.5), "the zoom button makes the page bigger")
+	rd._pages_view.swiped.emit(1)
+	await _frames(2)
+	check(rd._page == 1 and rd._pages_view.zoom == 1.0, "a swipe turns the page and zooms back out")
+	if Kit.landscape():
+		check(rd._pages_view._book.get_child_count() == 3, "two pages side by side, with the fold between")
+	for i in rd._spreads.size() - 1:   # from the second spread to past the last
+		rd._turn(1)
+		await _frames(2)
+	check(not rd._controls.visible and gs.collection.is_finished("pdf-book"), "no questions: the book ends with its reward")
+	for i in 3:
+		DirAccess.remove_absolute("user://content/pdf-page-%d.png" % i)
+	gs.media.books = gs.media.books.filter(func(b): return b.id != "pdf-book")
+
 	gs.open_section("watch")
 	await _frames(5)
-	check(current_scene.name == "Watch" and current_scene._list.get_child_count() >= 6, "Watch & Listen lists songs")
+	check(current_scene.name == "Watch" and current_scene._list.get_child_count() == 2, "Watch & Listen lists songs")
 	# Every chip's cards, and the "Nothing here yet" message, fill their grid column.
 	# The empty Videos message was once 1 px wide, one letter per line: an
 	# autowrapped label in a grid cell asks for no width (NFR-02). Bundled videos
@@ -449,7 +602,8 @@ func _run() -> void:
 	var wl := current_scene
 	var all_media: Array = gs.media.watch
 	gs.media.watch = all_media.filter(func(m): return m.kind != "video")
-	for chip_name in ["Videos", "Songs", "Stories", "All"]:
+	check(wl._chips.get_children().map(func(b): return b.text) == ["All", "Videos"], "only the All and Videos tabs")
+	for chip_name in ["Videos", "All"]:
 		var chip: Button = wl._chips.get_children().filter(func(b): return b.text == chip_name)[0]
 		chip.pressed.emit()
 		await _frames(5)
@@ -626,6 +780,29 @@ func _run() -> void:
 	gs.buddy = {}
 	gs.load_profile()
 	check(gs.buddy.who == "rina" and gs.buddy.lang == "bis", "the buddy and language come back with the profile")
+	# The picked language picks the questions: English = the English track, Filipino or Bisaya = the bridge
+	# track, also when changed later in Settings; after the pre-test the track waits for the post-test.
+	var had_assess: Dictionary = gs.assessments.duplicate(true)
+	gs.assessments = {}
+	gs.set_buddy("rina", "en")
+	check(gs.track == "english" and gs.bank.track == "english" and gs.bank.items.all(
+			func(it): return str(it.language).begins_with("en")), "English picks all-English questions")
+	gs.set_buddy("rina", "fil")
+	check(gs.track == "bridge" and gs.bank.track == "bridge", "Filipino picks the bridge track")
+	gs.set_buddy("rina", "en")
+	gs.set_buddy("rina", "bis")
+	check(gs.track == "bridge", "Bisaya picks the bridge track")
+	gs.assessments = {"pre": {"total": 0, "scores": {}}}   # the dev menu's skip: no track, the pick still decides
+	gs.set_buddy("rina", "en")
+	check(gs.track == "english", "a skipped pre-test leaves the pick free")
+	gs.assessments = {"pre": {"total": 20, "track": "bridge"}}
+	gs.set_buddy("rina", "en")
+	check(gs.track == "bridge" and gs.talk_language() == "en", "after the pre-test only the talk changes")
+	gs.assessments["post"] = {"total": 20}
+	gs.set_buddy("rina", "en")
+	check(gs.track == "english", "after the post-test the track follows again")
+	gs.set_buddy("rina", "bis")   # back on the bridge track for the checks below
+	gs.assessments = had_assess
 	gs.set_buddy(str(had_buddy.get("who", "roco")), str(had_buddy.get("lang", "en")))
 	check(root.get_node("Speech").buddy == gs.buddy_id(), "the voice follows the buddy back")
 
@@ -664,9 +841,21 @@ func _run() -> void:
 	voice.say("Zebras eat purple clouds.")
 	check(not voice.speaking(), "an unrecorded line is silent and stops the line before it")
 	check(not voice.say_tracked("Zebras eat purple clouds.", "en"), "an unrecorded read-along paces itself")
+	# Music and sounds sit under the voice: while a line plays, the Music bus drops, then comes back.
+	var music_bus := AudioServer.get_bus_index("Music")
+	var had_music: int = sfx.music_volume
+	sfx.music_volume = 80   # 0 dB when nothing is talking (the laptop's own Settings may differ)
+	check(music_bus > 0 and AudioServer.get_bus_index("SFX") > 0 and AudioServer.get_bus_index("Ambience") > 0
+			and voice._player.bus == &"Voice",
+			"the voice, music and sounds have their own buses")
 	voice.say("Great job!")
+	await create_timer(0.4).timeout
+	check(AudioServer.get_bus_volume_db(music_bus) < -10.0, "music ducks while Racoon talks")
 	voice.cut()
 	check(not voice.speaking(), "cut stops a recorded line at once")
+	await create_timer(2.5).timeout
+	check(AudioServer.get_bus_volume_db(music_bus) > -1.0, "and comes back up after the line")
+	sfx.music_volume = had_music
 	check(not ProjectSettings.get_setting("audio/general/text_to_speech", false), "the device voice is off")
 	gs.set_buddy("rina", "en")
 	check(voice.buddy == "rina", "the recorded voice follows the buddy")
@@ -695,6 +884,8 @@ func _run() -> void:
 	check(texts.has("Loud") and texts.has("Off") and texts.has("Sign out") and texts.has("Close game")
 			and texts.has("Buddy and language"), "Settings has the volumes, buddy, sign out and close")
 	check(texts.has("High") and texts.has("Low") and texts.has("30") and texts.has("60"), "and graphics and frame rate")
+	check(current_scene.find_children("*", "Label", true, false).any(func(l): return l.text == "Music"),
+			"and a Music volume")
 	SettingsCard.graphics(self, "low")
 	check(root.content_scale_mode == Window.CONTENT_SCALE_MODE_VIEWPORT and not Smooth.enabled,
 			"Low graphics draws at the base size, without smoothed edges")

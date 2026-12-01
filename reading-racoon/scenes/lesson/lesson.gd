@@ -148,17 +148,65 @@ func _enter_scene(scene_name: String) -> void:
 		$Margin/VBox/CompanionRow.hide()
 	sheet.z_index = 2   # River Hop draws Racoon over the rocks (z 1): the answer card and the dialogs stay on top
 	%Overlay.z_index = 2
-	if str(session.get("style")) == "river_hop":
-		raccoon.z_index = 1   # he stands on the rocks, so he is in front of them (the rocks are in the task)
+	if str(session.get("style")) == "river_hop" or stage.on_path():
+		raccoon.z_index = 1   # he stands on the rocks (or the path) in front of them (the rocks, the rail are in the task)
 	stage.stand(_home_x())
 	_queue_bubble()
 	for n: Control in [stage, raccoon, bubble]:
 		n.item_rect_changed.connect(_queue_bubble)
+	if stage.on_path():
+		%TaskHolder.resized.connect(_fit_path)
 
 
-## Where Racoon stands in the scene when the style doesn't place him.
+## Where Racoon stands in the scene when the style doesn't place him (on the path: his canvas spot).
 func _home_x() -> float:
+	if stage.on_path():
+		var r: Vector2 = SceneStage.PATH_RACOON["laptop" if Kit.landscape() else "phone"]
+		return (r.x + r.y / 2.0) * stage.art_scale()
 	return stage.size.x * (0.13 if Kit.landscape() else 0.17)
+
+
+## On the grove path (World 2) the task stands on the soil path right of Racoon, placed like the canvas (its
+## numbers are the art's pixels). Laptop Magic Wand and Letter Jumble: Racoon and the found thing side by side,
+## the pair in the middle. Sound Boxes: the check button hangs below the path (phone: the column right of his
+## bubble). The train station places itself. A phone draws things up to 1.3x to use its tall screen.
+## Debug by hand: print(%TaskHolder.area) to see where the task stands.
+func _fit_path() -> void:
+	if stage == null or _task == null or not stage.on_path():
+		return
+	var holder: FitBox = %TaskHolder
+	var land := Kit.landscape()
+	var k := stage.art_scale()
+	var r: Vector2 = SceneStage.PATH_RACOON["laptop" if land else "phone"]
+	var style := str(session.get("style"))
+	stage.stand(_home_x())
+	if _task.get("_field") != null:   # the train station
+		holder.area = Rect2()
+		return
+	var to_holder := func(x: float, y: float) -> Vector2:
+		return holder.get_global_transform().affine_inverse() * (stage.get_global_transform() * (Vector2(x, y) * k))
+	var x0 := r.x + r.y + 30.0
+	var x1 := stage.size.x / k - (40.0 if land else 22.0)
+	var y0 := (stage.get_global_transform().affine_inverse() * holder.global_position).y / k
+	var y1: float = SceneStage.FEET[stage.scene + ("_laptop" if land else "_phone")] * stage.size.y / k + 4.0
+	var pair := land and style in ["magic_wand", "jumble"] and GameStyles.shows(style, _item)
+	if pair:   # the found thing sits on the soil strip
+		y0 = 425.0
+		y1 = 655.0
+	elif style == "sound_boxes":
+		y1 = 705.0 if land else 1262.0
+		if not land:
+			x0 = r.x + 420.0 + 24.0
+	holder.grow = 1.0 if land else 1.3
+	var a := Rect2(to_holder.call(x0, y0), to_holder.call(x1, y1) - to_holder.call(x0, y0))
+	if pair:
+		var need := _task.get_combined_minimum_size()
+		var w := need.x * minf(1.0, minf(a.size.x / need.x, a.size.y / need.y))
+		var rx := (stage.size.x - (r.y + 30.0) * k - w) / 2.0   # Racoon's left edge, stage pixels
+		stage.stand(rx + r.y / 2.0 * k)
+		a.position.x = (to_holder.call((rx / k) + r.y + 30.0, y0) as Vector2).x
+		a.size.x = w
+	holder.area = a
 
 
 ## In the walking scenes the thing to hear is only the speaker in the question (never written), with a
@@ -204,7 +252,13 @@ func _place_bubble() -> void:
 	var x := clampf(who.get_center().x - 90.0 * k, 22.0, stage.size.x - w - 22.0)
 	bubble.position = Vector2(x, stage.band(3) + 26.0 * k)
 	var style := str(session.get("style"))
-	if style == "river_hop":
+	if stage.on_path():   # under his feet, below the soil path (a narrow one beside the phone's train boxes)
+		var r: Vector2 = SceneStage.PATH_RACOON["laptop" if Kit.landscape() else "phone"]
+		w = (380.0 if Kit.landscape() else (220.0 if style == "syllable_train" else 420.0)) * k
+		bubble.custom_minimum_size = Vector2(w, 0)
+		bubble.size = Vector2(w, 0)
+		bubble.position = Vector2(who.get_center().x - r.y / 2.0 * k, minf(who.end.y + 22.0 * k, stage.size.y - bubble.size.y - 4.0))
+	elif style == "river_hop":
 		bubble.position.y = minf(who.position.y - 12.0 * k, stage.band(0) - 8.0 * k) - bubble.size.y
 	elif style == "fishing" and Kit.landscape():
 		bubble.position = Vector2(minf(who.end.x + 16.0 * k, stage.size.x - w - 22.0), who.position.y + 20.0 * k)
@@ -246,8 +300,10 @@ func _next() -> void:
 	if not _testing and not session.in_rescue():
 		_update_hearts(session.hearts.hearts)
 	_update_progress()
+	_drop_hear_button()   # the last question's ear; the new one comes with the task (after a story, if any)
 	%SpeakButton.visible = Speech.has_line(_item.get("tts_text", _item.get("prompt", "")), _lang())
-	if stage or str(session.get("style")) == "sound_boxes":   # the thing to hear is the speaker in the question
+	var hear := str(session.get("style")) in ["sound_boxes", "magic_wand", "jumble"]
+	if (stage and not stage.on_path()) or hear:   # the thing to hear is the speaker in the question
 		_point_at_speaker()
 	%StoryButton.visible = _item.has("passage")
 	var pid: String = _item.get("passage", "")
@@ -273,8 +329,11 @@ func _start_task() -> void:
 		var own := _task is SceneStyle
 		if not own:
 			stage.stand(_home_x())
-		%TaskHolder.left = 0.0 if own else maxf(0.0, raccoon.get_global_rect().end.x - %TaskHolder.get_global_rect().position.x + 12.0)
+		%TaskHolder.left = 0.0 if own or stage.on_path() else maxf(0.0, raccoon.get_global_rect().end.x - %TaskHolder.get_global_rect().position.x + 12.0)
 	_task.setup(_item)
+	_add_hear_button()
+	if stage and stage.on_path():
+		_fit_path.call_deferred()
 	_task.answered.connect(_on_answered)
 	%Prompt.text = _item.prompt
 	%StoryButton.visible = _item.has("passage")
@@ -303,14 +362,61 @@ func _after_story() -> void:
 	_start_task()
 
 
+## The book button: the story again over the question, quiet until the child taps PLAY.
+## CLOSE (or Back) stops the reading at once, so it never talks over the choices.
+## The words scroll inside the card, so CLOSE stays on screen for long stories.
+var _peek: Control
+
+
 func _peek_story() -> void:
-	var p: Dictionary = session.bank.passage(_item.get("passage", ""))
-	Speech.say(p.get("text", ""), p.get("language", "en"))
-	_open_overlay("stories", Palette.BLUE, p.get("title", ""), p.get("text", ""), "OK", func(): pass)
+	if _peek:
+		return
+	Speech.cut()   # the question's own reading stops while the story is open
+	_peek = Control.new()
+	_peek.name = "StoryPeek"
+	_peek.z_index = 2
+	_peek.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	add_child(_peek)
+	var dim := ColorRect.new()
+	dim.color = Color(Palette.INK, 0.55)
+	dim.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	_peek.add_child(dim)   # also catches taps, so the choices under it can't be pressed
+	var m := MarginContainer.new()
+	m.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	for side in ["left", "right", "top", "bottom"]:
+		m.add_theme_constant_override("margin_" + side, 40)
+	_peek.add_child(m)
+	Kit.fit_safe(m)
+	var page := StoryPage.new()
+	page.setup(session.bank.passage(_item.get("passage", "")), "CLOSE", false)
+	page.done.connect(_close_peek)
+	m.add_child(page)
+
+
+func _close_peek() -> void:
+	if _peek == null:
+		return
+	Speech.cut()
+	_peek.queue_free()
+	_peek = null
 
 
 func _speak() -> void:
 	Speech.say(_item.get("tts_text", _item.get("prompt", "")), _lang())
+
+
+## The ear beside the speaker replays just the word or sound to listen to (ChoiceStyle.hear_button).
+func _add_hear_button() -> void:
+	_drop_hear_button()
+	var ear := ChoiceStyle.hear_button(_item, _task)
+	if ear:
+		%SpeakButton.add_sibling(ear)
+
+
+func _drop_hear_button() -> void:
+	var old: Node = %SpeakButton.get_parent().get_node_or_null("HearButton")
+	if old:
+		old.free()   # now, not at frame end: the next question's ear takes the same name
 
 
 func _lang() -> String:
@@ -423,10 +529,15 @@ func _on_continue() -> void:
 
 
 ## After Racoon's praise: a walking-scene style walks on now (he speaks first, then walks), before the next
-## question or the end. Other styles have nothing to do here.
+## question or the end. On the grove path every task stays behind as he walks on. Other styles have nothing
+## to do here.
 func _leave_task() -> void:
 	if _task and _task.has_method("leave"):
+		sheet.hide()   # the answer sheet would cover him while he walks
 		await _task.leave()
+	elif _task and stage and stage.on_path():
+		sheet.hide()
+		await stage.walk_past(_task)
 
 
 # --- Racoon's Rescue ------------------------------------------------------------------
@@ -585,6 +696,7 @@ func _on_close() -> void:
 
 
 func _leave() -> void:
+	_close_peek()
 	Speech.stop()
 	_waiting = false
 	_wait_id += 1
@@ -672,7 +784,9 @@ func _open_overlay(icon: String, icon_bg: Color, title: String, text: String, pr
 ## Android Back or Escape: an open card takes its main answer (OK, or KEEP PLAYING
 ## on "Stop now?"); otherwise Back asks before stopping, like ✕.
 func go_back() -> void:
-	if %Overlay.visible:
+	if _peek:
+		_close_peek()
+	elif %Overlay.visible:
 		_close_overlay(_overlay_primary)
 	else:
 		_on_close()

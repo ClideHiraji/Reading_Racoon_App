@@ -276,20 +276,10 @@
         </div>
         <div>
             <h3>Language track</h3>
-            <p class="small muted">Now: {{ \App\Models\Section::TRACKS[$student->languageTrack()] }}.
-                @if ($student->trackFixed()) Fixed until the post-test: {{ $name }} took the pre-test in this track. @endif</p>
-            <form method="POST" action="{{ route('teacher.students.track', $student) }}">
-                @csrf
-                @method('PUT')
-                <label for="student-track" class="small">Track for {{ $name }}</label>
-                <select id="student-track" name="language_track">
-                    <option value="" @selected($student->language_track === null)>The section's</option>
-                    @foreach (\App\Models\Section::TRACKS as $key => $label)
-                        <option value="{{ $key }}" @selected($student->language_track === $key)>{{ $label }}</option>
-                    @endforeach
-                </select>
-                <button class="btn btn-secondary btn-sm" type="submit">Save</button>
-            </form>
+            @php($track = $student->testTrack())
+            <p class="small">{{ $track ? \App\Models\Section::TRACKS[$track] : 'Shows here after the pre-test.' }}
+                @if ($track && $student->trackFixed()) <span class="muted">Fixed until the post-test: {{ $name }} took the pre-test in this track.</span> @endif</p>
+            <p class="small muted">The game sets it from the language {{ $name }} picks for the buddy: English for the English track, Filipino or Bisaya for the Bridge track.</p>
         </div>
         <div>
             <h3>Login code</h3>

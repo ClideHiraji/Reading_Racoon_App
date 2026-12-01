@@ -40,21 +40,6 @@
             </details>
         @endif
         <a class="btn btn-secondary" href="{{ route('teacher.schedule.edit', $section) }}">Play schedule</a>
-        <details class="menu">
-            <summary class="btn btn-secondary">Language: {{ $section->language_track === 'english' ? 'English' : 'Bridge' }}</summary>
-            <form class="menu-list" method="POST" action="{{ route('teacher.sections.track', $section) }}" style="padding: var(--s3);">
-                @csrf
-                @method('PUT')
-                <label for="section-track" class="small">The game's language for this section</label>
-                <select id="section-track" name="language_track">
-                    @foreach (\App\Models\Section::TRACKS as $key => $label)
-                        <option value="{{ $key }}" @selected($section->language_track === $key)>{{ $label }}</option>
-                    @endforeach
-                </select>
-                <p class="small muted">Learners who already took the pre-test keep their track until the post-test.</p>
-                <button class="btn btn-sm" type="submit">Save</button>
-            </form>
-        </details>
         <a class="btn" href="#add-learners" data-open="add-learners">Add learners</a>
     </div>
 </div>
@@ -80,7 +65,7 @@
 @endif
 
 @if ($count > 0)
-<nav class="local-nav" aria-label="On this page">
+<nav class="local-nav" aria-label="On this page" data-tabs>
     <ul>
         <li><a href="#needs-help">Needs <span class="wide-only">your </span>help <span class="count" data-sync="nav-need">{{ $needCount }}</span></a></li>
         <li><a href="#progress"><span class="wide-only">Class progress</span><span class="phone-only">Progress</span></a></li>
@@ -89,7 +74,7 @@
 </nav>
 
 {{-- 1. Who needs help today: one row per child, most urgent first; then the flags that look better, to check and close. --}}
-<section id="needs-help" class="panel" aria-labelledby="needs-title">
+<section id="needs-help" class="panel tab-panel" aria-labelledby="needs-title">
     <div class="panel-head">
         <div>
             <h2 id="needs-title">Needs your help <span class="muted" data-sync="need-title">({{ $needCount }})</span></h2>
@@ -162,7 +147,7 @@
 </section>
 
 {{-- 2. Class progress: the class on the reading map, then each sub-skill. --}}
-<section id="progress" class="panel" aria-labelledby="progress-title">
+<section id="progress" class="panel tab-panel" aria-labelledby="progress-title">
     <div class="panel-head">
         <h2 id="progress-title">Class progress</h2>
     </div>
@@ -251,7 +236,7 @@
 @endif
 
 {{-- 3. Learners: filter, sort, open one. --}}
-<section id="learners" class="panel" aria-labelledby="roster-title">
+<section id="learners" class="panel tab-panel" aria-labelledby="roster-title">
     <div class="panel-head">
         <div>
             <h2 id="roster-title">Learners</h2>
@@ -359,12 +344,12 @@
                         data-help-skills="{{ ($byState['help'] ?? collect())->join(' ') }}">
                         <td data-label="" class="learner-cell">
                             <a class="learner" href="{{ route('teacher.students.show', $student) }}">{{ $name }}</a>
-                            <div class="id">Student ID {{ $student->code }}</div>
                             @if ($flagCount['active'] > 0)
                                 <span class="badge badge-red">{{ $flagCount['active'] }} open {{ Str::plural('flag', $flagCount['active']) }}</span>
                             @elseif ($flagCount['better'] > 0)
                                 <span class="badge badge-amber">{{ $flagCount['better'] }} to check and close</span>
                             @endif
+                            <div class="id">Student ID {{ $student->code }}</div>
                             <div class="row-links wide-only"><a href="{{ route('teacher.students.report', $student) }}">Report<span class="sr-only"> for {{ $name }}</span></a></div>
                         </td>
                         <td data-label="Map level" class="level-cell"><div><strong>L{{ $level }}</strong> {{ SkillCatalog::level($level)['world'] }}<div class="muted xsmall">{{ SkillCatalog::level($level)['band'] }}{{ $complete ? ' (complete)' : '' }}</div></div></td>

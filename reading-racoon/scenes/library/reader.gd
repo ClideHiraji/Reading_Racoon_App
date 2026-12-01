@@ -1,7 +1,9 @@
 extends Control
 ## The story reader: one page at a time with its setting in paper and its pictures.
 ## "Read to me" reads the page aloud and lights each word; tap any word to hear it again.
-## After the last page: two easy questions, the book's credit, a sticker and the words.
+## After the last page: the teacher's questions (if any), the book's credit, a sticker and the words.
+## A book made from a PDF (full_pages) shows each page as one picture, like a printed book:
+## one page on a phone, the cover and then two pages side by side on a laptop, with zoom.
 
 var _book := {}
 var _lang := "en"
@@ -22,6 +24,11 @@ var _controls: HBoxContainer
 var _read_btn: ChunkyButton
 var _prev: ChunkyButton
 var _next_btn: ChunkyButton
+var _full := false
+var _pages_view: BookPages
+var _spreads: Array = []   # the page numbers shown together, in reading order
+var _count_label: Label
+var _middle: HBoxContainer   # laptop: arrow, open book, arrow
 
 
 func _ready() -> void:
@@ -32,6 +39,9 @@ func _ready() -> void:
 	_lang = str(_book.get("language", "en"))
 	_column = Kit.page(self)
 	Kit.header(_column, str(_book.get("title", "Book")), _back, true)
+	if bool(_book.get("full_pages", false)):
+		_build_full()
+		return
 	var card := Kit.card(0)
 	card.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	card.clip_children = CanvasItem.CLIP_CHILDREN_AND_DRAW
@@ -126,7 +136,90 @@ func _pages() -> Array:
 	return _book.get("pages", [])
 
 
+## A PDF book. Phone: the page, then back / zoom out / where we are / zoom in / next.
+## Laptop: the arrows stand beside the open book, so the pages get the height.
+func _build_full() -> void:
+	_full = true
+	var wide := Kit.landscape()
+	_pages_view = BookPages.new()
+	_pages_view.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	_pages_view.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	_pages_view.swiped.connect(_turn)
+	_prev = _arrow("arrow_left", Palette.PAPER_DEEP, "Back a page")
+	_prev.pressed.connect(_turn.bind(-1))
+	_next_btn = _arrow("arrow_right", Palette.ORANGE, "Next page")
+	_next_btn.pressed.connect(_turn.bind(1))
+	var n := _pages().size()
+	if wide:
+		_spreads = [[0]]
+		for i in range(1, n, 2):
+			_spreads.append([i, i + 1] if i + 1 < n else [i])
+		_middle = HBoxContainer.new()
+		_middle.size_flags_vertical = Control.SIZE_EXPAND_FILL
+		_middle.add_theme_constant_override("separation", 12)
+		_column.add_child(_middle)
+		_middle.add_child(_prev)
+		_middle.add_child(_pages_view)
+		_middle.add_child(_next_btn)
+	else:
+		for i in n:
+			_spreads.append([i])
+		_column.add_child(_pages_view)
+	_controls = HBoxContainer.new()
+	_controls.add_theme_constant_override("separation", 16)
+	_controls.alignment = BoxContainer.ALIGNMENT_CENTER
+	_column.add_child(_controls)
+	if not wide:
+		_controls.add_child(_prev)
+	_controls.add_child(_zoom_button("−", -0.5, "Smaller"))
+	_count_label = Kit.label("", 30, Palette.INK, true)
+	_count_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	_count_label.size_flags_horizontal = Control.SIZE_EXPAND_FILL if not wide else Control.SIZE_FILL
+	_count_label.custom_minimum_size = Vector2(200, 0)
+	_controls.add_child(_count_label)
+	_controls.add_child(_zoom_button("+", 0.5, "Bigger"))
+	if not wide:
+		_controls.add_child(_next_btn)
+	_show_page()
+
+
+func _zoom_button(face: String, step: float, tip: String) -> ChunkyButton:
+	var b := ChunkyButton.new()
+	b.face_color = Palette.CARD
+	b.text = face
+	b.radius = 48
+	b.tooltip_text = tip
+	b.add_theme_font_size_override("font_size", 56)
+	b.custom_minimum_size = Vector2(96, 96)
+	b.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+	b.pressed.connect(func(): _pages_view.zoom_by(step))
+	return b
+
+
+func _show_spread() -> void:
+	var pair: Array = _spreads[_page]
+	var shown := []
+	for i in pair:
+		var p: Dictionary = _pages()[i]
+		var photo := MediaLibrary.page_texture(p)
+		shown.append(photo if photo else str(p.get("text", "")))
+	_pages_view.show_pages(shown)
+	var total := _pages().size()
+	if pair.size() == 2:
+		_count_label.text = "%d–%d of %d" % [pair[0] + 1, pair[1] + 1, total]
+	else:
+		_count_label.text = "Cover" if pair[0] == 0 else "%d of %d" % [pair[0] + 1, total]
+	_prev.disabled = _page == 0
+	_prev.modulate.a = 0.4 if _page == 0 else 1.0
+	var last := _page == _spreads.size() - 1
+	_next_btn.icon_name = "check" if last else "arrow_right"
+	_next_btn.tooltip_text = "The End" if last else "Next page"
+
+
 func _show_page() -> void:
+	if _full:
+		_show_spread()
+		return
 	var pages := _pages()
 	if pages.is_empty():
 		return
@@ -161,12 +254,15 @@ func _show_page() -> void:
 
 
 func _turn(step: int) -> void:
-	_text.stop()
-	var pages := _pages()
-	if _page + step >= pages.size():
+	if _text:
+		_text.stop()
+	var count := _spreads.size() if _full else _pages().size()
+	if _page + step >= count:
 		_questions()
 		return
-	_page = clampi(_page + step, 0, pages.size() - 1)
+	if _page + step < 0:
+		return
+	_page = clampi(_page + step, 0, count - 1)
 	Sfx.play("page")
 	_show_page()
 
@@ -202,6 +298,13 @@ func _on_page_read() -> void:
 func _questions() -> void:
 	_reading = false
 	_controls.visible = false
+	if _full:   # the questions and the credit go on a card where the pages were
+		(_middle if _middle else _pages_view).queue_free()
+		var card := Kit.card(0)
+		card.size_flags_vertical = Control.SIZE_EXPAND_FILL
+		_column.add_child(card)
+		_body = BoxContainer.new()
+		card.add_child(_body)
 	_body.vertical = true
 	for c in _body.get_children():
 		c.queue_free()

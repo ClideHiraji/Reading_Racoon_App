@@ -128,7 +128,7 @@ return [
             'elephant', 'fish', 'fox', 'frog', 'gift', 'goat', 'grapes', 'hand', 'hat', 'heart', 'heart_plus', 'hen',
             'house', 'hut', 'lock', 'moon', 'mountain', 'mouse', 'night', 'palm', 'pear', 'pencil', 'rabbit', 'raccoon',
             'repeat', 'scissors', 'snake', 'sparkles', 'speaker', 'star', 'stories', 'sun', 'talk', 'tree', 'trophy', 'waves'],
-        'max_pages' => 12,
+        'max_pages' => 40,
         'max_video_mb' => (int) env('CONTENT_MAX_VIDEO_MB', 50),
         'max_image_kb' => 2048,
         // Laravel's private "local" disk (storage/app/private): never web-served.

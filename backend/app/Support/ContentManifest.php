@@ -88,6 +88,7 @@ final class ContentManifest
             'source_url' => $item->source_url,
             'words' => $item->body['words'] ?? [],
             'pages' => $pages,
+            'full_pages' => (bool) ($item->body['full_pages'] ?? false),
             'questions' => array_map(fn (array $q) => self::question($q), $item->body['questions'] ?? []),
         ];
     }

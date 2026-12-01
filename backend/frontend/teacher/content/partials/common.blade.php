@@ -1,4 +1,4 @@
-{{-- Fields shared by the book and video forms: title, language, credit, licence, source, sections. --}}
+{{-- Fields shared by the book and video forms: title, language, credit, licence, source. The section tick boxes are in sections.blade.php. --}}
 @php($c = config('reading_racoon.content'))
 @php($invalid = fn (string $name) => $errors->has($name) ? 'aria-invalid=true aria-describedby='.$name.'-error' : '')
 <div class="field">
@@ -34,20 +34,6 @@
 <input id="credit" type="text" name="credit" value="{{ old('credit', $item?->credit) }}" required maxlength="500" placeholder="Title by Author, illustrated by Illustrator, Pratham Books, CC BY 4.0" aria-describedby="credit-hint @error('credit') credit-error @enderror" @error('credit') aria-invalid="true" @enderror>
 <p class="hint" id="credit-hint">Copy it from the book or video's own page. It is shown to the children with the item.</p>
 @include('partials.field-error', ['field' => 'credit'])
-
-<fieldset class="form-group">
-    <legend><h2 style="margin: 0 0 var(--s1);">Sections</h2></legend>
-    <p class="hint" style="margin-top: 0;">Which classes get it on their tablets once it is published.</p>
-    @forelse ($sections as $section)
-        <label class="check is-plain">
-            <input type="checkbox" name="sections[]" value="{{ $section->id }}" @checked(in_array($section->id, array_map('intval', old('sections', $item?->sections->pluck('id')->all() ?? [])), true))> {{ $section->name }}
-        </label>
-    @empty
-        <p class="muted small">You have no sections yet.</p>
-    @endforelse
-    @include('partials.field-error', ['field' => 'sections'])
-</fieldset>
-
 <datalist id="picture-names">
     @foreach ($c['pictures'] as $picture)
         <option value="{{ $picture }}">

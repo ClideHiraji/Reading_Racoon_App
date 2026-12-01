@@ -8,7 +8,6 @@ use App\Http\Controllers\Teacher\RosterController;
 use App\Http\Controllers\Teacher\ScheduleController;
 use App\Http\Controllers\Teacher\SectionController;
 use App\Http\Controllers\Teacher\StudentController;
-use App\Http\Controllers\Teacher\TrackController;
 use Illuminate\Support\Facades\Route;
 
 // Teacher web pages. The admin portal is NOT here: it lives under a secret path
@@ -34,7 +33,6 @@ Route::middleware(['auth', 'teacher'])->prefix('teacher')->name('teacher.')->gro
         Route::get('/sections/{section}', [SectionController::class, 'show'])->name('sections.show');
         Route::get('/sections/{section}/schedule', [ScheduleController::class, 'edit'])->name('schedule.edit');
         Route::put('/sections/{section}/schedule', [ScheduleController::class, 'update'])->name('schedule.update');
-        Route::put('/sections/{section}/track', [TrackController::class, 'section'])->name('sections.track');
         Route::post('/sections/{section}/students', [RosterController::class, 'store'])->name('students.store');
     });
 
@@ -44,7 +42,6 @@ Route::middleware(['auth', 'teacher'])->prefix('teacher')->name('teacher.')->gro
         Route::get('/students/{student}/report.pdf', [ReportController::class, 'pdf'])->name('students.report.pdf');
         Route::post('/students/{student}/code', [RosterController::class, 'newCode'])->name('students.code');
         Route::post('/students/{student}/consent', [RosterController::class, 'consent'])->name('students.consent');
-        Route::put('/students/{student}/track', [TrackController::class, 'student'])->name('students.track');
         Route::delete('/students/{student}', [RosterController::class, 'destroy'])->name('students.destroy');
     });
 
@@ -60,6 +57,7 @@ Route::middleware(['auth', 'teacher'])->prefix('teacher')->name('teacher.')->gro
     Route::get('/content', [ContentController::class, 'index'])->name('content.index');
     Route::get('/content/books/new', [ContentController::class, 'createBook'])->name('content.books.create');
     Route::post('/content/books', [ContentController::class, 'storeBook'])->name('content.books.store');
+    Route::post('/content/books/fetch-pdf', [ContentController::class, 'fetchPdf'])->middleware('throttle:10,1')->name('content.books.fetch');
     Route::get('/content/videos/new', [ContentController::class, 'createVideo'])->name('content.videos.create');
     Route::post('/content/videos', [ContentController::class, 'storeVideo'])->name('content.videos.store');
     Route::middleware('can:update,item')->group(function () {

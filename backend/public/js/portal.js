@@ -304,6 +304,49 @@
         openedForPrint = [];
     });
 
+    // ---- Tabs (the class page): one section shows at a time. Any link to something inside a
+    // hidden section ("3 need help", "Add learners", a map world) switches to that section first.
+    // Without the script all sections show, one under the other.
+    var tabNav = document.querySelector('.local-nav[data-tabs]');
+    if (tabNav) {
+        var tabLinks = $$('a[href^="#"]', tabNav);
+        var panels = tabLinks.map(function (link) { return document.getElementById(link.getAttribute('href').slice(1)); });
+        var panelFor = function (id) {
+            var el = id && document.getElementById(id);
+            if (!el) return -1;
+            for (var i = 0; i < panels.length; i++) if (panels[i] && panels[i].contains(el)) return i;
+            return -1;
+        };
+        var showTab = function (index) {
+            panels.forEach(function (panel, i) { if (panel) panel.classList.toggle('is-inactive', i !== index); });
+            tabLinks.forEach(function (link, i) {
+                link.classList.toggle('is-current', i === index);
+                if (i === index) link.setAttribute('aria-current', 'true'); else link.removeAttribute('aria-current');
+            });
+        };
+        tabNav.classList.add('is-tabs');
+        // Capture phase: switch before other click handlers scroll to the target.
+        document.addEventListener('click', function (event) {
+            var link = event.target.closest && event.target.closest('a[href^="#"], [data-open]');
+            if (!link) return;
+            var id = link.dataset.open || link.getAttribute('href').slice(1);
+            var index = panelFor(id);
+            if (index < 0) return;
+            showTab(index);
+            if (tabNav.contains(link)) {
+                event.preventDefault();
+                if (window.history.replaceState) window.history.replaceState(null, '', window.location.pathname + window.location.search + '#' + id);
+                if (tabNav.getBoundingClientRect().top < 0) tabNav.scrollIntoView({block: 'start'});
+            }
+        }, true);
+        window.addEventListener('hashchange', function () {
+            var index = panelFor(window.location.hash.slice(1));
+            if (index >= 0) showTab(index);
+        });
+        var startTab = panelFor(window.location.hash.slice(1));
+        showTab(startTab >= 0 ? startTab : 0);
+    }
+
     // ---- A link to a collapsed <details> ("Add learners") opens it and moves focus in.
     function openDetails(id) {
         var target = id && document.getElementById(id);
@@ -354,7 +397,7 @@
     });
 
     // ---- Sticky in-page navigation: mark the section in view (the last one at the bottom).
-    var localLinks = $$('.local-nav a[href^="#"]');
+    var localLinks = $$('.local-nav:not([data-tabs]) a[href^="#"]');
     if (localLinks.length) {
         var sections = localLinks.map(function (link) { return document.getElementById(link.getAttribute('href').slice(1)); });
         var mark = function () {
@@ -425,6 +468,108 @@
             }
         });
     }
+
+    // ---- Step-by-step forms (Add a book, Upload a video): one step at a time, Next checks the
+    // step's fields first. After a server error it opens the first step with an error.
+    // It's all one form: every step is sent on Save, hidden or not.
+    $$('form[data-wizard]').forEach(function (form) {
+        var steps = $$('.step', form);
+        var buttons = $$('[data-step-go]', form);
+        var list = form.querySelector('[data-steps]');
+        if (!steps.length || !list) return;
+        var current = 0;
+        var fieldsOf = function (step) { return $$('input, select, textarea', step).filter(function (f) { return !f.closest('.is-spare'); }); };
+        var go = function (index, focus) {
+            current = Math.max(0, Math.min(steps.length - 1, index));
+            steps.forEach(function (step, i) { step.classList.toggle('is-inactive', i !== current); });
+            buttons.forEach(function (button, i) {
+                if (i === current) button.setAttribute('aria-current', 'step'); else button.removeAttribute('aria-current');
+            });
+            form.classList.toggle('is-first', current === 0);
+            form.classList.toggle('is-last', current === steps.length - 1);
+            if (focus) {
+                var heading = steps[current].querySelector('h2');
+                list.scrollIntoView({block: 'start'});
+                if (heading) heading.focus({preventScroll: true});
+            }
+        };
+        var stepOf = function (el) {
+            for (var i = 0; i < steps.length; i++) if (steps[i].contains(el)) return i;
+            return -1;
+        };
+        var stepOk = function (index) {
+            // A page script can refuse the step too (Add a book: no pages yet).
+            var check = new CustomEvent('wizard:check', {bubbles: true, cancelable: true});
+            if (!steps[index].dispatchEvent(check)) return false;
+            var bad = fieldsOf(steps[index]).filter(function (f) { return f.willValidate && !f.checkValidity(); })[0];
+            if (bad) { bad.reportValidity(); return false; }
+            return true;
+        };
+        form.classList.add('is-stepped');
+        list.hidden = false;
+        buttons.forEach(function (button, i) {
+            button.addEventListener('click', function () {
+                if (i > current && !stepOk(current)) return;
+                if (i > current) buttons[current].classList.add('is-done');
+                go(i, true);
+            });
+        });
+        form.querySelector('[data-step-next]').addEventListener('click', function () {
+            if (!stepOk(current)) return;
+            buttons[current].classList.add('is-done');
+            buttons[current].classList.remove('has-error');
+            go(current + 1, true);
+        });
+        form.querySelector('[data-step-back]').addEventListener('click', function () { go(current - 1, true); });
+        // Save with a missing field in another step: show that step so the browser can point at it.
+        form.addEventListener('invalid', function (event) {
+            var index = stepOf(event.target);
+            if (index >= 0 && index !== current) go(index, false);
+        }, true);
+
+        // Book pages: spare pages wait behind "Add a page".
+        var add = form.querySelector('[data-add-page]');
+        if (add) {
+            var spare = function () { return $$('.page-box.is-spare', form); };
+            add.hidden = spare().length === 0;
+            add.addEventListener('click', function () {
+                var next = spare()[0];
+                if (!next) return;
+                next.classList.remove('is-spare');
+                add.hidden = spare().length === 0;
+                var text = next.querySelector('textarea');
+                if (text) text.focus();
+            });
+        }
+
+        // The small tablet preview beside each book page.
+        $$('[data-page]', form).forEach(function (page) {
+            var box = page.querySelector('[data-preview]');
+            if (!box) return;
+            var text = page.querySelector('[data-preview-text]');
+            var scene = page.querySelector('[data-preview-scene]');
+            var image = page.querySelector('[data-preview-image]');
+            var objectUrl = null;
+            if (box.dataset.image) box.style.backgroundImage = 'url("' + box.dataset.image + '")';
+            if (text) text.addEventListener('input', function () { box.querySelector('p').textContent = text.value; });
+            if (scene) scene.addEventListener('change', function () { box.querySelector('.scene').textContent = scene.options[scene.selectedIndex].text; });
+            if (image) image.addEventListener('change', function () {
+                if (objectUrl) URL.revokeObjectURL(objectUrl);
+                objectUrl = image.files && image.files[0] ? URL.createObjectURL(image.files[0]) : null;
+                box.style.backgroundImage = objectUrl ? 'url("' + objectUrl + '")' : (box.dataset.image ? 'url("' + box.dataset.image + '")' : '');
+            });
+        });
+
+        // Start on the first step that has a server error, and mark every step that has one.
+        var first = -1;
+        steps.forEach(function (step, i) {
+            if (step.querySelector('.field-error, [aria-invalid="true"]')) {
+                buttons[i].classList.add('has-error');
+                if (first < 0) first = i;
+            }
+        });
+        go(first >= 0 ? first : 0, false);
+    });
 
     // ---- Sign-in: focus the first field with a mouse; on a phone the keyboard would cover the page.
     var first = document.querySelector('[data-autofocus]');

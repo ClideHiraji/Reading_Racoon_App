@@ -8,10 +8,15 @@ use App\Models\AuditLog;
 use App\Models\ContentFile;
 use App\Models\ContentItem;
 use App\Support\ContentForm;
+use App\Support\PdfFetch;
+use Illuminate\Http\JsonResponse;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
+use Illuminate\Http\Response;
+use Illuminate\Http\UploadedFile;
 use Illuminate\Validation\Rule;
 use Illuminate\View\View;
+use RuntimeException;
 use Symfony\Component\HttpFoundation\BinaryFileResponse;
 
 /**
@@ -38,6 +43,9 @@ class ContentController extends Controller
     {
         $item = $save->book(null, $request->user(), ContentForm::book($request, $this->sectionIds($request)), $this->pageSlots($request));
         AuditLog::record($request->user(), 'content.create', ['content', $item->id], ['kind' => 'book', 'title' => $item->title]);
+        if ($request->boolean('publish')) {
+            return $this->publishNow($request, $item);
+        }
 
         return redirect()->route('teacher.content.index')->with('status', "Book \"{$item->title}\" saved. Publish it when it's ready.");
     }
@@ -66,6 +74,9 @@ class ContentController extends Controller
             ? $save->book($item, $request->user(), ContentForm::book($request, $this->sectionIds($request)), $this->pageSlots($request))
             : $save->video($item, $request->user(), ContentForm::video($request, $this->sectionIds($request), creating: false));
         AuditLog::record($request->user(), 'content.update', ['content', $item->id], ['title' => $item->title]);
+        if ($request->boolean('publish') && ! $item->published) {
+            return $this->publishNow($request, $item);
+        }
 
         return redirect()->route('teacher.content.index')->with('status', "\"{$item->title}\" saved.");
     }
@@ -107,6 +118,38 @@ class ContentController extends Controller
         return redirect()->route('teacher.content.index')->with('status', "\"{$item->title}\" was deleted.");
     }
 
+    /**
+     * Add a book "Paste a link": downloads the PDF for the teacher's browser, which turns
+     * it into pages. Nothing is saved here.
+     */
+    public function fetchPdf(Request $request): Response|JsonResponse
+    {
+        $data = $request->validate(['url' => ['required', 'string', 'max:2000']]);
+        try {
+            $bytes = PdfFetch::get(trim($data['url']));
+        } catch (RuntimeException $e) {
+            return response()->json(['message' => $e->getMessage()], 422);
+        } catch (\Throwable) {
+            return response()->json(['message' => "We couldn't download that link. Download the PDF and upload it instead."], 422);
+        }
+
+        return response($bytes, 200, ['Content-Type' => 'application/pdf', 'Cache-Control' => 'no-store']);
+    }
+
+    /** "Save and publish": publish right after saving, with the same checks as the Publish button. */
+    private function publishNow(Request $request, ContentItem $item): RedirectResponse
+    {
+        if ($item->sections()->doesntExist()) {
+            return redirect()->route('teacher.content.index')
+                ->with('status', "\"{$item->title}\" saved as a draft: choose a section for it, then publish.");
+        }
+        $item->forceFill(['published' => true, 'published_at' => now()])->save();
+        AuditLog::record($request->user(), 'content.publish', ['content', $item->id]);
+
+        return redirect()->route('teacher.content.index')
+            ->with('status', "\"{$item->title}\" is saved and published. Tablets in its sections get it at their next sync.");
+    }
+
     /** The teacher's own preview of an uploaded video or page picture. */
     public function file(ContentItem $item, ContentFile $file): BinaryFileResponse
     {
@@ -132,7 +175,19 @@ class ContentController extends Controller
      */
     private function pageSlots(Request $request): array
     {
-        return array_replace_recursive((array) $request->input('pages', []), (array) $request->file('pages', []));
+        $slots = array_replace_recursive((array) $request->input('pages', []), (array) $request->file('pages', []));
+        // A picture made from a PDF page arrives as a data URL: hand it on as an uploaded file.
+        foreach ($slots as $slot => $page) {
+            if (! ($page['image'] ?? null) instanceof UploadedFile && filled($page['image_data'] ?? null)
+                && ($image = ContentForm::decodeImage((string) $page['image_data']))) {
+                $path = tempnam(sys_get_temp_dir(), 'page');
+                file_put_contents($path, $image['bytes']);
+                app()->terminating(fn () => @unlink($path));
+                $slots[$slot]['image'] = new UploadedFile($path, "page-{$slot}.{$image['extension']}", null, null, true);
+            }
+        }
+
+        return $slots;
     }
 
     /**

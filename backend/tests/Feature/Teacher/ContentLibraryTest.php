@@ -11,6 +11,7 @@ use App\Models\Student;
 use App\Models\User;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Http\UploadedFile;
+use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Str;
 use Laravel\Sanctum\Sanctum;
@@ -132,7 +133,7 @@ class ContentLibraryTest extends TestCase
         $response = $this->manifest()->assertJsonStructure(['version', 'books', 'watch', 'server_time']);
         $book = $response->json('books.0');
 
-        $this->assertSame(['id', 'title', 'language', 'level', 'cover', 'credit', 'licence', 'source_url', 'words', 'pages', 'questions'], array_keys($book));
+        $this->assertSame(['id', 'title', 'language', 'level', 'cover', 'credit', 'licence', 'source_url', 'words', 'pages', 'full_pages', 'questions'], array_keys($book));
         $this->assertSame(['fil', 'easy', 'river', 'CC BY 4.0'], [$book['language'], $book['level'], $book['cover'], $book['licence']]);
         $this->assertSame([['word' => 'bangka', 'picture' => 'boat'], ['word' => 'isda', 'picture' => 'fish']], $book['words']);
         $this->assertCount(2, $book['pages'], 'the empty page slot is dropped');
@@ -269,6 +270,71 @@ class ContentLibraryTest extends TestCase
         Storage::disk('local')->assertMissing($file->path);
         $this->assertDatabaseCount('content_items', 0);
         $this->assertDatabaseCount('content_files', 0);
+    }
+
+    public function test_a_book_from_a_pdf_has_picture_pages_and_needs_no_questions(): void
+    {
+        $this->actingAs($this->teacher);
+        $png = 'data:image/png;base64,'.self::PNG;
+        $payload = $this->bookPayload(['full_pages' => 1, 'publish' => 1]);
+        // What the Add a book page sends after reading a PDF: a picture (and its words) per page.
+        $payload['pages'] = [['image_data' => $png, 'text' => 'Ang Bangka ni Lolo'], ['image_data' => $png, 'text' => '']];
+        unset($payload['questions']);
+
+        $this->post(route('teacher.content.books.store'), $payload)->assertRedirect(route('teacher.content.index'))
+            ->assertSessionHas('status', fn ($s) => str_contains($s, 'saved and published'));
+        $item = ContentItem::sole();
+        $this->assertTrue($item->published, 'Save and publish publishes at once');
+        $this->assertSame([0, 1], ContentFile::orderBy('page_index')->pluck('page_index')->all());
+        $this->assertSame('image/png', ContentFile::first()->mime);
+
+        $book = $this->manifest()->json('books.0');
+        $this->assertTrue($book['full_pages']);
+        $this->assertSame([], $book['questions']);
+        $this->assertCount(2, $book['pages']);
+        $this->assertStringStartsWith('/api/content/files/', $book['pages'][1]['image_url'], 'a page with only a picture is kept');
+
+        $this->actingAs($this->teacher)->get(route('teacher.content.edit', $item))->assertOk()->assertSee('data-thumb', false)->assertSee('name="pages[1][has_image]"', false);
+
+        // Editing keeps the saved pictures, and dropping a page removes its file.
+        $this->actingAs($this->teacher)->put(route('teacher.content.update', $item), [...$payload,
+            'pages' => [['has_image' => 1, 'text' => 'Ang Bangka ni Lolo']]])->assertRedirect(route('teacher.content.index'));
+        $this->assertSame(1, ContentFile::count());
+        $this->assertCount(1, $item->fresh()->body['pages']);
+    }
+
+    public function test_a_page_picture_must_be_a_real_image_and_a_started_question_must_be_finished(): void
+    {
+        $this->actingAs($this->teacher);
+        $payload = $this->bookPayload(['full_pages' => 1]);
+        $payload['pages'] = [['image_data' => 'data:image/png;base64,'.base64_encode('<?php echo 1;'), 'text' => '']];
+        $this->post(route('teacher.content.books.store'), $payload)->assertSessionHasErrors('pages.0.image');
+
+        $empty = $this->bookPayload();   // (bookPayload merges, so replace the pages after)
+        $empty['pages'] = [['text' => ''], ['text' => '']];
+        $this->post(route('teacher.content.books.store'), $empty)->assertSessionHasErrors('pages');
+        $this->post(route('teacher.content.books.store'), $this->bookPayload(['questions' => [1 => ['prompt' => 'Ano?', 'choices' => [['label' => 'isda'], ['label' => ''], ['label' => '']]]]]))
+            ->assertSessionHasErrors('questions.1.choices');
+        $this->assertDatabaseCount('content_items', 0);
+    }
+
+    public function test_a_pdf_link_is_fetched_only_from_public_addresses(): void
+    {
+        $this->actingAs($this->teacher);
+        Http::fake([
+            'https://93.184.216.34/book.pdf' => Http::response('%PDF-1.4 a small book', 200, ['Content-Type' => 'application/pdf']),
+            'https://93.184.216.34/page' => Http::response('<html>a book page</html>', 200, ['Content-Type' => 'text/html']),
+            'https://93.184.216.34/moved.pdf' => Http::response('', 302, ['Location' => 'https://10.0.0.5/book.pdf']),
+        ]);
+        $fetch = fn (string $url) => $this->post(route('teacher.content.books.fetch'), ['url' => $url]);
+
+        $fetch('https://93.184.216.34/book.pdf')->assertOk()->assertHeader('Content-Type', 'application/pdf');
+        $this->assertStringContainsString('not a PDF', $fetch('https://93.184.216.34/page')->assertStatus(422)->json('message'));
+        foreach (['https://127.0.0.1/book.pdf', 'http://localhost/book.pdf', 'https://169.254.169.254/latest', 'https://93.184.216.34/moved.pdf'] as $inside) {
+            $this->assertStringContainsString('private network', $fetch($inside)->assertStatus(422)->json('message'), $inside);
+        }
+        $fetch('file:///etc/passwd')->assertStatus(422);
+        Http::assertSentCount(3);
     }
 
     public function test_the_library_pages_render(): void

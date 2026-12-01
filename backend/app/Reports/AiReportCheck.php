@@ -9,7 +9,7 @@ use UnexpectedValueException;
  * Checks Gemini's report text against the facts it was given, before anyone sees it
  * (see docs/knowledge/08-ai-integration.md):
  *
- * - two plain paragraphs, not too short or long, no lists or headings;
+ * - two plain paragraphs, not too short or long (lists, headings and a third paragraph are tidied in first);
  * - no learner code other than this learner's;
  * - every number in the text is in the JSON (or is a BKT threshold), so the AI
  *   can't make up or miscount a score;
@@ -29,14 +29,22 @@ final class AiReportCheck
      */
     public static function paragraphs(string $text, array $input, int $maxWords): array
     {
+        // Small models (Qwen 3B) often put the activities in a list or a third paragraph.
+        // Tidy that into two plain paragraphs; the fact checks below still read every word.
         $text = str_replace(['**', '__'], '', trim($text));
-        if (preg_match('/^\s*(#|[-*•]\s|\d+[.)]\s)/mu', $text)) {
-            throw new UnexpectedValueException('formatted as a list or heading');
-        }
+        $text = preg_replace('/^[ \t]*#.*$/mu', '', $text);
+        // A list item joins the line above it (adding a full stop if needed); a blank line stays a paragraph break.
+        $bullet = '[ \t]*\R[ \t]*(?:[-*•]|\d+[.)])[ \t]+';
+        $text = preg_replace("/([^.!?:\\s]){$bullet}/u", '$1. ', $text);
+        $text = preg_replace("/(\\S){$bullet}/u", '$1 ', $text);
+        $text = preg_replace('/^[ \t]*(?:[-*•]|\d+[.)])[ \t]+/mu', '', $text);
 
         $paragraphs = array_values(array_filter(
             array_map(fn (string $p) => trim(preg_replace('/\s+/u', ' ', $p)), preg_split('/\R\s*\R/u', $text)),
             fn (string $p) => $p !== ''));
+        if (count($paragraphs) > 2) {
+            $paragraphs = [$paragraphs[0], implode(' ', array_slice($paragraphs, 1))];
+        }
         if (count($paragraphs) !== 2) {
             throw new UnexpectedValueException('expected 2 paragraphs, got '.count($paragraphs));
         }

@@ -163,6 +163,7 @@ Every decision, with status and whether it's saved to Graphify: ![[Decisions.bas
 - [[Dotenv overwrites what it loaded itself]]
 - [[A unique delayed job debounces syncs]]
 - [[Cut TTS batches by aligning sentence lengths]]
+- [[A small model breaks format rules, so tidy before checking]]
 
 ## Links
 - Visual blueprint (private page): https://claude.ai/artifact/TPcwMuVYMvR9gx8ypBMYB9

@@ -166,11 +166,9 @@ class AiReportTest extends TestCase
     {
         return [
             'one paragraph' => ['join', 'stop', 'invalid', 'expected 2 paragraphs, got 1'],
-            'three paragraphs' => ['extra', 'stop', 'invalid', 'expected 2 paragraphs, got 3'],
             'a number not in the facts' => ['number', 'stop', 'invalid', 'number 73 is not in the facts'],
             "another learner's code" => ['code', 'stop', 'invalid', 'names another learner code (RR-ZZZZZZ)'],
             'the needs-support skill is not named' => ['skill', 'stop', 'invalid', 'does not name Phonics, which needs support'],
-            'a bulleted list' => ['list', 'stop', 'invalid', 'formatted as a list or heading'],
             'cut off at max_tokens' => ['none', 'length', 'invalid', 'cut off at max_tokens'],
             'blocked by the safety filter' => ['empty', 'content_filter', 'blocked', 'empty or blocked reply (finish_reason content_filter)'],
         ];
@@ -183,11 +181,9 @@ class AiReportTest extends TestCase
         [$first, $second] = explode("\n\n", $this->validText());
         $text = match ($spoil) {
             'join' => "{$first} {$second}",
-            'extra' => "{$first}\n\n{$second}\n\nThank you.",
             'number' => "{$first}\n\n{$second} Aim for 73% next week.",
             'code' => "{$first} Unlike RR-ZZZZZZ, they keep trying.\n\n{$second}",
             'skill' => $first."\n\n".str_replace('Phonics', 'Letter work', $second),
-            'list' => "{$first}\n\n- {$second}",
             'none' => "{$first}\n\n{$second}",
             'empty' => null,
         };

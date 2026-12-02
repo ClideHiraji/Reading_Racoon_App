@@ -45,6 +45,8 @@ class AccessStatusController extends Controller
             'opens_at' => $decision['opens_at'],
             'used_minutes' => $used,
             'schedule' => $schedule->toApi(),
+            // The game shows the post-test only while this is true (the teacher opens it on the class page).
+            'post_test_open' => $student->section->postTestOpen(),
         ]);
     }
 }

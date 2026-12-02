@@ -26,6 +26,14 @@ class Section extends Model
 
     protected $fillable = ['name'];
 
+    protected $casts = ['post_test_open' => 'boolean'];
+
+    /** True when the game shows this section's children the post-test (the class switch, or the server-wide one). */
+    public function postTestOpen(): bool
+    {
+        return $this->post_test_open || (bool) config('reading_racoon.post_test_open');
+    }
+
     /**
      * @return HasMany<Student, $this>
      */

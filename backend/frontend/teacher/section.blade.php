@@ -40,6 +40,15 @@
             </details>
         @endif
         <a class="btn btn-secondary" href="{{ route('teacher.schedule.edit', $section) }}">Play schedule</a>
+        {{-- The post-test: shown in the game only while it's open. --}}
+        <form method="POST" action="{{ route('teacher.sections.post-test', $section) }}" style="display: inline">
+            @csrf
+            @method('PUT')
+            <input type="hidden" name="open" value="{{ $section->post_test_open ? 0 : 1 }}">
+            <button type="submit" class="btn btn-secondary" aria-pressed="{{ $section->post_test_open ? 'true' : 'false' }}">
+                {{ $section->post_test_open ? 'Close post-test' : 'Open post-test' }}
+            </button>
+        </form>
         <a class="btn" href="#add-learners" data-open="add-learners">Add learners</a>
     </div>
 </div>

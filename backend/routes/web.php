@@ -33,6 +33,7 @@ Route::middleware(['auth', 'teacher'])->prefix('teacher')->name('teacher.')->gro
         Route::get('/sections/{section}', [SectionController::class, 'show'])->name('sections.show');
         Route::get('/sections/{section}/schedule', [ScheduleController::class, 'edit'])->name('schedule.edit');
         Route::put('/sections/{section}/schedule', [ScheduleController::class, 'update'])->name('schedule.update');
+        Route::put('/sections/{section}/post-test', [SectionController::class, 'postTest'])->name('sections.post-test');
         Route::post('/sections/{section}/students', [RosterController::class, 'store'])->name('students.store');
     });
 

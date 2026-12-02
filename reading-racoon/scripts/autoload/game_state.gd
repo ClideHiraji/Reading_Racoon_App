@@ -787,6 +787,8 @@ func apply_server_config(cfg: Dictionary) -> void:
 func apply_access(body: Dictionary) -> void:
 	if typeof(body.get("schedule")) == TYPE_DICTIONARY:
 		access.schedule = body.schedule
+	if body.has("post_test_open"):   # the teacher opens it per class (it comes after /api/config, so it wins)
+		settings.post_test_open = bool(body.post_test_open)
 	set_server_time(str(body.get("server_time", "")))
 	save_profile()
 

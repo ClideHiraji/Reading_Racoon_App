@@ -44,6 +44,18 @@ class SectionController extends Controller
         return redirect()->route('teacher.sections.show', $section)->with('status', "Section \"{$section->name}\" created.");
     }
 
+    /** PUT /teacher/sections/{section}/post-test: open or close the post-test for this class. */
+    public function postTest(Request $request, Section $section): RedirectResponse
+    {
+        $open = $request->boolean('open');
+        $section->forceFill(['post_test_open' => $open])->save();
+        AuditLog::record($request->user(), $open ? 'section.post_test_opened' : 'section.post_test_closed', ['section', $section->id]);
+
+        return back()->with('status', $open
+            ? "Post-test opened for {$section->name}. It shows in the game the next time the tablets check in."
+            : "Post-test closed for {$section->name}.");
+    }
+
     public function show(Request $request, Section $section): View
     {
         $stats = SectionStats::for($section);

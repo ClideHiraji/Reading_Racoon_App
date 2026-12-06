@@ -29,6 +29,7 @@ func _ready() -> void:
 	scroll.add_child(_list)
 	_build()
 	_column.add_child(scroll)
+	Sync.content_changed.connect(_build)   # a video the teacher just published shows up here
 	var note := Kit.label("Only videos your teacher picked. No ads.", 22, Palette.INK_SOFT)
 	note.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	_column.add_child(note)
@@ -107,7 +108,9 @@ func _row(m: Dictionary) -> Control:
 	v.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	v.add_child(Kit.label(m.title, 30, Palette.INK, true))
 	var lang: String = MediaLibrary.LANGUAGES.get(Collection.lang_of(str(m.get("language", "en"))), "English")
-	var info := "%d min  ·  %s" % [int(m.get("minutes", 2)), lang]
+	# No "minutes" when the server couldn't read the video's length: show just the language.
+	var minutes := int(m.get("minutes", 0))
+	var info: String = "%d min  ·  %s" % [minutes, lang] if minutes > 0 else lang
 	if not can_play:
 		info = "Downloads next time there's Wi-Fi"
 	elif m.get("teacher", false):

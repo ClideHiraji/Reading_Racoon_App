@@ -13,6 +13,8 @@ extends Node
 
 signal status_changed(text: String)
 signal synced(remaining: int)
+## New teacher books or videos were saved: the Library and Watch rebuild their lists.
+signal content_changed
 
 const SERVER_SETTING := "reading_racoon/server_url"
 const INTERVAL := 120.0
@@ -20,8 +22,8 @@ const FIRST_DELAY := 4.0
 const MIN_BACKOFF := 30.0
 const MAX_BACKOFF := 600.0
 const BATCH := 100           # small batches: short requests on slow school Wi-Fi
-## Teacher content: check for changes every 15 minutes, first after 20 s.
-const CONTENT_INTERVAL := 900.0
+## Teacher content: check for changes every 2 minutes (an unchanged list is a tiny 304), first after 20 s.
+const CONTENT_INTERVAL := 120.0
 const CONTENT_FIRST := 20.0
 ## Teacher videos come in 4 MB pieces, so a dropped connection loses one piece,
 ## never the whole file. A piece stuck this long (s) is tried again later.
@@ -102,6 +104,7 @@ func login(code: String) -> String:
 			return problem
 		GameState.sign_in(str(res.body.token), str(res.body.get("user", {}).get("name", "")), student_id)
 		request_soon()
+		_content_wait = 0.0   # this child's books now, not the last child's on this laptop
 		return ""
 	if res.code == 422:
 		return "That code didn't work. Ask your teacher to check it."
@@ -244,7 +247,10 @@ func sync_content() -> void:
 	var state := SaveStore.read_json(ContentPlan.STATE)
 	var student := int(GameState.device.get("student_id", 0))
 	var headers := PackedStringArray()
-	if int(state.get("student", -1)) == student and str(state.get("version", "")) != "":
+	# Only ask "changed?" when the saved lists are still there; else a 304 would leave Watch empty.
+	var lists_saved := FileAccess.file_exists(ContentPlan.DIR + "watch.json") \
+			and FileAccess.file_exists(ContentPlan.DIR + "library.json")
+	if lists_saved and int(state.get("student", -1)) == student and str(state.get("version", "")) != "":
 		headers.append('If-None-Match: "%s"' % state.version)
 	var res := await _request("/api/content/manifest", HTTPClient.METHOD_GET, "", true, headers)
 	var have: Dictionary = state.get("files", {})
@@ -266,9 +272,15 @@ func sync_content() -> void:
 				"needed": needed}
 		SaveStore.write_json(ContentPlan.STATE, state)
 		GameState.media.load_all()
+		content_changed.emit()
 	elif res.code != 304:
 		_content_busy = false
 		return
+	# A file the state says is saved but that's gone from the disk is fetched again,
+	# instead of its video waiting on "Downloads next time there's Wi-Fi" for good.
+	for path in have.keys():
+		if not FileAccess.file_exists(path):
+			have.erase(path)
 	for f in ContentPlan.to_download(needed, have):
 		if GameState.in_lesson() or not unmetered():
 			break
@@ -276,6 +288,8 @@ func sync_content() -> void:
 			have[f.local] = f.sha256
 			state["files"] = have
 			SaveStore.write_json(ContentPlan.STATE, state)
+			# Lets an open Watch & Listen screen un-grey the card now the file is on disk.
+			content_changed.emit()
 	_content_busy = false
 
 

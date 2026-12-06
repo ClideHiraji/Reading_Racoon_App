@@ -27,6 +27,7 @@ func _ready() -> void:
 	scroll.add_child(_grid)
 	_build()
 	_column.add_child(scroll)
+	Sync.content_changed.connect(_build)   # a book the teacher just published shows up here
 	Speech.say(GameState.talk("library_hello"))
 
 

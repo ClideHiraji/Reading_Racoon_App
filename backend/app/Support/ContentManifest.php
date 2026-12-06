@@ -20,12 +20,12 @@ final class ContentManifest
     public static function for(Section $section): array
     {
         $items = self::items($section);
-
-        return [
-            'version' => self::version($items),
+        $lists = [
             'books' => $items->filter->isBook()->map(fn (ContentItem $item) => self::book($item))->values()->all(),
             'watch' => $items->reject->isBook()->map(fn (ContentItem $item) => self::video($item))->values()->all(),
         ];
+
+        return ['version' => self::version($items, $lists)] + $lists;
     }
 
     /**
@@ -49,14 +49,17 @@ final class ContentManifest
 
     /**
      * Changes whenever an item is added, removed, edited, published or gets a new file.
+     * It hashes the lists the tablet gets too, so a rename in the same second as the
+     * last save still changes it (updated_at only keeps whole seconds).
      *
      * @param  Collection<int, ContentItem>  $items
+     * @param  array<string, mixed>  $lists
      */
-    public static function version(Collection $items): string
+    public static function version(Collection $items, array $lists = []): string
     {
-        $fingerprint = $items->map(fn (ContentItem $item) => [
+        $fingerprint = [$lists, $items->map(fn (ContentItem $item) => [
             $item->id, $item->updated_at?->format('U.u'), $item->body, $item->files->pluck('sha256')->sort()->values(),
-        ]);
+        ])];
 
         return substr(hash('sha256', json_encode($fingerprint)), 0, 16);
     }
@@ -116,7 +119,7 @@ final class ContentManifest
             'size_bytes' => $file?->size_bytes,
             'sha256' => $file?->sha256,
             'check' => isset($item->body['check']) ? self::question($item->body['check']) : null,
-        ], fn ($value) => $value !== null);
+        ], fn ($value) => $value !== null && $value !== '');
     }
 
     /**

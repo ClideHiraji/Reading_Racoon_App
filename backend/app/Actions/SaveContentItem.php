@@ -51,7 +51,7 @@ final class SaveContentItem
     }
 
     /**
-     * @param  array{attributes: array<string, mixed>, body: array<string, mixed>, file: ?UploadedFile, sections: list<int>}  $form
+     * @param  array{attributes: array<string, mixed>, body: ?array<string, mixed>, file: ?UploadedFile, sections: list<int>}  $form
      */
     public function video(?ContentItem $item, User $owner, array $form): ContentItem
     {
@@ -78,7 +78,7 @@ final class SaveContentItem
     }
 
     /**
-     * @param  array{attributes: array<string, mixed>, body: array<string, mixed>, sections: list<int>}  $form
+     * @param  array{attributes: array<string, mixed>, body: ?array<string, mixed>, sections: list<int>}  $form
      */
     private function save(?ContentItem $item, string $kind, User $owner, array $form): ContentItem
     {
@@ -87,8 +87,11 @@ final class SaveContentItem
             $item->id = ContentItem::newId($kind);
             $item->kind = $kind;
             $item->owner_id = $owner->id;
+            // Fields the forms no longer ask for. The game falls back on its own when they're empty.
+            $item->fill(['scene' => $kind === 'book' ? 'river' : 'home', 'credit' => '', 'licence' => '', 'source_url' => '', 'body' => []]);
         }
-        $item->fill([...$form['attributes'], 'body' => $form['body']]);
+        // body null = the form didn't send it (a video has no question step): keep the saved one.
+        $item->fill([...$form['attributes'], ...($form['body'] !== null ? ['body' => $form['body']] : [])]);
         $item->save();
         $item->sections()->sync($form['sections']);
 

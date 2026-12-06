@@ -12,7 +12,7 @@ use Illuminate\Validation\Validator as ValidatorInstance;
 /**
  * Checks the teacher's book and video forms and turns them into the game's JSON
  * (reading-racoon/content/library.json and watch.json).
- * Only openly licensed material: licence and source are required.
+ * Only openly licensed material: a book's credit line names its licence, a video picks one.
  */
 final class ContentForm
 {
@@ -25,8 +25,10 @@ final class ContentForm
     {
         $c = config('reading_racoon.content');
         $validator = Validator::make($request->all(), self::common($sectionIds) + [
+            'credit' => ['required', 'string', 'max:500'],
             'level' => ['required', Rule::in($c['levels'])],
-            'cover' => ['required', Rule::in($c['scenes'])],
+            // No cover field on the form any more: the first page's scene (or picture) is the cover.
+            'cover' => ['nullable', Rule::in($c['scenes'])],
             'words' => ['nullable', 'string', 'max:2000'],
             'pages' => ['required', 'array', 'max:'.$c['max_pages']],
             'pages.*.text' => ['nullable', 'string', 'max:400'],
@@ -73,20 +75,25 @@ final class ContentForm
 
         $pages = [];
         $slots = [];
+        $cover = $data['cover'] ?? null;
         foreach ($data['pages'] as $slot => $page) {
             if (! self::pageUsed($request, $slot)) {
                 continue;
             }
+            $cover ??= $page['scene'] ?? null;
             $slots[$slot] = count($pages);
             $pages[] = [
                 'text' => trim((string) ($page['text'] ?? '')),
-                'scene' => $page['scene'] ?? $data['cover'],
+                'scene' => $page['scene'] ?? $cover ?? $c['scenes'][0],
                 'pictures' => self::pictures($page['pictures'] ?? ''),
             ];
         }
+        // The licence is read from the credit line; none found = keep what the book had.
+        $licence = self::licenceIn((string) $data['credit']);
 
         return [
-            'attributes' => self::attributes($data) + ['level' => $data['level'], 'scene' => $data['cover'], 'minutes' => null],
+            'attributes' => self::attributes($data) + ['credit' => trim($data['credit']), 'level' => $data['level'],
+                'scene' => $cover ?? $c['scenes'][0], 'minutes' => null] + ($licence ? ['licence' => $licence] : []),
             'body' => [
                 'words' => self::words((string) ($data['words'] ?? '')),
                 'pages' => $pages,
@@ -107,9 +114,14 @@ final class ContentForm
     public static function video(Request $request, array $sectionIds, bool $creating): array
     {
         $c = config('reading_racoon.content');
+        // No title typed: use the file's name, e.g. "our-little-river.ogv" = "Our little river".
+        if (blank($request->input('title')) && $request->file('file') instanceof UploadedFile) {
+            $request->merge(['title' => self::titleFromFile($request->file('file')->getClientOriginalName())]);
+        }
         $validator = Validator::make($request->all(), self::common($sectionIds) + [
-            'scene' => ['required', Rule::in($c['scenes'])],
-            'minutes' => ['required', 'integer', 'between:1,60'],
+            'licence' => ['required', Rule::in($c['licences'])],
+            // The length the teacher's browser read from the file; the server's own reading wins.
+            'seconds' => ['nullable', 'numeric', 'between:0,36000'],
             'file' => [$creating ? 'required' : 'nullable', 'file', 'max:'.($c['max_video_mb'] * 1024), self::oggRule()],
             'check' => ['nullable', 'array'],
             'check.prompt' => ['nullable', 'string', 'max:200'],
@@ -128,11 +140,17 @@ final class ContentForm
             }
         });
         $data = $validator->validate();
+        $file = $request->file('file');
+        $seconds = ($file ? OggDuration::seconds($file->getRealPath()) : null) ?? (isset($data['seconds']) ? (float) $data['seconds'] : null);
 
         return [
-            'attributes' => self::attributes($data) + ['level' => null, 'scene' => $data['scene'], 'minutes' => (int) $data['minutes']],
-            'body' => filled($data['check']['prompt'] ?? null) ? ['check' => self::question($data['check'])] : [],
-            'file' => $request->file('file'),
+            // Scene and credit are no longer asked: a new video gets the defaults in SaveContentItem.
+            'attributes' => self::attributes($data) + ['level' => null, 'licence' => $data['licence']]
+                // A new file of unknown length clears the old length; no new file keeps it.
+                + ($seconds > 0 ? ['minutes' => max(1, (int) round($seconds / 60))] : ($file ? ['minutes' => null] : [])),
+            // The form has no question step now: without check fields, keep the saved question.
+            'body' => $request->has('check') ? (filled($data['check']['prompt'] ?? null) ? ['check' => self::question($data['check'])] : []) : null,
+            'file' => $file,
             'sections' => array_map('intval', $data['sections'] ?? []),
         ];
     }
@@ -209,9 +227,6 @@ final class ContentForm
         return [
             'title' => ['required', 'string', 'max:150'],
             'language' => ['required', Rule::in(array_keys($c['languages']))],
-            'credit' => ['required', 'string', 'max:500'],
-            'licence' => ['required', Rule::in($c['licences'])],
-            'source_url' => ['required', 'url:http,https', 'max:500'],
             'sections' => ['nullable', 'array'],
             'sections.*' => ['integer', Rule::in($sectionIds)],
         ];
@@ -225,7 +240,6 @@ final class ContentForm
         return [
             'licence.required' => 'Choose the open licence. Only openly licensed books and videos may be used.',
             'licence.in' => 'Choose one of the open licences in the list.',
-            'source_url.required' => 'Give the link where you found it (for example StoryWeaver or Let\'s Read).',
             'credit.required' => 'Write the credit line: title, author, illustrator and source.',
         ];
     }
@@ -239,10 +253,29 @@ final class ContentForm
         return [
             'title' => trim($data['title']),
             'language' => $data['language'],
-            'credit' => trim($data['credit']),
-            'licence' => $data['licence'],
-            'source_url' => $data['source_url'],
         ];
+    }
+
+    /** The open licence named in a credit line ("..., CC BY 4.0"), or null. Longest name first. */
+    public static function licenceIn(string $credit): ?string
+    {
+        $licences = config('reading_racoon.content.licences');
+        usort($licences, fn ($a, $b) => strlen($b) <=> strlen($a));
+        foreach ($licences as $licence) {
+            if (stripos($credit, $licence) !== false) {
+                return $licence;
+            }
+        }
+
+        return null;
+    }
+
+    /** "our-little_river.ogv" -> "Our little river", at most 150 letters. */
+    public static function titleFromFile(string $name): string
+    {
+        $title = trim(preg_replace('/[\s._-]+/', ' ', pathinfo($name, PATHINFO_FILENAME)));
+
+        return mb_substr(Str::ucfirst($title), 0, 150);
     }
 
     /**

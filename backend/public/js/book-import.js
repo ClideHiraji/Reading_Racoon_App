@@ -193,13 +193,8 @@ if (form) {
         const publisher = /pratham|storyweaver/i.test(text) ? 'Pratham Books, StoryWeaver'
             : /let'?s read/i.test(text) ? "Let's Read Asia" : '';
         set('title', title);
-        if (licence) {
-            const select = form.querySelector('[name="licence"]');
-            if (!select.value && Array.from(select.options).some((o) => o.value === licence)) select.value = licence;
-        }
+        // The licence goes in the credit line; the server reads it back from there.
         set('credit', [title + (author ? ' by ' + author : ''), publisher, licence].filter(Boolean).join(', '));
-        const found = (text.match(/(https?:\/\/)?(www\.)?(storyweaver\.org\.in|letsreadasia\.org|reader\.letsreadasia\.org)[^\s)]*/i) || [])[0];
-        set('source_url', source.url || (found ? (/^https?:/i.test(found) ? found : 'https://' + found) : ''));
         // The story's own pages, not the publisher's page at the end (often English).
         const language = guessLanguage(pages.slice(0, Math.max(1, pages.length - 2)).map((p) => p.text).join(' '));
         if (language) form.querySelector('[name="language"]').value = language;

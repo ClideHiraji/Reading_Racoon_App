@@ -48,9 +48,8 @@ class ContentLibraryTest extends TestCase
     private function bookPayload(array $overrides = []): array
     {
         return array_replace_recursive([
-            'title' => 'Ang Bangka ni Lolo', 'language' => 'fil', 'level' => 'easy', 'cover' => 'river',
-            'credit' => 'Ang Bangka ni Lolo by A. Writer, Pratham Books, CC BY 4.0', 'licence' => 'CC BY 4.0',
-            'source_url' => 'https://storyweaver.org.in/stories/1234',
+            'title' => 'Ang Bangka ni Lolo', 'language' => 'fil', 'level' => 'easy',
+            'credit' => 'Ang Bangka ni Lolo by A. Writer, Pratham Books, CC BY 4.0',
             'words' => "bangka = boat\nisda = fish",
             'sections' => [$this->section->id],
             'pages' => [
@@ -70,9 +69,8 @@ class ContentLibraryTest extends TestCase
     private function videoPayload(array $overrides = []): array
     {
         return array_replace_recursive([
-            'title' => 'Mga Hayop sa Bukid', 'language' => 'fil', 'scene' => 'grove', 'minutes' => 3,
-            'credit' => 'Mga Hayop by B. Maker, CC BY 4.0', 'licence' => 'CC BY 4.0',
-            'source_url' => 'https://example.org/videos/hayop', 'sections' => [$this->section->id],
+            'title' => 'Mga Hayop sa Bukid', 'language' => 'fil', 'licence' => 'CC BY 4.0', 'seconds' => 185,
+            'sections' => [$this->section->id],
             'file' => UploadedFile::fake()->createWithContent('hayop.ogv', 'OggS'.str_repeat("\x01\x02", 2000)),
             'check' => ['prompt' => 'Alin ang aso?', 'answer' => 0, 'choices' => [['label' => 'aso', 'picture' => 'dog'], ['label' => 'pusa', 'picture' => 'cat']]],
         ], $overrides);
@@ -85,14 +83,12 @@ class ContentLibraryTest extends TestCase
         return $this->getJson('/api/content/manifest')->assertOk();
     }
 
-    public function test_a_book_needs_an_open_licence_a_source_and_known_pictures(): void
+    public function test_a_book_needs_a_credit_line_and_known_pictures(): void
     {
         $this->actingAs($this->teacher);
 
-        $this->post(route('teacher.content.books.store'), $this->bookPayload(['licence' => '', 'source_url' => '']))
-            ->assertSessionHasErrors(['licence', 'source_url']);
-        $this->post(route('teacher.content.books.store'), $this->bookPayload(['licence' => 'All rights reserved']))
-            ->assertSessionHasErrors('licence');
+        $this->post(route('teacher.content.books.store'), $this->bookPayload(['credit' => '']))
+            ->assertSessionHasErrors('credit');
         $this->post(route('teacher.content.books.store'), $this->bookPayload(['pages' => [0 => ['pictures' => 'boat, unicorn']]]))
             ->assertSessionHasErrors('pages.0.pictures');
         $this->post(route('teacher.content.books.store'), $this->bookPayload(['questions' => [0 => ['answer' => 2]]]))
@@ -124,6 +120,7 @@ class ContentLibraryTest extends TestCase
         $this->post(route('teacher.content.books.store'), $payload)->assertRedirect(route('teacher.content.index'));
         $item = ContentItem::sole();
         $this->assertMatchesRegularExpression('/^tb-[a-z0-9]{8}$/', $item->id);
+        $this->assertSame('CC BY 4.0', $item->licence, 'the licence is read from the credit line');
         $this->assertSame([$this->section->id], $item->sections()->pluck('sections.id')->all());
 
         // A draft never reaches the tablets.
@@ -167,6 +164,8 @@ class ContentLibraryTest extends TestCase
     public function test_a_video_must_be_ogg_and_downloads_with_its_sha256(): void
     {
         $this->actingAs($this->teacher);
+        $this->post(route('teacher.content.videos.store'), $this->videoPayload(['licence' => '']))
+            ->assertSessionHasErrors('licence');
         $this->post(route('teacher.content.videos.store'), $this->videoPayload(['file' => UploadedFile::fake()->createWithContent('clip.mp4', 'ftypisom')]))
             ->assertSessionHasErrors('file');
         $this->post(route('teacher.content.videos.store'), $this->videoPayload(['file' => UploadedFile::fake()->createWithContent('clip.ogv', 'RIFF....')]))
@@ -187,10 +186,11 @@ class ContentLibraryTest extends TestCase
 
         $this->post(route('teacher.content.publish', $item), ['published' => 1]);
         $video = $this->manifest()->json('watch.0');
+        // No scene, credit or source on the form now: the default scene, and empty fields are left out.
+        // The fake file isn't a real Ogg stream, so the length comes from the browser's 185 s.
         $this->assertSame([
-            'id' => $item->id, 'kind' => 'video', 'title' => 'Mga Hayop sa Bukid', 'language' => 'fil', 'scene' => 'grove',
-            'minutes' => 3, 'credit' => 'Mga Hayop by B. Maker, CC BY 4.0', 'licence' => 'CC BY 4.0',
-            'source_url' => 'https://example.org/videos/hayop', 'file' => 'user://content/'.$item->id.'.ogv',
+            'id' => $item->id, 'kind' => 'video', 'title' => 'Mga Hayop sa Bukid', 'language' => 'fil', 'scene' => 'home',
+            'minutes' => 3, 'licence' => 'CC BY 4.0', 'file' => 'user://content/'.$item->id.'.ogv',
             'file_url' => '/api/content/files/'.$file->id, 'size_bytes' => 4004, 'sha256' => $expectedSha,
             'check' => ['prompt' => 'Alin ang aso?', 'choices' => [['id' => 'aso', 'label' => 'aso', 'picture' => 'dog'], ['id' => 'pusa', 'label' => 'pusa', 'picture' => 'cat']], 'answer' => 'aso'],
         ], $video);
@@ -337,12 +337,101 @@ class ContentLibraryTest extends TestCase
         Http::assertSentCount(3);
     }
 
+    public function test_a_video_gets_its_title_from_the_file_and_keeps_its_question_on_edit(): void
+    {
+        $this->actingAs($this->teacher);
+        $payload = $this->videoPayload(['title' => '', 'seconds' => '']);
+        $payload['file'] = UploadedFile::fake()->createWithContent('our-little_river.ogv', 'OggS'.str_repeat("\x01", 100));
+        $this->post(route('teacher.content.videos.store'), $payload)->assertRedirect(route('teacher.content.index'));
+        $item = ContentItem::sole();
+        $this->assertSame('Our little river', $item->title);
+        $this->assertNull($item->minutes, 'no length known: the game shows its own default');
+        $this->assertSame(['home', '', ''], [$item->scene, $item->credit, $item->source_url]);
+        $this->assertSame('aso', $item->body['check']['answer']);
+
+        // The edit form has no question step: saving without check fields keeps the question.
+        $this->put(route('teacher.content.update', $item), ['title' => 'Ilog', 'language' => 'en', 'licence' => 'CC0 1.0', 'seconds' => 61])
+            ->assertRedirect(route('teacher.content.index'));
+        $item->refresh();
+        $this->assertSame(['Ilog', 'en', 'CC0 1.0', 1], [$item->title, $item->language, $item->licence, $item->minutes]);
+        $this->assertSame('aso', $item->body['check']['answer']);
+        $this->put(route('teacher.content.update', $item), ['title' => '', 'language' => 'en', 'licence' => 'CC0 1.0'])
+            ->assertSessionHasErrors('title');
+    }
+
+    public function test_a_published_video_stays_in_the_watch_list_across_syncs_and_edits(): void
+    {
+        $this->actingAs($this->teacher);
+        $this->post(route('teacher.content.videos.store'), $this->videoPayload());
+        $item = ContentItem::sole();
+        $this->post(route('teacher.content.publish', $item), ['published' => 1])->assertSessionHas('status');
+        $fileId = ContentFile::sole()->id;
+
+        // First sync: one video, as a video, with its file, never in the books list.
+        $first = $this->manifest();
+        $this->assertSame([], $first->json('books'));
+        $this->assertCount(1, $first->json('watch'));
+        $this->assertSame(['video', '/api/content/files/'.$fileId, 'user://content/'.$item->id.'.ogv'],
+            [$first->json('watch.0.kind'), $first->json('watch.0.file_url'), $first->json('watch.0.file')]);
+
+        // Later syncs with nothing changed: 304, and a full fetch still has it.
+        $this->getJson('/api/content/manifest', ['If-None-Match' => '"'.$first->json('version').'"'])->assertStatus(304);
+        $this->assertSame($first->json('watch'), $this->manifest()->json('watch'));
+
+        // Editing the title (no new file, sections ticked as before) keeps it published with the same file.
+        $this->actingAs($this->teacher)->put(route('teacher.content.update', $item),
+            ['title' => 'Mga Hayop', 'language' => 'fil', 'licence' => 'CC BY 4.0', 'sections' => [$this->section->id]])
+            ->assertSessionHas('status');
+        $edited = $this->manifest();
+        $this->assertNotSame($first->json('version'), $edited->json('version'));
+        $this->assertSame(['Mga Hayop', 'video', '/api/content/files/'.$fileId, $first->json('watch.0.sha256')],
+            [$edited->json('watch.0.title'), $edited->json('watch.0.kind'), $edited->json('watch.0.file_url'), $edited->json('watch.0.sha256')]);
+
+        // A new file: still one video, now pointing at the new file.
+        $this->actingAs($this->teacher)->put(route('teacher.content.update', $item), $this->videoPayload([
+            'sections' => [$this->section->id],
+            'file' => UploadedFile::fake()->createWithContent('hayop2.ogv', 'OggS'.str_repeat("\x03", 3000)),
+        ]));
+        $replaced = $this->manifest();
+        $newFile = ContentFile::sole();
+        $this->assertNotSame($fileId, $newFile->id);
+        $this->assertCount(1, $replaced->json('watch'));
+        $this->assertSame(['video', '/api/content/files/'.$newFile->id, $newFile->sha256],
+            [$replaced->json('watch.0.kind'), $replaced->json('watch.0.file_url'), $replaced->json('watch.0.sha256')]);
+        $this->get($replaced->json('watch.0.file_url'))->assertOk();
+
+        // Unticking every section takes it off the tablets.
+        $this->actingAs($this->teacher)->put(route('teacher.content.assign', $item), ['sections' => []])->assertRedirect();
+        $this->assertSame([], $this->manifest()->json('watch'));
+    }
+
+    public function test_a_book_keeps_its_licence_when_the_credit_names_none(): void
+    {
+        $this->actingAs($this->teacher);
+        $payload = $this->bookPayload(['credit' => 'By A. Writer']);
+        $payload['pages'] = [['text' => 'Isa', 'scene' => 'bay']];
+        $this->post(route('teacher.content.books.store'), $payload)->assertRedirect(route('teacher.content.index'));
+        $item = ContentItem::sole();
+        $this->assertSame(['', 'bay', ''], [$item->licence, $item->scene, $item->source_url], 'the first page scene is the cover');
+
+        $item->forceFill(['licence' => 'CC BY-SA 4.0'])->save();
+        $this->put(route('teacher.content.update', $item), $payload)->assertRedirect(route('teacher.content.index'));
+        $this->assertSame('CC BY-SA 4.0', $item->fresh()->licence);
+        $this->put(route('teacher.content.update', $item), [...$payload, 'credit' => 'By A. Writer, CC BY-NC-SA 4.0']);
+        $this->assertSame('CC BY-NC-SA 4.0', $item->fresh()->licence);
+    }
+
     public function test_the_library_pages_render(): void
     {
         $this->actingAs($this->teacher);
-        $this->get(route('teacher.content.index'))->assertOk()->assertSee('Library &amp; Videos', false)->assertSee('openly licensed');
+        $this->post(route('teacher.content.books.store'), $this->bookPayload());
+        $this->followingRedirects()->post(route('teacher.content.videos.store'), $this->videoPayload());
+        $this->get(route('teacher.content.index'))->assertOk()->assertSee('Library &amp; Videos', false)->assertSee('openly licensed')
+            ->assertSee('Ang Bangka ni Lolo')->assertSee('Mga Hayop sa Bukid');
         $this->get(route('teacher.content.books.create'))->assertOk()->assertSee('picture-names', false)->assertSee('Page 12');
-        $this->get(route('teacher.content.videos.create'))->assertOk()->assertSee('ffmpeg');
+        $this->get(route('teacher.content.books.create'))->assertDontSee('name="source_url"', false)->assertDontSee('name="licence"', false)->assertDontSee('name="cover"', false);
+        $this->get(route('teacher.content.videos.create'))->assertOk()->assertSee('ffmpeg')
+            ->assertDontSee('name="source_url"', false)->assertDontSee('name="credit"', false)->assertDontSee('name="minutes"', false)->assertDontSee('name="scene"', false);
         $this->get(route('teacher.sections.show', $this->section))->assertSee(route('teacher.content.index'), false);
     }
 }

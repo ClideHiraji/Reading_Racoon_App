@@ -158,7 +158,7 @@
         {{-- 2. About the book: filled in from the PDF where it can be; the teacher checks it. --}}
         <section class="step form-group" aria-labelledby="step-about">
             <h2 id="step-about" tabindex="-1">About the book</h2>
-            <p class="hint" data-about-hint>Where it comes from, so the children see who made it.</p>
+            <p class="hint" data-about-hint>Who made it, so the children see it. The cover comes from the book itself.</p>
             @include('teacher.content.partials.common')
             <div class="field-row">
                 <div>
@@ -169,15 +169,11 @@
                         @endforeach
                     </select>
                 </div>
-                <div data-typed-only @if ($full) hidden @endif>
-                    <label for="cover">Cover scene</label>
-                    <select id="cover" name="cover" required>
-                        @foreach ($c['scenes'] as $scene)
-                            <option value="{{ $scene }}" @selected(old('cover', $item?->scene) === $scene)>{{ ucfirst($scene) }}</option>
-                        @endforeach
-                    </select>
-                </div>
             </div>
+            <label for="credit">Credit line</label>
+            <input id="credit" type="text" name="credit" value="{{ old('credit', $item?->credit) }}" required maxlength="500" placeholder="Title by Author, illustrated by Illustrator, Pratham Books, CC BY 4.0" aria-describedby="credit-hint @error('credit') credit-error @enderror" @error('credit') aria-invalid="true" @enderror>
+            <p class="hint" id="credit-hint">Copy it from the book's own page, with its licence (for example CC BY 4.0). It is shown to the children with the book.</p>
+            @include('partials.field-error', ['field' => 'credit'])
             <label for="words">Key words, one per line <span class="muted">(optional)</span></label>
             <textarea id="words" name="words" rows="3" placeholder="word = picture" aria-describedby="words-hint">{{ old('words', $words) }}</textarea>
             <p class="hint" id="words-hint">Words the child collects after reading. For example <code>bangka = boat</code>; the picture is optional and comes from the game's picture list.</p>

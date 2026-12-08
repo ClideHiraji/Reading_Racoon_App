@@ -316,6 +316,17 @@ static func word_label(text: String, fs: int = 40) -> Label:
 	return l
 
 
+## A thin rounded bar, 0-100 (a book or video downloading on its card).
+static func progress_bar(col: Color) -> ProgressBar:
+	var bar := ProgressBar.new()
+	bar.show_percentage = false
+	bar.custom_minimum_size = Vector2(0, 12)
+	bar.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	bar.add_theme_stylebox_override("background", box(Palette.PAPER_DEEP, 6))
+	bar.add_theme_stylebox_override("fill", box(col, 6))
+	return bar
+
+
 static func box(col: Color, r: int, lift: int = 0, pad := Vector4.ZERO) -> PaperBox:
 	var sb := PaperBox.new()   # cut from paper, not a perfect rectangle
 	sb.bg_color = col

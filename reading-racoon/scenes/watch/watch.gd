@@ -12,6 +12,7 @@ var _kind := ""
 var _column: VBoxContainer
 var _chips: Control
 var _list: GridContainer
+var _bars := {}   # video file -> [its progress bar, its info label], for videos not yet here
 
 
 func _ready() -> void:
@@ -30,6 +31,7 @@ func _ready() -> void:
 	_build()
 	_column.add_child(scroll)
 	Sync.content_changed.connect(_build)   # a video the teacher just published shows up here
+	Sync.download_progress.connect(_on_download)
 	var note := Kit.label("Only videos your teacher picked. No ads.", 22, Palette.INK_SOFT)
 	note.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	_column.add_child(note)
@@ -49,6 +51,7 @@ func _build() -> void:
 	_column.move_child(_chips, 1)
 	for c in _list.get_children():
 		c.queue_free()
+	_bars.clear()
 	var items := GameState.media.watch_in(_kind)
 	var cells: Array[Control] = []
 	if items.is_empty():
@@ -116,13 +119,42 @@ func _row(m: Dictionary) -> Control:
 	elif m.get("teacher", false):
 		info += "  ·  from your teacher"
 	v.add_theme_constant_override("separation", 8)
-	v.add_child(Kit.label(info, 22, Palette.INK_SOFT))
+	var info_label := Kit.label(info, 22, Palette.INK_SOFT)
+	v.add_child(info_label)
+	if not can_play:
+		# Hidden until Sync is fetching this file; then it fills piece by piece.
+		var bar := Kit.progress_bar(color)
+		v.add_child(bar)
+		_bars[str(m.get("file", ""))] = [bar, info_label]
+		_show_download(bar, info_label, Sync.downloads.get(str(m.get("file", "")), []))
 	row.add_child(v)
 	if GameState.collection.is_finished(m.id):
 		row.add_child(Icons.rect("check", 36, Palette.readable(Palette.LEAF)))
 	if not can_play:
 		b.modulate.a = 0.6
 	return b
+
+
+## Sync sends this after each downloaded piece; local "" means the round ended.
+func _on_download(local: String, done: int, total: int) -> void:
+	for file in _bars:
+		var pair: Array = _bars[file]
+		if not is_instance_valid(pair[0]):
+			continue
+		if local == "":
+			_show_download(pair[0], pair[1], [])
+		elif file == local:
+			_show_download(pair[0], pair[1], [done, total])
+
+
+static func _show_download(bar: ProgressBar, info: Label, now: Array) -> void:
+	bar.visible = not now.is_empty()
+	if now.is_empty():
+		info.text = "Downloads next time there's Wi-Fi"
+		return
+	var pct: float = 100.0 * now[0] / now[1] if now[1] > 0 else 0.0
+	bar.value = pct
+	info.text = "Downloading...  %d%%" % int(pct)
 
 
 func _open(m: Dictionary, can_play: bool) -> void:

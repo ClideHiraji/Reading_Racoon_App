@@ -15,6 +15,9 @@ signal status_changed(text: String)
 signal synced(remaining: int)
 ## New teacher books or videos were saved: the Library and Watch rebuild their lists.
 signal content_changed
+## A teacher file is downloading: bytes done of total (total 0 = size unknown).
+## Sent with local "" when the download round ends, so cards drop their bars.
+signal download_progress(local: String, done: int, total: int)
 
 const SERVER_SETTING := "reading_racoon/server_url"
 const INTERVAL := 120.0
@@ -38,6 +41,8 @@ var _wait := FIRST_DELAY
 var _failures := 0
 var _content_wait := CONTENT_FIRST
 var _content_busy := false
+## Files downloading right now: {local path: [done, total]}. Screens read it when they build.
+var downloads := {}
 
 
 func _ready() -> void:
@@ -281,16 +286,33 @@ func sync_content() -> void:
 	for path in have.keys():
 		if not FileAccess.file_exists(path):
 			have.erase(path)
+	var fetched := false
 	for f in ContentPlan.to_download(needed, have):
 		if GameState.in_lesson() or not unmetered():
 			break
+		fetched = true
 		if await _download(f):
 			have[f.local] = f.sha256
 			state["files"] = have
 			SaveStore.write_json(ContentPlan.STATE, state)
 			# Lets an open Watch & Listen screen un-grey the card now the file is on disk.
+			# Still listed in downloads here, so a book's bar stays up between its pictures.
 			content_changed.emit()
+		downloads.erase(f.local)
 	_content_busy = false
+	if fetched:
+		downloads.clear()
+		download_progress.emit("", 0, 0)
+
+
+## True while a round is fetching teacher files (a book with missing pictures shows a bar).
+func downloading() -> bool:
+	return _content_busy and not downloads.is_empty()
+
+
+func _progress(local: String, done: int, total: int) -> void:
+	downloads[local] = [done, total]
+	download_progress.emit(local, done, total)
 
 
 ## Downloads one file to <local>.part in CHUNK-sized Range requests, checks its SHA-256,
@@ -304,6 +326,7 @@ func _download(f: Dictionary) -> bool:
 		DirAccess.remove_absolute(part)   # not this file: start again
 		have = 0
 	var auth := "Authorization: Bearer %s" % GameState.device.get("token", "")
+	_progress(f.local, have, size)
 	while size <= 0 or have < size:
 		if GameState.in_lesson() or not unmetered():
 			return false   # keep the part for later
@@ -328,6 +351,7 @@ func _download(f: Dictionary) -> bool:
 		if not await _on_worker(func(): return _append(part, body, whole)):
 			return false
 		have += body.size()
+		_progress(f.local, have, size)
 		if whole or (size <= 0 and body.size() < CHUNK):
 			break
 	var ok: bool = await _on_worker(func(): return ContentPlan.file_sha256(part) == str(f.sha256))

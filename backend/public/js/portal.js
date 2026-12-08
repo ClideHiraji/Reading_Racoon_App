@@ -92,7 +92,7 @@
     function setBusy(form, submitter) {
         form.dataset.busy = '1';
         form.setAttribute('aria-busy', 'true');
-        var uploading = $$('input[type=file]', form).some(function (input) { return input.files && input.files.length; });
+        var uploading = hasFile(form);
         // After the browser has taken the form data (disabling first would drop the button).
         window.setTimeout(function () {
             $$('button[type=submit], button:not([type])', form).forEach(function (button) { button.disabled = true; });
@@ -141,8 +141,70 @@
             submitInPlace(form, submitter);
             return;
         }
+        var bar = form.querySelector('[data-upload-progress]');
+        if (bar && !event.defaultPrevented && window.FormData && hasFile(form)) {
+            event.preventDefault();
+            uploadWithProgress(form, submitter, bar);
+            return;
+        }
         setBusy(form, submitter);
     });
+
+    function hasFile(form) {
+        return $$('input[type=file]', form).some(function (input) { return input.files && input.files.length; });
+    }
+
+    // ---- Upload with a progress bar (Add a book, Upload a video). The server answers the
+    // redirect as JSON (UploadRedirectAsJson) and this opens that page, messages and errors
+    // included. Debug: Network tab, the POST should end in {"redirect": ...}.
+    function uploadWithProgress(form, submitter, box) {
+        var data = new FormData(form);
+        if (submitter && submitter.name) data.append(submitter.name, submitter.value);
+        var bar = box.querySelector('progress');
+        var text = box.querySelector('[data-upload-text]');
+        var mb = function (bytes) { return (bytes / 1048576).toFixed(1); };
+        // Right away, in the bar's place: what stopped and what to do. Save works again.
+        var failed = function (message) {
+            clearBusy(form);
+            bar.hidden = true;
+            text.classList.add('field-error');
+            text.textContent = message;
+        };
+        var xhr = new XMLHttpRequest();
+        setBusy(form, submitter);
+        bar.hidden = false;
+        bar.value = 0;
+        text.classList.remove('field-error');
+        text.textContent = 'Starting the upload…';
+        box.hidden = false;
+        xhr.upload.onprogress = function (e) {
+            if (!e.lengthComputable) return;
+            var pct = Math.floor(e.loaded / e.total * 100);
+            bar.value = pct;
+            text.textContent = 'Uploading ' + pct + '% (' + mb(e.loaded) + ' of ' + mb(e.total) + ' MB). Keep this page open.';
+        };
+        xhr.upload.onload = function () {
+            bar.removeAttribute('value');   // no value: the bar moves on its own while the server saves
+            text.textContent = 'Uploaded. Saving and checking the file…';
+        };
+        xhr.onload = function () {
+            var url = null;
+            try { url = JSON.parse(xhr.responseText).redirect; } catch (e) { /* not JSON: an error page */ }
+            if (xhr.status === 200 && url) {
+                touchSession();
+                window.location.assign(url);
+                return;
+            }
+            failed(xhr.status === 413 ? 'This file is too big for the server. Choose a smaller one.'
+                : xhr.status === 419 ? 'Your session ended. Sign in again, then save.'
+                : 'The upload stopped (error ' + xhr.status + '). Try saving again.');
+        };
+        xhr.onerror = function () { failed('The upload stopped. Check the internet connection and try saving again.'); };
+        xhr.open('POST', form.action);
+        xhr.setRequestHeader('X-Upload-Progress', '1');
+        xhr.setRequestHeader('Accept', 'text/html');
+        xhr.send(data);
+    }
     // Coming back with the browser's Back button: undo the busy state.
     window.addEventListener('pageshow', function (event) {
         if (!event.persisted) return;

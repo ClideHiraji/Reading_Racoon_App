@@ -5,6 +5,7 @@ use App\Http\Middleware\ConcealAdminPortal;
 use App\Http\Middleware\EnsureApprovedTeacher;
 use App\Http\Middleware\EnsureUserHasRole;
 use App\Http\Middleware\SecurityHeaders;
+use App\Http\Middleware\UploadRedirectAsJson;
 use App\Models\SystemLog;
 use App\Support\AdminPortal;
 use Illuminate\Cookie\Middleware\AddQueuedCookiesToResponse;
@@ -46,6 +47,9 @@ return Application::configure(basePath: dirname(__DIR__))
 
         // CSP, HSTS and other safety headers on every response.
         $middleware->append(SecurityHeaders::class);
+
+        // Upload forms with a progress bar get their redirect as JSON.
+        $middleware->web(append: [UploadRedirectAsJson::class]);
 
         $middleware->alias([
             'role' => EnsureUserHasRole::class,

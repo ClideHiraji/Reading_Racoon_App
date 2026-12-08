@@ -158,6 +158,14 @@ body.teacher {
 .wizard.is-stepped .step + .step { border-top: 0; margin-top: 0; padding-top: 0; }
 .step-nav { display: flex; flex-wrap: wrap; gap: var(--s2); align-items: center; margin-top: var(--s5); padding-top: var(--s4); border-top: 1px solid var(--line); }
 .step-nav .push { margin-left: auto; }
+/* Upload progress above the buttons while a book or video is sent (portal.js). */
+.upload-progress { margin-top: var(--s5); }
+.upload-progress[hidden], .upload-progress progress[hidden] { display: none; }
+.upload-progress progress { display: block; width: 100%; height: 12px; border: 0; border-radius: 999px; background: var(--line); overflow: hidden; appearance: none; accent-color: var(--sun); }
+.upload-progress progress::-webkit-progress-bar { background: var(--line); border-radius: 999px; }
+.upload-progress progress::-webkit-progress-value { background: var(--sun); border-radius: 999px; transition: width .2s; }
+.upload-progress progress::-moz-progress-bar { background: var(--sun); border-radius: 999px; }
+.upload-progress p { margin: 6px 0 0; color: var(--muted); font-variant-numeric: tabular-nums; }
 .wizard:not(.is-stepped) .step-nav [data-step-back], .wizard:not(.is-stepped) .step-nav [data-step-next] { display: none; }
 .wizard.is-stepped .step-nav [data-step-save] { display: none; }
 .wizard.is-stepped.is-last .step-nav [data-step-save] { display: inline-flex; }

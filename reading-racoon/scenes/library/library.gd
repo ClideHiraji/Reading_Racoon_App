@@ -10,6 +10,7 @@ var _lang := ""
 var _column: VBoxContainer
 var _chips: Control
 var _grid: GridContainer
+var _bars: Array[Control] = []   # covers of books whose pictures are still downloading
 
 
 func _ready() -> void:
@@ -28,6 +29,7 @@ func _ready() -> void:
 	_build()
 	_column.add_child(scroll)
 	Sync.content_changed.connect(_build)   # a book the teacher just published shows up here
+	Sync.download_progress.connect(_on_download)
 	Speech.say(GameState.talk("library_hello"))
 
 
@@ -42,6 +44,7 @@ func _build() -> void:
 	_column.move_child(_chips, 1)
 	for c in _grid.get_children():
 		c.queue_free()
+	_bars.clear()
 	var books := GameState.media.books_in(_lang)
 	# The message alone gets the whole width (a wrapping label in a narrow column shows a letter per line).
 	_grid.columns = 1 if books.is_empty() else (3 if Kit.landscape() else 2)
@@ -121,6 +124,18 @@ func _cover(b: Dictionary) -> Control:
 	t.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	t.resized.connect(Kit.balance.bind(t))
 	text.add_child(t)
+	# Page pictures still coming: a bar of how many are here (it grows as each one lands).
+	var pics := pages.filter(func(p): return str(p.get("image", "")) != "")
+	var got := pics.filter(func(p): return FileAccess.file_exists(str(p.image))).size()
+	if got < pics.size() and Sync.downloading():
+		var note := Kit.label("Downloading pictures  %d/%d" % [got, pics.size()], 20, Palette.INK_SOFT)
+		var bar := Kit.progress_bar(LANG_COLORS.get(lang, Palette.BLUE))
+		bar.value = 100.0 * got / pics.size()
+		text.add_child(note)
+		text.add_child(bar)
+		_bars.append(bar)
+		_bars.append(note)
+		btn.custom_minimum_size.y += 56
 	var tags := HBoxContainer.new()
 	tags.add_theme_constant_override("separation", 8)
 	tags.mouse_filter = Control.MOUSE_FILTER_IGNORE
@@ -135,6 +150,16 @@ func _cover(b: Dictionary) -> Control:
 		tags.add_child(Icons.rect("check", 34, Palette.readable(Palette.LEAF)))
 	text.add_child(tags)
 	return btn
+
+
+## A download round started (show the bars) or ended (local "": hide them).
+func _on_download(local: String, _done: int, _total: int) -> void:
+	if local == "":
+		for bar in _bars:
+			if is_instance_valid(bar):
+				bar.hide()
+	elif _bars.is_empty() and not local.ends_with(".ogv"):
+		_build()
 
 
 func _tag(text: String, color: Color) -> Label:

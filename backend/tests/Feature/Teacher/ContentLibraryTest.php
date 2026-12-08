@@ -337,6 +337,21 @@ class ContentLibraryTest extends TestCase
         Http::assertSentCount(3);
     }
 
+    public function test_an_upload_with_a_progress_bar_gets_its_redirect_as_json_and_keeps_its_errors(): void
+    {
+        $this->actingAs($this->teacher);
+        $this->post(route('teacher.content.videos.store'), $this->videoPayload(), ['X-Upload-Progress' => '1'])
+            ->assertOk()->assertExactJson(['redirect' => route('teacher.content.index')]);
+        $this->assertSame(1, ContentItem::count());
+
+        // A bad form: JSON points back to the form, and the errors wait in the session for that page.
+        $this->from(route('teacher.content.videos.create'))
+            ->post(route('teacher.content.videos.store'), ['title' => 'x'], ['X-Upload-Progress' => '1'])
+            ->assertOk()->assertExactJson(['redirect' => route('teacher.content.videos.create')])
+            ->assertSessionHasErrors('file');
+        $this->get(route('teacher.content.videos.create'))->assertSee('data-upload-progress', false);
+    }
+
     public function test_a_video_gets_its_title_from_the_file_and_keeps_its_question_on_edit(): void
     {
         $this->actingAs($this->teacher);
